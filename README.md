@@ -1,8 +1,8 @@
 # Material Database Agent
 
-This repository contains the PDF inputs and local tooling needed to reproduce the Material Database Agent (MDA) benchmark workflows.
+This repository contains DOI references, reproducibility data, and local tooling for the Material Database Agent (MDA) benchmark workflows. Copyrighted paper PDFs are not included in this checkout.
 
-MDA is a multimodal, agentic literature-mining workflow. It converts scientific PDFs into markdown and extracted figures, sends each paper's parsed content to specialized subagents, writes one intermediate JSON file per paper, and then aggregates those JSON files into a final CSV material database.
+MDA is a multimodal, agentic literature-mining workflow. In a full local run, it converts independently obtained scientific PDFs into markdown and extracted figures, sends each paper's parsed content to specialized subagents, writes one intermediate JSON file per paper, and then aggregates those JSON files into a final CSV material database.
 
 ## Reproducing The Paper's Benchmark Tables
 
@@ -38,15 +38,18 @@ Each run writes a `results_reproduced.csv` next to the script. All twenty table 
 
 ## Repository Contents
 
-- `PDFs_meltpoolnet/` - paper PDFs used for the MeltpoolNet benchmark.
-- `PDFs_refrac/` - paper PDFs used for the refractory HEA/CCA benchmark.
+- `PDFs_meltpoolnet_dois.txt` - DOI list for the MeltpoolNet benchmark source papers. The copyrighted PDFs are not distributed here.
+- `PDFs_refrac_dois.txt` - DOI list for the refractory HEA/CCA benchmark source papers. The copyrighted PDFs are not distributed here.
+- `marker_pdfs/tmp_safe_groups_dois.txt` - DOI list for the small temporary marker test group that previously contained copied PDFs.
 - `BulkModulus_test_database_MPPolak_DMorgan.xlsx` - bulk modulus benchmark spreadsheet used for the prior text-only comparison.
-- `marker_pdfs/` - copied local MCP server for converting PDF folders to markdown with image extraction. The virtual environment from `/home/ash/matdatabase/marker_pdfs/.venv` was intentionally not copied.
+- `marker_pdfs/` - copied local MCP server for converting locally supplied PDF folders to markdown with image extraction. The virtual environment from `/home/ash/matdatabase/marker_pdfs/.venv` was intentionally not copied.
 - `result_reproducibility/` - self-contained, dependency-free scripts and data that deterministically recompute the paper's two quantitative benchmark tables (Table 2 and Table 3) for all five backbone models. See [Reproducing The Paper's Benchmark Tables](#reproducing-the-papers-benchmark-tables).
 
 ## Marker PDFs MCP Server
 
-The copied MCP server is in `marker_pdfs/`. It exposes two tools:
+The copied MCP server is in `marker_pdfs/`. It is retained for users who have lawful local access to the source PDFs. This repository now provides DOI lists instead of PDF files, so the paths below only work after you recreate compatible local PDF folders yourself.
+
+It exposes two tools:
 
 - `convert_pdfs_to_markdown` - process selected numbered folders.
 - `convert_all_pdfs_to_markdown` - process every folder under the configured input directory.
@@ -74,7 +77,7 @@ If not, install `marker-pdf` through `uv sync` and make sure `marker_chunk_conve
 
 ### Run Manually
 
-For the MeltpoolNet PDF set:
+For a locally supplied MeltpoolNet PDF set:
 
 ```bash
 cd /home/ash/matdatabase/Material-Database-Agent/marker_pdfs
@@ -84,7 +87,7 @@ export MARKER_CHUNK_CONVERT_BIN=/home/ash/matdatabase/marker/.venv/bin/marker_ch
 .venv/bin/python main.py
 ```
 
-For the refractory HEA/CCA PDF set, change the two dataset paths:
+For a locally supplied refractory HEA/CCA PDF set, change the two dataset paths:
 
 ```bash
 export PDF_BASE_DIR=/home/ash/matdatabase/Material-Database-Agent/PDFs_refrac
@@ -139,7 +142,7 @@ Inside Claude Code, run `/mcp` to inspect server status and available tools.
 
 Codex MCP servers are configured in `~/.codex/config.toml` or in a trusted project at `.codex/config.toml`.
 
-Example Codex config for MeltpoolNet:
+Example Codex config for a locally supplied MeltpoolNet PDF set:
 
 ```toml
 [mcp_servers.marker_pdfs_meltpoolnet]
@@ -154,7 +157,7 @@ OUTPUT_BASE_DIR = "/home/ash/matdatabase/Material-Database-Agent/pdfs_markdown_m
 MARKER_CHUNK_CONVERT_BIN = "/home/ash/matdatabase/marker/.venv/bin/marker_chunk_convert"
 ```
 
-Example Codex config for refractory HEA/CCA:
+Example Codex config for a locally supplied refractory HEA/CCA PDF set:
 
 ```toml
 [mcp_servers.marker_pdfs_refrac]
@@ -173,12 +176,14 @@ You can also add stdio servers with `codex mcp add`, then inspect active servers
 
 ## Running The MDA Workflow
 
-1. Install the MCP server dependencies with `uv sync`.
-2. Configure either the MeltpoolNet or refractory HEA/CCA MCP server in Claude Code or Codex.
-3. Ask the main agent to call `convert_all_pdfs_to_markdown`, or call `convert_pdfs_to_markdown` with a selected folder list such as `["1", "2", "12"]`.
-4. After conversion, each output folder contains markdown, figures, and a marker log.
-5. Ask doc-writer subagents to read each output paper folder and write one `inference.txt` JSON file per folder.
-6. Ask a csv-writer subagent to read all `inference.txt` files and consolidate them into the final CSV.
+1. Obtain the source papers independently using `PDFs_meltpoolnet_dois.txt` or `PDFs_refrac_dois.txt`, subject to the papers' licenses and your access rights.
+2. Place those PDFs into local numbered folders compatible with the marker server, for example `PDFs_meltpoolnet/1/file1.pdf`.
+3. Install the MCP server dependencies with `uv sync`.
+4. Configure either the MeltpoolNet or refractory HEA/CCA MCP server in Claude Code or Codex.
+5. Ask the main agent to call `convert_all_pdfs_to_markdown`, or call `convert_pdfs_to_markdown` with a selected folder list such as `["1", "2", "12"]`.
+6. After conversion, each output folder contains markdown, figures, and a marker log.
+7. Ask doc-writer subagents to read each output paper folder and write one `inference.txt` JSON file per folder.
+8. Ask a csv-writer subagent to read all `inference.txt` files and consolidate them into the final CSV.
 
 ## Subagents In Claude Code
 
@@ -310,7 +315,7 @@ The MeltpoolNet benchmark comes from Akbari et al., "MeltpoolNet: Melt pool char
 
 This benchmark is an experimental dataset for powder bed fusion / metal additive manufacturing. It contains melt pool characteristics, processing parameters, and material data. The relevant fields include laser power, scanning velocity, hatch spacing, layer thickness, beam diameter, meltpool depth/width/length, density, melting point, specific heat capacity, thermal conductivity, absorptivity, material composition, particle size, paper ID, title, and DOI.
 
-The ground-truth MeltpoolNet table used for evaluation has 789 rows. The repository currently contains `PDFs_meltpoolnet/` with 37 numbered paper folders and 39 PDF files, including supplemental PDFs for some papers.
+The ground-truth MeltpoolNet table used for evaluation has 789 rows. The repository now contains `PDFs_meltpoolnet_dois.txt` with 36 DOI references instead of the copyrighted PDF files. Supplemental PDFs and one old conference paper without a DOI are not represented in the DOI list.
 
 ### Refractory HEA/CCA Benchmark
 
@@ -318,7 +323,7 @@ The refractory benchmark is a database of high-entropy alloys and complex concen
 
 The original HEA/CCA ground-truth database contains roughly 370 rows, with 366 original rows/datapoints used for evaluation. Unlike MeltpoolNet, this dataset is heavily graphical: many values are reported in stress-strain curves, bar charts, plots, and annotated micrographs rather than clean tables.
 
-The repository currently contains `PDFs_refrac/` with 74 folders and 72 PDF files. Folders `no_12` and `no_41` are present but do not contain PDFs in this checkout.
+The repository now contains `PDFs_refrac_dois.txt` with 72 DOI references instead of the copyrighted PDF files.
 
 ### Evaluation Mapping
 
