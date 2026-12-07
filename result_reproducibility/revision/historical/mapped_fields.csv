@@ -1,0 +1,46 @@
+domain,model,field,agree,disagree_or_reference_missing,omitted,precision_pct
+MP,claude,beam D,76,8,16,90.48
+MP,claude,Hatch spacing,31,12,21,72.09
+MP,claude,E (J/mm),95,4,1,95.96
+MP,claude,depth of meltpool,30,47,23,38.96
+MP,claude,d/w,11,57,22,16.18
+MP,glm,beam D,80,20,0,80.0
+MP,glm,Hatch spacing,66,10,0,86.84
+MP,glm,E (J/mm),100,0,0,100.0
+MP,glm,depth of meltpool,60,40,0,60.0
+MP,glm,d/w,48,48,0,50.0
+MP,gpt52,beam D,62,22,16,73.81
+MP,gpt52,Hatch spacing,12,0,16,100.0
+MP,gpt52,E (J/mm),100,0,0,100.0
+MP,gpt52,depth of meltpool,22,6,72,78.57
+MP,gpt52,d/w,8,20,50,28.57
+MP,gpt54,beam D,25,45,30,35.71
+MP,gpt54,Hatch spacing,87,13,0,87.0
+MP,gpt54,E (J/mm),100,0,0,100.0
+MP,gpt54,depth of meltpool,29,8,63,78.38
+MP,gpt54,d/w,60,20,20,75.0
+MP,qwen,beam D,79,21,0,79.0
+MP,qwen,Hatch spacing,73,0,0,100.0
+MP,qwen,E (J/mm),100,0,0,100.0
+MP,qwen,depth of meltpool,59,23,18,71.95
+MP,qwen,d/w,45,37,18,54.88
+HEA,claude,sigma_y,35,8,1,81.4
+HEA,claude,sigma_max,19,19,2,50.0
+HEA,claude,epsilon,17,36,1,32.08
+HEA,claude,E,13,3,64,81.25
+HEA,glm,sigma_y,29,10,7,74.36
+HEA,glm,sigma_max,14,15,3,48.28
+HEA,glm,epsilon,8,33,9,19.51
+HEA,glm,E,10,1,69,90.91
+HEA,gpt52,sigma_y,33,14,6,70.21
+HEA,gpt52,sigma_max,15,20,4,42.86
+HEA,gpt52,epsilon,11,34,10,24.44
+HEA,gpt52,E,4,7,47,36.36
+HEA,gpt54,sigma_y,22,18,13,55.0
+HEA,gpt54,sigma_max,11,24,5,31.43
+HEA,gpt54,epsilon,6,29,17,17.14
+HEA,gpt54,E,4,12,63,25.0
+HEA,qwen,sigma_y,28,11,1,71.79
+HEA,qwen,sigma_max,11,30,1,26.83
+HEA,qwen,epsilon,7,41,2,14.58
+HEA,qwen,E,11,2,57,84.62

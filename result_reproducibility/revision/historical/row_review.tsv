@@ -1,0 +1,41 @@
+domain	model	data_row	folder	row_status	modality	source_location	and_reason
+MP	claude	248	15	supported	table	Tables 3 and 6, lines 214–218 and 388	Coded levels of +0.5 map to 122.5 W and 305 mm/s. Simulation 48 reports all three dimensions.
+MP	claude	545	30	supported	plot	Fig. 3b, near line 79	Grid point 2 is near 128 W and 1400 mm/s.
+MP	claude	604	36	supported	image	Fig. 3c,d, line 130	Powder tracks include the 500 W column and 100 mm/s row.
+MP	claude	466	25	indeterminate	plot	Fig. 4, line 116	Power and velocity are individually plausible. Exact 0.6 m/s marker at 1800 W cannot be verified in the high-power map.
+MP	glm	668	36	supported	image	Fig. 6 and caption, line 162	540 W bare-copper speed series includes 200 mm/s. The paper also used powder. Substrate-specific depth is a separate claim.
+MP	glm	65	12	supported	table	Table 2, line 113	208 W at 0.2 m/s.
+MP	glm	728	4	supported	text	Methods and Fig. 4 caption, lines 56 and 96	3000 W single-track coating at 400 mm/min.
+MP	glm	16	10	supported	table	Table 1, line 58	Invar at 250 W and 1600 mm/s.
+MP	gpt52	127	13	supported	table	Table 1 and DOE, lines 29–38	Full factorial simulation includes 360 W at 700 mm/s.
+MP	gpt52	118	13	supported	table	Table 1 and DOE, lines 29–38	Full factorial simulation includes 300 W at 100 mm/s.
+MP	gpt52	36	11	supported	table	Methods table, line 93	225 W and 2200 mm/s appear together.
+MP	gpt52	577	8	supported	table	LED table, lines 96–98	300 W and 1200 mm/s appear in the same cell/column.
+MP	gpt54	285	20	supported	table	Table A1, lines 278–284	300 W column at 400 mm/s reports the extracted dimensions.
+MP	gpt54	115	16	supported	table	Parameter table, lines 243–250	Model varies laser power including 48 W at fixed 500 mm/s.
+MP	gpt54	184	19	supported	plot	Supplement Fig. A1, line 11	Paper identifies SS316L. The 147.5 W and 250 mm/s grid cell has a positive track count. Export omits material.
+MP	gpt54	150	19	supported	caption	Fig. 2 caption, line 94	50 W and 220 mm/s track appears explicitly. Export omits material.
+MP	qwen	59	12	supported	table	Table 2, line 114	104 W and 0.2 m/s.
+MP	qwen	276	22	supported	calculation	Methods, Eq. 1 and Table 1, lines 61–65 and 107	150/(0.040 × 0.090 × 527.8) rounds to the reported 79 J/mm³.
+MP	qwen	67	12	supported	table	Table 2, line 113	416 W and 0.4 m/s.
+MP	qwen	632	6	supported	table	Appendix table, line 304	Coupon 35 has 350 W, 0.8 m/s and 0.469 mm hatch.
+HEA	claude	474	62	supported	table	Property tables, lines 86–87 and 121–123	Mo0.25 alloy has the corresponding density and mechanical data.
+HEA	claude	621	79	supported	table	Alloy hardness table, line 134	Heat-treated Al5Sn5 material has 303 HV.
+HEA	claude	596	77	supported	plot	Figs. 5–6, lines 139 and 151	Ni1.8 hardness is printed in plot inset and alloys underwent compression.
+HEA	claude	47	5	supported	plot	Fig. 5, line 165	Article reproduces earlier tensile data on quinary FeNiCoCrMn. Specific temperature is omitted.
+HEA	glm	188	30	supported	table	Hardness table, line 89	358 HV reported for the identified alloy in one aging condition.
+HEA	glm	409	60	supported	table	Table 3, lines 144–156	Paper includes this alloy as a literature comparison. 929 MPa and 50% strain appear together.
+HEA	glm	363	56	supported	table	Compression table, line 82	The reported test exists at 600 °C. Temperature is absent from export.
+HEA	glm	442	66	supported	table	Tables 1 and compression data, lines 96 and 117	371 and 427 MPa are from a 1073 K test.
+HEA	gpt52	91	35	supported	table	Compression table, line 76	Composition and paired strengths match.
+HEA	gpt52	159	49	supported	table	Compression table, line 112	Alloy has the listed strength and strain combination.
+HEA	gpt52	330	68	supported	text	Comparison paragraph, line 95	Source explicitly reproduces earlier tensile data.
+HEA	gpt52	338	69	supported	table	Stress table, lines 96–97	285 and 175 are reported stress metrics for a real compression condition. The latter is stress at 10% strain.
+HEA	gpt54	588	76	supported	table	Tables 2–3, lines 129 and 180 vicinity	NbTaVW composition and measured yield appear in those tables.
+HEA	gpt54	428	59	supported	table	Composition and stress tables, lines 57 and 83–85	Data include the 873 K test. Stress at 20% is recorded as a maximum.
+HEA	gpt54	379	52	supported	table	Alloy A5, lines 62 and 181	Identifiable compression result. Hardness of 4.9 is given in GPa in the paper.
+HEA	gpt54	535	74	supported	table	Comparison table, line 192	TiZrNbVMo0.3 appears with 1289 MPa and 42% strain.
+HEA	qwen	225	38	supported	text	Hardness results, line 125	640 HV explicitly reported at V1.0.
+HEA	qwen	250	43	supported	plot	Figs. 5–6, lines 100–108	Sn0.1 tensile curve exists. The strain shown is closer to 7% than to the exported 5%.
+HEA	qwen	398	76	unsupported	text	Folder 76, Figs. 3 and 6 and Table 3	Claimed source studies refractory NbTaV-based alloys. The CoCrFeNiAlNb series appears in folder 75, lines 54–56.
+HEA	qwen	84	17	supported	table	Mechanical property table, line 103	C0.3 alloy reports the listed strain and strengths.

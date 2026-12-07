@@ -1,0 +1,6 @@
+model,matches,different_token,missing,no_reference_doi
+claude,506,117,58,0
+glm,378,31,419,0
+gpt52,239,0,367,0
+gpt54,276,5,422,0
+qwen,275,276,152,0

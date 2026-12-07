@@ -1,0 +1,3 @@
+domain,markdown_docs,inference_jsons,parsed_jsons,first_output,last_output,csv_time,first_to_last_minutes,first_to_csv_minutes,marker_logs,marker_timed,marker_summed_minutes,median_doc_chars,max_doc_chars
+MP,39,37,37,2026-02-13 17:32:14,2026-02-23 09:41:12,2026-02-16 05:38:14,13928.97,3606.0,39,39,32.39,52011,104604
+HEA,72,72,72,2026-03-13 16:06:26,2026-03-15 17:17:30,2026-03-16 00:35:36,2951.07,3389.17,72,72,54.64,29451.0,111224

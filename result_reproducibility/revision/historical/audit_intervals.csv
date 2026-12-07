@@ -1,0 +1,61 @@
+domain,model,metric,count,n,percent,wilson_95_percent
+MP,claude,unsupported rows,0,4,0.0,0.0–49.0
+MP,claude,unsupported or contradicted rows,0,4,0.0,0.0–49.0
+MP,claude,fabricated yes,0,4,0.0,0.0–49.0
+MP,claude,fabrication indeterminate,0,4,0.0,0.0–49.0
+MP,claude,supported cells,4,4,100.0,51.0–100.0
+MP,claude,supported with emitted fine locator,0,4,0.0,0.0–49.0
+MP,glm,unsupported rows,0,4,0.0,0.0–49.0
+MP,glm,unsupported or contradicted rows,0,4,0.0,0.0–49.0
+MP,glm,fabricated yes,0,4,0.0,0.0–49.0
+MP,glm,fabrication indeterminate,0,4,0.0,0.0–49.0
+MP,glm,supported cells,4,4,100.0,51.0–100.0
+MP,glm,supported with emitted fine locator,0,4,0.0,0.0–49.0
+MP,gpt52,unsupported rows,0,4,0.0,0.0–49.0
+MP,gpt52,unsupported or contradicted rows,0,4,0.0,0.0–49.0
+MP,gpt52,fabricated yes,0,4,0.0,0.0–49.0
+MP,gpt52,fabrication indeterminate,0,4,0.0,0.0–49.0
+MP,gpt52,supported cells,4,4,100.0,51.0–100.0
+MP,gpt52,supported with emitted fine locator,0,4,0.0,0.0–49.0
+MP,gpt54,unsupported rows,0,4,0.0,0.0–49.0
+MP,gpt54,unsupported or contradicted rows,0,4,0.0,0.0–49.0
+MP,gpt54,fabricated yes,0,4,0.0,0.0–49.0
+MP,gpt54,fabrication indeterminate,0,4,0.0,0.0–49.0
+MP,gpt54,supported cells,4,4,100.0,51.0–100.0
+MP,gpt54,supported with emitted fine locator,0,4,0.0,0.0–49.0
+MP,qwen,unsupported rows,0,4,0.0,0.0–49.0
+MP,qwen,unsupported or contradicted rows,0,4,0.0,0.0–49.0
+MP,qwen,fabricated yes,0,4,0.0,0.0–49.0
+MP,qwen,fabrication indeterminate,0,4,0.0,0.0–49.0
+MP,qwen,supported cells,3,4,75.0,30.1–95.4
+MP,qwen,supported with emitted fine locator,0,4,0.0,0.0–49.0
+HEA,claude,unsupported rows,0,4,0.0,0.0–49.0
+HEA,claude,unsupported or contradicted rows,0,4,0.0,0.0–49.0
+HEA,claude,fabricated yes,0,4,0.0,0.0–49.0
+HEA,claude,fabrication indeterminate,1,4,25.0,4.6–69.9
+HEA,claude,supported cells,3,4,75.0,30.1–95.4
+HEA,claude,supported with emitted fine locator,0,4,0.0,0.0–49.0
+HEA,glm,unsupported rows,0,4,0.0,0.0–49.0
+HEA,glm,unsupported or contradicted rows,0,4,0.0,0.0–49.0
+HEA,glm,fabricated yes,0,4,0.0,0.0–49.0
+HEA,glm,fabrication indeterminate,2,4,50.0,15.0–85.0
+HEA,glm,supported cells,2,4,50.0,15.0–85.0
+HEA,glm,supported with emitted fine locator,0,4,0.0,0.0–49.0
+HEA,gpt52,unsupported rows,0,4,0.0,0.0–49.0
+HEA,gpt52,unsupported or contradicted rows,0,4,0.0,0.0–49.0
+HEA,gpt52,fabricated yes,0,4,0.0,0.0–49.0
+HEA,gpt52,fabrication indeterminate,0,4,0.0,0.0–49.0
+HEA,gpt52,supported cells,3,4,75.0,30.1–95.4
+HEA,gpt52,supported with emitted fine locator,0,4,0.0,0.0–49.0
+HEA,gpt54,unsupported rows,0,4,0.0,0.0–49.0
+HEA,gpt54,unsupported or contradicted rows,0,4,0.0,0.0–49.0
+HEA,gpt54,fabricated yes,0,4,0.0,0.0–49.0
+HEA,gpt54,fabrication indeterminate,0,4,0.0,0.0–49.0
+HEA,gpt54,supported cells,4,4,100.0,51.0–100.0
+HEA,gpt54,supported with emitted fine locator,0,4,0.0,0.0–49.0
+HEA,qwen,unsupported rows,1,4,25.0,4.6–69.9
+HEA,qwen,unsupported or contradicted rows,1,4,25.0,4.6–69.9
+HEA,qwen,fabricated yes,0,4,0.0,0.0–49.0
+HEA,qwen,fabrication indeterminate,0,4,0.0,0.0–49.0
+HEA,qwen,supported cells,2,4,50.0,15.0–85.0
+HEA,qwen,supported with emitted fine locator,0,4,0.0,0.0–49.0

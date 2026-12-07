@@ -1,0 +1,41 @@
+domain,model,data_row,source,material,values
+MP,claude,248,file15 | Determination of melt pool dimensions using DOE-FEM and RSM with process window during SLM of Ti6Al4V powder,Ti6Al4V,122.5 | 305 | 60 | 149 | 196
+MP,claude,545,30 | Laser powder bed fusion of a near-eutectic Al-Fe binary alloy: Processing and microstructure,Al-2.5Fe,128 | 1400 | 52 |  | 
+MP,claude,604,file36 | Determining processing behaviour of pure Cu in laser powder bed fusion using direct micro-calorimetry,"Pure Cu (HCP Copper, 99.9 wt% purity)",500 | 100 |  |  | 
+MP,claude,466,Metals_2018_8_475 | Characterization of 17-4PH Single Tracks Produced at Different Parametric Conditions towards Increased Productivity of LPBF Systems - The Effect of Laser Power and Spot Size Upscaling,17-4PH Stainless Steel,1800 | 600 |  |  | 
+MP,glm,668,36 | Determining processing behaviour of pure Cu in laser powder bed fusion using direct micro-calorimetry,Pure Cu,540 | 200 | 400 |  | 
+MP,glm,65, | In-situ characterization and quantification of melt pool variation under constant input energy density in laser powder bed fusion additive manufacturing process,AlSi10Mg,208 | 200 | 100 | 120 | 250
+MP,glm,728, | Laser melting deposition of K403 superalloy: The influence of processing parameters on the microstructure and wear performance,K403 nickel-based superalloy,3000 | 6.67 | 1100 | 4700 | 
+MP,glm,16, | Processing parameter and transient effects on melt pool geometry in additive manufacturing of Invar 36,Invar 36 (Fe-36Ni),250 | 1600 |  | 115.641 | 
+MP,gpt52,127,13/file13 | Melt Pool Geometry Simulations for Powder-Based Electron Beam Additive Manufacturing,Ti-6Al-4V,360 | 700 |  |  | 
+MP,gpt52,118,13/file13 | Melt Pool Geometry Simulations for Powder-Based Electron Beam Additive Manufacturing,Ti-6Al-4V,300 | 100 |  |  | 
+MP,gpt52,36,file11 | Influence of laser processing parameters on porosity in Inconel 718 during additive manufacturing,Inconel 718,225 | 2200 |  |  | 
+MP,gpt52,577,"file8 | An investigation into the effect of process parameters on melt pool geometry, cell spacing, and grain refinement during laser powder bed fusion",Hastelloy X,300 | 1200 |  |  | 
+MP,gpt54,285, | A virtual sensing approach for monitoring melt-pool dimensions using high speed coaxial imaging during laser powder bed fusion of metals,316L stainless steel,300 | 400 | 571.14 | 170.86 | 
+MP,gpt54,115, | A novel heat source model for analysis of melt Pool evolution in selective laser melting process,316L stainless steel,48 | 500 |  |  | 
+MP,gpt54,184, | Detecting keyhole pore defects and monitoring process signatures during laser powder bed fusion: a correlation between in situ pyrometry and ex situ X-ray radiography,,147.5 | 250 |  |  | 
+MP,gpt54,150, | Detecting keyhole pore defects and monitoring process signatures during laser powder bed fusion: a correlation between in situ pyrometry and ex situ X-ray radiography,,50 | 220 |  |  | 
+MP,qwen,59,file12 | In-situ characterization and quantification of melt pool variation under constant input energy density in laser powder bed fusion additive manufacturing process,AlSi10Mg,104 | 200 | 25 | 150 | 150
+MP,qwen,276,22 | Correlation of meltpool characteristics and residual stresses at high laser intensity for metal lpbf process,SS316L,150 | 527.8 |  |  | 
+MP,qwen,67,file12 | In-situ characterization and quantification of melt pool variation under constant input energy density in laser powder bed fusion additive manufacturing process,AlSi10Mg,416 | 400 | 430 | 480 | 2300
+MP,qwen,632,file6 | Optimization of Laser Powder Bed Fusion Processing Using a Combination of Melt Pool Modeling and Design of Experiment Approaches: Density Control,IN625 (Inconel 625),350 | 800 |  |  | 
+HEA,claude,474,62,HfMo0.25NbTaTiZr,9.94 | 395 | C | 1112 |  | 50 | 96
+HEA,claude,621,79,[CuMnNi]90Al5Sn5 (Cu30Mn30Ni30Al5Sn5), | 303 |  |  |  |  | 
+HEA,claude,596,77,CoFeNi1.8VMo, | 510.3 | C |  |  |  | 
+HEA,claude,47,5,FeNiCoCrMn, |  | T | 200 |  |  | 
+HEA,glm,188,30,Al0.3CrFe1.5MnNi0.5, | 358 |  |  |  |  | 
+HEA,glm,409,60,Ti20Zr20Hf20Nb20Ta20, | 390 | C | 929 |  | 50.0 | 
+HEA,glm,363,56,Al0.266Nb0.238Ti0.251V0.245,5.59 | 448 | C | 810 | 1050 | 12 | 
+HEA,glm,442,66,HfNbSi0.5TiVZr,7.75 | 464 | C | 371 | 427 |  | 
+HEA,gpt52,91,35,CoCrCuFeNiTi, |  | C | 1272 | 1272 | 0 | 76.5
+HEA,gpt52,159,49,Al80Li5Mg5Zn5Sn5,3.05 |  | C | 415 | 836 | 16 | 
+HEA,gpt52,330,68,HfNbTiZr, |  | T | 879 | 969 | 14.9 | 
+HEA,gpt52,338,69,Ta0.1968Nb0.1893Hf0.2046Zr0.2123Ti0.1970,9.94 |  | C | 285 | 175 | 50 | 
+HEA,gpt54,588,76,Nb0.285Ta0.297V0.207W0.212, |  | C | 1530 |  | 12 | 
+HEA,gpt54,428,59,Nb0.226Ti0.194V0.372Zr0.208,6.34 | 305 | C | 571 | 716 | 50 | 
+HEA,gpt54,379,52,Al0.3NbTa0.8Ti1.4V0.2Zr1.3,7.78 | 4.9 | C | 678 | 693 | >50 | 
+HEA,gpt54,535,74,TiZrNbVMo0.3,6.69 |  | C | 1289 |  | 42 | 
+HEA,qwen,225,38,Al0.5CoCrCuFeNiV1.0, | 640 |  |  |  |  | 
+HEA,qwen,250,43,FeCoCuNiSn0.1, |  | T |  | 600 | 5.0 | 
+HEA,qwen,398,76,CoCrFeNiAlNb0.5, |  | C | 1350 | 2500 | 10.0 | 
+HEA,qwen,84,17,AlCoCrFeNiC0.3, |  | C | 867 | 2178 | 7.82 | 137.2

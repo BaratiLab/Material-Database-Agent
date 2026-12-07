@@ -1,0 +1,10 @@
+study,metric,n,single,multi,sciex
+meltpoolnet_astra62_high_revision,depth_F1_percent,57,45.945945945945944,55.69620253164557,55.69620253164557
+meltpoolnet_qwen4_35b_a3b_revision,depth_F1_percent,35,62.745098039215684,75.0,40.90909090909091
+meltpoolnet_sol62_high_revision,depth_F1_percent,15,42.10526315789474,84.61538461538461,42.10526315789474
+ofet_astra62_high_revision,mobility_MAE_cm2_per_Vs,15,0.002133333333333334,0.0009266666666666697,0.002239999999999998
+ofet_qwen4_35b_agy_revision,mobility_MAE_cm2_per_Vs,0,,,
+ofet_sol62_high_revision,mobility_MAE_cm2_per_Vs,2,0.0005999999999999988,0.0005449999999999988,0.0008299999999999991
+refractory_hea_cca_astra62_high_revision,yield_MAE_MPa,26,0.0,0.0,0.9615384615384616
+refractory_hea_cca_qwen4_35b_agy_revision,yield_MAE_MPa,0,,,
+refractory_hea_cca_sol62_high_revision,yield_MAE_MPa,18,0.0,0.0,0.2777777777777778

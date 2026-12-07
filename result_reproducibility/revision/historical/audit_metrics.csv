@@ -1,0 +1,11 @@
+domain,model,row_n,row_supported,row_unsupported,row_contradicted,row_indeterminate,unsupported_row_pct,cell_n,cell_frame,cell_supported,cell_unsupported,cell_contradicted,cell_indeterminate,fabricated_yes,fabrication_indeterminate,fabricated_yes_pct,supported_with_emitted_fine_locator,strict_provenance_pct
+MP,claude,4,3,0,0,1,0.0,4,4902,4,0,0,0,0,0,0.0,0,0.0
+MP,glm,4,4,0,0,0,0.0,4,6339,4,0,0,0,0,0,0.0,0,0.0
+MP,gpt52,4,4,0,0,0,0.0,4,3990,4,0,0,0,0,0,0.0,0,0.0
+MP,gpt54,4,4,0,0,0,0.0,4,4323,4,0,0,0,0,0,0.0,0,0.0
+MP,qwen,4,4,0,0,0,0.0,4,5125,3,0,0,1,0,0,0.0,0,0.0
+HEA,claude,4,4,0,0,0,0.0,4,1658,3,0,0,1,0,1,0.0,0,0.0
+HEA,glm,4,4,0,0,0,0.0,4,1500,2,0,0,2,0,2,0.0,0,0.0
+HEA,gpt52,4,4,0,0,0,0.0,4,1354,3,0,1,0,0,0,0.0,0,0.0
+HEA,gpt54,4,4,0,0,0,0.0,4,1660,4,0,0,0,0,0,0.0,0,0.0
+HEA,qwen,4,3,1,0,0,25.0,4,1104,2,1,0,1,0,0,0.0,0,0.0

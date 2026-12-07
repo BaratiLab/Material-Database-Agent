@@ -1,0 +1,29 @@
+paper_folder,paper_id,study_workbook,raw_doi,verified_doi,publication_decision
+1,P01,Aiyar 2011,10.1002/adfm.201002729,10.1002/adfm.201002729,exact_normalized_doi
+2,P02,Aiyar 2013,10.1021/am3027822,10.1021/am3027822,exact_normalized_doi
+3,P03,Bielecka 2011,10.1016/j.orgel.2011.06.027,10.1016/j.orgel.2011.06.027,exact_normalized_doi
+4,P04,Chang 2004,10.1021/cm049617w,10.1021/cm049617w,exact_normalized_doi
+5,P05,Chang 2006,10.1103/PhysRevB.74.115318,10.1103/PhysRevB.74.115318,exact_normalized_doi
+5,P05,Chang 2006,10.1103/PhysRevB.74.115319,10.1103/PhysRevB.74.115318,workbook_verified_alias
+5,P05,Chang 2006,10.1103/PhysRevB.74.115320,10.1103/PhysRevB.74.115318,workbook_verified_alias
+6,P06,Chang 2013,10.1021/nn401323f,10.1021/nn401323f,exact_normalized_doi
+7,P07,Cho 2006,10.1063/1.2400796,10.1063/1.2400796,exact_normalized_doi
+8,P08,Choi 2014,10.1002/adfm.201403708 ,10.1002/adfm.201403708,exact_normalized_doi
+9,P09,Jiang 2011,10.1007/s11801-011-0122-z,10.1007/s11801-011-0122-z,exact_normalized_doi
+10,P10,Kline 2003,10.1002/adma.200305275 ,10.1002/adma.200305275,exact_normalized_doi
+10,P10,Kline 2003,10.1002/adma.200305275,10.1002/adma.200305275,exact_normalized_doi
+11,P11,Kline 2005,10.1021/ma047415f,10.1021/ma047415f,exact_normalized_doi
+12,P12,Newbloom 2011,10.1021/ma2000515 ,10.1021/ma2000515,exact_normalized_doi
+12,P12,Newbloom 2011,10.1021/ma2000515,10.1021/ma2000515,exact_normalized_doi
+13,P13,Park 2014,10.5012/bkcs.2014.35.88.22770,10.5012/bkcs.2014.35.8.2277,workbook_verified_alias
+14,P14,"Park,Ko 2014",10.1021/jp4116047,10.1021/jp4116047,exact_normalized_doi
+15,P15,Scharsich 2012,10.1002/polb.23022 ,10.1002/polb.23022,exact_normalized_doi
+15,P15,Scharsich 2012,10.1002/polb.23022,10.1002/polb.23022,exact_normalized_doi
+16,P16,Surin 2006,10.1063/1.2222065 ,10.1063/1.2222065,exact_normalized_doi
+16,P16,Surin 2006,10.1063/1.2222065,10.1063/1.2222065,exact_normalized_doi
+17,P17,Verilhac 2006,10.1016/j.synthmet.2006.04.013,10.1016/j.synthmet.2006.04.012,workbook_verified_alias
+17,P17,Verilhac 2006,10.1016/j.synthmet.2006.04.014,10.1016/j.synthmet.2006.04.012,workbook_verified_alias
+17,P17,Verilhac 2006,10.1016/j.synthmet.2006.04.016,10.1016/j.synthmet.2006.04.012,workbook_verified_alias
+17,P17,Verilhac 2006,10.1016/j.synthmet.2006.04.017,10.1016/j.synthmet.2006.04.012,workbook_verified_alias
+18,P18,Zen 2004,10.1002/adfm.200400017,10.1002/adfm.200400017,exact_normalized_doi
+19,P19,Zhao 2013,10.1002/adfm.201301007,10.1002/adfm.201301007,exact_normalized_doi

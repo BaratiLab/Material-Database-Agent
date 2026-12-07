@@ -1,0 +1,41 @@
+domain,model,data_row,folder,field,value,identity,frame
+MP,claude,11,1,beam D,0.1,Ti-6Al-4V | 280 | 1200,4902
+MP,claude,237,15,Power,108.75,Ti6Al4V | 108.75 | 162.5,4902
+MP,claude,177,12,Velocity,600,AlSi10Mg | 416 | 600,4902
+MP,claude,623,37,Velocity,1500,"IN718 (EN 2.4668, Nickel base alloy) | 250 | 1500",4902
+MP,glm,535,25,Velocity,500,17-4PH Stainless Steel | 900 | 500,6339
+MP,glm,576,28,Power,195,SS17-4PH (Stainless Steel 17-4PH) | 195 | 900,6339
+MP,glm,537,25,beam D,240,17-4PH Stainless Steel | 900 | 800,6339
+MP,glm,650,36,E (J/mm),2.0,Pure Cu | 400 | 200,6339
+MP,gpt52,331,27,Power,60,316L stainless steel | 60 | 600,3990
+MP,gpt52,560,7,Power,125,TiC/Inconel 718 composite (0.25:0.75 wt ratio TiC:Inconel 718) | 125 | 100,3990
+MP,gpt52,511,6,melting T,1623.15,IN625 (Inconel 625) | 160.0 | 2800.0,3990
+MP,gpt52,241,20,width of melt pool,135.71,316L stainless steel | 200 | 900,3990
+MP,gpt54,277,2,d/w,0.46,Ti-6Al-4V | 150 | 1000,4323
+MP,gpt54,97,14,Power,200,SS316L and IN738LC | 200 | 850,4323
+MP,gpt54,194,19,Power,180, | 180 | 220,4323
+MP,gpt54,299,20,layer thickness,30,316L stainless steel | 500 | 600,4323
+MP,qwen,127,14,Velocity,850,"SS316L, IN738LC | 200 | 850",5125
+MP,qwen,271,21,E (J/mm),0.4,IN625 (Nickel Alloy 625) | 200 | 500,5125
+MP,qwen,656,8,Power,150,Hastelloy X | 150 | 600,5125
+MP,qwen,236,20,d/w,3.09,316L Stainless Steel | 400 | 800,5125
+HEA,claude,121,15,yield,2670,AlCoCrFeNiMo0.4,1658
+HEA,claude,14,5,yield,300,FeNiCo,1658
+HEA,claude,453,59,yield,1298,CrNbTiVZr,1658
+HEA,claude,583,75,yield,1880,AlCoCrFeNi,1658
+HEA,glm,380,58,density,8.23,Nb20Cr20Mo10Ta10Ti20Zr20,1500
+HEA,glm,218,35,maximum,1272,CoCrCuFeNiTi,1500
+HEA,glm,264,43,yield,300,FeCoCuNiSn0.1,1500
+HEA,glm,165,28,HV,179,Al4CoCr20Fe20Mn20Ni20,1500
+HEA,gpt52,44,22,HV,635,Al0.67Co0.67Cr0.67FeMo0.33Ni0.67,1354
+HEA,gpt52,244,58,maximum,1100,Nb0.20Cr0.20Mo0.10Ta0.10Ti0.20Zr0.20,1354
+HEA,gpt52,121,4,yield,480,CoFeNiSi0.5,1354
+HEA,gpt52,351,73,HV,4.46,Nb25Mo25Ta25W25,1354
+HEA,gpt54,385,53,density,9.53,Al0.3HfNbTaTiZr,1660
+HEA,gpt54,619,79,HV,128,Cu0.2500Mn0.2500Ni0.2500Zn0.25,1660
+HEA,gpt54,223,29,strain,>75,CoCrFeMnNi,1660
+HEA,gpt54,120,15,strain,9.1,AlCoCrFeNiMo0.1,1660
+HEA,qwen,267,48,density,2.67,Al0.20Li0.20Mg0.10Sc0.20Ti0.30,1104
+HEA,qwen,70,15,maximum,2280,AlCoCrFeNiMo0.1,1104
+HEA,qwen,186,30,HV,740,Al0.5CrFe1.5MnNi0.5,1104
+HEA,qwen,417,79,maximum,4500,Cu0.267Mn0.267Ni0.267Zn0.20,1104

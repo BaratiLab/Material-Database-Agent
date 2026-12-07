@@ -1,0 +1,41 @@
+domain	model	data_row	cell_status	fabrication	modality	source_location	and_reason	emitted_fine_locator
+MP	claude	11	supported	no	text	§2, line 50	Nominal spot size ~100 µm equals 0.1 mm.	no
+MP	claude	237	supported	no	table	Tables 3 and 6, lines 214–215 and 377	Coded power +0.25 is 108.75 W.	no
+MP	claude	177	supported	no	text	Methods, line 101	416 W at constant 0.6 m/s.	no
+MP	claude	623	supported	no	table	Process table, line 81	250 W and 1500 mm/s in run 9.	no
+MP	glm	535	supported	no	text	High-power results, line 110	Stable track at 900 W and 0.5 m/s.	no
+MP	glm	576	supported	no	table	Process factors, lines 362–366	195 W is a simulated power for the speed sweep.	no
+MP	glm	537	supported	no	table	Table 1, lines 57–60	240 µm high-power beam.	no
+MP	glm	650	supported	no	calculation	Fig. 3a,b, line 130	400 W / 200 mm/s = 2 J/mm.	no
+MP	gpt52	331	supported	no	table	Table 2, line 79 and cylinder line 236	60 W is explicit. The source contains a separate speed-unit inconsistency.	no
+MP	gpt52	560	supported	no	text	Abstract, line 30	125 W and 100 mm/s are explicit.	no
+MP	gpt52	511	supported	no	calculation	Materials table, line 77	1350 °C + 273.15 = 1623.15 K.	no
+MP	gpt52	241	supported	no	table	Table A1, lines 297–299	Width of 135.71 µm at 200 W and 900 mm/s.	no
+MP	gpt54	277	supported	no	plot	Fig. 6c, line 99	150 W series at 1000 mm/s lies near 0.46.	no
+MP	gpt54	97	supported	no	text	Methods, line 225	200 W source for both alloys. Velocity schedule differs by material.	no
+MP	gpt54	194	supported	no	plot	Supplement Fig. A1, line 11	180 W and 220 mm/s lie on the occupied scan grid.	no
+MP	gpt54	299	supported	no	text	Methods, line 68	30 µm layer thickness specified.	no
+MP	qwen	127	indeterminate	no	text	Methods, line 225	850 mm/s applies to SS316L and is absent from the IN738LC schedule. Both materials appear in this row.	no
+MP	qwen	271	supported	no	calculation	Parameter table, lines 198–199	200 W / 500 mm/s = 0.4 J/mm.	no
+MP	qwen	656	supported	no	table	LED table, lines 96–98	150 W and 600 mm/s.	no
+MP	qwen	236	supported	no	table	Table A1, lines 294–296	R = 3.09 at 400 W and 800 mm/s.	no
+HEA	claude	121	supported	no	table	Strength table, line 101	Mo0.4 yield 2670 MPa.	no
+HEA	claude	14	indeterminate	indeterminate	plot	Figs. 3 and 5, lines 102 and 165	Multiple temperatures. Temperature absent from prediction and no unique yield point can be assigned to the row.	no
+HEA	claude	453	supported	no	table	Stress table, line 79	1298 MPa at 298 K.	no
+HEA	claude	583	supported	no	text	Fig. 10 discussion, line 122	1880 MPa at 77 K. Temperature was lost from the export.	no
+HEA	glm	380	supported	no	table	Density table and discussion, lines 128 and 147	8.23 g/cm³ measured after HIP.	no
+HEA	glm	218	supported	no	table	Compression table, line 76	1272 MPa maximum strength.	no
+HEA	glm	264	indeterminate	indeterminate	plot	Fig. 5, line 100	Stress–strain plot supports the curve but has no marked offset yield point. Cannot validate 300 MPa.	no
+HEA	glm	165	indeterminate	indeterminate	plot	Fig. 4c and text, lines 115 and 127	Nearby hardness points lie in this range. Plot does not establish 179 HV to unit precision.	no
+HEA	gpt52	44	supported	no	plot	Fig. 4, line 96	Normalizing by 0.67 gives Fe1.5. Hardness square near 635 HV.	no
+HEA	gpt52	244	supported	no	table	Peak stress table and text, lines 158 and 168	1100 MPa at 1073 K. The temperature is missing from the export.	no
+HEA	gpt52	121	supported	no	plot	Fig. 7a, line 165	Si0.5 yield marker lies near 480 MPa.	no
+HEA	gpt52	351	contradicted	no	text	Introduction, line 31	Source gives 4.46 GPa, equivalent to about 455 HV. CSV puts 4.46 in the Vickers-number column.	no
+HEA	gpt54	385	supported	no	table	Density table, lines 78–81	Experimental density of Al0.3HfNbTaTiZr is 9.53.	no
+HEA	gpt54	619	supported	no	table	Table 3, lines 115–121	Heat-treated Zn25 sample 128 ± 10 HV.	no
+HEA	gpt54	223	supported	no	table	Mechanical table, lines 328–330	Compression continued past 75% without fracture.	no
+HEA	gpt54	120	supported	no	table	Mechanical table, line 98	Mo0.1 strain 9.1%.	no
+HEA	qwen	267	unsupported	no	text	Folder 48, line 44. Folder 50, line 136	Density and material do not belong to emitted folder. Correct source states 2.67 g/cm³.	no
+HEA	qwen	70	supported	no	table	Mechanical table, line 98	2280 MPa for Mo0.1.	no
+HEA	qwen	186	supported	no	text	Hardness results, line 167	Preaged specimen tested at room temperature, 740 HV.	no
+HEA	qwen	417	indeterminate	no	plot	Fig. 8 and caption, line 263	Curve approaches 4.4 GPa at a deliberately stopped test. Last plotted stress is traceable. Ultimate strength remains unresolved.	no

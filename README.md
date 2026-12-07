@@ -4,6 +4,10 @@ This repository contains DOI references, reproducibility data, and local tooling
 
 MDA is a multimodal, agentic literature-mining workflow. In a full local run, it converts independently obtained scientific PDFs into markdown and extracted figures, sends each paper's parsed content to specialized subagents, writes one intermediate JSON file per paper, and then aggregates those JSON files into a final CSV material database.
 
+## Revised manuscript data and code
+
+The [revision package](result_reproducibility/revision/) contains the frozen prediction rows and source locators from nine three-arm studies on MeltpoolNet, HEA/CCA and P3HT OFET devices. It includes study-specific scoring methods, field-level performance, source audits, modality pilots and the three Qwen4 two-seed comparisons. The Python replays regenerate the coverage, shared-cohort accuracy and source-audit tables and the historical paired-property figures. [Instructions and source publication identifiers](result_reproducibility/revision/README.md).
+
 ## Reproducing The Paper's Benchmark Tables
 
 The [`result_reproducibility/`](result_reproducibility/) folder lets anyone regenerate the two quantitative benchmark tables from the paper directly from the released data, with **no LLM calls and no third-party Python packages** (standard library only, Python 3.8+).
@@ -34,7 +38,7 @@ cd ../table3_hea_cca && python3 run_all.py
 cd result_reproducibility/table3_hea_cca/claude && python3 evaluate.py
 ```
 
-Each run writes a `results_reproduced.csv` next to the script. All twenty table cells (10 model/table combinations across both tables) reproduce the published numbers exactly. See [`result_reproducibility/README.md`](result_reproducibility/README.md) and each table's own `README.md` for per-cell expected values and the exact matching rules.
+Each run writes a `results_reproduced.csv` next to the script. All ten model/table combinations reproduce the released scoring files. See [`result_reproducibility/README.md`](result_reproducibility/README.md) and each table's own `README.md` for per-cell expected values and the exact matching rules.
 
 ## Repository Contents
 

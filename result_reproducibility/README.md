@@ -1,6 +1,8 @@
 # Reproducibility — Material Database Agent (MDA) benchmark tables
 
-This folder contains everything needed to reproduce the two quantitative
+The [revision package](revision/) extends the five-backbone historical results with controlled three-arm studies, source audits, paired plots and code for the shared-cohort scores.
+
+The original benchmark directories reproduce the two historical quantitative
 benchmark tables in the paper directly from the released data:
 
 - **Table 2** — MeltpoolNet benchmark (precision / recall / F1 of selected
@@ -38,8 +40,7 @@ recomputes the published metrics from the released data and the prior mapping.
 
 - **MeltpoolNet (Table 2):** 100 row pairs mapped on five fields — material
   composition, laser power, scan velocity, layer thickness, and paper DOI.
-- **HEA/CCA (Table 3):** 100 row pairs mapped on three fields — alloy
-  composition, source paper number, and Vickers hardness (HV).
+- **HEA/CCA (legacy Table 3):** The 100 frozen row pairs per model include exact and approximate matches. Some model-specific generators use composition and hardness without enforcing a correct paper assignment. The [publication checks](revision/historical/mapped_paper_identity.csv) document agreement for each pair.
 
 ## Requirements
 
@@ -64,5 +65,4 @@ cd table3_hea_cca/claude && python3 evaluate.py
 See each table's own `README.md` for the per-cell expected values and the exact
 matching rules.
 
-All twenty table cells (10 model/table combinations across both tables)
-reproduce the published numbers exactly.
+All ten model/table combinations reproduce the archived result files.
