@@ -1,0 +1,10 @@
+study,dataset,backbone,directory
+meltpoolnet_astra62_high_revision,meltpoolnet,astra62,meltpoolnet/astra62
+meltpoolnet_qwen4_35b_a3b_revision,meltpoolnet,qwen4,meltpoolnet/qwen4
+meltpoolnet_sol62_high_revision,meltpoolnet,sol62,meltpoolnet/sol62
+ofet_astra62_high_revision,ofet,astra62,ofet/astra62
+ofet_qwen4_35b_agy_revision,ofet,qwen4,ofet/qwen4
+ofet_sol62_high_revision,ofet,sol62,ofet/sol62
+refractory_hea_cca_astra62_high_revision,hea_cca,astra62,hea_cca/astra62
+refractory_hea_cca_qwen4_35b_agy_revision,hea_cca,qwen4,hea_cca/qwen4
+refractory_hea_cca_sol62_high_revision,hea_cca,sol62,hea_cca/sol62

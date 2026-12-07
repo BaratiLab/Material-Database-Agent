@@ -1,18 +1,18 @@
 # Marker PDFs MCP Server
 
-This MCP server processes individual PDF files one at a time from numbered folders in `/home/ash/matdatabase/PDFs` and converts them to markdown with image extraction enabled.
+This MCP server processes individual PDF files one at a time from numbered folders under `PDF_BASE_DIR` and converts them to markdown with image extraction enabled.
 
 ## Features
 
 - Processes PDFs one file at a time from numbered folders
-- Outputs markdown to corresponding folders in `/home/ash/matdatabase/pdfs_markdown`
+- Outputs markdown to corresponding folders in `OUTPUT_BASE_DIR`
 - Image extraction is enabled by default
 - Supports processing specific folders or all folders at once
 
 ## Directory Structure
 
-- Input: `/home/ash/matdatabase/PDFs/{folder_number}/`
-- Output: `/home/ash/matdatabase/pdfs_markdown/{folder_number}/`
+- Input: `$PDF_BASE_DIR/{folder_number}/`
+- Output: `$OUTPUT_BASE_DIR/{folder_number}/`
 
 ## Tools Available
 
@@ -33,20 +33,6 @@ Parameters:
 - `num_workers`: Number of workers for marker conversion (default: 7)
 - `enable_images`: Whether to enable image extraction (default: True)
 
-## Installation
+## Installation and use
 
-Dependencies have been installed using `uv sync`. The virtual environment is located at `.venv/`.
-
-## Usage
-
-Run the server:
-
-```bash
-cd /home/ash/matdatabase/marker_pdfs
-export MARKER_CHUNK_CONVERT_BIN=/home/ash/matdatabase/marker/.venv/bin/marker_chunk_convert
-.venv/bin/python main.py
-```
-
-**Important:** Always use `.venv/bin/python` to ensure the virtual environment is active.
-
-The server will expose the MCP tools for PDF to markdown conversion.
+The [extraction guide](../docs/extraction.md) covers the environment, conversion tool paths, and registration with Claude Code or Codex.

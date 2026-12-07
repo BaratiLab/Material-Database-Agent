@@ -1,0 +1,4 @@
+# The study manifests hash the original file bytes, including CSV line endings.
+studies/** -text
+studies/index.csv text eol=lf
+studies/README.md text eol=lf

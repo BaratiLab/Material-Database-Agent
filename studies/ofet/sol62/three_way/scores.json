@@ -1,0 +1,4790 @@
+[
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0005999999999999988,
+    "errors": [
+      0.0003999999999999976,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0005999999999999988,
+    "errors": [
+      0.0003999999999999976,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0005449999999999988,
+    "errors": [
+      0.0003999999999999976,
+      0.0006900000000000001
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0005449999999999988,
+    "errors": [
+      0.0003999999999999976,
+      0.0006900000000000001
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0008299999999999991,
+    "errors": [
+      0.000899999999999998,
+      0.0007600000000000003
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0008299999999999991,
+    "errors": [
+      0.000899999999999998,
+      0.0007600000000000003
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0005999999999999988,
+    "errors": [
+      0.0003999999999999976,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0005999999999999988,
+    "errors": [
+      0.0003999999999999976,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0005449999999999988,
+    "errors": [
+      0.0003999999999999976,
+      0.0006900000000000001
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0005449999999999988,
+    "errors": [
+      0.0003999999999999976,
+      0.0006900000000000001
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0008299999999999991,
+    "errors": [
+      0.000899999999999998,
+      0.0007600000000000003
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0008299999999999991,
+    "errors": [
+      0.000899999999999998,
+      0.0007600000000000003
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0003999999999999976,
+    "errors": [
+      0.0003999999999999976
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0003999999999999976,
+    "errors": [
+      0.0003999999999999976
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0003999999999999976,
+    "errors": [
+      0.0003999999999999976
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0003999999999999976,
+    "errors": [
+      0.0003999999999999976
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.000899999999999998,
+    "errors": [
+      0.000899999999999998
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.000899999999999998,
+    "errors": [
+      0.000899999999999998
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.5,
+    "errors": [
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.5,
+    "errors": [
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0005999999999999998,
+      0.0004000000000000002,
+      0.0007999999999999999,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0005999999999999998,
+      0.0004000000000000002,
+      0.0007999999999999999,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006637499999999994,
+    "errors": [
+      0.0005999999999999998,
+      0.00042000000000000023,
+      0.0006900000000000001,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0006099999999999999,
+      0.0006900000000000001,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006637499999999994,
+    "errors": [
+      0.0005999999999999998,
+      0.00042000000000000023,
+      0.0006900000000000001,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0006099999999999999,
+      0.0006900000000000001,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006812499999999996,
+    "errors": [
+      0.000899999999999998,
+      0.00046999999999999993,
+      0.00083,
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.0006900000000000001,
+      0.0007600000000000003,
+      0.0003999999999999993
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006812499999999996,
+    "errors": [
+      0.000899999999999998,
+      0.00046999999999999993,
+      0.00083,
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.0006900000000000001,
+      0.0007600000000000003,
+      0.0003999999999999993
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0005999999999999998,
+      0.0004000000000000002,
+      0.0007999999999999999,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0005999999999999998,
+      0.0004000000000000002,
+      0.0007999999999999999,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006637499999999994,
+    "errors": [
+      0.0005999999999999998,
+      0.00042000000000000023,
+      0.0006900000000000001,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0006099999999999999,
+      0.0006900000000000001,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006637499999999994,
+    "errors": [
+      0.0005999999999999998,
+      0.00042000000000000023,
+      0.0006900000000000001,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0006099999999999999,
+      0.0006900000000000001,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006812499999999996,
+    "errors": [
+      0.000899999999999998,
+      0.00046999999999999993,
+      0.00083,
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.0006900000000000001,
+      0.0007600000000000003,
+      0.0003999999999999993
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006812499999999996,
+    "errors": [
+      0.000899999999999998,
+      0.00046999999999999993,
+      0.00083,
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.0006900000000000001,
+      0.0007600000000000003,
+      0.0003999999999999993
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0007249999999999986,
+    "errors": [
+      0.0005999999999999998,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0007249999999999986,
+    "errors": [
+      0.0005999999999999998,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0007249999999999986,
+    "errors": [
+      0.0005999999999999998,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0007249999999999986,
+    "errors": [
+      0.0005999999999999998,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.000674999999999999,
+    "errors": [
+      0.000899999999999998,
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.0003999999999999993
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.000674999999999999,
+    "errors": [
+      0.000899999999999998,
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.0003999999999999993
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.5,
+    "errors": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.5,
+    "errors": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999,
+      0.0004000000000000002,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999,
+      0.0004000000000000002,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006637499999999994,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999,
+      0.00042000000000000023,
+      0.0006099999999999999,
+      0.0006900000000000001,
+      0.0006900000000000001
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006637499999999994,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999,
+      0.00042000000000000023,
+      0.0006099999999999999,
+      0.0006900000000000001,
+      0.0006900000000000001
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006812499999999996,
+    "errors": [
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.000899999999999998,
+      0.0003999999999999993,
+      0.00046999999999999993,
+      0.0006900000000000001,
+      0.0007600000000000003,
+      0.00083
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006812499999999996,
+    "errors": [
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.000899999999999998,
+      0.0003999999999999993,
+      0.00046999999999999993,
+      0.0006900000000000001,
+      0.0007600000000000003,
+      0.00083
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999,
+      0.0004000000000000002,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999,
+      0.0004000000000000002,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006637499999999994,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999,
+      0.00042000000000000023,
+      0.0006099999999999999,
+      0.0006900000000000001,
+      0.0006900000000000001
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006637499999999994,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999,
+      0.00042000000000000023,
+      0.0006099999999999999,
+      0.0006900000000000001,
+      0.0006900000000000001
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006812499999999996,
+    "errors": [
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.000899999999999998,
+      0.0003999999999999993,
+      0.00046999999999999993,
+      0.0006900000000000001,
+      0.0007600000000000003,
+      0.00083
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006812499999999996,
+    "errors": [
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.000899999999999998,
+      0.0003999999999999993,
+      0.00046999999999999993,
+      0.0006900000000000001,
+      0.0007600000000000003,
+      0.00083
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0007249999999999986,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0007249999999999986,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0007249999999999986,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0007249999999999986,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.000674999999999999,
+    "errors": [
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.000899999999999998,
+      0.0003999999999999993
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.000674999999999999,
+    "errors": [
+      0.000899999999999998,
+      0.0005000000000000004,
+      0.000899999999999998,
+      0.0003999999999999993
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.5,
+    "errors": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.5,
+    "errors": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "multi",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "sciex",
+    "cohort": "shared_all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "complete",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+"run","paper_id","source_context","raw_rows","raw_eligible","reconciled_eligible","eligible_distinct_signatures","unique_matches","populated_occurrences","cross_document_eligible_row_field_occurrences","cross_document_distinct_source_assertions","cross_document_newly_filled_occurrences","cross_document_alternate_support_occurrences"
+"multimodal1","P02","joint native multimodal","70","44","44","44","0","232","84","9","84","0"
+"multimodal2","P02","joint native multimodal","70","46","46","46","0","241","84","9","84","0"
+"multimodal3","P02","joint native multimodal","71","45","45","45","0","237","84","9","0","84"
+"markdown","P02","joint Markdown only","48","31","30","30","0","148","28","16","27","3"
+"split","P02","independent per-document workers, reconciled","100","47","47","47","0","245","68","10","57","21"

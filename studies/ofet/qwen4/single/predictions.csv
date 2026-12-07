@@ -1,0 +1,93 @@
+row_id,paper_id,RTMob,Mn,RR,Solv1,InitConc,Depo
+P01-MAIN-1,P01,ca. 2e-4 cm2 V-1 s-1,"24 kg/mol (MN, GPC, polystyrene-calibrated)",92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P01-MAIN-2,P01,ca. 2.9e-2 cm2 V-1 s-1,"24 kg/mol (MN, GPC, polystyrene-calibrated)",92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P01-MAIN-3,P01,upper limit ca. 0.03 cm2 V-1 s-1 (average saturated value ca. 0.03),"24 kg/mol (MN, GPC, polystyrene-calibrated)",92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P01-MAIN-4,P01,ca. 1.6e-4 cm2 V-1 s-1,"24 kg/mol (MN, GPC, polystyrene-calibrated)",92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P01-MAIN-5,P01,1.4e-2 cm2 V-1 s-1,"24 kg/mol (MN, GPC, polystyrene-calibrated)",92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P01-MAIN-6,P01,upper limit ca. 0.01 cm2 V-1 s-1 (average saturated value ca. 0.01),"24 kg/mol (MN, GPC, polystyrene-calibrated)",92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P02-MAIN-1,P02,1.16 ± 0.67 × 10⁻³ cm²V⁻¹s⁻¹,"24 kg/mol (Mn, GPC in THF, polystyrene standards)",ca. 94%,chloroform (CHCl3),ca. 3-4 mg/mL,SPUN
+P02-MAIN-2,P02,3.45 ± 3.11 × 10⁻³ cm²V⁻¹s⁻¹,"24 kg/mol (Mn, GPC in THF, polystyrene standards)",ca. 94%,chloroform (CHCl3),ca. 3-4 mg/mL,DIPPED
+P02-MAIN-3,P02,2.73 ± 1.25 × 10⁻² cm²V⁻¹s⁻¹,"24 kg/mol (Mn, GPC in THF, polystyrene standards)",ca. 94%,chloroform (CHCl3),ca. 3-4 mg/mL,SPUN
+P02-MAIN-4,P02,4.94 ± 1.41 × 10⁻² cm²V⁻¹s⁻¹,"24 kg/mol (Mn, GPC in THF, polystyrene standards)",ca. 94%,chloroform (CHCl3),ca. 3-4 mg/mL,DIPPED
+P02-MAIN-5,P02,2.05 ± 0.71 × 10⁻² cm²V⁻¹s⁻¹,"12.7 kg/mol (Mn, GPC in THF, polystyrene standards)",>98%,chloroform (CHCl3),ca. 3-4 mg/mL,SPUN
+P02-MAIN-6,P02,1.48 ± 0.95 × 10⁻² cm²V⁻¹s⁻¹,"12.7 kg/mol (Mn, GPC in THF, polystyrene standards)",>98%,chloroform (CHCl3),ca. 3-4 mg/mL,DIPPED
+P02-MAIN-7,P02,6.08 ± 1.01 × 10⁻² cm²V⁻¹s⁻¹,"12.7 kg/mol (Mn, GPC in THF, polystyrene standards)",>98%,chloroform (CHCl3),ca. 3-4 mg/mL,SPUN
+P02-MAIN-8,P02,4.36 ± 1.46 × 10⁻² cm²V⁻¹s⁻¹,"12.7 kg/mol (Mn, GPC in THF, polystyrene standards)",>98%,chloroform (CHCl3),ca. 3-4 mg/mL,DIPPED
+P02-MAIN-9,P02,factor-stated mobility (1.6x below unfiltered sonic SC; 4x above pristine SC),"12.7 kg/mol (Mn, GPC in THF, polystyrene standards)",>98%,chloroform (CHCl3),ca. 3-4 mg/mL,SPUN
+P02-MAIN-10,P02,ca. 2 x 10-3 cm2V-1s-1,"24 kg/mol (Mn, GPC in THF, polystyrene standards)",ca. 94%,toluene,ca. 3-4 mg/mL,SPUN
+P03-MAIN-1,P03,(0.5 +/- 0.1) × 10⁻³ cm²V⁻¹s⁻¹ average; highest 0.73 × 10⁻³,,96.6%,chloroform,10 mg/mL,SPUN
+P03-MAIN-2,P03,(7 +/- 5) × 10⁻³ cm²V⁻¹s⁻¹ average; highest 15.6 × 10⁻³,,96.6%,chloroform,10 mg/mL,SPUN
+P03-MAIN-3,P03,(0.4 +/- 0.2) x 10^-3 cm2V-1s-1 average; highest 0.76 x 10^-3,,96.6%,chloroform,10 mg/mL,"spray coating (Badger airbrush, intermediate regime)"
+P03-MAIN-4,P03,(1.5 +/- 0.5) × 10⁻³ cm²V⁻¹s⁻¹ average; highest 1.92 × 10⁻³,,96.6%,chloroform,10 mg/mL,"spray coating (Badger airbrush, intermediate regime)"
+P03-MAIN-5,P03,arrow-indicated mobilities (no numeric statement),,96.6%,chloroform,10 mg/mL,SPUN
+P04-MAIN-1,P04,0.012 cm2/(V s) (saturated),,≈98%,chloroform,10 mg/mL,SPUN
+P04-MAIN-2,P04,0.0076 cm2/(V s) (saturated),,≈98%,chloroform,10 mg/mL,SPUN
+P04-MAIN-3,P04,0.030 cm2/(V s) (saturated),,≈98%,thiophene,10 mg/mL,SPUN
+P04-MAIN-4,P04,0.042 cm2/(V s) (saturated),,≈98%,xylene,10 mg/mL,SPUN
+P04-MAIN-5,P04,0.041 cm2/(V s) (saturated),,≈98%,xylene,10 mg/mL,SPUN
+P04-MAIN-6,P04,0.022 cm2/(V s) (saturated),,≈98%,cyclohexylbenzene (CHB),10 mg/mL,SPUN
+P04-MAIN-7,P04,0.049 cm2/(V s) (saturated),,≈98%,cyclohexylbenzene (CHB),10 mg/mL,SPUN
+P04-MAIN-8,P04,0.12 cm2/(V s) (saturated),,≈98%,"1,2,4-trichlorobenzene (TCB)",10 mg/mL,SPUN
+P04-MAIN-9,P04,0.063 cm2/(V s) (saturated),,≈98%,"1,2,4-trichlorobenzene (TCB)",10 mg/mL,SPUN
+P05-MAIN-1,P05,ca. 1 × 10⁻³ cm²V⁻¹s⁻¹,10.3 kg/mol (derived Mn = Mw/PD),consistently high regioregularity (qualitative),"1,2,4-trichlorobenzene (TCB)",10 mg/mL,SPUN
+P05-MAIN-2,P05,ca. 1 × 10⁻³ cm²V⁻¹s⁻¹,11.1 kg/mol (derived Mn = Mw/PD),consistently high regioregularity (qualitative),"1,2,4-trichlorobenzene (TCB)",10 mg/mL,SPUN
+P05-MAIN-3,P05,ca. 1 × 10⁻¹ cm²V⁻¹s⁻¹,22.6 kg/mol (derived Mn = Mw/PD),consistently high regioregularity (qualitative),"1,2,4-trichlorobenzene (TCB)",10 mg/mL,SPUN
+P05-MAIN-4,P05,range ca. 1 × 10⁻³ to ca. 1 × 10⁻¹ cm²V⁻¹s⁻¹ (leveling off above 52 kD),,consistently high regioregularity (qualitative),"1,2,4-trichlorobenzene (TCB)",10 mg/mL,SPUN
+P05-MAIN-5,P05,saturating at a value slightly lower than ca. 1 × 10⁻¹ cm²V⁻¹s⁻¹,,consistently high regioregularity (qualitative),chloroform,10 mg/mL,DROPPED
+P05-MAIN-6,P05,range 3 × 10⁻³ to 1 × 10⁻² cm²V⁻¹s⁻¹,,consistently high regioregularity (qualitative),chloroform,10 mg/mL,SPUN
+P06-MAIN-1,P06,"4.3 × 10⁻³ cm²V⁻¹s⁻¹ (chloroform, 0 vol % acetone)",40.3 kg/mol,92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-2,P06,"1.7 × 10⁻² cm²V⁻¹s⁻¹ (chloroform/acetone, 2 vol % acetone)",40.3 kg/mol,92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-7,P06,range 4.3 × 10⁻³ to 1.7 × 10⁻² cm²V⁻¹s⁻¹,40.3 kg/mol,92%,chloroform,5 mg/mL,SPUN
+P07-MAIN-1,P07,approaching 0.3 cm2 s-1 V-1 (annealed best value),39.5 kg/mol,rr-P3HT (Rieke-route synthesis),,1 mg/mL,DIPPED
+P07-MAIN-2,P07,approaching 0.3 cm2 s-1 V-1 (annealed best value),39.5 kg/mol,rr-P3HT (Rieke-route synthesis),,1 mg/mL,DIPPED
+P07-MAIN-3,P07,~0.06 cm2 s-1 V-1 (as prepared),39.5 kg/mol,rr-P3HT (Rieke-route synthesis),,1 mg/mL,DIPPED
+P07-MAIN-4,P07,~0.12 cm2 s-1 V-1 (annealed 150 C / 10 min),39.5 kg/mol,rr-P3HT (Rieke-route synthesis),,1 mg/mL,DIPPED
+P07-MAIN-5,P07,"Pt: ca. 0.23-0.28 cm2 s-1 V-1 across 25-150 C anneals; Au: ca. 0.15 rising to ca. 0.24 at 150 C, dropping to ca. 0.04 by 175 C",39.5 kg/mol,rr-P3HT (Rieke-route synthesis),,1 mg/mL,DIPPED
+P07-MAIN-6,P07,optimum 10-20 min at 150 C; Pt ca. 0.27-0.28 and Au ca. 0.235-0.24 cm2 s-1 V-1 at the optimum,39.5 kg/mol,rr-P3HT (Rieke-route synthesis),,1 mg/mL,DIPPED
+P08-MAIN-1,P08,0.103 +/- 0.009 cm2 V-1 s-1,39.1 kg/mol (derived Mn = Mw/PDI),96%,chloroform,5 mg/mL,SPUN
+P08-MAIN-3,P08,0.042 +/- 0.005 cm2 V-1 s-1,39.1 kg/mol (derived Mn = Mw/PDI),96%,chloroform,5 mg/mL,SPUN
+P13-MAIN-1,P13,average field-effect mobility 3.2 x 10-4 cm2 V-1 s-1 (as-spun),,~90%,chloroform,0.5 wt %,SPUN
+P13-MAIN-2,P13,average field-effect mobility 3.5 x 10-3 cm2 V-1 s-1 (thermally treated),,~90%,chloroform,0.5 wt %,SPUN
+P14-MAIN-1,P14,0.005 cm2/(V s) (pristine),24 kg/mol,92-94%,chloroform,3 mg/mL,SPUN
+P14-MAIN-2,P14,0.042 cm2/(V s) (sonicated),24 kg/mol,92-94%,chloroform,3 mg/mL,SPUN
+P14-MAIN-3,P14,series 0.005 +/- 0.002 (293 K) to 0.0001 +/- 0.0001 (77 K) cm2/(V s),24 kg/mol,92-94%,chloroform,3 mg/mL,SPUN
+P14-MAIN-4,P14,series 0.042 +/- 0.015 (293 K) to 0.002 +/- 0.001 (77 K) cm2/(V s),24 kg/mol,92-94%,chloroform,3 mg/mL,SPUN
+P16-MAIN-1,P16,0.0024 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,TCB,1.0 mg/mL,DIPPED
+P16-MAIN-2,P16,0.015 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,p-xylene,1.0 mg/mL,DIPPED
+P16-MAIN-3,P16,0.085 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,chloroform,1.0 mg/mL,DIPPED
+P16-MAIN-4,P16,0.15 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,chloroform on HMDS-treated SiO2,1.0 mg/mL,DIPPED
+P16-MAIN-5,P16,"almost 0.25 cm2/(V s) (annealed, 150 degC)","25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,"chloroform on HMDS-treated SiO2, thermally annealed",1.0 mg/mL,DIPPED
+P16-MAIN-6,P16,0.00015 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,TCB,0.1 mg/mL,DROPPED
+P16-MAIN-7,P16,0.0014 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,p-xylene,0.1 mg/mL,DROPPED
+P16-MAIN-8,P16,0.021 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,chloroform,0.1 mg/mL,DROPPED
+P16-MAIN-9,P16,0.0023 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,chloroform on HMDS-treated SiO2,0.1 mg/mL,DROPPED
+P16-MAIN-10,P16,0.023 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,TCB,1.0 mg/mL,SPUN
+P16-MAIN-11,P16,0.015 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,p-xylene,1.0 mg/mL,SPUN
+P16-MAIN-12,P16,0.0011 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,chloroform,1.0 mg/mL,SPUN
+P16-MAIN-13,P16,0.0016 cm2/(V s),"25.5 kg/mol ((Mn) = 25 500 g/mol, GPC/PS)",>98.5%,chloroform on HMDS-treated SiO2,1.0 mg/mL,SPUN
+P17-MAIN-1,P17,not text-stated (plot-only in Fig. 6),1.9 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,1 mg/mL,DIPPED
+P17-MAIN-2,P17,not text-stated (plot-only in Fig. 6),1.9 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,0.5 mg/mL,DROPPED
+P17-MAIN-3,P17,not text-stated (plot-only in Fig. 6),1.9 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,2 mg/mL,SPUN
+P17-MAIN-4,P17,not text-stated (plot-only in Fig. 6),5.6 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,1 mg/mL,DIPPED
+P17-MAIN-5,P17,not text-stated (plot-only in Fig. 6),5.6 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,0.5 mg/mL,DROPPED
+P17-MAIN-6,P17,not text-stated (plot-only in Fig. 6),5.6 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,2 mg/mL,SPUN
+P17-MAIN-7,P17,not text-stated (plot-only in Fig. 6),10.8 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,1 mg/mL,DIPPED
+P17-MAIN-8,P17,not text-stated (plot-only in Fig. 6),10.8 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,0.5 mg/mL,DROPPED
+P17-MAIN-9,P17,not text-stated (plot-only in Fig. 6),10.8 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,2 mg/mL,SPUN
+P17-MAIN-10,P17,not text-stated (plot-only in Fig. 6),27 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,1 mg/mL,DIPPED
+P17-MAIN-11,P17,not text-stated (plot-only in Fig. 6),27 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,0.5 mg/mL,DROPPED
+P17-MAIN-12,P17,not text-stated (plot-only in Fig. 6),27 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",chloroform,2 mg/mL,SPUN
+P17-MAIN-13,P17,1e-5 cm2/(V s) (abstract endpoint),1.09 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",not stated for this token,not stated for this token,not stated for this token
+P17-MAIN-14,P17,0.04 cm2/(V s) (abstract endpoint),27 kg/mol (SEC corrected),"regioregular (RR-P3HT), no numeric value stated",not stated for this token,not stated for this token,not stated for this token
+P18-MAIN-1,P18,2.6e-3 cm2/(V s) (as prepared),19 kg/mol (GPC/PS),regioregular (no numeric value for this batch),chloroform,not stated,SPUN
+P18-MAIN-2,P18,4.2e-3 cm2/(V s) (annealed),19 kg/mol (GPC/PS),regioregular (no numeric value for this batch),chloroform,not stated,SPUN
+P18-MAIN-3,P18,1.3e-3 cm2/(V s) (as prepared),13.8 kg/mol (GPC/PS),regioregular (no numeric value for this batch),chloroform,not stated,SPUN
+P18-MAIN-4,P18,4.7e-4 cm2/(V s) (annealed),13.8 kg/mol (GPC/PS),regioregular (no numeric value for this batch),chloroform,not stated,SPUN
+P18-MAIN-5,P18,1.6e-5 cm2/(V s) (as prepared),5.6 kg/mol (GPC/PS),regioregular (no numeric value for this batch),chloroform,not stated,SPUN
+P18-MAIN-6,P18,4.3e-5 cm2/(V s) (annealed),5.6 kg/mol (GPC/PS),regioregular (no numeric value for this batch),chloroform,not stated,SPUN
+P18-MAIN-7,P18,5.5e-7 cm2/(V s) (as prepared),2.2 kg/mol (GPC/PS),regioregular (no numeric value for this batch),chloroform,not stated,SPUN
+P18-MAIN-8,P18,2.5e-6 cm2/(V s) (annealed),2.2 kg/mol (GPC/PS),regioregular (no numeric value for this batch),chloroform,not stated,SPUN
+P18-MAIN-9,P18,ca. 8e-05 cm2/(V s) (RT start of scan),5.6 kg/mol (GPC/PS),regioregular (no numeric value for this batch),chloroform,not stated,SPUN
+P19-MAIN-1,P19,0.0005 cm2/(V s) (approx),"not stated (paper reports Mw = 68 kDa, a separate quantity)",Regioregular (no numeric value stated),toluene,0.5 wt%,SPUN
+P19-MAIN-2,P19,0.0105 cm2/(V s) (approx),"not stated (paper reports Mw = 68 kDa, a separate quantity)",Regioregular (no numeric value stated),toluene,0.5 wt%,SPUN
+P19-MAIN-4,P19,0.005 cm2/(V s),"not stated (paper reports Mw = 35 kDa, a separate quantity)",Regioregular (no numeric value stated),toluene,0.5 wt%,SPUN

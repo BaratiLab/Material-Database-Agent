@@ -1,0 +1,457 @@
+{
+  "agys": 97,
+  "launch_attempts": 335,
+  "study_requests": 10744,
+  "study_tokens": {
+    "input": {
+      "sum_of_reported": 1900422063,
+      "reported_requests": 10740,
+      "unavailable_requests": 4
+    },
+    "cached_input": {
+      "sum_of_reported": 741897024,
+      "reported_requests": 4011,
+      "unavailable_requests": 6733
+    },
+    "cache_write_input": {
+      "sum_of_reported": 0,
+      "reported_requests": 0,
+      "unavailable_requests": 10744
+    },
+    "output": {
+      "sum_of_reported": 7472178,
+      "reported_requests": 10740,
+      "unavailable_requests": 4
+    },
+    "reasoning_within_output": {
+      "sum_of_reported": 1469557,
+      "reported_requests": 10740,
+      "unavailable_requests": 4
+    },
+    "total": {
+      "sum_of_reported": 1907894241,
+      "reported_requests": 10740,
+      "unavailable_requests": 4
+    }
+  },
+  "largest_input_tokens": 526368,
+  "workflow_wall_spans": [
+    {
+      "stage": "assignment freeze",
+      "start_utc": "2026-12-05T18:31:52.848369+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-05T18:31:53.524106+00:00",
+      "wall_seconds": 0.675737
+    },
+    {
+      "stage": "MDA and pilots",
+      "start_utc": "2026-12-05T18:31:53.524183+00:00",
+      "state": "failed",
+      "end_utc": "2026-12-05T23:33:59.608443+00:00",
+      "wall_seconds": 18126.08426
+    },
+    {
+      "stage": "MDA and pilots",
+      "start_utc": "2026-12-05T23:34:23.817845+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-05T23:34:25.584688+00:00",
+      "wall_seconds": 1.766843
+    },
+    {
+      "stage": "SciEx",
+      "start_utc": "2026-12-05T23:34:25.584935+00:00",
+      "state": "started"
+    },
+    {
+      "stage": "MDA and pilots",
+      "start_utc": "2026-12-05T23:34:26.918052+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-05T23:34:28.666512+00:00",
+      "wall_seconds": 1.74846
+    },
+    {
+      "stage": "SciEx",
+      "start_utc": "2026-12-05T23:34:28.666581+00:00",
+      "state": "failed",
+      "end_utc": "2026-12-06T01:05:06.883209+00:00",
+      "wall_seconds": 5438.216628
+    },
+    {
+      "stage": "MDA and pilots",
+      "start_utc": "2026-12-06T01:05:16.266164+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-06T01:05:18.150372+00:00",
+      "wall_seconds": 1.884208
+    },
+    {
+      "stage": "SciEx",
+      "start_utc": "2026-12-06T01:05:18.150458+00:00",
+      "state": "failed",
+      "end_utc": "2026-12-06T01:05:30.451337+00:00",
+      "wall_seconds": 12.300879
+    },
+    {
+      "stage": "MDA and pilots",
+      "start_utc": "2026-12-06T01:05:41.360010+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-06T01:05:43.273288+00:00",
+      "wall_seconds": 1.913278
+    },
+    {
+      "stage": "SciEx",
+      "start_utc": "2026-12-06T01:05:43.273445+00:00",
+      "state": "failed",
+      "end_utc": "2026-12-06T01:06:00.921840+00:00",
+      "wall_seconds": 17.648395
+    },
+    {
+      "stage": "MDA and pilots",
+      "start_utc": "2026-12-06T01:08:30.079663+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-06T01:08:31.973843+00:00",
+      "wall_seconds": 1.89418
+    },
+    {
+      "stage": "SciEx",
+      "start_utc": "2026-12-06T01:08:31.973934+00:00",
+      "state": "failed",
+      "end_utc": "2026-12-06T03:56:31.441392+00:00",
+      "wall_seconds": 10079.467458
+    },
+    {
+      "stage": "MDA and pilots",
+      "start_utc": "2026-12-06T03:56:48.308340+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-06T03:56:50.535831+00:00",
+      "wall_seconds": 2.227491
+    },
+    {
+      "stage": "SciEx",
+      "start_utc": "2026-12-06T03:56:50.535927+00:00",
+      "state": "failed",
+      "end_utc": "2026-12-06T03:57:36.198620+00:00",
+      "wall_seconds": 45.662693
+    },
+    {
+      "stage": "MDA and pilots",
+      "start_utc": "2026-12-06T03:57:38.471759+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-06T03:57:40.729925+00:00",
+      "wall_seconds": 2.258166
+    },
+    {
+      "stage": "SciEx",
+      "start_utc": "2026-12-06T03:57:40.730021+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-06T04:00:50.655878+00:00",
+      "wall_seconds": 189.925857
+    },
+    {
+      "stage": "scoring",
+      "start_utc": "2026-12-06T04:00:50.655988+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-06T04:01:05.049927+00:00",
+      "wall_seconds": 14.393939
+    },
+    {
+      "stage": "independent source review",
+      "start_utc": "2026-12-06T04:01:05.050082+00:00",
+      "state": "complete",
+      "end_utc": "2026-12-06T04:46:05.861869+00:00",
+      "wall_seconds": 2700.811787
+    },
+    {
+      "stage": "finalization and recovery",
+      "start_utc": "2026-12-06T04:47:45.674031+00:00",
+      "state": "started"
+    }
+  ],
+  "cost": {
+    "billed": null,
+    "api_equivalent": null,
+    "electricity": null,
+    "basis": "Measured local request and resource counters. Provider billing and attributable energy not measured."
+  },
+  "stages": {
+    "SciEx discovery": {
+      "requests": 10,
+      "tokens": {
+        "input": {
+          "sum_of_reported": 222905,
+          "reported_requests": 9,
+          "unavailable_requests": 1
+        },
+        "cached_input": {
+          "sum_of_reported": 0,
+          "reported_requests": 0,
+          "unavailable_requests": 10
+        },
+        "cache_write_input": {
+          "sum_of_reported": 0,
+          "reported_requests": 0,
+          "unavailable_requests": 10
+        },
+        "output": {
+          "sum_of_reported": 10181,
+          "reported_requests": 9,
+          "unavailable_requests": 1
+        },
+        "reasoning_within_output": {
+          "sum_of_reported": 1154,
+          "reported_requests": 9,
+          "unavailable_requests": 1
+        },
+        "total": {
+          "sum_of_reported": 233086,
+          "reported_requests": 9,
+          "unavailable_requests": 1
+        }
+      },
+      "first_request_utc": "2026-12-05T23:34:26.712540+00:00",
+      "last_request_utc": "2026-12-05T23:35:58.045112+00:00",
+      "request_start_span_seconds": 91.332572,
+      "largest_input_tokens": 38170,
+      "summed_backend_request_seconds": 94.53434062200176
+    },
+    "SciEx extraction": {
+      "requests": 1467,
+      "tokens": {
+        "input": {
+          "sum_of_reported": 377903851,
+          "reported_requests": 1466,
+          "unavailable_requests": 1
+        },
+        "cached_input": {
+          "sum_of_reported": 124451712,
+          "reported_requests": 508,
+          "unavailable_requests": 959
+        },
+        "cache_write_input": {
+          "sum_of_reported": 0,
+          "reported_requests": 0,
+          "unavailable_requests": 1467
+        },
+        "output": {
+          "sum_of_reported": 1274960,
+          "reported_requests": 1466,
+          "unavailable_requests": 1
+        },
+        "reasoning_within_output": {
+          "sum_of_reported": 99594,
+          "reported_requests": 1466,
+          "unavailable_requests": 1
+        },
+        "total": {
+          "sum_of_reported": 379178811,
+          "reported_requests": 1466,
+          "unavailable_requests": 1
+        }
+      },
+      "first_request_utc": "2026-12-05T23:36:04.358586+00:00",
+      "last_request_utc": "2026-12-06T04:00:43.750490+00:00",
+      "request_start_span_seconds": 15879.391904,
+      "largest_input_tokens": 526368,
+      "summed_backend_request_seconds": 14884.229176071047
+    },
+    "audit": {
+      "requests": 1381,
+      "tokens": {
+        "input": {
+          "sum_of_reported": 304741719,
+          "reported_requests": 1381,
+          "unavailable_requests": 0
+        },
+        "cached_input": {
+          "sum_of_reported": 124128576,
+          "reported_requests": 604,
+          "unavailable_requests": 777
+        },
+        "cache_write_input": {
+          "sum_of_reported": 0,
+          "reported_requests": 0,
+          "unavailable_requests": 1381
+        },
+        "output": {
+          "sum_of_reported": 642525,
+          "reported_requests": 1381,
+          "unavailable_requests": 0
+        },
+        "reasoning_within_output": {
+          "sum_of_reported": 111638,
+          "reported_requests": 1381,
+          "unavailable_requests": 0
+        },
+        "total": {
+          "sum_of_reported": 305384244,
+          "reported_requests": 1381,
+          "unavailable_requests": 0
+        }
+      },
+      "first_request_utc": "2026-12-06T04:01:05.639650+00:00",
+      "last_request_utc": "2026-12-06T05:04:29.753804+00:00",
+      "request_start_span_seconds": 3804.114154,
+      "largest_input_tokens": 514797,
+      "summed_backend_request_seconds": 6805.786267538155
+    },
+    "coordination": {
+      "requests": 67,
+      "tokens": {
+        "input": {
+          "sum_of_reported": 1659782,
+          "reported_requests": 67,
+          "unavailable_requests": 0
+        },
+        "cached_input": {
+          "sum_of_reported": 0,
+          "reported_requests": 0,
+          "unavailable_requests": 67
+        },
+        "cache_write_input": {
+          "sum_of_reported": 0,
+          "reported_requests": 0,
+          "unavailable_requests": 67
+        },
+        "output": {
+          "sum_of_reported": 38282,
+          "reported_requests": 67,
+          "unavailable_requests": 0
+        },
+        "reasoning_within_output": {
+          "sum_of_reported": 1600,
+          "reported_requests": 67,
+          "unavailable_requests": 0
+        },
+        "total": {
+          "sum_of_reported": 1698064,
+          "reported_requests": 67,
+          "unavailable_requests": 0
+        }
+      },
+      "first_request_utc": "2026-12-05T18:31:53.803407+00:00",
+      "last_request_utc": "2026-12-06T05:08:22.592375+00:00",
+      "request_start_span_seconds": 38188.788968,
+      "largest_input_tokens": 91512,
+      "summed_backend_request_seconds": 359.5994107210154
+    },
+    "extraction": {
+      "requests": 7625,
+      "tokens": {
+        "input": {
+          "sum_of_reported": 1198074787,
+          "reported_requests": 7625,
+          "unavailable_requests": 0
+        },
+        "cached_input": {
+          "sum_of_reported": 492864768,
+          "reported_requests": 2885,
+          "unavailable_requests": 4740
+        },
+        "cache_write_input": {
+          "sum_of_reported": 0,
+          "reported_requests": 0,
+          "unavailable_requests": 7625
+        },
+        "output": {
+          "sum_of_reported": 5220787,
+          "reported_requests": 7625,
+          "unavailable_requests": 0
+        },
+        "reasoning_within_output": {
+          "sum_of_reported": 1114014,
+          "reported_requests": 7625,
+          "unavailable_requests": 0
+        },
+        "total": {
+          "sum_of_reported": 1203295574,
+          "reported_requests": 7625,
+          "unavailable_requests": 0
+        }
+      },
+      "first_request_utc": "2026-12-05T18:35:07.201532+00:00",
+      "last_request_utc": "2026-12-05T23:33:51.525150+00:00",
+      "request_start_span_seconds": 17924.323618,
+      "largest_input_tokens": 521105,
+      "summed_backend_request_seconds": 64691.24821154427
+    },
+    "pilot": {
+      "requests": 194,
+      "tokens": {
+        "input": {
+          "sum_of_reported": 17819019,
+          "reported_requests": 192,
+          "unavailable_requests": 2
+        },
+        "cached_input": {
+          "sum_of_reported": 451968,
+          "reported_requests": 14,
+          "unavailable_requests": 180
+        },
+        "cache_write_input": {
+          "sum_of_reported": 0,
+          "reported_requests": 0,
+          "unavailable_requests": 194
+        },
+        "output": {
+          "sum_of_reported": 285443,
+          "reported_requests": 192,
+          "unavailable_requests": 2
+        },
+        "reasoning_within_output": {
+          "sum_of_reported": 141557,
+          "reported_requests": 192,
+          "unavailable_requests": 2
+        },
+        "total": {
+          "sum_of_reported": 18104462,
+          "reported_requests": 192,
+          "unavailable_requests": 2
+        }
+      },
+      "first_request_utc": "2026-12-05T18:35:07.199528+00:00",
+      "last_request_utc": "2026-12-05T19:26:34.199224+00:00",
+      "request_start_span_seconds": 3086.999696,
+      "largest_input_tokens": 227912,
+      "summed_backend_request_seconds": 4149.598200594002
+    },
+    "preflight": {
+      "requests": 15,
+      "tokens": {
+        "input": {
+          "sum_of_reported": 91906,
+          "reported_requests": 15,
+          "unavailable_requests": 0
+        },
+        "cached_input": {
+          "sum_of_reported": 8448,
+          "reported_requests": 4,
+          "unavailable_requests": 11
+        },
+        "cache_write_input": {
+          "sum_of_reported": 0,
+          "reported_requests": 0,
+          "unavailable_requests": 15
+        },
+        "output": {
+          "sum_of_reported": 2354,
+          "reported_requests": 15,
+          "unavailable_requests": 0
+        },
+        "reasoning_within_output": {
+          "sum_of_reported": 662,
+          "reported_requests": 15,
+          "unavailable_requests": 0
+        },
+        "total": {
+          "sum_of_reported": 94260,
+          "reported_requests": 15,
+          "unavailable_requests": 0
+        }
+      },
+      "first_request_utc": "2026-12-05T18:31:37.777713+00:00",
+      "last_request_utc": "2026-12-05T20:17:37.978232+00:00",
+      "request_start_span_seconds": 6360.200519,
+      "largest_input_tokens": 6724,
+      "summed_backend_request_seconds": 33.84872343100142
+    }
+  }
+}

@@ -1,0 +1,812 @@
+[
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0005999999999999988,
+    "errors": [
+      0.0003999999999999976,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.0005999999999999988,
+    "errors": [
+      0.0003999999999999976,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0003999999999999976,
+    "errors": [
+      0.0003999999999999976
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4,
+      162
+    ],
+    "n": 2,
+    "mae": 0.5,
+    "errors": [
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      162
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "frozen",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 2,
+    "ids": [
+      4
+    ],
+    "n": 1,
+    "mae": 0.0,
+    "errors": [
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0005999999999999998,
+      0.0004000000000000002,
+      0.0007999999999999999,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0005999999999999998,
+      0.0004000000000000002,
+      0.0007999999999999999,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0007249999999999986,
+    "errors": [
+      0.0005999999999999998,
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      160,
+      163,
+      4,
+      5,
+      161,
+      162,
+      8
+    ],
+    "n": 8,
+    "mae": 0.5,
+    "errors": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      163,
+      161,
+      162
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "sample",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      6,
+      4,
+      5,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999,
+      0.0004000000000000002,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.0006999999999999993,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999,
+      0.0004000000000000002,
+      0.0007000000000000001,
+      0.0007999999999999999,
+      0.0007999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "RTMob",
+    "unit": "cm²/(V·s)",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0007249999999999986,
+    "errors": [
+      0.0003999999999999976,
+      0.0015999999999999973,
+      0.0005999999999999998,
+      0.0002999999999999999
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "Mn",
+    "unit": "kg/mol",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8,
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 8,
+    "mae": 0.5,
+    "errors": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "RR",
+    "unit": "percentage points",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      160,
+      161,
+      162,
+      163
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "point",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "bound_inclusive",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "arm": "single",
+    "cohort": "all",
+    "field": "InitConc",
+    "unit": "mg/mL",
+    "analysis": "measured",
+    "case": "available",
+    "matched_n": 8,
+    "ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "n": 4,
+    "mae": 0.0,
+    "errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]

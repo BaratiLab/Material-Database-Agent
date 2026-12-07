@@ -1,0 +1,11 @@
+modality,populated_numeric_cells,distinct_source_paths
+table,3298,1615
+text,2210,623
+derived,1204,1177
+unknown,586,586
+mixed,442,203
+scatter_plot,424,424
+line_plot,402,379
+other_image,62,62
+bar_chart,39,39
+micrograph,12,12

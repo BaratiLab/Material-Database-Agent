@@ -1,0 +1,193 @@
+reference_line,row_id,field,reference,prediction,qualifier,outcome,modality,point_error
+4,P01-MAIN-Experiment-1-1.5-min,RTMob,0.0294,0.029,point,FP,mixed,0.0003999999999999976
+4,P01-MAIN-Experiment-1-1.5-min,Mn,24,24,point,TP,text,0.0
+4,P01-MAIN-Experiment-1-1.5-min,RR,93,,range,FP,text,
+4,P01-MAIN-Experiment-1-1.5-min,Solv1,CHCl3,chloroform,category,TP,text,
+4,P01-MAIN-Experiment-1-1.5-min,InitConc,4,4,point,TP,text,0.0
+4,P01-MAIN-Experiment-1-1.5-min,Depo,SPUN,SPUN,category,TP,text,
+5,P01-MAIN-Experiment-1-2.5-min,RTMob,0.0506,0.05,point,FP,scatter plot,0.0005999999999999964
+5,P01-MAIN-Experiment-1-2.5-min,Mn,24,24,point,TP,text,0.0
+5,P01-MAIN-Experiment-1-2.5-min,RR,93,,range,FP,text,
+5,P01-MAIN-Experiment-1-2.5-min,Solv1,CHCl3,chloroform,category,TP,text,
+5,P01-MAIN-Experiment-1-2.5-min,InitConc,4,4,point,TP,text,0.0
+5,P01-MAIN-Experiment-1-2.5-min,Depo,SPUN,SPUN,category,TP,text,
+6,P01-MAIN-Experiment-1-3.5-min,RTMob,0.0306,0.03,point,FP,scatter plot,0.0005999999999999998
+6,P01-MAIN-Experiment-1-3.5-min,Mn,24,24,point,TP,text,0.0
+6,P01-MAIN-Experiment-1-3.5-min,RR,93,,range,FP,text,
+6,P01-MAIN-Experiment-1-3.5-min,Solv1,CHCl3,chloroform,category,TP,text,
+6,P01-MAIN-Experiment-1-3.5-min,InitConc,4,4,point,TP,text,0.0
+6,P01-MAIN-Experiment-1-3.5-min,Depo,SPUN,SPUN,category,TP,text,
+8,P01-MAIN-Experiment-1-8-min,RTMob,0.0153,0.015,point,FP,scatter plot,0.0002999999999999999
+8,P01-MAIN-Experiment-1-8-min,Mn,24,24,point,TP,text,0.0
+8,P01-MAIN-Experiment-1-8-min,RR,93,,range,FP,text,
+8,P01-MAIN-Experiment-1-8-min,Solv1,CHCl3,chloroform,category,TP,text,
+8,P01-MAIN-Experiment-1-8-min,InitConc,4,4,point,TP,text,0.0
+8,P01-MAIN-Experiment-1-8-min,Depo,SPUN,SPUN,category,TP,text,
+93,P07-MAIN-Fig3a-Pt-x183,RTMob,0.2366,0.24,point,FP,scatter plot,0.0033999999999999864
+93,P07-MAIN-Fig3a-Pt-x183,Mn,39.5,,,FN,unknown,
+93,P07-MAIN-Fig3a-Pt-x183,RR,regioregular,regioregular,text,TP,text,
+93,P07-MAIN-Fig3a-Pt-x183,Solv1,CHCl3,chloroform,category,TP,text,
+93,P07-MAIN-Fig3a-Pt-x183,InitConc,1,1,point,TP,text,0.0
+93,P07-MAIN-Fig3a-Pt-x183,Depo,DIPPED,DIPPED,category,TP,text,
+94,P07-MAIN-Fig3a-Pt-x287,RTMob,0.2429,0.24,point,FP,scatter plot,0.0029000000000000137
+94,P07-MAIN-Fig3a-Pt-x287,Mn,39.5,,,FN,unknown,
+94,P07-MAIN-Fig3a-Pt-x287,RR,regioregular,regioregular,text,TP,text,
+94,P07-MAIN-Fig3a-Pt-x287,Solv1,CHCl3,chloroform,category,TP,text,
+94,P07-MAIN-Fig3a-Pt-x287,InitConc,1,1,point,TP,text,0.0
+94,P07-MAIN-Fig3a-Pt-x287,Depo,DIPPED,DIPPED,category,TP,text,
+95,P07-MAIN-Fig3a-Pt-x376,RTMob,0.2587,0.26,point,FP,scatter plot,0.0013000000000000234
+95,P07-MAIN-Fig3a-Pt-x376,Mn,39.5,,,FN,unknown,
+95,P07-MAIN-Fig3a-Pt-x376,RR,regioregular,regioregular,text,TP,text,
+95,P07-MAIN-Fig3a-Pt-x376,Solv1,CHCl3,chloroform,category,TP,text,
+95,P07-MAIN-Fig3a-Pt-x376,InitConc,1,1,point,TP,text,0.0
+95,P07-MAIN-Fig3a-Pt-x376,Depo,DIPPED,DIPPED,category,TP,text,
+96,P07-MAIN-Fig3a-Pt-x465,RTMob,0.2644,0.27,point,FP,scatter plot,0.005599999999999994
+96,P07-MAIN-Fig3a-Pt-x465,Mn,39.5,,,FN,unknown,
+96,P07-MAIN-Fig3a-Pt-x465,RR,regioregular,regioregular,text,TP,text,
+96,P07-MAIN-Fig3a-Pt-x465,Solv1,CHCl3,chloroform,category,TP,text,
+96,P07-MAIN-Fig3a-Pt-x465,InitConc,1,1,point,TP,text,0.0
+96,P07-MAIN-Fig3a-Pt-x465,Depo,DIPPED,DIPPED,category,TP,text,
+98,P07-MAIN-Fig3a-Pt-x584,RTMob,0.21,0.21,point,TP,scatter plot,0.0
+98,P07-MAIN-Fig3a-Pt-x584,Mn,39.5,,,FN,unknown,
+98,P07-MAIN-Fig3a-Pt-x584,RR,regioregular,regioregular,text,TP,text,
+98,P07-MAIN-Fig3a-Pt-x584,Solv1,CHCl3,chloroform,category,TP,text,
+98,P07-MAIN-Fig3a-Pt-x584,InitConc,1,1,point,TP,text,0.0
+98,P07-MAIN-Fig3a-Pt-x584,Depo,DIPPED,DIPPED,category,TP,text,
+99,P07-MAIN-Fig3a-Pt-x614,RTMob,0.1651,0.17,point,FP,scatter plot,0.0049000000000000155
+99,P07-MAIN-Fig3a-Pt-x614,Mn,39.5,,,FN,unknown,
+99,P07-MAIN-Fig3a-Pt-x614,RR,regioregular,regioregular,text,TP,text,
+99,P07-MAIN-Fig3a-Pt-x614,Solv1,CHCl3,chloroform,category,TP,text,
+99,P07-MAIN-Fig3a-Pt-x614,InitConc,1,1,point,TP,text,0.0
+99,P07-MAIN-Fig3a-Pt-x614,Depo,DIPPED,DIPPED,category,TP,text,
+100,P07-MAIN-Fig3a-Au-x183,RTMob,0.1504,0.15,point,TP,scatter plot,0.00040000000000001146
+100,P07-MAIN-Fig3a-Au-x183,Mn,39.5,,,FN,unknown,
+100,P07-MAIN-Fig3a-Au-x183,RR,regioregular,regioregular,text,TP,text,
+100,P07-MAIN-Fig3a-Au-x183,Solv1,CHCl3,chloroform,category,TP,text,
+100,P07-MAIN-Fig3a-Au-x183,InitConc,1,1,point,TP,text,0.0
+100,P07-MAIN-Fig3a-Au-x183,Depo,DIPPED,DIPPED,category,TP,text,
+101,P07-MAIN-Fig3a-Au-x287,RTMob,0.1602,0.16,point,TP,scatter plot,0.00020000000000000573
+101,P07-MAIN-Fig3a-Au-x287,Mn,39.5,,,FN,unknown,
+101,P07-MAIN-Fig3a-Au-x287,RR,regioregular,regioregular,text,TP,text,
+101,P07-MAIN-Fig3a-Au-x287,Solv1,CHCl3,chloroform,category,TP,text,
+101,P07-MAIN-Fig3a-Au-x287,InitConc,1,1,point,TP,text,0.0
+101,P07-MAIN-Fig3a-Au-x287,Depo,DIPPED,DIPPED,category,TP,text,
+102,P07-MAIN-Fig3a-Au-x376,RTMob,0.1813,0.18,point,FP,scatter plot,0.0012999999999999956
+102,P07-MAIN-Fig3a-Au-x376,Mn,39.5,,,FN,unknown,
+102,P07-MAIN-Fig3a-Au-x376,RR,regioregular,regioregular,text,TP,text,
+102,P07-MAIN-Fig3a-Au-x376,Solv1,CHCl3,chloroform,category,TP,text,
+102,P07-MAIN-Fig3a-Au-x376,InitConc,1,1,point,TP,text,0.0
+102,P07-MAIN-Fig3a-Au-x376,Depo,DIPPED,DIPPED,category,TP,text,
+103,P07-MAIN-Fig3a-Au-x465,RTMob,0.2193,0.22,point,FP,scatter plot,0.0007000000000000062
+103,P07-MAIN-Fig3a-Au-x465,Mn,39.5,,,FN,unknown,
+103,P07-MAIN-Fig3a-Au-x465,RR,regioregular,regioregular,text,TP,text,
+103,P07-MAIN-Fig3a-Au-x465,Solv1,CHCl3,chloroform,category,TP,text,
+103,P07-MAIN-Fig3a-Au-x465,InitConc,1,1,point,TP,text,0.0
+103,P07-MAIN-Fig3a-Au-x465,Depo,DIPPED,DIPPED,category,TP,text,
+105,P07-MAIN-Fig3a-Au-x584,RTMob,0.1188,0.12,point,FP,scatter plot,0.0011999999999999927
+105,P07-MAIN-Fig3a-Au-x584,Mn,39.5,,,FN,unknown,
+105,P07-MAIN-Fig3a-Au-x584,RR,regioregular,regioregular,text,TP,text,
+105,P07-MAIN-Fig3a-Au-x584,Solv1,CHCl3,chloroform,category,TP,text,
+105,P07-MAIN-Fig3a-Au-x584,InitConc,1,1,point,TP,text,0.0
+105,P07-MAIN-Fig3a-Au-x584,Depo,DIPPED,DIPPED,category,TP,text,
+106,P07-MAIN-Fig3a-Au-x614,RTMob,0.0385,0.04,point,FP,scatter plot,0.0015000000000000013
+106,P07-MAIN-Fig3a-Au-x614,Mn,39.5,,,FN,unknown,
+106,P07-MAIN-Fig3a-Au-x614,RR,regioregular,regioregular,text,TP,text,
+106,P07-MAIN-Fig3a-Au-x614,Solv1,CHCl3,chloroform,category,TP,text,
+106,P07-MAIN-Fig3a-Au-x614,InitConc,1,1,point,TP,text,0.0
+106,P07-MAIN-Fig3a-Au-x614,Depo,DIPPED,DIPPED,category,TP,text,
+107,P07-MAIN-Fig3b-Pt-x176,RTMob,0.2364,0.23,point,FP,scatter plot,0.006399999999999989
+107,P07-MAIN-Fig3b-Pt-x176,Mn,39.5,,,FN,unknown,
+107,P07-MAIN-Fig3b-Pt-x176,RR,regioregular,regioregular,text,TP,text,
+107,P07-MAIN-Fig3b-Pt-x176,Solv1,CHCl3,chloroform,category,TP,text,
+107,P07-MAIN-Fig3b-Pt-x176,InitConc,1,1,point,TP,text,0.0
+107,P07-MAIN-Fig3b-Pt-x176,Depo,DIPPED,DIPPED,category,TP,text,
+108,P07-MAIN-Fig3b-Pt-x253,RTMob,0.2626,0.26,point,FP,scatter plot,0.002599999999999991
+108,P07-MAIN-Fig3b-Pt-x253,Mn,39.5,,,FN,unknown,
+108,P07-MAIN-Fig3b-Pt-x253,RR,regioregular,regioregular,text,TP,text,
+108,P07-MAIN-Fig3b-Pt-x253,Solv1,CHCl3,chloroform,category,TP,text,
+108,P07-MAIN-Fig3b-Pt-x253,InitConc,1,1,point,TP,text,0.0
+108,P07-MAIN-Fig3b-Pt-x253,Depo,DIPPED,DIPPED,category,TP,text,
+110,P07-MAIN-Fig3b-Pt-x406,RTMob,0.2753,0.27,point,FP,scatter plot,0.005299999999999971
+110,P07-MAIN-Fig3b-Pt-x406,Mn,39.5,,,FN,unknown,
+110,P07-MAIN-Fig3b-Pt-x406,RR,regioregular,regioregular,text,TP,text,
+110,P07-MAIN-Fig3b-Pt-x406,Solv1,CHCl3,chloroform,category,TP,text,
+110,P07-MAIN-Fig3b-Pt-x406,InitConc,1,1,point,TP,text,0.0
+110,P07-MAIN-Fig3b-Pt-x406,Depo,DIPPED,DIPPED,category,TP,text,
+111,P07-MAIN-Fig3b-Pt-x483,RTMob,0.2717,0.27,point,FP,scatter plot,0.0016999999999999793
+111,P07-MAIN-Fig3b-Pt-x483,Mn,39.5,,,FN,unknown,
+111,P07-MAIN-Fig3b-Pt-x483,RR,regioregular,regioregular,text,TP,text,
+111,P07-MAIN-Fig3b-Pt-x483,Solv1,CHCl3,chloroform,category,TP,text,
+111,P07-MAIN-Fig3b-Pt-x483,InitConc,1,1,point,TP,text,0.0
+111,P07-MAIN-Fig3b-Pt-x483,Depo,DIPPED,DIPPED,category,TP,text,
+112,P07-MAIN-Fig3b-Pt-x559,RTMob,0.2341,0.23,point,FP,scatter plot,0.0040999999999999925
+112,P07-MAIN-Fig3b-Pt-x559,Mn,39.5,,,FN,unknown,
+112,P07-MAIN-Fig3b-Pt-x559,RR,regioregular,regioregular,text,TP,text,
+112,P07-MAIN-Fig3b-Pt-x559,Solv1,CHCl3,chloroform,category,TP,text,
+112,P07-MAIN-Fig3b-Pt-x559,InitConc,1,1,point,TP,text,0.0
+112,P07-MAIN-Fig3b-Pt-x559,Depo,DIPPED,DIPPED,category,TP,text,
+113,P07-MAIN-Fig3b-Pt-x636,RTMob,0.1697,0.17,point,TP,scatter plot,0.00030000000000002247
+113,P07-MAIN-Fig3b-Pt-x636,Mn,39.5,,,FN,unknown,
+113,P07-MAIN-Fig3b-Pt-x636,RR,regioregular,regioregular,text,TP,text,
+113,P07-MAIN-Fig3b-Pt-x636,Solv1,CHCl3,chloroform,category,TP,text,
+113,P07-MAIN-Fig3b-Pt-x636,InitConc,1,1,point,TP,text,0.0
+113,P07-MAIN-Fig3b-Pt-x636,Depo,DIPPED,DIPPED,category,TP,text,
+114,P07-MAIN-Fig3b-Au-x176,RTMob,0.1509,0.15,point,FP,scatter plot,0.0009000000000000119
+114,P07-MAIN-Fig3b-Au-x176,Mn,39.5,,,FN,unknown,
+114,P07-MAIN-Fig3b-Au-x176,RR,regioregular,regioregular,text,TP,text,
+114,P07-MAIN-Fig3b-Au-x176,Solv1,CHCl3,chloroform,category,TP,text,
+114,P07-MAIN-Fig3b-Au-x176,InitConc,1,1,point,TP,text,0.0
+114,P07-MAIN-Fig3b-Au-x176,Depo,DIPPED,DIPPED,category,TP,text,
+115,P07-MAIN-Fig3b-Au-x253,RTMob,0.1773,0.18,point,FP,scatter plot,0.00269999999999998
+115,P07-MAIN-Fig3b-Au-x253,Mn,39.5,,,FN,unknown,
+115,P07-MAIN-Fig3b-Au-x253,RR,regioregular,regioregular,text,TP,text,
+115,P07-MAIN-Fig3b-Au-x253,Solv1,CHCl3,chloroform,category,TP,text,
+115,P07-MAIN-Fig3b-Au-x253,InitConc,1,1,point,TP,text,0.0
+115,P07-MAIN-Fig3b-Au-x253,Depo,DIPPED,DIPPED,category,TP,text,
+117,P07-MAIN-Fig3b-Au-x406,RTMob,0.242,0.24,point,FP,scatter plot,0.0020000000000000018
+117,P07-MAIN-Fig3b-Au-x406,Mn,39.5,,,FN,unknown,
+117,P07-MAIN-Fig3b-Au-x406,RR,regioregular,regioregular,text,TP,text,
+117,P07-MAIN-Fig3b-Au-x406,Solv1,CHCl3,chloroform,category,TP,text,
+117,P07-MAIN-Fig3b-Au-x406,InitConc,1,1,point,TP,text,0.0
+117,P07-MAIN-Fig3b-Au-x406,Depo,DIPPED,DIPPED,category,TP,text,
+118,P07-MAIN-Fig3b-Au-x483,RTMob,0.2053,0.2,point,FP,scatter plot,0.005299999999999999
+118,P07-MAIN-Fig3b-Au-x483,Mn,39.5,,,FN,unknown,
+118,P07-MAIN-Fig3b-Au-x483,RR,regioregular,regioregular,text,TP,text,
+118,P07-MAIN-Fig3b-Au-x483,Solv1,CHCl3,chloroform,category,TP,text,
+118,P07-MAIN-Fig3b-Au-x483,InitConc,1,1,point,TP,text,0.0
+118,P07-MAIN-Fig3b-Au-x483,Depo,DIPPED,DIPPED,category,TP,text,
+119,P07-MAIN-Fig3b-Au-x559,RTMob,0.1757,0.18,point,FP,scatter plot,0.004299999999999998
+119,P07-MAIN-Fig3b-Au-x559,Mn,39.5,,,FN,unknown,
+119,P07-MAIN-Fig3b-Au-x559,RR,regioregular,regioregular,text,TP,text,
+119,P07-MAIN-Fig3b-Au-x559,Solv1,CHCl3,chloroform,category,TP,text,
+119,P07-MAIN-Fig3b-Au-x559,InitConc,1,1,point,TP,text,0.0
+119,P07-MAIN-Fig3b-Au-x559,Depo,DIPPED,DIPPED,category,TP,text,
+120,P07-MAIN-Fig3b-Au-x636,RTMob,0.119,0.12,point,FP,scatter plot,0.0010000000000000009
+120,P07-MAIN-Fig3b-Au-x636,Mn,39.5,,,FN,unknown,
+120,P07-MAIN-Fig3b-Au-x636,RR,regioregular,regioregular,text,TP,text,
+120,P07-MAIN-Fig3b-Au-x636,Solv1,CHCl3,chloroform,category,TP,text,
+120,P07-MAIN-Fig3b-Au-x636,InitConc,1,1,point,TP,text,0.0
+120,P07-MAIN-Fig3b-Au-x636,Depo,DIPPED,DIPPED,category,TP,text,
+160,P13-MAIN-annealed-L100,RTMob,0.0035,0.003,point,FP,scatter plot,0.0005
+160,P13-MAIN-annealed-L100,Mn,25,,,FN,unknown,
+160,P13-MAIN-annealed-L100,RR,90,90,point,TP,text,0.0
+160,P13-MAIN-annealed-L100,Solv1,CHCl3,chloroform,category,TP,text,
+160,P13-MAIN-annealed-L100,InitConc,,,unresolved,FP,text,
+160,P13-MAIN-annealed-L100,Depo,SPUN,SPUN,category,TP,text,
+161,P13-MAIN-annealed-L150,RTMob,0.0035,0.0028,point,FP,scatter plot,0.0007000000000000001
+161,P13-MAIN-annealed-L150,Mn,25,,,FN,unknown,
+161,P13-MAIN-annealed-L150,RR,90,90,point,TP,text,0.0
+161,P13-MAIN-annealed-L150,Solv1,CHCl3,chloroform,category,TP,text,
+161,P13-MAIN-annealed-L150,InitConc,,,unresolved,FP,text,
+161,P13-MAIN-annealed-L150,Depo,SPUN,SPUN,category,TP,text,
+162,P13-MAIN-annealed-L200,RTMob,0.0035,0.0027,point,FP,scatter plot,0.0007999999999999999
+162,P13-MAIN-annealed-L200,Mn,25,,,FN,unknown,
+162,P13-MAIN-annealed-L200,RR,90,90,point,TP,text,0.0
+162,P13-MAIN-annealed-L200,Solv1,CHCl3,chloroform,category,TP,text,
+162,P13-MAIN-annealed-L200,InitConc,,,unresolved,FP,text,
+162,P13-MAIN-annealed-L200,Depo,SPUN,SPUN,category,TP,text,
+163,P13-MAIN-annealed-L250,RTMob,0.0035,0.0027,point,FP,scatter plot,0.0007999999999999999
+163,P13-MAIN-annealed-L250,Mn,25,,,FN,unknown,
+163,P13-MAIN-annealed-L250,RR,90,90,point,TP,text,0.0
+163,P13-MAIN-annealed-L250,Solv1,CHCl3,chloroform,category,TP,text,
+163,P13-MAIN-annealed-L250,InitConc,,,unresolved,FP,text,
+163,P13-MAIN-annealed-L250,Depo,SPUN,SPUN,category,TP,text,

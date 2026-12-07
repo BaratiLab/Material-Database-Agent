@@ -1,0 +1,49 @@
+reference_line,row_id,field,reference,prediction,qualifier,outcome,modality,point_error
+4,P01-MAIN-exp1-1.5min,RTMob,0.0294,0.029,point,FP,mixed,0.0003999999999999976
+4,P01-MAIN-exp1-1.5min,Mn,24,24,point,TP,text,0.0
+4,P01-MAIN-exp1-1.5min,RR,93,,range,FP,text,
+4,P01-MAIN-exp1-1.5min,Solv1,CHCl3,chloroform,category,TP,text,
+4,P01-MAIN-exp1-1.5min,InitConc,4,4,point,TP,text,0.0
+4,P01-MAIN-exp1-1.5min,Depo,SPUN,SPUN,category,TP,text,
+5,P01-MAIN-exp1-2.5min,RTMob,0.0506,0.049,point,FP,scatter plot,0.0015999999999999973
+5,P01-MAIN-exp1-2.5min,Mn,24,24,point,TP,text,0.0
+5,P01-MAIN-exp1-2.5min,RR,93,,range,FP,text,
+5,P01-MAIN-exp1-2.5min,Solv1,CHCl3,chloroform,category,TP,text,
+5,P01-MAIN-exp1-2.5min,InitConc,4,4,point,TP,text,0.0
+5,P01-MAIN-exp1-2.5min,Depo,SPUN,SPUN,category,TP,text,
+6,P01-MAIN-exp1-3.5min,RTMob,0.0306,0.03,point,FP,scatter plot,0.0005999999999999998
+6,P01-MAIN-exp1-3.5min,Mn,24,24,point,TP,text,0.0
+6,P01-MAIN-exp1-3.5min,RR,93,,range,FP,text,
+6,P01-MAIN-exp1-3.5min,Solv1,CHCl3,chloroform,category,TP,text,
+6,P01-MAIN-exp1-3.5min,InitConc,4,4,point,TP,text,0.0
+6,P01-MAIN-exp1-3.5min,Depo,SPUN,SPUN,category,TP,text,
+8,P01-MAIN-exp1-8min,RTMob,0.0153,0.015,point,FP,scatter plot,0.0002999999999999999
+8,P01-MAIN-exp1-8min,Mn,24,24,point,TP,text,0.0
+8,P01-MAIN-exp1-8min,RR,93,,range,FP,text,
+8,P01-MAIN-exp1-8min,Solv1,CHCl3,chloroform,category,TP,text,
+8,P01-MAIN-exp1-8min,InitConc,4,4,point,TP,text,0.0
+8,P01-MAIN-exp1-8min,Depo,SPUN,SPUN,category,TP,text,
+160,P13-MAIN-annealed-100,RTMob,0.0035,0.0031,point,FP,scatter plot,0.0004000000000000002
+160,P13-MAIN-annealed-100,Mn,25,,,FN,unknown,
+160,P13-MAIN-annealed-100,RR,90,90,point,TP,text,0.0
+160,P13-MAIN-annealed-100,Solv1,CHCl3,chloroform,category,TP,text,
+160,P13-MAIN-annealed-100,InitConc,,,,excluded,unknown,
+160,P13-MAIN-annealed-100,Depo,SPUN,SPUN,category,TP,text,
+161,P13-MAIN-annealed-150,RTMob,0.0035,0.0028,point,FP,scatter plot,0.0007000000000000001
+161,P13-MAIN-annealed-150,Mn,25,,,FN,unknown,
+161,P13-MAIN-annealed-150,RR,90,90,point,TP,text,0.0
+161,P13-MAIN-annealed-150,Solv1,CHCl3,chloroform,category,TP,text,
+161,P13-MAIN-annealed-150,InitConc,,,,excluded,unknown,
+161,P13-MAIN-annealed-150,Depo,SPUN,SPUN,category,TP,text,
+162,P13-MAIN-annealed-200,RTMob,0.0035,0.0027,point,FP,scatter plot,0.0007999999999999999
+162,P13-MAIN-annealed-200,Mn,25,,,FN,unknown,
+162,P13-MAIN-annealed-200,RR,90,90,point,TP,text,0.0
+162,P13-MAIN-annealed-200,Solv1,CHCl3,chloroform,category,TP,text,
+162,P13-MAIN-annealed-200,InitConc,,,,excluded,unknown,
+162,P13-MAIN-annealed-200,Depo,SPUN,SPUN,category,TP,text,
+163,P13-MAIN-annealed-250,RTMob,0.0035,0.0027,point,FP,scatter plot,0.0007999999999999999
+163,P13-MAIN-annealed-250,Mn,25,,,FN,unknown,
+163,P13-MAIN-annealed-250,RR,90,90,point,TP,text,0.0
+163,P13-MAIN-annealed-250,Solv1,CHCl3,chloroform,category,TP,text,
+163,P13-MAIN-annealed-250,InitConc,,,,excluded,unknown,
+163,P13-MAIN-annealed-250,Depo,SPUN,SPUN,category,TP,text,

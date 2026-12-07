@@ -1,0 +1,14 @@
+stage,run,context,requests,input_tokens,cached_input_tokens,cache_write_input_tokens,output_tokens
+audit,Multi-agent MDA,short,39,4185834,4033792,0,19418
+audit,SciEx reconstruction,short,37,4140587,3990144,0,17569
+audit,Single-agent MDA,short,37,4048292,3914112,0,17627
+discovery,SciEx repository search,short,24,1224840,1177216,0,7058
+extraction,Multi-agent MDA,short,804,42051201,40462720,0,285218
+extraction,SciEx reconstruction,long,21,5956515,5947520,0,10255
+extraction,SciEx reconstruction,short,71,11197591,10979584,0,50656
+extraction,Single-agent MDA,long,30,8953990,8921472,0,21834
+extraction,Single-agent MDA,short,58,9414373,9175680,0,27361
+pilot,markdown_1,short,8,287085,258688,0,4035
+pilot,multimodal_1,short,18,1005356,896768,0,8995
+pilot,multimodal_2,short,23,1357589,1304704,0,13166
+pilot,multimodal_3,short,14,721646,672512,0,10034

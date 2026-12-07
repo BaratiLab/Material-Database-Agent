@@ -1,0 +1,12 @@
+stage,run,uncached_input_usd,cached_input_usd,cache_write_usd,output_usd,estimated_usd
+audit,Multi-agent MDA,1.216336,1.6135168,0,0.77672,3.6065728
+audit,SciEx reconstruction,1.203544,1.5960576,0,0.70276,3.5023616
+audit,Single-agent MDA,1.07344,1.5656448,0,0.70508,3.3441648
+discovery,SciEx repository search,0.380992,0.4708864,0,0.28232,1.1341984
+extraction,Multi-agent MDA,12.707848,16.185088,0,11.40872,40.301656
+extraction,SciEx reconstruction,1.887976,9.1498496,0,2.64154,13.6793656
+extraction,Single-agent MDA,2.429832,10.8074496,0,2.40448,15.6417616
+pilot,markdown_1,0.227176,0.1034752,0,0.1614,0.4920512
+pilot,multimodal_1,0.868704,0.3587072,0,0.3598,1.5872112
+pilot,multimodal_2,0.42308,0.5218816,0,0.52664,1.4716016
+pilot,multimodal_3,0.393072,0.2690048,0,0.40136,1.0634368

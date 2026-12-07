@@ -1,0 +1,104 @@
+[
+  {
+    "field": "Depo",
+    "modality": "mixed",
+    "occurrences": 121,
+    "distinct_claims": 65
+  },
+  {
+    "field": "Depo",
+    "modality": "text",
+    "occurrences": 280,
+    "distinct_claims": 34
+  },
+  {
+    "field": "InitConc",
+    "modality": "derived",
+    "occurrences": 47,
+    "distinct_claims": 2
+  },
+  {
+    "field": "InitConc",
+    "modality": "mixed",
+    "occurrences": 19,
+    "distinct_claims": 14
+  },
+  {
+    "field": "InitConc",
+    "modality": "text",
+    "occurrences": 249,
+    "distinct_claims": 18
+  },
+  {
+    "field": "Mn",
+    "modality": "derived",
+    "occurrences": 55,
+    "distinct_claims": 8
+  },
+  {
+    "field": "Mn",
+    "modality": "mixed",
+    "occurrences": 95,
+    "distinct_claims": 35
+  },
+  {
+    "field": "Mn",
+    "modality": "text",
+    "occurrences": 86,
+    "distinct_claims": 4
+  },
+  {
+    "field": "RR",
+    "modality": "derived",
+    "occurrences": 6,
+    "distinct_claims": 1
+  },
+  {
+    "field": "RR",
+    "modality": "mixed",
+    "occurrences": 37,
+    "distinct_claims": 23
+  },
+  {
+    "field": "RR",
+    "modality": "text",
+    "occurrences": 353,
+    "distinct_claims": 15
+  },
+  {
+    "field": "RTMob",
+    "modality": "derived",
+    "occurrences": 1,
+    "distinct_claims": 1
+  },
+  {
+    "field": "RTMob",
+    "modality": "mixed",
+    "occurrences": 266,
+    "distinct_claims": 266
+  },
+  {
+    "field": "RTMob",
+    "modality": "table",
+    "occurrences": 4,
+    "distinct_claims": 4
+  },
+  {
+    "field": "RTMob",
+    "modality": "text",
+    "occurrences": 13,
+    "distinct_claims": 13
+  },
+  {
+    "field": "Solv1",
+    "modality": "mixed",
+    "occurrences": 96,
+    "distinct_claims": 90
+  },
+  {
+    "field": "Solv1",
+    "modality": "text",
+    "occurrences": 307,
+    "distinct_claims": 31
+  }
+]

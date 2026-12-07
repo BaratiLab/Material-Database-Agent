@@ -1,0 +1,7 @@
+reference_line,row_id,field,reference,prediction,qualifier,outcome,modality,point_error
+4,P01-MAIN-2,RTMob,0.0294,0.029,point,FP,mixed,0.0003999999999999976
+4,P01-MAIN-2,Mn,24,24.0,point,TP,text,0.0
+4,P01-MAIN-2,RR,93,,range,FP,text,
+4,P01-MAIN-2,Solv1,CHCl3,chloroform (CHCl3),category,FP,text,
+4,P01-MAIN-2,InitConc,4,4.0,point,TP,text,0.0
+4,P01-MAIN-2,Depo,SPUN,SPUN,category,TP,text,

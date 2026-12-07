@@ -1,0 +1,18 @@
+row_id,Composition (atomic),Ref.,Type of phases,rho (g/cm^3),HV,Type of tests,sigma_y (MPa),sigma_max (MPa),epsilon (%),E (GPa)
+9-R01,,[9],,,,C,,2.02 GPa,9.0,134.6
+9-R02,,[9],,,,C,,1.6 GPa,9.9,106.8
+9-R03,,[9],,,,C,,2.28 GPa,6.4,147.6
+11-R01,,[11],,,624 ± 26,C,2033 ± 41,2635 ± 55,8.12 ± 0.51,
+13-R01,,[13],,,286,,,,,
+13-R02,,[13],,,263,,,,,
+13-R03,,[13],,,342,,,,,
+13-R04,,[13],,,296,,,,,
+13-R05,,[13],,,395,,,,,
+13-R06,,[13],,,402,,,,,
+13-R07,,[13],,,432,,,,,
+13-R08,,[13],,,487,,,,,
+13-R09,,[13],,,506,,,,,
+13-R10,,[13],,,566,,,,,
+14-R01,,[14],,,,C,1250.96,2004.23,32.7,
+58-R01,,,"BCC1 (Nb/Mo/Ta-enriched, disordered) + BCC2 (Ti/Zr-enriched, disordered) + FCC Laves C15 (Cr-rich, (Zr,Ta)(Cr,Mo,Nb)2)",8.23,5288,C,1595,2046,5.0,
+59-R05,,,BCC phase 1 (alloy composition) + BCC phase 2 (Zr-enriched) + BCC phase 3 (V-enriched),6.34,2987,C,918,,>50,98

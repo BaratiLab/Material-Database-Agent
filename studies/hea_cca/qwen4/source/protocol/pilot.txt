@@ -1,0 +1,3 @@
+Perform one independent full-context extraction from the sole paper in input/. Apply contract.txt with available modalities only. Inspect the original pixels when supplied; for Markdown-only input use only the actual Markdown. Write out/<id>/inference.txt and manifest.json. No delegation, network or external lookup.
+
+For a same-history recovery following an interrupted long digitization turn, use your already recorded image reads, calibrated measurements and work files to finish the verified checkpoint now. Apply the same source eligibility and all evidence requirements. Preserve every existing valid output and leave unresolved values qualified. Revisit a source only when it resolves a specific remaining row, cell or coverage issue.

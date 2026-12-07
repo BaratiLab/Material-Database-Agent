@@ -1,0 +1,72 @@
+row_id,field,modality,file,locator
+9-R01,smax,text,1-s2.0-S0921509309000021-main.md,§3.3 Mechanical properties
+9-R01,eps,text,1-s2.0-S0921509309000021-main.md,Table 3 body rows (chunk L117.0)
+9-R01,E,text,1-s2.0-S0921509309000021-main.md,Table 3 body rows (chunk L117.0)
+9-R02,smax,text,1-s2.0-S0921509309000021-main.md,Table 3 body rows (chunk L117.0)
+9-R02,eps,text,1-s2.0-S0921509309000021-main.md,Table 3 body rows (chunk L117.0)
+9-R02,E,text,1-s2.0-S0921509309000021-main.md,Table 3 body rows (chunk L117.0)
+9-R03,smax,text,1-s2.0-S0921509309000021-main.md,Table 3 body rows (chunk L117.0)
+9-R03,smax,text,1-s2.0-S0921509309000021-main.md,§3.3 Mechanical properties
+9-R03,eps,text,1-s2.0-S0921509309000021-main.md,Table 3 body rows (chunk L117.0)
+9-R03,E,text,1-s2.0-S0921509309000021-main.md,Table 3 body rows (chunk L117.0)
+11-R01,HV,text,1-s2.0-S0261306913003841-main.md,§3.3 Mechanical properties
+11-R01,HV,text,1-s2.0-S0261306913003841-main.md,§2 Experimental procedures
+11-R01,sy,text,1-s2.0-S0261306913003841-main.md,§3.3 Mechanical properties
+11-R01,sy,text,1-s2.0-S0261306913003841-main.md,§2 Experimental procedures
+11-R01,smax,text,1-s2.0-S0261306913003841-main.md,§3.3 Mechanical properties
+11-R01,smax,text,1-s2.0-S0261306913003841-main.md,§2 Experimental procedures
+11-R01,eps,text,1-s2.0-S0261306913003841-main.md,§3.3 Mechanical properties
+11-R01,eps,text,1-s2.0-S0261306913003841-main.md,§2 Experimental procedures
+13-R01,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3 body, first window (chunk L106.0)"
+13-R01,HV,text,1-s2.0-S0925838808012826-main.md,§2 Experimental methods
+13-R02,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3 body, first window (chunk L106.0)"
+13-R02,HV,text,1-s2.0-S0925838808012826-main.md,§2 Experimental methods
+13-R03,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3 body, first window (chunk L106.0)"
+13-R03,HV,text,1-s2.0-S0925838808012826-main.md,§2 Experimental methods
+13-R04,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3 body, first window (chunk L106.0)"
+13-R04,HV,text,1-s2.0-S0925838808012826-main.md,§2 Experimental methods
+13-R05,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3 body, first window (chunk L106.0)"
+13-R05,HV,text,1-s2.0-S0925838808012826-main.md,§2 Experimental methods
+13-R06,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3 body, second window (chunk L106.1)"
+13-R06,HV,text,1-s2.0-S0925838808012826-main.md,§2 Experimental methods
+13-R07,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3 body, second window (chunk L106.1)"
+13-R07,HV,text,1-s2.0-S0925838808012826-main.md,§2 Experimental methods
+13-R08,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3 body, second window (chunk L106.1)"
+13-R08,HV,text,1-s2.0-S0925838808012826-main.md,§2 Experimental methods
+13-R09,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3 body, second window (chunk L106.1)"
+13-R09,HV,text,1-s2.0-S0925838808012826-main.md,§2 Experimental methods
+13-R10,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3 body, second window (chunk L106.1)"
+13-R10,HV,text,1-s2.0-S0925838808012826-main.md,§2 Experimental methods
+14-R01,sy,text,1-s2.0-S0921509308001123-main.md,§3.3 Compressive properties
+14-R01,sy,text,1-s2.0-S0921509308001123-main.md,Table 5 body row (chunk L124.0)
+14-R01,sy,text,1-s2.0-S0921509308001123-main.md,§2 Materials and experimental details
+14-R01,smax,text,1-s2.0-S0921509308001123-main.md,§3.3 Compressive properties
+14-R01,smax,text,1-s2.0-S0921509308001123-main.md,Table 5 body row (chunk L124.0)
+14-R01,smax,text,1-s2.0-S0921509308001123-main.md,§2 Materials and experimental details
+14-R01,eps,text,1-s2.0-S0921509308001123-main.md,§3.3 Compressive properties
+14-R01,eps,text,1-s2.0-S0921509308001123-main.md,Table 5 body row (chunk L124.0)
+14-R01,eps,text,1-s2.0-S0921509308001123-main.md,§2 Materials and experimental details
+58-R01,rho,text,1-s2.0-S0921509311009932-main.md,Abstract (chunk L35.1)
+58-R01,rho,text,1-s2.0-S0921509311009932-main.md,§Conclusions (chunk L236.0)
+58-R01,HV,text,1-s2.0-S0921509311009932-main.md,Abstract (chunk L35.1)
+58-R01,HV,text,1-s2.0-S0921509311009932-main.md,§Conclusions (chunk L236.0)
+58-R01,sy,text,1-s2.0-S0921509311009932-main.md,§3.3.1 (chunk L168.0)
+58-R01,sy,text,1-s2.0-S0921509311009932-main.md,Table 6 caption (chunk L153.0)
+58-R01,sy,line plot,_page_5_Figure_2.jpeg,Fig. 4 ranked FIG entry (_page_5_Figure_2.jpeg) + native pixel calibration (visuals.jsonl doc-58 record)
+58-R01,sy,text,1-s2.0-S0921509311009932-main.md,Abstract (chunk L35.1)
+58-R01,smax,text,1-s2.0-S0921509311009932-main.md,§3.3.1 (chunk L168.0)
+58-R01,smax,text,1-s2.0-S0921509311009932-main.md,Table 6 caption (chunk L153.0)
+58-R01,smax,line plot,_page_5_Figure_2.jpeg,Fig. 4 ranked FIG entry (_page_5_Figure_2.jpeg) + native pixel calibration (visuals.jsonl doc-58 record)
+58-R01,smax,text,1-s2.0-S0921509311009932-main.md,Abstract (chunk L35.1)
+58-R01,eps,text,1-s2.0-S0921509311009932-main.md,§3.3.1 (chunk L168.0)
+58-R01,eps,text,1-s2.0-S0921509311009932-main.md,Table 6 caption (chunk L153.0)
+58-R01,eps,line plot,_page_5_Figure_2.jpeg,Fig. 4 ranked FIG entry (_page_5_Figure_2.jpeg) + native pixel calibration (visuals.jsonl doc-58 record)
+58-R01,eps,text,1-s2.0-S0921509311009932-main.md,Abstract (chunk L35.1)
+59-R05,rho,text,1-s2.0-S0921509312016966-main.md,§Conclusions (chunk L251.0)
+59-R05,rho,text,1-s2.0-S0921509312016966-main.md,§Conclusions (chunk L257.0)
+59-R05,HV,table,1-s2.0-S0921509312016966-main.md,Table 3 body (chunk L106.0)
+59-R05,sy,text,1-s2.0-S0921509312016966-main.md,§3.1 (chunk L69.0)
+59-R05,sy,line plot,1-s2.0-S0921509312016966-main.md,Fig. 1 identified via retrieved caption L73.0 (+ passages L69.0/L96.0) + native pixel calibration (visuals.jsonl doc-59 record); Fig. 1 own FIG entry never ranked
+59-R05,eps,text,1-s2.0-S0921509312016966-main.md,§3.1 (chunk L69.0)
+59-R05,eps,line plot,1-s2.0-S0921509312016966-main.md,Fig. 1 identified via retrieved caption L73.0 (+ passages L69.0/L96.0) + native pixel calibration (visuals.jsonl doc-59 record); Fig. 1 own FIG entry never ranked
+59-R05,E,text,1-s2.0-S0921509312016966-main.md,§3.1 (chunk L96.0)

@@ -1,0 +1,2197 @@
+row_id,field,modality,file,locator
+4-R01,HV,line plot,_page_5_Figure_7.jpeg,"Fig. 7b hardness line plot, x=0.00 marker"
+4-R01,sy,line plot,_page_5_Figure_6.jpeg,"Fig. 7a, x=0.00 marker (black/red overlap)"
+4-R01,smax,line plot,_page_5_Figure_4.jpeg,"Fig. 5 curve Al0 (black, Fig. 5a) and Si0 (black, Fig. 5b)"
+4-R01,eps,line plot,_page_5_Figure_4.jpeg,"Fig. 5 curve Al0 (black, Fig. 5a) and Si0 (black, Fig. 5b)"
+4-R02,HV,line plot,_page_5_Figure_7.jpeg,"Fig. 7b hardness line plot, x=0.25 marker"
+4-R02,sy,text,1-s2.0-S0304885314006349-main.md,"Sec. 3.3, line 141"
+4-R02,sy,line plot,_page_5_Figure_6.jpeg,"Fig. 7a line plot, x=0.25 marker"
+4-R02,smax,line plot,_page_5_Figure_4.jpeg,Fig. 5 curve Al0.25 (red)
+4-R02,eps,line plot,_page_5_Figure_4.jpeg,Fig. 5 curve Al0.25 (red)
+4-R03,HV,line plot,_page_5_Figure_7.jpeg,"Fig. 7b hardness line plot, x=0.50 marker"
+4-R03,sy,line plot,_page_5_Figure_6.jpeg,"Fig. 7a line plot, black Al curve / red Si curve, x=0.50 marker"
+4-R03,smax,line plot,_page_5_Figure_4.jpeg,Fig. 5 curve Al0.5 (green)
+4-R03,eps,line plot,_page_5_Figure_4.jpeg,Fig. 5 curve Al0.5 (green)
+4-R04,HV,line plot,_page_5_Figure_7.jpeg,"Fig. 7b hardness line plot, x=0.75 marker"
+4-R04,sy,line plot,_page_5_Figure_6.jpeg,"Fig. 7a line plot, black Al curve / red Si curve, x=0.75 marker"
+4-R04,smax,text,1-s2.0-S0304885314006349-main.md,"Sec. 3.3, line 141"
+4-R04,smax,line plot,_page_5_Figure_4.jpeg,"Fig. 5a, blue Al0.75 curve peak"
+4-R04,eps,line plot,_page_5_Figure_4.jpeg,Fig. 5 curve Al0.75 (blue)
+4-R05,HV,text,1-s2.0-S0304885314006349-main.md,"Sec. 3.3, line 141"
+4-R05,HV,line plot,_page_5_Figure_7.jpeg,"Fig. 7b, x=1.00 black marker ~450 on axis"
+4-R05,sy,text,1-s2.0-S0304885314006349-main.md,"Sec. 3.3, line 141"
+4-R05,sy,line plot,_page_5_Figure_6.jpeg,"Fig. 7a line plot, x=1.00 marker"
+4-R05,smax,line plot,_page_5_Figure_4.jpeg,"Fig. 5a, magenta Al1 curve"
+4-R05,eps,text,1-s2.0-S0304885314006349-main.md,"Sec. 3.3, line 141"
+4-R05,eps,line plot,_page_5_Figure_4.jpeg,"Fig. 5a, magenta Al1 curve endpoint near 8% strain axis"
+4-R07,HV,line plot,_page_5_Figure_7.jpeg,"Fig. 7b hardness line plot, x=0.25 marker"
+4-R07,sy,text,1-s2.0-S0304885314006349-main.md,"Sec. 3.3, line 141"
+4-R07,sy,line plot,_page_5_Figure_6.jpeg,"Fig. 7a line plot, x=0.25 marker"
+4-R07,smax,line plot,_page_5_Figure_4.jpeg,Fig. 5 curve Si0.25 (red)
+4-R07,eps,line plot,_page_5_Figure_4.jpeg,Fig. 5 curve Si0.25 (red)
+4-R08,HV,line plot,_page_5_Figure_7.jpeg,"Fig. 7b hardness line plot, x=0.50 marker"
+4-R08,sy,line plot,_page_5_Figure_6.jpeg,"Fig. 7a line plot, black Al curve / red Si curve, x=0.50 marker"
+4-R08,smax,line plot,_page_5_Figure_4.jpeg,"Fig. 5b, green Si0.5 curve peak"
+4-R08,eps,line plot,_page_5_Figure_4.jpeg,"Fig. 5b, green Si0.5 curve endpoint"
+4-R09,HV,text,1-s2.0-S0304885314006349-main.md,"Sec. 3.3, line 141"
+4-R09,HV,line plot,_page_5_Figure_7.jpeg,"Fig. 7b, x=0.75 red marker ~568 on axis"
+4-R09,sy,text,1-s2.0-S0304885314006349-main.md,"Sec. 3.3, line 141"
+4-R09,sy,line plot,_page_5_Figure_6.jpeg,"Fig. 7a line plot, x=0.75 marker"
+4-R09,smax,line plot,_page_5_Figure_4.jpeg,"Fig. 5b, blue Si0.75 curve peak"
+4-R09,eps,line plot,_page_5_Figure_4.jpeg,"Fig. 5b, blue Si0.75 curve endpoint"
+5-R03,sy,line plot,_page_5_Figure_2.jpeg,Fig. 3a marker for NiCoCr at T=293 K
+5-R03,sy,line plot,_page_7_Figure_11.jpeg,Fig. 5 curve for NiCoCr at T=293 K
+5-R03,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3b marker for NiCoCr at T=293 K
+5-R03,eps,line plot,_page_5_Figure_2.jpeg,Fig. 3c marker for NiCoCr at T=293 K
+5-R08,sy,line plot,_page_5_Figure_2.jpeg,Fig. 3a marker for FeNiCoCr at T=293 K
+5-R08,sy,line plot,_page_7_Figure_11.jpeg,Fig. 5 curve for FeNiCoCr at T=293 K
+5-R08,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3b marker for FeNiCoCr at T=293 K
+5-R08,eps,line plot,_page_5_Figure_2.jpeg,Fig. 3c marker for FeNiCoCr at T=293 K
+5-R13,sy,line plot,_page_5_Figure_2.jpeg,Fig. 3a marker for NiCoCrMn at T=293 K
+5-R13,sy,line plot,_page_7_Figure_11.jpeg,Fig. 5 curve for NiCoCrMn at T=293 K
+5-R13,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3b marker for NiCoCrMn at T=293 K
+5-R13,eps,line plot,_page_5_Figure_2.jpeg,Fig. 3c marker for NiCoCrMn at T=293 K
+5-R18,sy,line plot,_page_5_Figure_2.jpeg,Fig. 3a marker for NiCoMn at T=293 K
+5-R18,sy,line plot,_page_7_Figure_11.jpeg,Fig. 5 curve for NiCoMn at T=293 K
+5-R18,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3b marker for NiCoMn at T=293 K
+5-R18,eps,line plot,_page_5_Figure_2.jpeg,Fig. 3c marker for NiCoMn at T=293 K
+5-R23,sy,line plot,_page_5_Figure_2.jpeg,Fig. 3a marker for FeNiCoMn at T=293 K
+5-R23,sy,line plot,_page_7_Figure_11.jpeg,Fig. 5 curve for FeNiCoMn at T=293 K
+5-R23,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3b marker for FeNiCoMn at T=293 K
+5-R23,eps,line plot,_page_5_Figure_2.jpeg,Fig. 3c marker for FeNiCoMn at T=293 K
+5-R28,sy,line plot,_page_5_Figure_2.jpeg,Fig. 3a marker for FeNiCo at T=293 K
+5-R28,sy,line plot,_page_7_Figure_11.jpeg,Fig. 5 curve for FeNiCo at T=293 K
+5-R28,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3b marker for FeNiCo at T=293 K
+5-R28,eps,line plot,_page_5_Figure_2.jpeg,Fig. 3c marker for FeNiCo at T=293 K
+5-R33,sy,line plot,_page_5_Figure_2.jpeg,Fig. 3a marker for FeNiMn at T=293 K
+5-R33,sy,line plot,_page_7_Figure_11.jpeg,Fig. 5 curve for FeNiMn at T=293 K
+5-R33,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3b marker for FeNiMn at T=293 K
+5-R33,eps,line plot,_page_5_Figure_2.jpeg,Fig. 3c marker for FeNiMn at T=293 K
+6-R01,sy,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0"
+6-R01,sy,line plot,_page_4_Figure_6.jpeg,Fig. 5 curve Nb0
+6-R01,smax,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0"
+6-R01,smax,text,1-s2.0-S0966979515000072-main.md,"Sec. 3.3, line 85"
+6-R01,eps,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0"
+6-R01,eps,text,1-s2.0-S0966979515000072-main.md,"Sec. 3.3, line 85"
+6-R02,sy,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.103"
+6-R02,sy,line plot,_page_4_Figure_6.jpeg,Fig. 5 curve Nb0.103
+6-R02,smax,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.103"
+6-R02,eps,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.103"
+6-R03,sy,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.155"
+6-R03,sy,line plot,_page_4_Figure_6.jpeg,Fig. 5 curve Nb0.155
+6-R03,sy,text,1-s2.0-S0966979515000072-main.md,"Sec. 4.2, line 169"
+6-R03,smax,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.155"
+6-R03,eps,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.155"
+6-R03,eps,text,1-s2.0-S0966979515000072-main.md,abstract line 23; Sec. 4.2 line 169; conclusion line 192
+6-R04,sy,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.206"
+6-R04,sy,line plot,_page_4_Figure_6.jpeg,Fig. 5 curve Nb0.206
+6-R04,smax,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.206"
+6-R04,eps,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.206"
+6-R05,sy,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.309"
+6-R05,sy,line plot,_page_4_Figure_6.jpeg,Fig. 5 curve Nb0.309
+6-R05,smax,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.309"
+6-R05,eps,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.309"
+6-R06,sy,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.412"
+6-R06,sy,line plot,_page_4_Figure_6.jpeg,Fig. 5 curve Nb0.412
+6-R06,smax,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.412"
+6-R06,smax,text,1-s2.0-S0966979515000072-main.md,"Sec. 3.3, line 85"
+6-R06,eps,text,1-s2.0-S0966979515000072-main.md,"Table 3, lines 140-149, row Nb0.412"
+7-R01,HV,text,1-s2.0-S0925838809016570-main.md,"Table 2, row C-0.0"
+7-R01,HV,line plot,_page_2_Figure_9.jpeg,"Fig. 3 hardness-vs-x curve, C-0.0 point"
+7-R02,HV,text,1-s2.0-S0925838809016570-main.md,"Table 2, row C-0.25"
+7-R02,HV,line plot,_page_2_Figure_9.jpeg,"Fig. 3 hardness-vs-x curve, C-0.25 point"
+7-R03,HV,text,1-s2.0-S0925838809016570-main.md,"Table 2, row C-0.375"
+7-R03,HV,line plot,_page_2_Figure_9.jpeg,"Fig. 3 hardness-vs-x curve, C-0.375 point"
+7-R04,HV,text,1-s2.0-S0925838809016570-main.md,"Table 2, row C-0.5"
+7-R04,HV,line plot,_page_2_Figure_9.jpeg,"Fig. 3 hardness-vs-x curve, C-0.5 point"
+7-R05,HV,text,1-s2.0-S0925838809016570-main.md,"Table 2, row C-0.75"
+7-R05,HV,line plot,_page_2_Figure_9.jpeg,"Fig. 3 hardness-vs-x curve, C-0.75 point"
+7-R06,HV,text,1-s2.0-S0925838809016570-main.md,"Table 2, row C-0.875"
+7-R06,HV,line plot,_page_2_Figure_9.jpeg,"Fig. 3 hardness-vs-x curve, C-0.875 point"
+7-R07,HV,text,1-s2.0-S0925838809016570-main.md,"Table 2, row C-1.0"
+7-R07,HV,line plot,_page_2_Figure_9.jpeg,"Fig. 3 hardness-vs-x curve, C-1.0 point"
+7-R08,HV,text,1-s2.0-S0925838809016570-main.md,"Table 2, row C-1.25"
+7-R08,HV,line plot,_page_2_Figure_9.jpeg,"Fig. 3 hardness-vs-x curve, C-1.25 point"
+7-R09,HV,text,1-s2.0-S0925838809016570-main.md,"Table 2, row C-1.5"
+7-R09,HV,line plot,_page_2_Figure_9.jpeg,"Fig. 3 hardness-vs-x curve, C-1.5 point"
+7-R10,HV,text,1-s2.0-S0925838809016570-main.md,"Table 2, row C-2.0"
+7-R10,HV,line plot,_page_2_Figure_9.jpeg,"Fig. 3 hardness-vs-x curve, C-2.0 point"
+7-R11,HV,text,1-s2.0-S0925838809016570-main.md,"Table 4, row H-0.0"
+7-R11,HV,line plot,_page_3_Figure_5.jpeg,"Fig. 6 hardness-vs-x curve, H-0.0 point"
+7-R12,HV,text,1-s2.0-S0925838809016570-main.md,"Table 4, row H-0.25"
+7-R12,HV,line plot,_page_3_Figure_5.jpeg,"Fig. 6 hardness-vs-x curve, H-0.25 point"
+7-R13,HV,text,1-s2.0-S0925838809016570-main.md,"Table 4, row H-0.375"
+7-R13,HV,line plot,_page_3_Figure_5.jpeg,"Fig. 6 hardness-vs-x curve, H-0.375 point"
+7-R14,HV,text,1-s2.0-S0925838809016570-main.md,"Table 4, row H-0.5"
+7-R14,HV,line plot,_page_3_Figure_5.jpeg,"Fig. 6 hardness-vs-x curve, H-0.5 point"
+7-R15,HV,text,1-s2.0-S0925838809016570-main.md,"Table 4, row H-0.75"
+7-R15,HV,line plot,_page_3_Figure_5.jpeg,"Fig. 6 hardness-vs-x curve, H-0.75 point"
+7-R16,HV,text,1-s2.0-S0925838809016570-main.md,"Table 4, row H-0.875"
+7-R16,HV,line plot,_page_3_Figure_5.jpeg,"Fig. 6 hardness-vs-x curve, H-0.875 point"
+7-R17,HV,text,1-s2.0-S0925838809016570-main.md,"Table 4, row H-1.0"
+7-R17,HV,line plot,_page_3_Figure_5.jpeg,"Fig. 6 hardness-vs-x curve, H-1.0 point"
+7-R18,HV,text,1-s2.0-S0925838809016570-main.md,"Table 4, row H-1.25"
+7-R18,HV,line plot,_page_3_Figure_5.jpeg,"Fig. 6 hardness-vs-x curve, H-1.25 point"
+7-R19,HV,text,1-s2.0-S0925838809016570-main.md,"Table 4, row H-1.5"
+7-R19,HV,line plot,_page_3_Figure_5.jpeg,"Fig. 6 hardness-vs-x curve, H-1.5 point"
+7-R20,HV,text,1-s2.0-S0925838809016570-main.md,"Table 4, row H-2.0"
+7-R20,HV,line plot,_page_3_Figure_5.jpeg,"Fig. 6 hardness-vs-x curve, H-2.0 point"
+7-R21,HV,text,1-s2.0-S0925838809016570-main.md,"Table 5, row D-0.0"
+7-R21,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 9(a) D-x curve, D-0.0 point"
+7-R22,HV,text,1-s2.0-S0925838809016570-main.md,"Table 5, row D-0.25"
+7-R22,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 9(a) D-x curve, D-0.25 point"
+7-R23,HV,text,1-s2.0-S0925838809016570-main.md,"Table 5, row D-0.375"
+7-R23,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 9(a) D-x curve, D-0.375 point"
+7-R24,HV,text,1-s2.0-S0925838809016570-main.md,"Table 5, row D-0.5"
+7-R24,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 9(a) D-x curve, D-0.5 point"
+7-R25,HV,text,1-s2.0-S0925838809016570-main.md,"Table 5, row D-0.75"
+7-R25,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 9(a) D-x curve, D-0.75 point"
+7-R26,HV,text,1-s2.0-S0925838809016570-main.md,"Table 5, row D-0.875"
+7-R26,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 9(a) D-x curve, D-0.875 point"
+8-R01,HV,text,s11837-013-0753-6.md,Abstract line 7 and Sec. Hardness and Crack Length line 99
+8-R01,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3(a) hardness curve, Al-0 point"
+8-R02,HV,text,s11837-013-0753-6.md,Abstract line 7 and Sec. Hardness and Crack Length line 99
+8-R02,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3(a) hardness curve, Al-0.5 point"
+8-R03,HV,text,s11837-013-0753-6.md,Abstract line 7 and Sec. Hardness and Crack Length line 99
+8-R03,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3(a) hardness curve, Al-1.0 point"
+8-R04,HV,text,s11837-013-0753-6.md,Abstract line 7 and Sec. Hardness and Crack Length line 99
+8-R04,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3(a) hardness curve, Al-1.5 point"
+8-R05,HV,text,s11837-013-0753-6.md,Abstract line 7 and Sec. Hardness and Crack Length line 99
+8-R05,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3(a) hardness curve, Al-2.0 point"
+8-R06,HV,text,s11837-013-0753-6.md,"Sec. Hardness and Crack Length, line 99"
+8-R06,HV,micrograph,_page_2_Figure_2.jpeg,Fig. 2(e)-(f) Al-1.0 BEI
+8-R07,HV,text,s11837-013-0753-6.md,"Sec. Hardness and Crack Length, line 99"
+8-R07,HV,micrograph,_page_2_Figure_2.jpeg,Fig. 2(e)-(f) Al-1.0 BEI
+9-R01,smax,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al0"
+9-R01,smax,line plot,_page_3_Figure_8.jpeg,Fig. 4 curve Al0
+9-R01,eps,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al0"
+9-R01,eps,line plot,_page_3_Figure_8.jpeg,Fig. 4 curve Al0 endpoint
+9-R01,E,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al0"
+9-R01,E,text,1-s2.0-S0921509309000021-main.md,"Sec. 3.3, lines 105-111"
+9-R02,smax,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al0.5"
+9-R02,smax,line plot,_page_3_Figure_8.jpeg,Fig. 4 curve Al0.5
+9-R02,eps,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al0.5"
+9-R02,eps,line plot,_page_3_Figure_8.jpeg,Fig. 4 curve Al0.5 endpoint
+9-R02,E,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al0.5"
+9-R02,E,text,1-s2.0-S0921509309000021-main.md,"Sec. 3.3, lines 105-111"
+9-R03,smax,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al1.0"
+9-R03,smax,line plot,_page_3_Figure_8.jpeg,Fig. 4 curve Al1.0
+9-R03,eps,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al1.0"
+9-R03,eps,line plot,_page_3_Figure_8.jpeg,Fig. 4 curve Al1.0 endpoint
+9-R03,E,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al1.0"
+9-R03,E,text,1-s2.0-S0921509309000021-main.md,"Sec. 3.3, lines 105-111"
+9-R04,smax,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al1.5"
+9-R04,smax,line plot,_page_3_Figure_8.jpeg,Fig. 4 curve Al1.5
+9-R04,eps,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al1.5"
+9-R04,eps,line plot,_page_3_Figure_8.jpeg,Fig. 4 curve Al1.5 endpoint
+9-R04,E,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al1.5"
+9-R04,E,text,1-s2.0-S0921509309000021-main.md,"Sec. 3.3, lines 105-111"
+9-R05,smax,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al2.0"
+9-R05,smax,line plot,_page_3_Figure_8.jpeg,Fig. 4 curve Al2.0
+9-R05,eps,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al2.0"
+9-R05,eps,line plot,_page_3_Figure_8.jpeg,Fig. 4 curve Al2.0 endpoint
+9-R05,E,text,1-s2.0-S0921509309000021-main.md,"Table 3, row Al2.0"
+9-R05,E,text,1-s2.0-S0921509309000021-main.md,"Sec. 3.3, lines 105-111"
+10-R01,HV,text,1-s2.0-S1359645411004551-main.md,"Sec. 3.1 / Conclusions (lines 136, 218, 221)"
+10-R01,HV,table,1-s2.0-S1359645411004551-main.md,"Table 4, line 129-136 (Table 4 row value)"
+10-R02,HV,text,1-s2.0-S1359645411004551-main.md,"Sec. 3.1 / Conclusions (lines 136, 218, 221)"
+10-R03,HV,text,1-s2.0-S1359645411004551-main.md,"Sec. 3.1 / Conclusions (lines 136, 218, 221)"
+10-R04,HV,text,1-s2.0-S1359645411004551-main.md,"Sec. 3.1 / Conclusions (lines 136, 218, 221)"
+10-R05,HV,text,1-s2.0-S1359645411004551-main.md,"Sec. 3.1, line 136"
+10-R05,HV,table,1-s2.0-S1359645411004551-main.md,"Table 4, line 129-136"
+10-R06,HV,text,1-s2.0-S1359645411004551-main.md,"Sec. 3.1, line 136"
+10-R06,HV,table,1-s2.0-S1359645411004551-main.md,"Table 4, line 129-136"
+10-R07,HV,line plot,_page_7_Figure_4.jpeg,Fig. 11 hot-hardness curve Al00Ti10 at T=25 degC
+11-R01,HV,text,1-s2.0-S0261306913003841-main.md,Abstract line 25 and Sec. 3.3 line 137
+11-R01,HV,table,1-s2.0-S0261306913003841-main.md,"Table 4, row FeNiCrCo0.3Al0.7 (line 153)"
+11-R01,sy,text,1-s2.0-S0261306913003841-main.md,Abstract line 25 and Sec. 3.3 line 137
+11-R01,sy,line plot,_page_4_Figure_7.jpeg,Fig. 5 stress-strain curve
+11-R01,smax,text,1-s2.0-S0261306913003841-main.md,Abstract line 25 and Sec. 3.3 line 137
+11-R01,smax,line plot,_page_4_Figure_7.jpeg,Fig. 5 stress-strain curve peak
+11-R01,eps,text,1-s2.0-S0261306913003841-main.md,Abstract line 25 and Sec. 3.3 line 137
+11-R01,eps,line plot,_page_4_Figure_7.jpeg,Fig. 5 stress-strain curve endpoint
+13-R01,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3, lines 104-117, row FeNiCrCuCo"
+13-R01,HV,text,1-s2.0-S0925838808012826-main.md,Abstract line 21
+13-R02,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3, lines 104-117, row FeNiCrCuMo"
+13-R02,HV,text,1-s2.0-S0925838808012826-main.md,Abstract line 21
+13-R03,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3, lines 104-117, row FeNiCrCuAl"
+13-R03,HV,text,1-s2.0-S0925838808012826-main.md,Abstract line 21
+13-R04,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3, lines 104-117, row FeNiCrCuMn"
+13-R04,HV,text,1-s2.0-S0925838808012826-main.md,Abstract line 21
+13-R05,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3, lines 104-117, row FeNiCrCuZr"
+13-R05,HV,text,1-s2.0-S0925838808012826-main.md,Abstract line 21
+13-R06,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3, lines 104-117, row FeNiCrCoAl"
+13-R06,HV,text,1-s2.0-S0925838808012826-main.md,Abstract line 21
+13-R07,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3, lines 104-117, row FeNiCrCoAl1.5"
+13-R07,HV,text,1-s2.0-S0925838808012826-main.md,Abstract line 21
+13-R08,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3, lines 104-117, row FeNiCrCoAl2"
+13-R08,HV,text,1-s2.0-S0925838808012826-main.md,Abstract line 21
+13-R09,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3, lines 104-117, row FeNiCrCoAl2.5"
+13-R09,HV,text,1-s2.0-S0925838808012826-main.md,Abstract line 21
+13-R10,HV,text,1-s2.0-S0925838808012826-main.md,"Table 3, lines 104-117, row FeNiCrCoAl3"
+13-R10,HV,text,1-s2.0-S0925838808012826-main.md,Abstract line 21
+14-R01,sy,text,1-s2.0-S0921509308001123-main.md,"Abstract line 15, Sec. 3.3 line 120, and Table 5 row AlCrFeCoNi (line 126)"
+14-R01,sy,line plot,_page_3_Figure_2.jpeg,Fig. 5 true stress-true strain curve
+14-R01,smax,text,1-s2.0-S0921509308001123-main.md,"Abstract line 15, Sec. 3.3 line 120, and Table 5 row AlCrFeCoNi (line 126)"
+14-R01,smax,line plot,_page_3_Figure_2.jpeg,Fig. 5 true stress-true strain curve peak
+14-R01,eps,text,1-s2.0-S0921509308001123-main.md,"Abstract line 15, Sec. 3.3 line 120, and Table 5 row AlCrFeCoNi (line 126)"
+14-R01,eps,line plot,_page_3_Figure_2.jpeg,Fig. 5 true stress-true strain curve endpoint
+15-R01,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.0 (lines 95-102)"
+15-R01,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0
+15-R02,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.1 (lines 95-102)"
+15-R02,sy,text,1-s2.0-S0921509310007665-main.md,"Sec. 3.3, line 64"
+15-R02,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.1
+15-R02,smax,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.1 (lines 95-102)"
+15-R02,smax,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.1 peak
+15-R02,eps,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.1 (lines 95-102)"
+15-R02,eps,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.1 endpoint
+15-R03,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.2 (lines 95-102)"
+15-R03,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.2
+15-R03,smax,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.2 (lines 95-102)"
+15-R03,smax,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.2 peak
+15-R03,eps,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.2 (lines 95-102)"
+15-R03,eps,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.2 endpoint
+15-R04,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.3 (lines 95-102)"
+15-R04,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.3
+15-R04,smax,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.3 (lines 95-102)"
+15-R04,smax,text,1-s2.0-S0921509310007665-main.md,Abstract line 24 and Sec. 3.3 line 64
+15-R04,smax,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.3 peak
+15-R04,eps,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.3 (lines 95-102)"
+15-R04,eps,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.3 endpoint
+15-R05,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.4 (lines 95-102)"
+15-R05,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.4
+15-R05,smax,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.4 (lines 95-102)"
+15-R05,smax,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.4 peak
+15-R05,eps,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.4 (lines 95-102)"
+15-R05,eps,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.4 endpoint
+15-R06,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.5 (lines 95-102)"
+15-R06,sy,text,1-s2.0-S0921509310007665-main.md,Abstract line 24
+15-R06,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.5
+15-R06,smax,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.5 (lines 95-102)"
+15-R06,smax,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.5 peak
+15-R06,eps,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.5 (lines 95-102)"
+15-R06,eps,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.5 endpoint
+16-R01,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.0 (lines 99-105)"
+16-R01,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0
+16-R01,eps,text,1-s2.0-S0921509310007872-main.md,"Sec. 4, line 117"
+16-R02,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.2 (lines 99-105)"
+16-R02,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.2
+16-R02,smax,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.2 (lines 99-105)"
+16-R02,smax,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.2 peak
+16-R02,eps,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.2 (lines 99-105)"
+16-R02,eps,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.2 endpoint
+16-R03,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.4 (lines 99-105)"
+16-R03,sy,text,1-s2.0-S0921509310007872-main.md,Abstract line 24 and Sec. 3.3 line 56
+16-R03,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.4
+16-R03,smax,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.4 (lines 99-105)"
+16-R03,smax,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.4 peak
+16-R03,eps,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.4 (lines 99-105)"
+16-R03,eps,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.4 endpoint
+16-R04,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.6 (lines 99-105)"
+16-R04,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.6
+16-R04,smax,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.6 (lines 99-105)"
+16-R04,smax,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.6 peak
+16-R04,eps,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.6 (lines 99-105)"
+16-R04,eps,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.6 endpoint
+16-R05,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.8 (lines 99-105)"
+16-R05,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.8
+16-R05,smax,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.8 (lines 99-105)"
+16-R05,smax,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.8 peak
+16-R05,eps,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.8 (lines 99-105)"
+16-R05,eps,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.8 endpoint
+16-R06,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=1.0 (lines 99-105)"
+16-R06,sy,text,1-s2.0-S0921509310007872-main.md,"Sec. 3.3, line 56"
+16-R06,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si1.0
+16-R06,smax,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=1.0 (lines 99-105)"
+16-R06,smax,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si1.0 peak
+16-R06,eps,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=1.0 (lines 99-105)"
+16-R06,eps,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si1.0 endpoint
+17-R01,sy,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.0 (lines 98-107)"
+17-R01,sy,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0
+17-R01,E,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.0 (lines 98-107)"
+17-R01,E,text,1-s2.0-S0925838810025569-main.md,"Sec. 3.3, line 51"
+17-R02,sy,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.1 (lines 98-107)"
+17-R02,sy,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.1
+17-R02,smax,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.1 (lines 98-107)"
+17-R02,smax,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.1 region
+17-R02,eps,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.1 (lines 98-107)"
+17-R02,eps,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.1 endpoint
+17-R02,E,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.1 (lines 98-107)"
+17-R02,E,text,1-s2.0-S0925838810025569-main.md,"Sec. 3.3, line 51"
+17-R03,sy,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.2 (lines 98-107)"
+17-R03,sy,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.2
+17-R03,smax,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.2 (lines 98-107)"
+17-R03,smax,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.2 region
+17-R03,eps,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.2 (lines 98-107)"
+17-R03,eps,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.2 endpoint
+17-R03,E,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.2 (lines 98-107)"
+17-R04,sy,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.3 (lines 98-107)"
+17-R04,sy,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.3
+17-R04,smax,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.3 (lines 98-107)"
+17-R04,smax,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.3 region
+17-R04,eps,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.3 (lines 98-107)"
+17-R04,eps,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.3 endpoint
+17-R04,E,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.3 (lines 98-107)"
+17-R05,sy,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.4 (lines 98-107)"
+17-R05,sy,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.4
+17-R05,smax,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.4 (lines 98-107)"
+17-R05,smax,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.4 region
+17-R05,eps,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.4 (lines 98-107)"
+17-R05,eps,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.4 endpoint
+17-R05,E,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.4 (lines 98-107)"
+17-R06,sy,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.5 (lines 98-107)"
+17-R06,sy,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.5
+17-R06,smax,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.5 (lines 98-107)"
+17-R06,smax,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.5 region
+17-R06,eps,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.5 (lines 98-107)"
+17-R06,eps,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C0.5 endpoint
+17-R06,E,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=0.5 (lines 98-107)"
+17-R07,sy,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=1.0 (lines 98-107)"
+17-R07,sy,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C1.0
+17-R07,smax,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=1.0 (lines 98-107)"
+17-R07,smax,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C1.0 region
+17-R07,eps,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=1.0 (lines 98-107)"
+17-R07,eps,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C1.0 endpoint
+17-R07,E,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=1.0 (lines 98-107)"
+17-R08,sy,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=1.5 (lines 98-107)"
+17-R08,sy,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C1.5
+17-R08,smax,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=1.5 (lines 98-107)"
+17-R08,smax,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C1.5 region
+17-R08,eps,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=1.5 (lines 98-107)"
+17-R08,eps,line plot,_page_3_Figure_5.jpeg,Fig. 4 curve C1.5 endpoint
+17-R08,E,text,1-s2.0-S0925838810025569-main.md,"Table 2, row x=1.5 (lines 98-107)"
+19-R01,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.0 (lines 95-102)"
+19-R01,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0
+19-R02,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.1 (lines 95-102)"
+19-R02,sy,text,1-s2.0-S0921509310007665-main.md,"Sec. 3.3, line 64"
+19-R02,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.1
+19-R02,smax,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.1 (lines 95-102)"
+19-R02,smax,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.1 peak
+19-R02,eps,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.1 (lines 95-102)"
+19-R02,eps,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.1 endpoint
+19-R03,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.2 (lines 95-102)"
+19-R03,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.2
+19-R03,smax,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.2 (lines 95-102)"
+19-R03,smax,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.2 peak
+19-R03,eps,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.2 (lines 95-102)"
+19-R03,eps,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.2 endpoint
+19-R04,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.3 (lines 95-102)"
+19-R04,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.3
+19-R04,smax,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.3 (lines 95-102)"
+19-R04,smax,text,1-s2.0-S0921509310007665-main.md,Abstract line 24 and Sec. 3.3 line 64
+19-R04,smax,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.3 peak
+19-R04,eps,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.3 (lines 95-102)"
+19-R04,eps,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.3 endpoint
+19-R05,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.4 (lines 95-102)"
+19-R05,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.4
+19-R05,smax,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.4 (lines 95-102)"
+19-R05,smax,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.4 peak
+19-R05,eps,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.4 (lines 95-102)"
+19-R05,eps,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.4 endpoint
+19-R06,sy,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.5 (lines 95-102)"
+19-R06,sy,text,1-s2.0-S0921509310007665-main.md,Abstract line 24
+19-R06,sy,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.5
+19-R06,smax,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.5 (lines 95-102)"
+19-R06,smax,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.5 peak
+19-R06,eps,text,1-s2.0-S0921509310007665-main.md,"Table 2, row x=0.5 (lines 95-102)"
+19-R06,eps,line plot,_page_3_Figure_4.jpeg,Fig. 4 curve Mo0.5 endpoint
+20-R01,HV,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.0 (lines 94-99)"
+20-R01,HV,text,1-s2.0-S0921509311012275-main.md,"Sec. 2, line 45"
+20-R01,HV,line plot,_page_3_Figure_15.jpeg,Fig. 6 Nb0 point
+20-R01,sy,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.0 (lines 94-99)"
+20-R01,sy,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0
+20-R01,smax,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.0 (lines 94-99)"
+20-R01,smax,text,1-s2.0-S0921509311012275-main.md,"Table 2 footnote, line 101"
+20-R01,smax,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0 peak
+20-R01,eps,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.0 (lines 94-99)"
+20-R01,eps,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0 endpoint
+20-R02,HV,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.1 (lines 94-99)"
+20-R02,HV,text,1-s2.0-S0921509311012275-main.md,"Sec. 2, line 45"
+20-R02,HV,line plot,_page_3_Figure_15.jpeg,Fig. 6 Nb0.1 point
+20-R02,sy,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.1 (lines 94-99)"
+20-R02,sy,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0.1
+20-R02,smax,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.1 (lines 94-99)"
+20-R02,smax,text,1-s2.0-S0921509311012275-main.md,"Table 2 footnote, line 101"
+20-R02,smax,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0.1 peak
+20-R02,eps,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.1 (lines 94-99)"
+20-R02,eps,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0.1 endpoint
+20-R03,HV,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.25 (lines 94-99)"
+20-R03,HV,text,1-s2.0-S0921509311012275-main.md,"Sec. 2, line 45"
+20-R03,HV,line plot,_page_3_Figure_15.jpeg,Fig. 6 Nb0.25 point
+20-R03,sy,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.25 (lines 94-99)"
+20-R03,sy,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0.25
+20-R03,smax,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.25 (lines 94-99)"
+20-R03,smax,text,1-s2.0-S0921509311012275-main.md,"Table 2 footnote, line 101"
+20-R03,smax,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0.25 peak
+20-R03,eps,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.25 (lines 94-99)"
+20-R03,eps,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0.25 endpoint
+20-R04,HV,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.5 (lines 94-99)"
+20-R04,HV,text,1-s2.0-S0921509311012275-main.md,"Sec. 2, line 45"
+20-R04,HV,line plot,_page_3_Figure_15.jpeg,Fig. 6 Nb0.5 point
+20-R04,sy,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.5 (lines 94-99)"
+20-R04,sy,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0.5
+20-R04,smax,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.5 (lines 94-99)"
+20-R04,smax,text,1-s2.0-S0921509311012275-main.md,"Table 2 footnote, line 101"
+20-R04,smax,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0.5 peak
+20-R04,eps,text,1-s2.0-S0921509311012275-main.md,"Table 2, row x=0.5 (lines 94-99)"
+20-R04,eps,line plot,_page_3_Figure_13.jpeg,Fig. 5 curve Nb0.5 endpoint
+21-R01,HV,text,file21.md,"Abstract, line 9"
+21-R01,HV,text,file21.md,"Sec. Mechanical Properties, line 114"
+21-R01,HV,line plot,_page_3_Figure_10.jpeg,Fig. 3a hardness marker at x=0.5
+21-R02,HV,text,file21.md,"Sec. Mechanical Properties, line 104"
+21-R02,HV,text,file21.md,"Sec. Mechanical Properties, line 114"
+21-R02,HV,line plot,_page_3_Figure_10.jpeg,Fig. 3a hardness marker at x=1.0
+21-R03,HV,text,file21.md,"Sec. Mechanical Properties, line 104"
+21-R03,HV,line plot,_page_3_Figure_10.jpeg,Fig. 3a hardness marker at x=1.5
+21-R04,HV,text,file21.md,"Abstract, line 9"
+21-R04,HV,line plot,_page_3_Figure_10.jpeg,Fig. 3a hardness marker at x=2.0
+22-R01,HV,line plot,_page_3_Figure_2.jpeg,"Fig. 4 hardness marker, Fe0.6 column"
+22-R01,HV,text,1-s2.0-S0043164809005754-main.md,"Sec. 3.2 Hardness, lines 102-104"
+22-R01,HV,text,1-s2.0-S0043164809005754-main.md,"Sec. 3.2 Hardness, line 102"
+22-R02,HV,line plot,_page_3_Figure_2.jpeg,"Fig. 4 hardness marker, Fe1.0 column"
+22-R02,HV,text,1-s2.0-S0043164809005754-main.md,"Sec. 3.2 Hardness, lines 102-104"
+22-R03,HV,line plot,_page_3_Figure_2.jpeg,"Fig. 4 hardness marker, Fe1.5 column"
+22-R03,HV,text,1-s2.0-S0043164809005754-main.md,"Sec. 3.2 Hardness, lines 102-104"
+22-R04,HV,line plot,_page_3_Figure_2.jpeg,"Fig. 4 hardness marker, Fe2.0 column"
+22-R04,HV,text,1-s2.0-S0043164809005754-main.md,"Sec. 3.2 Hardness, lines 102-104"
+23-R01,HV,text,1-s2.0-S0966979512003469-main.md,"Abstract, line 30"
+23-R01,HV,line plot,_page_4_Figure_9.jpeg,"Fig. 5a hardness marker, Ni-0 point"
+23-R02,HV,text,1-s2.0-S0966979512003469-main.md,"Sec. 3.2.1, line 151"
+23-R02,HV,line plot,_page_4_Figure_9.jpeg,"Fig. 5a hardness marker, Ni-0.5 point"
+23-R02,HV,text,1-s2.0-S0966979512003469-main.md,"Conclusions, line 214"
+23-R03,HV,text,1-s2.0-S0966979512003469-main.md,"Sec. 3.2.1, line 151"
+23-R03,HV,line plot,_page_4_Figure_9.jpeg,"Fig. 5a hardness marker, Ni-1.0 point"
+23-R03,HV,text,1-s2.0-S0966979512003469-main.md,"Conclusions, line 214"
+23-R04,HV,text,1-s2.0-S0966979512003469-main.md,"Sec. 3.2.1, line 168"
+23-R04,HV,line plot,_page_4_Figure_9.jpeg,"Fig. 5a hardness marker, Ni-1.5 point"
+23-R05,HV,text,1-s2.0-S0966979512003469-main.md,"Sec. 3.2.1, line 168"
+23-R05,HV,line plot,_page_4_Figure_9.jpeg,"Fig. 5a hardness marker, Ni-2.0 point"
+24-R01,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.0 (lines 99-105)"
+24-R01,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0
+24-R02,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.2 (lines 99-105)"
+24-R02,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.2
+24-R02,smax,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.2 (lines 99-105)"
+24-R02,smax,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.2 peak
+24-R02,eps,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.2 (lines 99-105)"
+24-R02,eps,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.2 endpoint
+24-R03,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.4 (lines 99-105)"
+24-R03,sy,text,1-s2.0-S0921509310007872-main.md,Abstract line 24 and Sec. 3 line 56
+24-R03,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.4
+24-R03,smax,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.4 (lines 99-105)"
+24-R03,smax,text,1-s2.0-S0921509310007872-main.md,Abstract line 24
+24-R03,smax,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.4 peak
+24-R03,eps,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.4 (lines 99-105)"
+24-R03,eps,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.4 endpoint
+24-R04,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.6 (lines 99-105)"
+24-R04,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.6
+24-R04,smax,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.6 (lines 99-105)"
+24-R04,smax,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.6 peak
+24-R04,eps,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.6 (lines 99-105)"
+24-R04,eps,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.6 endpoint
+24-R05,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.8 (lines 99-105)"
+24-R05,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.8
+24-R05,smax,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.8 (lines 99-105)"
+24-R05,smax,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.8 peak
+24-R05,eps,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=0.8 (lines 99-105)"
+24-R05,eps,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si0.8 endpoint
+24-R06,sy,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=1.0 (lines 99-105)"
+24-R06,sy,text,1-s2.0-S0921509310007872-main.md,"Sec. 3, line 56"
+24-R06,sy,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si1.0
+24-R06,smax,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=1.0 (lines 99-105)"
+24-R06,smax,text,1-s2.0-S0921509310007872-main.md,"Sec. 3, line 56"
+24-R06,smax,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si1.0 peak
+24-R06,eps,text,1-s2.0-S0921509310007872-main.md,"Table 2, row x=1.0 (lines 99-105)"
+24-R06,eps,line plot,_page_4_Figure_2.jpeg,Fig. 4 curve Si1.0 endpoint
+25-R01,sy,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC1 row (lines 73-79)"
+25-R01,sy,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC1 curve yield region
+25-R01,smax,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC1 row (lines 73-79)"
+25-R01,smax,text,1-s2.0-S0925838808020203-main.md,"Abstract, line 23"
+25-R01,smax,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC1 curve peak
+25-R01,eps,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC1 row (lines 73-79)"
+25-R01,eps,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC1 curve endpoint
+25-R01,E,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC1 row (lines 73-79)"
+25-R01,E,line plot,_page_2_Figure_8.jpeg,"Fig. 3b E marker, STC1 point"
+25-R02,sy,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC2 row (lines 73-79)"
+25-R02,sy,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC2 curve yield region
+25-R02,smax,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC2 row (lines 73-79)"
+25-R02,smax,text,1-s2.0-S0925838808020203-main.md,"Abstract, line 23"
+25-R02,smax,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC2 curve peak
+25-R02,eps,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC2 row (lines 73-79)"
+25-R02,eps,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC2 curve endpoint
+25-R02,E,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC2 row (lines 73-79)"
+25-R02,E,line plot,_page_2_Figure_8.jpeg,"Fig. 3b E marker, STC2 point"
+25-R03,sy,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC3 row (lines 73-79)"
+25-R03,sy,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC3 curve yield region
+25-R03,smax,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC3 row (lines 73-79)"
+25-R03,smax,text,1-s2.0-S0925838808020203-main.md,"Abstract, line 23"
+25-R03,smax,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC3 curve peak
+25-R03,eps,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC3 row (lines 73-79)"
+25-R03,eps,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC3 curve endpoint
+25-R03,E,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC3 row (lines 73-79)"
+25-R03,E,line plot,_page_2_Figure_8.jpeg,"Fig. 3b E marker, STC3 point"
+25-R04,sy,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC4 row (lines 73-79)"
+25-R04,sy,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC4 curve yield region
+25-R04,smax,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC4 row (lines 73-79)"
+25-R04,smax,text,1-s2.0-S0925838808020203-main.md,"Abstract, line 23"
+25-R04,smax,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC4 curve peak
+25-R04,eps,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC4 row (lines 73-79)"
+25-R04,eps,line plot,_page_2_Figure_8.jpeg,Fig. 3a STC4 curve endpoint
+25-R04,E,text,1-s2.0-S0925838808020203-main.md,"Table 2, STC4 row (lines 73-79)"
+25-R04,E,line plot,_page_2_Figure_8.jpeg,"Fig. 3b E marker, STC4 point"
+26-R01,sy,text,181904_1_online.md,"Table I, Ti0 row (lines 83-86)"
+26-R01,sy,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti0 curve yield region
+26-R01,smax,text,181904_1_online.md,"Table I, Ti0 row (lines 83-86)"
+26-R01,smax,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti0 curve peak
+26-R01,eps,text,181904_1_online.md,"Table I, Ti0 row (lines 83-86)"
+26-R01,eps,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti0 curve endpoint
+26-R01,E,text,181904_1_online.md,"Table I, Ti0 row (lines 83-86)"
+26-R02,sy,text,181904_1_online.md,"Table I, Ti0.5 row (lines 83-86)"
+26-R02,sy,text,181904_1_online.md,"Abstract, line 35"
+26-R02,sy,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti0.5 curve yield region
+26-R02,smax,text,181904_1_online.md,"Table I, Ti0.5 row (lines 83-86)"
+26-R02,smax,text,181904_1_online.md,"Abstract, line 35"
+26-R02,smax,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti0.5 curve peak
+26-R02,eps,text,181904_1_online.md,"Table I, Ti0.5 row (lines 83-86)"
+26-R02,eps,text,181904_1_online.md,"Abstract, line 35"
+26-R02,eps,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti0.5 curve endpoint
+26-R02,E,text,181904_1_online.md,"Table I, Ti0.5 row (lines 83-86)"
+26-R03,sy,text,181904_1_online.md,"Table I, Ti1 row (lines 83-86)"
+26-R03,sy,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti1 curve yield region
+26-R03,smax,text,181904_1_online.md,"Table I, Ti1 row (lines 83-86)"
+26-R03,smax,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti1 curve peak
+26-R03,eps,text,181904_1_online.md,"Table I, Ti1 row (lines 83-86)"
+26-R03,eps,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti1 curve endpoint
+26-R03,E,text,181904_1_online.md,"Table I, Ti1 row (lines 83-86)"
+26-R04,sy,text,181904_1_online.md,"Table I, Ti1.5 row (lines 83-86)"
+26-R04,sy,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti1.5 curve yield region
+26-R04,smax,text,181904_1_online.md,"Table I, Ti1.5 row (lines 83-86)"
+26-R04,smax,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti1.5 curve peak
+26-R04,eps,text,181904_1_online.md,"Table I, Ti1.5 row (lines 83-86)"
+26-R04,eps,line plot,_page_2_Figure_5.jpeg,Fig. 3 Ti1.5 curve endpoint
+26-R04,E,text,181904_1_online.md,"Table I, Ti1.5 row (lines 83-86)"
+27-R01,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=0.0"
+27-R01,HV,text,file27.md,"Sec. discussion, line 93"
+27-R02,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=0.5"
+27-R02,HV,text,file27.md,"Sec. discussion, line 93"
+27-R02,E,text,file27.md,"Sec. discussion, line 122"
+27-R03,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=0.8"
+27-R03,HV,text,file27.md,"Sec. discussion, line 93"
+27-R03,E,text,file27.md,"Sec. discussion, line 122"
+27-R04,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=1.0"
+27-R04,HV,text,file27.md,"Sec. discussion, line 93"
+27-R04,E,text,file27.md,"Sec. discussion, line 122"
+27-R05,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=1.3"
+27-R05,HV,text,file27.md,"Sec. discussion, line 93"
+27-R06,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=1.5"
+27-R06,HV,text,file27.md,"Sec. discussion, line 93"
+27-R07,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=1.8"
+27-R07,HV,text,file27.md,"Sec. discussion, line 93"
+27-R08,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=2.0"
+27-R08,HV,text,file27.md,"Sec. discussion, line 93"
+27-R09,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=2.3"
+27-R09,HV,text,file27.md,"Sec. discussion, line 93"
+27-R10,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=2.5"
+27-R10,HV,text,file27.md,"Sec. discussion, line 93"
+27-R11,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=2.8"
+27-R11,HV,text,file27.md,"Sec. discussion, line 93"
+27-R12,HV,line plot,_page_2_Figure_10.jpeg,"Fig. 3A hardness marker, x=3.0"
+27-R12,HV,text,file27.md,"Sec. discussion, line 93"
+27-R13,HV,text,file27.md,"Table 1, CuTiVFeNiZr row, as-cast column"
+27-R13,HV,table,file27.md,"Table 1, rows (lines 95-113)"
+27-R15,HV,text,file27.md,"Table 1, AlTiVFeNiZr row, as-cast column"
+27-R15,HV,table,file27.md,"Table 1, rows (lines 95-113)"
+27-R17,HV,text,file27.md,"Table 1, MoTiVFeNiZr row, as-cast column"
+27-R17,HV,table,file27.md,"Table 1, rows (lines 95-113)"
+27-R19,HV,text,file27.md,"Table 1, CuTiVFeNiZrCo row, as-cast column"
+27-R19,HV,table,file27.md,"Table 1, rows (lines 95-113)"
+27-R21,HV,text,file27.md,"Table 1, AlTiVFeNiZrCo row, as-cast column"
+27-R21,HV,table,file27.md,"Table 1, rows (lines 95-113)"
+27-R23,HV,text,file27.md,"Table 1, MoTiVFeNiZrCo row, as-cast column"
+27-R23,HV,table,file27.md,"Table 1, rows (lines 95-113)"
+27-R25,HV,text,file27.md,"Table 1, CuTiVFeNiZrCoCr row, as-cast column"
+27-R25,HV,table,file27.md,"Table 1, rows (lines 95-113)"
+27-R27,HV,text,file27.md,"Table 1, AlTiVFeNiZrCoCr row, as-cast column"
+27-R27,HV,table,file27.md,"Table 1, rows (lines 95-113)"
+27-R29,HV,text,file27.md,"Table 1, MoTiVFeNiZrCoCr row, as-cast column"
+27-R29,HV,table,file27.md,"Table 1, rows (lines 95-113)"
+28-R01,HV,text,1-s2.0-S1359645413007222-main.md,"Sec. 3.2, line 115/123"
+28-R01,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al0"
+28-R01,sy,text,1-s2.0-S1359645413007222-main.md,"Sec. 3.2, lines 115-123"
+28-R01,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 4b yield-strength marker, Al0"
+28-R01,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 4b tensile-strength marker, Al0"
+28-R01,eps,text,1-s2.0-S1359645413007222-main.md,"Sec. 3.2, lines 115-123"
+28-R02,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al2"
+28-R03,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al3"
+28-R04,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al4"
+28-R04,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 4b yield-strength marker, Al4"
+28-R04,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 4b tensile-strength marker, Al4"
+28-R05,HV,text,1-s2.0-S1359645413007222-main.md,"Sec. 3.2, line 115/123"
+28-R05,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al7"
+28-R05,sy,text,1-s2.0-S1359645413007222-main.md,"Sec. 3.2, lines 115-123"
+28-R05,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 4b yield-strength marker, Al7"
+28-R05,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 4b tensile-strength marker, Al7"
+28-R05,eps,text,1-s2.0-S1359645413007222-main.md,"Sec. 3.2, lines 115-123"
+28-R06,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al8"
+28-R06,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 4b yield-strength marker, Al8"
+28-R06,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 4b tensile-strength marker, Al8"
+28-R06,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 4b elongation marker, Al8"
+28-R07,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al9"
+28-R07,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 4b yield-strength marker, Al9"
+28-R07,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 4b tensile-strength marker, Al9"
+28-R07,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 4b elongation marker, Al9"
+28-R08,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al10"
+28-R08,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 4b yield-strength marker, Al10"
+28-R08,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 4b tensile-strength marker, Al10"
+28-R08,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 4b elongation marker, Al10"
+28-R09,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al11"
+28-R09,sy,text,1-s2.0-S1359645413007222-main.md,"Sec. 3.2, lines 115-123"
+28-R09,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 4b yield-strength marker, Al11"
+28-R09,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 4b tensile-strength marker, Al11"
+28-R09,smax,text,1-s2.0-S1359645413007222-main.md,"Sec. 4.2, line 226"
+28-R09,eps,text,1-s2.0-S1359645413007222-main.md,"Sec. 3.2, lines 115-123"
+28-R10,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al12"
+28-R11,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al13"
+28-R12,HV,text,1-s2.0-S1359645413007222-main.md,"Sec. 3.2, line 115/123"
+28-R12,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al14"
+28-R13,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al15"
+28-R14,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al16"
+28-R15,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 4c hardness marker, Al20"
+29-R01,HV,text,1-s2.0-S0925838814030850-main.md,"Table 8, V0 row, as-solidified overall column"
+29-R01,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 2, line 96 / Table 8 footnote a"
+29-R01,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 3.3, line 202"
+29-R02,HV,text,1-s2.0-S0925838814030850-main.md,"Table 8, V0 row, annealed overall column"
+29-R02,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 2, line 96 / Table 8 footnote a"
+29-R02,sy,text,1-s2.0-S0925838814030850-main.md,"Table 9, V0 row"
+29-R02,sy,line plot,_page_9_Figure_6.jpeg,Fig. 7 V0 curve
+29-R02,eps,text,1-s2.0-S0925838814030850-main.md,"Table 9, V0 row"
+29-R02,eps,text,1-s2.0-S0925838814030850-main.md,"Sec. 3.3, line 239"
+29-R02,eps,line plot,_page_9_Figure_6.jpeg,Fig. 7 V0 curve
+29-R03,HV,text,1-s2.0-S0925838814030850-main.md,"Table 8, V0.25 row, as-solidified overall column"
+29-R03,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 2, line 96 / Table 8 footnote a"
+29-R03,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 3.3, line 202"
+29-R04,HV,text,1-s2.0-S0925838814030850-main.md,"Table 8, V0.25 row, annealed overall column"
+29-R04,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 2, line 96 / Table 8 footnote a"
+29-R04,sy,text,1-s2.0-S0925838814030850-main.md,"Table 9, V0.25 row"
+29-R04,sy,line plot,_page_9_Figure_6.jpeg,Fig. 7 V0.25 curve
+29-R04,eps,text,1-s2.0-S0925838814030850-main.md,"Table 9, V0.25 row"
+29-R04,eps,text,1-s2.0-S0925838814030850-main.md,"Sec. 3.3, line 239"
+29-R04,eps,line plot,_page_9_Figure_6.jpeg,Fig. 7 V0.25 curve
+29-R05,HV,text,1-s2.0-S0925838814030850-main.md,"Table 8, V0.5 row, as-solidified overall column"
+29-R05,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 2, line 96 / Table 8 footnote a"
+29-R05,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 3.3, line 202"
+29-R06,HV,text,1-s2.0-S0925838814030850-main.md,"Table 8, V0.5 row, annealed overall column"
+29-R06,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 2, line 96 / Table 8 footnote a"
+29-R06,sy,text,1-s2.0-S0925838814030850-main.md,"Table 9, V0.5 row"
+29-R06,sy,line plot,_page_9_Figure_6.jpeg,Fig. 7 V0.5 curve
+29-R06,eps,text,1-s2.0-S0925838814030850-main.md,"Table 9, V0.5 row"
+29-R06,eps,text,1-s2.0-S0925838814030850-main.md,"Sec. 3.3, line 239"
+29-R06,eps,line plot,_page_9_Figure_6.jpeg,Fig. 7 V0.5 curve
+29-R07,HV,text,1-s2.0-S0925838814030850-main.md,"Table 8, V0.75 row, as-solidified overall column"
+29-R07,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 2, line 96 / Table 8 footnote a"
+29-R07,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 3.3, line 202"
+29-R08,HV,text,1-s2.0-S0925838814030850-main.md,"Table 8, V0.75 row, annealed overall column"
+29-R08,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 2, line 96 / Table 8 footnote a"
+29-R08,sy,text,1-s2.0-S0925838814030850-main.md,"Table 9, V0.75 row"
+29-R08,sy,line plot,_page_9_Figure_6.jpeg,Fig. 7 V0.75 curve
+29-R08,smax,text,1-s2.0-S0925838814030850-main.md,"Table 9, V0.75 row"
+29-R08,smax,line plot,_page_9_Figure_6.jpeg,Fig. 7 V0.75 curve peak
+29-R08,eps,text,1-s2.0-S0925838814030850-main.md,"Table 9, V0.75 row"
+29-R08,eps,line plot,_page_9_Figure_6.jpeg,Fig. 7 V0.75 curve endpoint
+29-R09,HV,text,1-s2.0-S0925838814030850-main.md,"Table 8, V1 row, as-solidified overall column"
+29-R09,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 2, line 96 / Table 8 footnote a"
+29-R09,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 3.3, line 202"
+29-R10,HV,text,1-s2.0-S0925838814030850-main.md,"Table 8, V1 row, annealed overall column"
+29-R10,HV,text,1-s2.0-S0925838814030850-main.md,"Sec. 2, line 96 / Table 8 footnote a"
+29-R10,sy,text,1-s2.0-S0925838814030850-main.md,"Table 9, V1 row"
+29-R10,sy,line plot,_page_9_Figure_6.jpeg,Fig. 7 V1 curve
+29-R10,smax,text,1-s2.0-S0925838814030850-main.md,"Table 9, V1 row"
+29-R10,smax,line plot,_page_9_Figure_6.jpeg,Fig. 7 V1 curve peak
+29-R10,eps,text,1-s2.0-S0925838814030850-main.md,"Table 9, V1 row"
+29-R10,eps,line plot,_page_9_Figure_6.jpeg,Fig. 7 V1 curve endpoint
+30-R01,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.3 row, As-cast column"
+30-R01,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R02,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.3 row, As-forged column"
+30-R02,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R03,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.3 row, As-homogenized column"
+30-R03,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R04,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.3 row, As-rolled 10%% column"
+30-R04,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R05,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.3 row, As-rolled 30%% column"
+30-R05,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R06,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.3 row, As-rolled 50%% column"
+30-R06,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R07,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.3 row, As-rolled 80%% column"
+30-R07,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R08,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.5 row, As-cast column"
+30-R08,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R09,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.5 row, As-forged column"
+30-R09,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R10,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.5 row, As-homogenized column"
+30-R10,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R11,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.5 row, As-rolled 10%% column"
+30-R11,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R12,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.5 row, As-rolled 30%% column"
+30-R12,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R13,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.5 row, As-rolled 50%% column"
+30-R13,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R14,HV,text,1-s2.0-S0921509310005769-main.md,"Table 2, Al0.5 row, As-rolled 80%% column"
+30-R14,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 2, line 75"
+30-R23,HV,text,1-s2.0-S0921509310005769-main.md,"Sec. 3.4.2, line 167"
+30-R23,HV,line plot,_page_6_Figure_6.jpeg,Fig. 10 Al0.5 curve at RT
+31-R01,HV,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo00 row"
+31-R01,HV,line plot,_page_3_Figure_10.jpeg,Fig. 4 hardness point x=0.0
+31-R01,sy,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo00 row"
+31-R01,sy,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R01,sy,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo00 curve
+31-R01,smax,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo00 row"
+31-R01,smax,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R01,smax,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo00 curve peak
+31-R01,eps,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo00 row"
+31-R01,eps,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R01,eps,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo00 curve endpoint
+31-R02,HV,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo02 row"
+31-R02,HV,line plot,_page_3_Figure_10.jpeg,Fig. 4 hardness point x=0.2
+31-R02,sy,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo02 row"
+31-R02,sy,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R02,sy,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo02 curve
+31-R02,smax,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo02 row"
+31-R02,smax,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R02,smax,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo02 curve peak
+31-R02,eps,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo02 row"
+31-R02,eps,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R02,eps,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo02 curve endpoint
+31-R03,HV,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo05 row"
+31-R03,HV,line plot,_page_3_Figure_10.jpeg,Fig. 4 hardness point x=0.5
+31-R03,sy,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo05 row"
+31-R03,sy,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R03,sy,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo05 curve
+31-R03,smax,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo05 row"
+31-R03,smax,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R03,smax,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo05 curve peak
+31-R03,eps,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo05 row"
+31-R03,eps,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R03,eps,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo05 curve endpoint
+31-R04,HV,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo08 row"
+31-R04,HV,line plot,_page_3_Figure_10.jpeg,Fig. 4 hardness point x=0.8
+31-R04,sy,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo08 row"
+31-R04,sy,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R04,sy,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo08 curve
+31-R04,smax,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo08 row"
+31-R04,smax,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R04,smax,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo08 curve peak
+31-R04,eps,text,1-s2.0-S0925838813008104-main.md,"Table 6, Mo08 row"
+31-R04,eps,text,1-s2.0-S0925838813008104-main.md,"Sec. 3.3, line 122"
+31-R04,eps,line plot,_page_3_Figure_8.jpeg,Fig. 3 Mo08 curve endpoint
+31-R05,HV,text,1-s2.0-S0925838813008104-main.md,Abstract line 27 / Sec. 3.3 line 155
+31-R05,HV,line plot,_page_3_Figure_10.jpeg,Fig. 4 hardness point x=1.0
+33-R01,HV,text,1-s2.0-S096697951000172X-main.md,"Sec. 3.2, line 102"
+33-R01,HV,line plot,_page_4_Figure_2.jpeg,Fig. 5 as-cast marker
+33-R02,HV,text,1-s2.0-S096697951000172X-main.md,"Sec. 3.2, line 102"
+33-R02,HV,line plot,_page_4_Figure_2.jpeg,Fig. 5 350 C marker
+33-R03,HV,text,1-s2.0-S096697951000172X-main.md,"Sec. 3.2, line 102"
+33-R03,HV,line plot,_page_4_Figure_2.jpeg,Fig. 5 500 C marker
+33-R04,HV,text,1-s2.0-S096697951000172X-main.md,"Sec. 3.2, line 102"
+33-R04,HV,line plot,_page_4_Figure_2.jpeg,Fig. 5 650 C marker
+33-R05,HV,text,1-s2.0-S096697951000172X-main.md,"Sec. 3.2, line 102"
+33-R05,HV,line plot,_page_4_Figure_2.jpeg,Fig. 5 800 C marker
+33-R06,HV,text,1-s2.0-S096697951000172X-main.md,"Sec. 3.2, line 102"
+33-R06,HV,line plot,_page_4_Figure_2.jpeg,Fig. 5 950 C marker
+33-R07,HV,text,1-s2.0-S096697951000172X-main.md,"Sec. 3.2, line 102"
+33-R07,HV,line plot,_page_4_Figure_2.jpeg,Fig. 5 1100 C marker
+33-R08,HV,text,1-s2.0-S096697951000172X-main.md,"Sec. 3.2, line 102"
+33-R08,HV,line plot,_page_4_Figure_2.jpeg,Fig. 5 1250 C marker
+33-R09,HV,text,1-s2.0-S096697951000172X-main.md,"Sec. 3.2, line 102"
+33-R09,HV,line plot,_page_4_Figure_2.jpeg,Fig. 5 1350 C marker
+35-R01,sy,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0 row"
+35-R01,sy,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti0 curve yield
+35-R01,smax,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0 row"
+35-R01,smax,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti0 curve
+35-R01,smax,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti0 curve
+35-R01,eps,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0 row"
+35-R01,eps,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti0 curve endpoint
+35-R01,E,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0 row"
+35-R02,sy,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0.5 row"
+35-R02,sy,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti0.5 curve yield
+35-R02,smax,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0.5 row"
+35-R02,smax,text,1-s2.0-S0966979506002457-main.md,"Sec. 3.2, line 59 / abstract"
+35-R02,smax,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti0.5 curve
+35-R02,eps,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0.5 row"
+35-R02,eps,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti0.5 curve endpoint
+35-R02,E,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0.5 row"
+35-R03,sy,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0.8 row"
+35-R03,sy,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti0.8 curve yield
+35-R03,smax,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0.8 row"
+35-R03,smax,text,1-s2.0-S0966979506002457-main.md,"Sec. 3.2, line 80"
+35-R03,smax,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti0.8 curve
+35-R03,eps,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0.8 row"
+35-R03,eps,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti0.8 curve endpoint
+35-R03,E,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti0.8 row"
+35-R04,sy,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti1 row"
+35-R04,sy,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti1 curve yield
+35-R04,smax,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti1 row"
+35-R04,smax,text,1-s2.0-S0966979506002457-main.md,"Sec. 3.2, line 80"
+35-R04,smax,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti1 curve
+35-R04,eps,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti1 row"
+35-R04,eps,line plot,_page_2_Figure_9.jpeg,Fig. 4 Ti1 curve endpoint
+35-R04,E,text,1-s2.0-S0966979506002457-main.md,"Table 1, Ti1 row"
+37-R01,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R01,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=0 marker"
+37-R02,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R02,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=0.2 marker"
+37-R03,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R03,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=0.4 marker"
+37-R04,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R04,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=0.6 marker"
+37-R05,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R05,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=0.8 marker"
+37-R06,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R06,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=1 marker"
+37-R07,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R07,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=1.2 marker"
+37-R08,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R08,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=1.4 marker"
+37-R09,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R09,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=1.6 marker"
+37-R10,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R10,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=1.8 marker"
+37-R11,HV,text,47_1395.md,"Sec. 3.3, line 123 (range anchor)"
+37-R11,HV,line plot,_page_4_Figure_2.jpeg,"Fig. 3 hardness series, x=2 marker"
+38-R01,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=0 marker"
+38-R01,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+38-R02,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=0.2 marker"
+38-R02,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+38-R03,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=0.4 marker"
+38-R03,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+38-R04,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=0.6 marker"
+38-R04,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+38-R05,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=0.8 marker"
+38-R05,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+38-R06,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=1 marker"
+38-R06,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+38-R07,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=1.2 marker"
+38-R07,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+38-R08,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=1.4 marker"
+38-R08,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+38-R09,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=1.6 marker"
+38-R09,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+38-R10,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=1.8 marker"
+38-R10,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+38-R11,HV,line plot,_page_5_Figure_4.jpeg,"Fig. 6 hardness series, x=2 marker"
+38-R11,HV,text,s11661-006-0081-3.md,"Sec. III-B, line 125 / abstract"
+39-R01,HV,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92 / Fig. 5"
+39-R01,HV,bar chart,_page_3_Figure_8.jpeg,"Fig. 5 hardness bar chart, No addition bar"
+39-R01,smax,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92"
+39-R01,smax,line plot,_page_3_Figure_6.jpeg,Fig. 4 curve (a) FeCoNiCuAl
+39-R01,eps,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92"
+39-R01,eps,line plot,_page_3_Figure_6.jpeg,Fig. 4 curve (a) FeCoNiCuAl
+39-R02,HV,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92 / Fig. 5"
+39-R02,HV,bar chart,_page_3_Figure_8.jpeg,"Fig. 5 hardness bar chart, Si bar"
+39-R02,smax,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92"
+39-R02,smax,line plot,_page_3_Figure_6.jpeg,Fig. 4 curve (b) FeCoNiCuAlSi
+39-R02,eps,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92"
+39-R02,eps,line plot,_page_3_Figure_6.jpeg,Fig. 4 curve (b) FeCoNiCuAlSi
+39-R03,HV,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92 / Fig. 5"
+39-R03,HV,bar chart,_page_3_Figure_8.jpeg,"Fig. 5 hardness bar chart, Cr bar"
+39-R03,smax,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92"
+39-R03,smax,line plot,_page_3_Figure_6.jpeg,Fig. 4 curve (c) FeCoNiCuAlCr
+39-R03,eps,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92"
+39-R03,eps,line plot,_page_3_Figure_6.jpeg,Fig. 4 curve (c) FeCoNiCuAlCr
+39-R04,HV,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92 / Fig. 5"
+39-R04,HV,bar chart,_page_3_Figure_8.jpeg,"Fig. 5 hardness bar chart, Ti bar"
+39-R04,smax,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92"
+39-R04,smax,line plot,_page_3_Figure_6.jpeg,Fig. 4 curve (d) FeCoNiCuAlTi
+39-R04,eps,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92"
+39-R04,eps,line plot,_page_3_Figure_6.jpeg,Fig. 4 curve (d) FeCoNiCuAlTi
+39-R05,HV,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92 / Fig. 5"
+39-R05,HV,bar chart,_page_3_Figure_8.jpeg,"Fig. 5 hardness bar chart, Zr bar"
+39-R05,smax,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92"
+39-R05,smax,line plot,_page_3_Figure_6.jpeg,Fig. 4 curve (e) FeCoNiCuAlZr
+39-R06,HV,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92 / Fig. 5"
+39-R06,HV,bar chart,_page_3_Figure_8.jpeg,"Fig. 5 hardness bar chart, Nd bar"
+39-R06,smax,text,1-s2.0-S092150931200963X-main.md,"Sec. 3, line 92"
+39-R06,smax,line plot,_page_3_Figure_6.jpeg,Fig. 4 curve (f) FeCoNiCuAlNd
+40-R01,sy,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCu row"
+40-R01,sy,text,1-s2.0-S0921509308010198-main.md,"Sec. 3.3, line 116"
+40-R01,smax,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCu row"
+40-R01,smax,text,1-s2.0-S0921509308010198-main.md,"Sec. 3.3, line 116 (text value differs from Table 2)"
+40-R01,smax,line plot,_page_3_Figure_8.jpeg,Fig. 7 + curve
+40-R01,eps,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCu row"
+40-R01,eps,line plot,_page_3_Figure_8.jpeg,Fig. 7 + curve endpoint
+40-R02,sy,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCuMn row"
+40-R02,sy,line plot,_page_3_Figure_8.jpeg,Fig. 7 +Mn curve yield
+40-R02,smax,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCuMn row"
+40-R02,smax,line plot,_page_3_Figure_8.jpeg,Fig. 7 +Mn curve
+40-R02,eps,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCuMn row"
+40-R02,eps,line plot,_page_3_Figure_8.jpeg,Fig. 7 +Mn curve endpoint
+40-R03,sy,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCuTi row"
+40-R03,sy,line plot,_page_3_Figure_8.jpeg,Fig. 7 +Ti curve yield
+40-R03,smax,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCuTi row"
+40-R03,smax,line plot,_page_3_Figure_8.jpeg,Fig. 7 +Ti curve
+40-R03,eps,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCuTi row"
+40-R03,eps,line plot,_page_3_Figure_8.jpeg,Fig. 7 +Ti curve endpoint
+40-R04,sy,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCuV row"
+40-R04,sy,text,1-s2.0-S0921509308010198-main.md,"Sec. 3.3, line 126"
+40-R04,smax,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCuV row"
+40-R04,smax,line plot,_page_3_Figure_8.jpeg,Fig. 7 +V curve
+40-R04,eps,text,1-s2.0-S0921509308010198-main.md,"Table 2, AlCrFeCoNiCuV row"
+40-R04,eps,line plot,_page_3_Figure_8.jpeg,Fig. 7 +V curve endpoint
+42-R01,smax,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTi row / Sec. 3.3"
+42-R01,smax,line plot,_page_2_Figure_11.jpeg,Fig. 3(b) 0.0 marker
+42-R01,eps,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTi row / Sec. 3.3"
+42-R01,eps,line plot,_page_2_Figure_10.jpeg,Fig. 3(a) 0.0 marker
+42-R01,E,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTi row"
+42-R01,E,line plot,_page_2_Figure_11.jpeg,Fig. 3(b) 0.0 marker
+42-R02,smax,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTiY0.5 row / Sec. 3.3"
+42-R02,smax,line plot,_page_2_Figure_11.jpeg,Fig. 3(b) 0.5 marker
+42-R02,eps,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTiY0.5 row / Sec. 3.3"
+42-R02,eps,line plot,_page_2_Figure_10.jpeg,Fig. 3(a) 0.5 marker
+42-R02,E,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTiY0.5 row"
+42-R02,E,line plot,_page_2_Figure_11.jpeg,Fig. 3(b) 0.5 marker
+42-R03,smax,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTiY0.8 row / Sec. 3.3"
+42-R03,smax,line plot,_page_2_Figure_11.jpeg,Fig. 3(b) 0.8 marker
+42-R03,eps,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTiY0.8 row / Sec. 3.3"
+42-R03,eps,line plot,_page_2_Figure_10.jpeg,Fig. 3(a) 0.8 marker
+42-R03,E,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTiY0.8 row"
+42-R03,E,line plot,_page_2_Figure_11.jpeg,Fig. 3(b) 0.8 marker
+42-R04,smax,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTiY1.0 row / Sec. 3.3"
+42-R04,smax,line plot,_page_2_Figure_11.jpeg,Fig. 3(b) 1.0 marker
+42-R04,eps,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTiY1.0 row / Sec. 3.3"
+42-R04,eps,line plot,_page_2_Figure_10.jpeg,Fig. 3(a) 1.0 marker
+42-R04,E,text,1-s2.0-S0261306909005019-main.md,"Table 2, AlCoCrCuNiTiY1.0 row"
+42-R04,E,line plot,_page_2_Figure_11.jpeg,Fig. 3(b) 1.0 marker
+43-R01,smax,line plot,_page_3_Figure_8.jpeg,"Fig. 6 top panel, x=0 marker"
+43-R01,eps,line plot,_page_3_Figure_8.jpeg,"Fig. 6 bottom panel, x=0 marker"
+43-R02,smax,line plot,_page_3_Figure_8.jpeg,"Fig. 6 top panel, x=0.02 marker"
+43-R02,eps,line plot,_page_3_Figure_8.jpeg,"Fig. 6 bottom panel, x=0.02 marker"
+43-R03,smax,line plot,_page_3_Figure_8.jpeg,"Fig. 6 top panel, x=0.04 marker"
+43-R03,eps,line plot,_page_3_Figure_8.jpeg,"Fig. 6 bottom panel, x=0.04 marker"
+43-R04,smax,line plot,_page_3_Figure_8.jpeg,"Fig. 6 top panel, x=0.05 marker"
+43-R04,smax,text,1-s2.0-S0921509312004509-main.md,"Sec. 3, line 104"
+43-R04,eps,line plot,_page_3_Figure_8.jpeg,"Fig. 6 bottom panel, x=0.05 marker"
+43-R04,eps,text,1-s2.0-S0921509312004509-main.md,"Sec. 3, line 104"
+43-R05,smax,line plot,_page_3_Figure_8.jpeg,"Fig. 6 top panel, x=0.07 marker"
+43-R05,smax,text,1-s2.0-S0921509312004509-main.md,"Sec. 3, line 104"
+43-R05,smax,line plot,_page_3_Figure_4.jpeg,Fig. 5 Sn0.07 curve
+43-R05,eps,line plot,_page_3_Figure_8.jpeg,"Fig. 6 bottom panel, x=0.07 marker"
+43-R06,smax,line plot,_page_3_Figure_8.jpeg,"Fig. 6 top panel, x=0.1 marker"
+43-R06,eps,line plot,_page_3_Figure_8.jpeg,"Fig. 6 bottom panel, x=0.1 marker"
+43-R07,smax,line plot,_page_3_Figure_8.jpeg,"Fig. 6 top panel, x=0.2 marker"
+43-R07,smax,text,1-s2.0-S0921509312004509-main.md,"Sec. 3, line 104"
+43-R07,eps,line plot,_page_3_Figure_8.jpeg,"Fig. 6 bottom panel, x=0.2 marker"
+43-R07,eps,text,1-s2.0-S0921509312004509-main.md,"Sec. 3, line 104"
+44-R01,HV,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 119 / Fig. 7"
+44-R01,HV,line plot,_page_3_Figure_2.jpeg,"Fig. 7 top panel, x=0 marker"
+44-R01,eps,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 117 / Fig. 7"
+44-R01,eps,line plot,_page_3_Figure_2.jpeg,"Fig. 7 bottom panel, x=0 marker"
+44-R02,HV,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 119 / Fig. 7"
+44-R02,HV,line plot,_page_3_Figure_2.jpeg,"Fig. 7 top panel, x=0.03 marker"
+44-R02,smax,line plot,_page_2_Figure_7.jpeg,Fig. 6 Sn0.03 curve peak
+44-R02,smax,line plot,_page_2_Figure_7.jpeg,Fig. 6 FeMnNiCuCoSn0.03 curve
+44-R02,eps,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 117 / Fig. 7"
+44-R02,eps,line plot,_page_3_Figure_2.jpeg,"Fig. 7 bottom panel, x=0.03 marker"
+44-R03,HV,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 119 / Fig. 7"
+44-R03,HV,line plot,_page_3_Figure_2.jpeg,"Fig. 7 top panel, x=0.05 marker"
+44-R03,smax,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 117 / abstract"
+44-R03,smax,line plot,_page_2_Figure_7.jpeg,Fig. 6 FeMnNiCuCoSn0.05 curve
+44-R03,eps,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 117 / Fig. 7"
+44-R03,eps,line plot,_page_3_Figure_2.jpeg,"Fig. 7 bottom panel, x=0.05 marker"
+44-R04,HV,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 119 / Fig. 7"
+44-R04,HV,line plot,_page_3_Figure_2.jpeg,"Fig. 7 top panel, x=0.08 marker"
+44-R04,eps,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 117 / Fig. 7"
+44-R04,eps,line plot,_page_3_Figure_2.jpeg,"Fig. 7 bottom panel, x=0.08 marker"
+44-R05,HV,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 119 / Fig. 7"
+44-R05,HV,line plot,_page_3_Figure_2.jpeg,"Fig. 7 top panel, x=0.1 marker"
+44-R05,eps,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 117 / Fig. 7"
+44-R05,eps,line plot,_page_3_Figure_2.jpeg,"Fig. 7 bottom panel, x=0.1 marker"
+44-R06,HV,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 119 / Fig. 7"
+44-R06,HV,line plot,_page_3_Figure_2.jpeg,"Fig. 7 top panel, x=0.2 marker"
+44-R06,smax,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 117 / abstract"
+44-R06,smax,line plot,_page_2_Figure_7.jpeg,Fig. 6 FeMnNiCuCoSn0.2 curve
+44-R06,eps,text,1-s2.0-S0261306912005584-main.md,"Sec. 3, line 117 / Fig. 7"
+44-R06,eps,line plot,_page_3_Figure_2.jpeg,"Fig. 7 bottom panel, x=0.2 marker"
+45-R01,HV,text,1-s2.0-S0921509311013025-main.md,Sec. 3.2 / Fig. 3
+45-R01,HV,line plot,_page_2_Figure_4.jpeg,"Fig. 3 hardness curve, x=0.6 point"
+45-R01,smax,line plot,_page_3_Figure_7.jpeg,Fig. 5 curve a AlCrFeCuNi0.6
+45-R02,HV,text,1-s2.0-S0921509311013025-main.md,Sec. 3.2 / Fig. 3
+45-R02,HV,line plot,_page_2_Figure_4.jpeg,"Fig. 3 hardness curve, x=0.8 point"
+45-R02,smax,line plot,_page_3_Figure_7.jpeg,Fig. 5 curve b AlCrFeCuNi0.8
+45-R02,smax,text,1-s2.0-S0921509311013025-main.md,Conclusions (3) / abstract
+45-R02,eps,line plot,_page_3_Figure_7.jpeg,Fig. 5 curve (b) AlCrFeCuNi0.8 endpoint
+45-R02,eps,text,1-s2.0-S0921509311013025-main.md,Conclusions (3) / Sec. 3.4
+45-R03,HV,text,1-s2.0-S0921509311013025-main.md,Sec. 3.2 / Fig. 3
+45-R03,HV,line plot,_page_2_Figure_4.jpeg,"Fig. 3 hardness curve, x=1 point"
+45-R04,HV,text,1-s2.0-S0921509311013025-main.md,Sec. 3.2 / Fig. 3
+45-R04,HV,line plot,_page_2_Figure_4.jpeg,"Fig. 3 hardness curve, x=1.2 point"
+45-R05,HV,text,1-s2.0-S0921509311013025-main.md,Sec. 3.2 / Fig. 3
+45-R05,HV,line plot,_page_2_Figure_4.jpeg,"Fig. 3 hardness curve, x=1.4 point"
+45-R05,smax,line plot,_page_3_Figure_7.jpeg,Fig. 5 curve e AlCrFeCuNi1.4
+47-R01,smax,text,1-s2.0-S0925838811004555-main.md,"abstract / Sec. 3.4, line 174"
+47-R01,smax,line plot,_page_3_Figure_4.jpeg,"Fig. 8 stress-strain curve, peak"
+47-R01,eps,line plot,_page_3_Figure_4.jpeg,"Fig. 8 stress-strain curve, endpoint"
+48-R01,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 298 K row"
+48-R01,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al25Ti25Ni25Cu25 298 K point"
+48-R01,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 298 K row"
+48-R01,sy,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 141"
+48-R01,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 298 K row"
+48-R01,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 298 K curve, a panel"
+48-R01,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 298 K row"
+48-R01,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R01,E,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 298 K row"
+48-R02,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 773 K row"
+48-R02,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al25Ti25Ni25Cu25 773 K point"
+48-R02,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 773 K row"
+48-R02,sy,line plot,_page_5_Figure_2.jpeg,"Fig. 5 773 K curve, a panel"
+48-R02,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 773 K row"
+48-R02,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 773 K curve, a panel"
+48-R02,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 773 K row"
+48-R02,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R03,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 973 K row"
+48-R03,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al25Ti25Ni25Cu25 973 K point"
+48-R03,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 973 K row"
+48-R03,sy,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R03,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 973 K row"
+48-R03,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 973 K curve, a panel"
+48-R03,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 973 K row"
+48-R03,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R04,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 1173 K row"
+48-R04,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al25Ti25Ni25Cu25 1173 K point"
+48-R04,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 1173 K row"
+48-R04,sy,line plot,_page_5_Figure_2.jpeg,"Fig. 5 1173 K curve, a panel"
+48-R04,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 1173 K row"
+48-R04,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 1173 K curve, a panel"
+48-R04,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al25Ti25Ni25Cu25 1173 K row"
+48-R04,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R05,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 298 K row"
+48-R05,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al22.5Ti22.5Ni20Cu20Fe15 298 K point"
+48-R05,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 298 K row"
+48-R05,sy,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 141"
+48-R05,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 298 K row"
+48-R05,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 298 K curve, b panel"
+48-R05,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 298 K row"
+48-R05,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R05,E,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 298 K row"
+48-R06,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 773 K row"
+48-R06,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al22.5Ti22.5Ni20Cu20Fe15 773 K point"
+48-R06,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 773 K row"
+48-R06,sy,line plot,_page_5_Figure_2.jpeg,"Fig. 5 773 K curve, b panel"
+48-R06,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 773 K row"
+48-R06,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 773 K curve, b panel"
+48-R06,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 773 K row"
+48-R06,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R07,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 973 K row"
+48-R07,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al22.5Ti22.5Ni20Cu20Fe15 973 K point"
+48-R07,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 973 K row"
+48-R07,sy,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R07,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 973 K row"
+48-R07,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 973 K curve, b panel"
+48-R07,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 973 K row"
+48-R07,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R08,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 1173 K row"
+48-R08,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al22.5Ti22.5Ni20Cu20Fe15 1173 K point"
+48-R08,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 1173 K row"
+48-R08,sy,line plot,_page_5_Figure_2.jpeg,"Fig. 5 1173 K curve, b panel"
+48-R08,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 1173 K row"
+48-R08,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 1173 K curve, b panel"
+48-R08,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al22.5Ti22.5Ni20Cu20Fe15 1173 K row"
+48-R08,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R09,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 298 K row"
+48-R09,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al20Ti20Ni20Cu20Fe20 298 K point"
+48-R09,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 298 K row"
+48-R09,sy,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 141"
+48-R09,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 298 K row"
+48-R09,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 298 K curve, c panel"
+48-R09,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 298 K row"
+48-R09,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R09,E,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 298 K row"
+48-R10,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 773 K row"
+48-R10,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al20Ti20Ni20Cu20Fe20 773 K point"
+48-R10,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 773 K row"
+48-R10,sy,line plot,_page_5_Figure_2.jpeg,"Fig. 5 773 K curve, c panel"
+48-R10,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 773 K row"
+48-R10,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 773 K curve, c panel"
+48-R10,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 773 K row"
+48-R10,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R11,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 973 K row"
+48-R11,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al20Ti20Ni20Cu20Fe20 973 K point"
+48-R11,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 973 K row"
+48-R11,sy,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+48-R11,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 973 K row"
+48-R11,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 973 K curve, c panel"
+48-R11,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 973 K row"
+48-R11,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 143"
+48-R12,HV,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 1173 K row"
+48-R12,HV,line plot,_page_6_Figure_2.jpeg,"Fig. 6 hardness curve, Al20Ti20Ni20Cu20Fe20 1173 K point"
+48-R12,sy,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 1173 K row"
+48-R12,sy,line plot,_page_5_Figure_2.jpeg,"Fig. 5 1173 K curve, c panel"
+48-R12,smax,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 1173 K row"
+48-R12,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 5 1173 K curve, c panel"
+48-R12,eps,text,1-s2.0-S0169433215017845-mainext.md,"Table 3, Al20Ti20Ni20Cu20Fe20 1173 K row"
+48-R12,eps,text,1-s2.0-S0169433215017845-mainext.md,"Sec. 3.2, line 168"
+49-R01,rho,text,s11837-014-1059-z.md,"Table II, AlLiMgZnSn row"
+49-R01,rho,text,s11837-014-1059-z.md,"Experimental, line 27 / Results, line 40"
+49-R01,sy,text,s11837-014-1059-z.md,"Table III, AlLiMgZnSn row"
+49-R01,smax,text,s11837-014-1059-z.md,"Table III, AlLiMgZnSn row"
+49-R01,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3 AlLiMgZnSn curve
+49-R01,eps,text,s11837-014-1059-z.md,"Table III, AlLiMgZnSn row / Sec. Mechanical Behavior"
+49-R01,eps,line plot,_page_5_Figure_2.jpeg,Fig. 3 AlLiMgZnSn curve endpoint
+49-R02,rho,text,s11837-014-1059-z.md,"Table II, AlLi0.5MgZn0.5Sn0.2 row"
+49-R02,rho,text,s11837-014-1059-z.md,"Experimental, line 27 / Results, line 40"
+49-R02,smax,text,s11837-014-1059-z.md,"Table III, AlLi0.5MgZn0.5Sn0.2 row"
+49-R02,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3 AlLi0.5MgZn0.5Sn0.2 curve
+49-R03,rho,text,s11837-014-1059-z.md,"Table II, Al80Li5Mg5Zn5Cu5 row"
+49-R03,rho,text,s11837-014-1059-z.md,"Experimental, line 27 / Results, line 40"
+49-R03,sy,text,s11837-014-1059-z.md,"Table III, Al80Li5Mg5Zn5Cu5 row"
+49-R03,smax,text,s11837-014-1059-z.md,"Table III, Al80Li5Mg5Zn5Cu5 row"
+49-R03,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3 Al80Li5Mg5Zn5Cu5 curve
+49-R03,eps,text,s11837-014-1059-z.md,"Table III, Al80Li5Mg5Zn5Cu5 row / Sec. Mechanical Behavior"
+49-R03,eps,line plot,_page_5_Figure_2.jpeg,Fig. 3 Al80Li5Mg5Zn5Cu5 curve endpoint
+49-R04,rho,text,s11837-014-1059-z.md,"Table II, Al80Li5Mg5Zn5Sn5 row"
+49-R04,rho,text,s11837-014-1059-z.md,"Experimental, line 27 / Results, line 40"
+49-R04,sy,text,s11837-014-1059-z.md,"Table III, Al80Li5Mg5Zn5Sn5 row"
+49-R04,smax,text,s11837-014-1059-z.md,"Table III, Al80Li5Mg5Zn5Sn5 row"
+49-R04,smax,line plot,_page_5_Figure_2.jpeg,Fig. 3 Al80Li5Mg5Zn5Sn5 curve
+49-R04,eps,text,s11837-014-1059-z.md,"Table III, Al80Li5Mg5Zn5Sn5 row / Sec. Mechanical Behavior"
+49-R04,eps,line plot,_page_5_Figure_2.jpeg,Fig. 3 Al80Li5Mg5Zn5Sn5 curve endpoint
+50-R01,rho,text,file50.md,"conclusions, line 136"
+50-R01,HV,text,file50.md,"Table 2, as-milled (uncontaminated) row"
+50-R01,HV,text,file50.md,"Sec. Results, line 92 / line 104"
+50-R02,rho,text,file50.md,"conclusions, line 136"
+50-R02,HV,text,file50.md,"Table 2, annealed 500C / 1 h (uncontaminated) row"
+50-R02,HV,text,file50.md,"Sec. Results, line 92 / line 104"
+50-R03,rho,text,file50.md,"conclusions, line 136"
+50-R03,HV,text,file50.md,"Table 2, as-milled (with N, O contamination) row"
+50-R03,HV,text,file50.md,"Sec. Results, line 92 / line 104"
+50-R04,rho,text,file50.md,"conclusions, line 136"
+50-R04,HV,text,file50.md,"Table 2, annealed 500C (with N, O contamination) row"
+50-R04,HV,text,file50.md,"Sec. Results, line 92 / line 104"
+50-R05,rho,text,file50.md,"conclusions, line 136"
+50-R05,HV,text,file50.md,"Table 2, annealed 800C (with N, O contamination) row"
+50-R05,HV,text,file50.md,"Sec. Results, line 92 / line 104"
+51-R01,rho,text,1-s2.0-S0925838815309208-main.md,"Table 1, AlNbTiV row"
+51-R01,rho,text,1-s2.0-S0925838815309208-main.md,"Table 1 / conclusions (2), line 335"
+51-R01,sy,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlNbTiV 22 C column set"
+51-R01,sy,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlNbTiV curve"
+51-R01,smax,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlNbTiV 22 C column set"
+51-R01,smax,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlNbTiV curve"
+51-R01,eps,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlNbTiV 22 C column set"
+51-R01,eps,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlNbTiV curve"
+51-R05,rho,text,1-s2.0-S0925838815309208-main.md,"Table 1, AlCr0.5NbTiV row"
+51-R05,rho,text,1-s2.0-S0925838815309208-main.md,"Table 1 / conclusions (2), line 335"
+51-R05,sy,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlCr0.5NbTiV 22 C column set"
+51-R05,sy,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlCr0.5NbTiV curve"
+51-R05,smax,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlCr0.5NbTiV 22 C column set"
+51-R05,smax,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlCr0.5NbTiV curve"
+51-R05,eps,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlCr0.5NbTiV 22 C column set"
+51-R05,eps,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlCr0.5NbTiV curve"
+51-R09,rho,text,1-s2.0-S0925838815309208-main.md,"Table 1, AlCrNbTiV row"
+51-R09,rho,text,1-s2.0-S0925838815309208-main.md,"Table 1 / conclusions (2), line 335"
+51-R09,sy,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlCrNbTiV 22 C column set"
+51-R09,sy,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlCrNbTiV curve"
+51-R09,smax,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlCrNbTiV 22 C column set"
+51-R09,smax,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlCrNbTiV curve"
+51-R09,eps,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlCrNbTiV 22 C column set"
+51-R09,eps,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlCrNbTiV curve"
+51-R13,rho,text,1-s2.0-S0925838815309208-main.md,"Table 1, AlCr1.5NbTiV row"
+51-R13,rho,text,1-s2.0-S0925838815309208-main.md,"Table 1 / conclusions (2), line 335"
+51-R13,sy,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlCr1.5NbTiV 22 C column set"
+51-R13,sy,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlCr1.5NbTiV curve"
+51-R13,smax,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlCr1.5NbTiV 22 C column set"
+51-R13,smax,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlCr1.5NbTiV curve"
+51-R13,eps,text,1-s2.0-S0925838815309208-main.md,"Table 2, AlCr1.5NbTiV 22 C column set"
+51-R13,eps,line plot,_page_2_Figure_6.jpeg,"Fig. 1 panel a, AlCr1.5NbTiV curve"
+52-R01,rho,text,s11837-014-1066-0.md,"Table II, A1 row"
+52-R01,rho,text,s11837-014-1066-0.md,"Sec. Results, line 35"
+52-R01,HV,text,s11837-014-1066-0.md,"Table II, A1 row / Sec. Results"
+52-R01,HV,text,s11837-014-1066-0.md,"Sec. Experimental, line 27"
+52-R01,sy,text,s11837-014-1066-0.md,"Table V, A1 25 C column set"
+52-R01,sy,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel a, AlMo0.5NbTa0.5TiZr curve at 25 C"
+52-R01,smax,text,s11837-014-1066-0.md,"Table V, A1 25 C column set"
+52-R01,smax,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel a, AlMo0.5NbTa0.5TiZr curve at 25 C"
+52-R01,eps,text,s11837-014-1066-0.md,"Table V, A1 25 C column set"
+52-R01,eps,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel a, AlMo0.5NbTa0.5TiZr curve at 25 C"
+52-R04,rho,text,s11837-014-1066-0.md,"Table II, A2 row"
+52-R04,rho,text,s11837-014-1066-0.md,"Sec. Results, line 35"
+52-R04,HV,text,s11837-014-1066-0.md,"Table II, A2 row / Sec. Results"
+52-R04,HV,text,s11837-014-1066-0.md,"Sec. Experimental, line 27"
+52-R04,sy,text,s11837-014-1066-0.md,"Table V, A2 25 C column set"
+52-R04,sy,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel b, AlNb1.5Ta0.5Ti1.5Zr0.5 curve at 25 C"
+52-R04,smax,text,s11837-014-1066-0.md,"Table V, A2 25 C column set"
+52-R04,smax,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel b, AlNb1.5Ta0.5Ti1.5Zr0.5 curve at 25 C"
+52-R04,eps,text,s11837-014-1066-0.md,"Table V, A2 25 C column set"
+52-R04,eps,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel b, AlNb1.5Ta0.5Ti1.5Zr0.5 curve at 25 C"
+52-R07,rho,text,s11837-014-1066-0.md,"Table II, A3 row"
+52-R07,rho,text,s11837-014-1066-0.md,"Sec. Results, line 35"
+52-R07,HV,text,s11837-014-1066-0.md,"Table II, A3 row / Sec. Results"
+52-R07,HV,text,s11837-014-1066-0.md,"Sec. Experimental, line 27"
+52-R07,sy,text,s11837-014-1066-0.md,"Table V, A3 25 C column set"
+52-R07,sy,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel c, Al0.4Hf0.6NbTaTiZr curve at 25 C"
+52-R07,smax,text,s11837-014-1066-0.md,"Table V, A3 25 C column set"
+52-R07,smax,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel c, Al0.4Hf0.6NbTaTiZr curve at 25 C"
+52-R07,eps,text,s11837-014-1066-0.md,"Table V, A3 25 C column set"
+52-R07,eps,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel c, Al0.4Hf0.6NbTaTiZr curve at 25 C"
+52-R10,rho,text,s11837-014-1066-0.md,"Table II, A4 row"
+52-R10,rho,text,s11837-014-1066-0.md,"Sec. Results, line 35"
+52-R10,HV,text,s11837-014-1066-0.md,"Table II, A4 row / Sec. Results"
+52-R10,HV,text,s11837-014-1066-0.md,"Sec. Experimental, line 27"
+52-R10,sy,text,s11837-014-1066-0.md,"Table V, A4 25 C column set"
+52-R10,sy,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel d, Al0.3NbTaTi1.4Zr1.3 curve at 25 C"
+52-R10,smax,text,s11837-014-1066-0.md,"Table V, A4 25 C column set"
+52-R10,smax,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel d, Al0.3NbTaTi1.4Zr1.3 curve at 25 C"
+52-R10,eps,text,s11837-014-1066-0.md,"Table V, A4 25 C column set"
+52-R10,eps,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel d, Al0.3NbTaTi1.4Zr1.3 curve at 25 C"
+52-R13,rho,text,s11837-014-1066-0.md,"Table II, A5 row"
+52-R13,rho,text,s11837-014-1066-0.md,"Sec. Results, line 35"
+52-R13,HV,text,s11837-014-1066-0.md,"Table II, A5 row / Sec. Results"
+52-R13,HV,text,s11837-014-1066-0.md,"Sec. Experimental, line 27"
+52-R13,sy,text,s11837-014-1066-0.md,"Table V, A5 25 C column set"
+52-R13,sy,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel e, Al0.3NbTa0.8Ti1.4V0.2Zr1.3 curve at 25 C"
+52-R13,smax,text,s11837-014-1066-0.md,"Table V, A5 25 C column set"
+52-R13,smax,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel e, Al0.3NbTa0.8Ti1.4V0.2Zr1.3 curve at 25 C"
+52-R13,eps,text,s11837-014-1066-0.md,"Table V, A5 25 C column set"
+52-R13,eps,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel e, Al0.3NbTa0.8Ti1.4V0.2Zr1.3 curve at 25 C"
+52-R16,rho,text,s11837-014-1066-0.md,"Table II, A6 row"
+52-R16,rho,text,s11837-014-1066-0.md,"Sec. Results, line 35"
+52-R16,HV,text,s11837-014-1066-0.md,"Table II, A6 row / Sec. Results"
+52-R16,HV,text,s11837-014-1066-0.md,"Sec. Experimental, line 27"
+52-R16,sy,text,s11837-014-1066-0.md,"Table V, A6 25 C column set"
+52-R16,sy,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel f, Al0.5NbTa0.8Ti1.5V0.2Zr curve at 25 C"
+52-R16,smax,text,s11837-014-1066-0.md,"Table V, A6 25 C column set"
+52-R16,smax,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel f, Al0.5NbTa0.8Ti1.5V0.2Zr curve at 25 C"
+52-R16,eps,text,s11837-014-1066-0.md,"Table V, A6 25 C column set"
+52-R16,eps,line plot,_page_7_Figure_2.jpeg,"Fig. 4 panel f, Al0.5NbTa0.8Ti1.5V0.2Zr curve at 25 C"
+53-R01,rho,text,1-s2.0-S0925838814027078-main.md,"Table 1, Al0 row (Exper. density column)"
+53-R01,rho,text,1-s2.0-S0925838814027078-main.md,"Sec. 3.1, line 126"
+53-R01,HV,text,1-s2.0-S0925838814027078-main.md,"Table 1, Al0 row (Exper. hardness column)"
+53-R01,HV,text,1-s2.0-S0925838814027078-main.md,"Sec. 2 Experimental, line 45"
+53-R01,HV,scatter plot,_page_3_Figure_9.jpeg,"Fig. 2, Al0 point"
+53-R01,sy,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0 row"
+53-R01,sy,line plot,_page_4_Figure_9.jpeg,"Fig. 4, Al0 curve (HfNbTaTiZr)"
+53-R01,sy,scatter plot,_page_5_Figure_8.jpeg,"Fig. 5, Al0 point"
+53-R01,eps,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0 row"
+53-R01,E,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0 row"
+53-R01,E,text,1-s2.0-S0925838814027078-main.md,"Sec. 3.4.1, line 174"
+53-R02,rho,text,1-s2.0-S0925838814027078-main.md,"Table 1, Al0.3 row (Exper. density column)"
+53-R02,rho,text,1-s2.0-S0925838814027078-main.md,"Sec. 3.1, line 126"
+53-R02,HV,text,1-s2.0-S0925838814027078-main.md,"Table 1, Al0.3 row (Exper. hardness column)"
+53-R02,HV,text,1-s2.0-S0925838814027078-main.md,"Sec. 2 Experimental, line 45"
+53-R02,HV,scatter plot,_page_3_Figure_9.jpeg,"Fig. 2, Al0.3 point"
+53-R02,sy,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0.3 row"
+53-R02,sy,line plot,_page_4_Figure_9.jpeg,"Fig. 4, Al0.3 curve (Al0.3HfNbTaTiZr)"
+53-R02,sy,scatter plot,_page_5_Figure_8.jpeg,"Fig. 5, Al0.3 point"
+53-R02,eps,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0.3 row"
+53-R02,E,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0.3 row"
+53-R02,E,text,1-s2.0-S0925838814027078-main.md,"Sec. 3.4.1, line 174"
+53-R03,rho,text,1-s2.0-S0925838814027078-main.md,"Table 1, Al0.5 row (Exper. density column)"
+53-R03,rho,text,1-s2.0-S0925838814027078-main.md,"Sec. 3.1, line 126"
+53-R03,HV,text,1-s2.0-S0925838814027078-main.md,"Table 1, Al0.5 row (Exper. hardness column)"
+53-R03,HV,text,1-s2.0-S0925838814027078-main.md,"Sec. 2 Experimental, line 45"
+53-R03,HV,scatter plot,_page_3_Figure_9.jpeg,"Fig. 2, Al0.5 point"
+53-R03,sy,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0.5 row"
+53-R03,sy,line plot,_page_4_Figure_9.jpeg,"Fig. 4, Al0.5 curve (Al0.5HfNbTaTiZr)"
+53-R03,sy,scatter plot,_page_5_Figure_8.jpeg,"Fig. 5, Al0.5 point"
+53-R03,eps,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0.5 row"
+53-R03,eps,line plot,_page_4_Figure_9.jpeg,"Fig. 4, Al0.5 curve (Al0.5HfNbTaTiZr)"
+53-R03,eps,micrograph,_page_6_Figure_2.jpeg,"Fig. 6 panel 3, Al0.5 specimen"
+53-R03,E,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0.5 row"
+53-R03,E,text,1-s2.0-S0925838814027078-main.md,"Sec. 3.4.1, line 174"
+53-R04,rho,text,1-s2.0-S0925838814027078-main.md,"Table 1, Al0.75 row (Exper. density column)"
+53-R04,rho,text,1-s2.0-S0925838814027078-main.md,"Sec. 3.1, line 126"
+53-R04,HV,text,1-s2.0-S0925838814027078-main.md,"Table 1, Al0.75 row (Exper. hardness column)"
+53-R04,HV,text,1-s2.0-S0925838814027078-main.md,"Sec. 2 Experimental, line 45"
+53-R04,HV,scatter plot,_page_3_Figure_9.jpeg,"Fig. 2, Al0.75 point"
+53-R04,sy,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0.75 row"
+53-R04,sy,line plot,_page_4_Figure_9.jpeg,"Fig. 4, Al0.75 curve (Al0.75HfNbTaTiZr)"
+53-R04,sy,scatter plot,_page_5_Figure_8.jpeg,"Fig. 5, Al0.75 point"
+53-R04,eps,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0.75 row"
+53-R04,eps,line plot,_page_4_Figure_9.jpeg,"Fig. 4, Al0.75 curve (Al0.75HfNbTaTiZr)"
+53-R04,eps,micrograph,_page_6_Figure_2.jpeg,"Fig. 6 panel 4, Al0.75 specimen"
+53-R04,E,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al0.75 row"
+53-R04,E,text,1-s2.0-S0925838814027078-main.md,"Sec. 3.4.1, line 174"
+53-R05,rho,text,1-s2.0-S0925838814027078-main.md,"Table 1, Al1.0 row (Exper. density column)"
+53-R05,rho,text,1-s2.0-S0925838814027078-main.md,"Sec. 3.1, line 126"
+53-R05,HV,text,1-s2.0-S0925838814027078-main.md,"Table 1, Al1.0 row (Exper. hardness column)"
+53-R05,HV,text,1-s2.0-S0925838814027078-main.md,"Sec. 2 Experimental, line 45"
+53-R05,HV,scatter plot,_page_3_Figure_9.jpeg,"Fig. 2, Al1.0 point"
+53-R05,sy,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al1.0 row"
+53-R05,sy,line plot,_page_4_Figure_9.jpeg,"Fig. 4, Al1.0 curve (AlHfNbTaTiZr)"
+53-R05,sy,scatter plot,_page_5_Figure_8.jpeg,"Fig. 5, Al1.0 point"
+53-R05,eps,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al1.0 row"
+53-R05,eps,line plot,_page_4_Figure_9.jpeg,"Fig. 4, Al1.0 curve (AlHfNbTaTiZr)"
+53-R05,eps,micrograph,_page_6_Figure_2.jpeg,"Fig. 6 panel 5, Al1.0 specimen"
+53-R05,E,text,1-s2.0-S0925838814027078-main.md,"Table 4, Al1.0 row"
+53-R05,E,text,1-s2.0-S0925838814027078-main.md,"Sec. 3.4.1, line 174"
+54-R01,HV,text,entropy-16-00870.md,"Table 3, Al0 column (Hardness row)"
+54-R01,HV,text,entropy-16-00870.md,Table 3 caption
+54-R01,sy,text,entropy-16-00870.md,"Table 3, Al0 column (sigma_y row)"
+54-R01,sy,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al0 curve"
+54-R01,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 2, Al0 point (yield strength axis)"
+54-R01,sy,line plot,_page_10_Figure_7.jpeg,"Fig. 7, Al0 point"
+54-R01,eps,text,entropy-16-00870.md,"Table 3, Al0 column (epsilon row)"
+54-R01,eps,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al0 curve"
+54-R02,HV,text,entropy-16-00870.md,"Table 3, Al0.25 column (Hardness row)"
+54-R02,HV,text,entropy-16-00870.md,Table 3 caption
+54-R02,sy,text,entropy-16-00870.md,"Table 3, Al0.25 column (sigma_y row)"
+54-R02,sy,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al0.25 curve"
+54-R02,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 2, Al0.25 point (yield strength axis)"
+54-R02,sy,line plot,_page_10_Figure_7.jpeg,"Fig. 7, Al0.25 point"
+54-R02,eps,text,entropy-16-00870.md,"Table 3, Al0.25 column (epsilon row)"
+54-R02,eps,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al0.25 curve"
+54-R03,HV,text,entropy-16-00870.md,"Table 3, Al0.5 column (Hardness row)"
+54-R03,HV,text,entropy-16-00870.md,Table 3 caption
+54-R03,sy,text,entropy-16-00870.md,"Table 3, Al0.5 column (sigma_y row)"
+54-R03,sy,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al0.5 curve"
+54-R03,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 2, Al0.5 point (yield strength axis)"
+54-R03,sy,line plot,_page_10_Figure_7.jpeg,"Fig. 7, Al0.5 point"
+54-R03,eps,text,entropy-16-00870.md,"Table 3, Al0.5 column (epsilon row)"
+54-R03,eps,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al0.5 curve"
+54-R04,HV,text,entropy-16-00870.md,"Table 3, Al0.75 column (Hardness row)"
+54-R04,HV,text,entropy-16-00870.md,Table 3 caption
+54-R04,sy,text,entropy-16-00870.md,"Table 3, Al0.75 column (sigma_y row)"
+54-R04,sy,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al0.75 curve"
+54-R04,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 2, Al0.75 point (yield strength axis)"
+54-R04,sy,line plot,_page_10_Figure_7.jpeg,"Fig. 7, Al0.75 point"
+54-R04,eps,text,entropy-16-00870.md,"Table 3, Al0.75 column (epsilon row)"
+54-R04,eps,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al0.75 curve"
+54-R05,HV,text,entropy-16-00870.md,"Table 3, Al1 column (Hardness row)"
+54-R05,HV,text,entropy-16-00870.md,Table 3 caption
+54-R05,sy,text,entropy-16-00870.md,"Table 3, Al1 column (sigma_y row)"
+54-R05,sy,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al1 curve"
+54-R05,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 2, Al1 point (yield strength axis)"
+54-R05,sy,line plot,_page_10_Figure_7.jpeg,"Fig. 7, Al1 point"
+54-R05,eps,text,entropy-16-00870.md,"Table 3, Al1 column (epsilon row)"
+54-R05,eps,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al1 curve"
+54-R06,HV,text,entropy-16-00870.md,"Table 3, Al1.5 column (Hardness row)"
+54-R06,HV,text,entropy-16-00870.md,Table 3 caption
+54-R06,sy,text,entropy-16-00870.md,"Table 3, Al1.5 column (sigma_y row)"
+54-R06,sy,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al1.5 curve"
+54-R06,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 2, Al1.5 point (yield strength axis)"
+54-R06,sy,line plot,_page_10_Figure_7.jpeg,"Fig. 7, Al1.5 point"
+54-R06,eps,text,entropy-16-00870.md,"Table 3, Al1.5 column (epsilon row)"
+54-R06,eps,line plot,_page_6_Figure_5.jpeg,"Fig. 4, Al1.5 curve"
+55-R01,sy,text,1-s2.0-S1877705812015706-main.md,"Sec. 3.3, line 98"
+55-R01,sy,line plot,_page_4_Figure_4.jpeg,"Fig. 4b, Al0 point (sigma_0.2 axis)"
+55-R01,sy,line plot,_page_4_Figure_4.jpeg,"Fig. 4a, Al0 curve"
+55-R01,eps,text,1-s2.0-S1877705812015706-main.md,"Sec. 3.3, line 98"
+55-R01,eps,micrograph,_page_5_Figure_6.jpeg,"Fig. 5a, Al0 deformed sample"
+55-R02,sy,text,1-s2.0-S1877705812015706-main.md,"Sec. 3.3, line 98"
+55-R02,sy,line plot,_page_4_Figure_4.jpeg,"Fig. 4b, Al0.25 point (sigma_0.2 axis)"
+55-R02,sy,line plot,_page_4_Figure_4.jpeg,"Fig. 4a, Al0.25 curve"
+55-R02,eps,text,1-s2.0-S1877705812015706-main.md,"Sec. 3.3, line 98"
+55-R02,eps,micrograph,_page_5_Figure_6.jpeg,"Fig. 5a, Al0 deformed sample"
+55-R03,sy,text,1-s2.0-S1877705812015706-main.md,"Sec. 3.3, line 98"
+55-R03,sy,line plot,_page_4_Figure_4.jpeg,"Fig. 4b, Al0.5 point (sigma_0.2 axis)"
+55-R03,sy,line plot,_page_4_Figure_4.jpeg,"Fig. 4a, Al0.5 curve"
+55-R03,eps,text,1-s2.0-S1877705812015706-main.md,"Sec. 3.3, line 98"
+55-R03,eps,micrograph,_page_5_Figure_6.jpeg,"Fig. 5a, Al0 deformed sample"
+55-R04,sy,text,1-s2.0-S1877705812015706-main.md,"Sec. 3.3, line 98"
+55-R04,sy,line plot,_page_4_Figure_4.jpeg,"Fig. 4b, Al1.0 point (sigma_0.2 axis)"
+55-R04,sy,line plot,_page_4_Figure_4.jpeg,"Fig. 4a, Al1.0 curve"
+55-R04,eps,text,1-s2.0-S1877705812015706-main.md,"Sec. 3.3, line 98"
+55-R04,eps,micrograph,_page_5_Figure_6.jpeg,"Fig. 5a, Al0 deformed sample"
+56-R01,HV,text,1-s2.0-S0167577X1402165X-main.md,"Sec. 3.1, line 67"
+56-R01,HV,text,1-s2.0-S0167577X1402165X-main.md,"Sec. 2 Experimental procedures, line 42"
+56-R02,rho,text,1-s2.0-S0167577X1402165X-main.md,"Abstract / Sec. 3.1, line 67"
+56-R02,rho,text,1-s2.0-S0167577X1402165X-main.md,"Conclusions, line 98"
+56-R02,HV,text,1-s2.0-S0167577X1402165X-main.md,"Sec. 3.1, line 67"
+56-R02,HV,text,1-s2.0-S0167577X1402165X-main.md,"Sec. 2 Experimental procedures, line 42"
+56-R02,sy,text,1-s2.0-S0167577X1402165X-main.md,"Table 1, 22 C row (sigma_0.2 column)"
+56-R02,sy,line plot,_page_1_Figure_11.jpeg,"Fig. 2, 22 C curve"
+56-R02,smax,text,1-s2.0-S0167577X1402165X-main.md,"Table 1, 20 C row (sigma_p column)"
+56-R02,smax,text,1-s2.0-S0167577X1402165X-main.md,"Sec. 3.1, line 69"
+56-R02,eps,text,1-s2.0-S0167577X1402165X-main.md,"Table 1, 20 C row (epsilon column)"
+56-R02,eps,text,1-s2.0-S0167577X1402165X-main.md,"Sec. 3.1, line 69"
+56-R02,eps,line plot,_page_1_Figure_11.jpeg,"Fig. 2, 20 C curve"
+57-R01,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 as-cast row (HV0.1 column)"
+57-R01,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+57-R01,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+57-R01,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 as-cast row (sigma_y column)"
+57-R01,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R01,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 as-cast row (sigma_max column)"
+57-R01,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy as-cast curve"
+57-R01,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 as-cast row (epsilon_p column)"
+57-R01,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R01,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy as-cast curve"
+57-R01,E,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 as-cast row (E column)"
+57-R01,E,text,1-s2.0-S0263436814001516-main.md,"Sec. Theoretical calculations, line 184"
+57-R01,E,other image,_page_6_Figure_8.jpeg,"Fig. 9, Ti20Zr20Hf20Nb20V20 E surface"
+57-R02,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 573 K row (HV0.1 column)"
+57-R02,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+57-R02,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+57-R02,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 573 K row (sigma_y column)"
+57-R02,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R02,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 573 K row (sigma_max column)"
+57-R02,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 573 K curve"
+57-R02,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 573 K row (epsilon_p column)"
+57-R02,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R02,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 573 K curve"
+57-R03,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 773 K row (HV0.1 column)"
+57-R03,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+57-R03,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+57-R03,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 773 K row (sigma_y column)"
+57-R03,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R03,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 773 K row (sigma_max column)"
+57-R03,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 773 K curve"
+57-R03,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 773 K row (epsilon_p column)"
+57-R03,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R03,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 773 K curve"
+57-R04,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 973 K row (HV0.1 column)"
+57-R04,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+57-R04,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+57-R04,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 973 K row (sigma_y column)"
+57-R04,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R04,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 973 K row (sigma_max column)"
+57-R04,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 973 K curve"
+57-R04,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 973 K row (epsilon_p column)"
+57-R04,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R04,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 973 K curve"
+57-R05,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 1173 K row (HV0.1 column)"
+57-R05,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+57-R05,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+57-R05,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 1173 K row (sigma_y column)"
+57-R05,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R05,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 1173 K row (sigma_max column)"
+57-R05,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 1173 K curve"
+57-R05,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 1173 K row (epsilon_p column)"
+57-R05,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R05,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 1173 K curve"
+57-R06,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 as-cast row (HV0.1 column)"
+57-R06,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+57-R06,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+57-R06,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 as-cast row (sigma_y column)"
+57-R06,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R06,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 as-cast row (sigma_max column)"
+57-R06,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy as-cast curve"
+57-R06,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 as-cast row (epsilon_p column)"
+57-R06,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R06,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy as-cast curve"
+57-R06,E,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 as-cast row (E column)"
+57-R06,E,text,1-s2.0-S0263436814001516-main.md,"Sec. Theoretical calculations, line 184"
+57-R06,E,other image,_page_6_Figure_8.jpeg,"Fig. 9, Ti20Zr20Hf20Nb20Cr20 E surface"
+57-R07,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 573 K row (HV0.1 column)"
+57-R07,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+57-R07,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+57-R07,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 573 K row (sigma_y column)"
+57-R07,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R07,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 573 K row (sigma_max column)"
+57-R07,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 573 K curve"
+57-R07,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 573 K row (epsilon_p column)"
+57-R07,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R07,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 573 K curve"
+57-R08,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 773 K row (HV0.1 column)"
+57-R08,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+57-R08,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+57-R08,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 773 K row (sigma_y column)"
+57-R08,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R08,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 773 K row (sigma_max column)"
+57-R08,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 773 K curve"
+57-R08,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 773 K row (epsilon_p column)"
+57-R08,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R08,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 773 K curve"
+57-R09,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 973 K row (HV0.1 column)"
+57-R09,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+57-R09,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+57-R09,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 973 K row (sigma_y column)"
+57-R09,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R09,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 973 K row (sigma_max column)"
+57-R09,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 973 K curve"
+57-R09,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 973 K row (epsilon_p column)"
+57-R09,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R09,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 973 K curve"
+57-R10,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 1173 K row (HV0.1 column)"
+57-R10,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+57-R10,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+57-R10,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 1173 K row (sigma_y column)"
+57-R10,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R10,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 1173 K row (sigma_max column)"
+57-R10,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 1173 K curve"
+57-R10,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 1173 K row (epsilon_p column)"
+57-R10,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+57-R10,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 1173 K curve"
+58-R01,rho,text,1-s2.0-S0921509311009932-main.md,"Abstract / Sec. 3.2, line 147"
+58-R01,rho,text,1-s2.0-S0921509311009932-main.md,"Table 4, Alloy HIP (Exp) column"
+58-R01,HV,text,1-s2.0-S0921509311009932-main.md,"Abstract / Sec. 3.2, line 162"
+58-R01,HV,text,1-s2.0-S0921509311009932-main.md,"Sec. 2 Experimental procedures, line 70"
+58-R01,sy,text,1-s2.0-S0921509311009932-main.md,"Table 6, 296 column (sigma_0.2 row)"
+58-R01,sy,text,1-s2.0-S0921509311009932-main.md,"Sec. 3.3.1, line 168"
+58-R01,sy,line plot,_page_5_Figure_2.jpeg,"Fig. 4, 296 curve"
+58-R01,smax,text,1-s2.0-S0921509311009932-main.md,"Table 6, 296 column (sigma_p row)"
+58-R01,smax,text,1-s2.0-S0921509311009932-main.md,"Sec. 3.3.1, line 168"
+58-R01,smax,line plot,_page_5_Figure_2.jpeg,"Fig. 4, 296 curve"
+58-R01,eps,text,1-s2.0-S0921509311009932-main.md,"Table 6, 296 column (epsilon_f row)"
+58-R01,eps,text,1-s2.0-S0921509311009932-main.md,"Sec. 3.3.1, line 168"
+58-R01,eps,line plot,_page_5_Figure_2.jpeg,"Fig. 4, 296 curve"
+59-R01,rho,text,1-s2.0-S0921509312016966-main.md,"Table 1, NbTiVZr row (density column)"
+59-R01,rho,text,1-s2.0-S0921509312016966-main.md,"Sec. 1, line 40"
+59-R01,HV,text,1-s2.0-S0921509312016966-main.md,"Table 3, NbTiVZr column (HV1 row)"
+59-R01,HV,text,1-s2.0-S0921509312016966-main.md,"Sec. 2 Experimental procedures, line 63"
+59-R01,sy,text,1-s2.0-S0921509312016966-main.md,"Table 2, NbTiVZr T=298 block (s0.2 row)"
+59-R01,sy,line plot,_page_1_Figure_12.jpeg,"Fig. 1 a panel, NbTiVZr 298 K (room temperature) curve"
+59-R01,eps,text,1-s2.0-S0921509312016966-main.md,"Table 2, NbTiVZr T=298 block (ef row)"
+59-R01,eps,text,1-s2.0-S0921509312016966-main.md,"Sec. 2 Experimental procedures, line 50"
+59-R01,E,text,1-s2.0-S0921509312016966-main.md,"Sec. 3.1, line 96"
+59-R05,rho,text,1-s2.0-S0921509312016966-main.md,"Table 1, NbTiV2Zr row (density column)"
+59-R05,rho,text,1-s2.0-S0921509312016966-main.md,"Sec. 1, line 40"
+59-R05,HV,text,1-s2.0-S0921509312016966-main.md,"Table 3, NbTiV2Zr column (HV1 row)"
+59-R05,HV,text,1-s2.0-S0921509312016966-main.md,"Sec. 2 Experimental procedures, line 63"
+59-R05,sy,text,1-s2.0-S0921509312016966-main.md,"Table 2, NbTiV2Zr T=298 block (s0.2 row)"
+59-R05,sy,line plot,_page_1_Figure_12.jpeg,"Fig. 1 b panel, NbTiV2Zr 298 K (room temperature) curve"
+59-R05,eps,text,1-s2.0-S0921509312016966-main.md,"Table 2, NbTiV2Zr T=298 block (ef row)"
+59-R05,eps,text,1-s2.0-S0921509312016966-main.md,"Sec. 2 Experimental procedures, line 50"
+59-R05,E,text,1-s2.0-S0921509312016966-main.md,"Sec. 3.1, line 96"
+59-R09,rho,text,1-s2.0-S0921509312016966-main.md,"Table 1, CrNbTiZr row (density column)"
+59-R09,rho,text,1-s2.0-S0921509312016966-main.md,"Sec. 1, line 40"
+59-R09,HV,text,1-s2.0-S0921509312016966-main.md,"Table 3, CrNbTiZr column (HV1 row)"
+59-R09,HV,text,1-s2.0-S0921509312016966-main.md,"Sec. 2 Experimental procedures, line 63"
+59-R09,sy,text,1-s2.0-S0921509312016966-main.md,"Table 2, CrNbTiZr T=298 block (s0.2 row)"
+59-R09,sy,line plot,_page_1_Figure_12.jpeg,"Fig. 1 c panel, CrNbTiZr 298 K (room temperature) curve"
+59-R09,smax,text,1-s2.0-S0921509312016966-main.md,"Sec. 3.1, line 96"
+59-R09,smax,line plot,_page_1_Figure_12.jpeg,"Fig. 1 c panel, CrNbTiZr 298 K curve"
+59-R09,eps,text,1-s2.0-S0921509312016966-main.md,"Table 2, CrNbTiZr T=298 block (ef row)"
+59-R09,eps,text,1-s2.0-S0921509312016966-main.md,"Sec. 3.1, line 96"
+59-R09,E,text,1-s2.0-S0921509312016966-main.md,"Sec. 3.1, line 96"
+59-R13,rho,text,1-s2.0-S0921509312016966-main.md,"Table 1, CrNbTiVZr row (density column)"
+59-R13,rho,text,1-s2.0-S0921509312016966-main.md,"Sec. 1, line 40"
+59-R13,HV,text,1-s2.0-S0921509312016966-main.md,"Table 3, CrNbTiVZr column (HV1 row)"
+59-R13,HV,text,1-s2.0-S0921509312016966-main.md,"Sec. 2 Experimental procedures, line 63"
+59-R13,sy,text,1-s2.0-S0921509312016966-main.md,"Table 2, CrNbTiVZr T=298 block (s0.2 row)"
+59-R13,sy,line plot,_page_1_Figure_12.jpeg,"Fig. 1 d panel, CrNbTiVZr 298 K (room temperature) curve"
+59-R13,smax,text,1-s2.0-S0921509312016966-main.md,"Sec. 3.1, line 96"
+59-R13,smax,line plot,_page_1_Figure_12.jpeg,"Fig. 1 d panel, CrNbTiVZr 298 K curve"
+59-R13,eps,text,1-s2.0-S0921509312016966-main.md,"Table 2, CrNbTiVZr T=298 block (ef row)"
+59-R13,eps,text,1-s2.0-S0921509312016966-main.md,"Sec. 3.1, line 96"
+59-R13,E,text,1-s2.0-S0921509312016966-main.md,"Sec. 3.1, line 96"
+59-R17,HV,text,1-s2.0-S0921509312016966-main.md,"Table 3, NbTiVZr column (HV2 row)"
+59-R17,HV,text,1-s2.0-S0921509312016966-main.md,"Sec. 2 Experimental procedures, line 63"
+59-R18,HV,text,1-s2.0-S0921509312016966-main.md,"Table 3, NbTiV2Zr column (HV2 row)"
+59-R18,HV,text,1-s2.0-S0921509312016966-main.md,"Sec. 2 Experimental procedures, line 63"
+59-R19,HV,text,1-s2.0-S0921509312016966-main.md,"Table 3, CrNbTiZr column (HV2 row)"
+59-R19,HV,text,1-s2.0-S0921509312016966-main.md,"Sec. 2 Experimental procedures, line 63"
+59-R20,HV,text,1-s2.0-S0921509312016966-main.md,"Table 3, CrNbTiVZr column (HV2 row)"
+59-R20,HV,text,1-s2.0-S0921509312016966-main.md,"Sec. 2 Experimental procedures, line 63"
+60-R01,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 as-cast row (HV0.1 column)"
+60-R01,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+60-R01,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+60-R01,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 as-cast row (sigma_y column)"
+60-R01,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R01,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 as-cast row (sigma_max column)"
+60-R01,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy as-cast curve"
+60-R01,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 as-cast row (epsilon_p column)"
+60-R01,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R01,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy as-cast curve"
+60-R01,E,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 as-cast row (E column)"
+60-R01,E,text,1-s2.0-S0263436814001516-main.md,"Sec. Theoretical calculations, line 184"
+60-R01,E,other image,_page_6_Figure_8.jpeg,"Fig. 9, Ti20Zr20Hf20Nb20V20 E surface"
+60-R02,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 573 K row (HV0.1 column)"
+60-R02,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+60-R02,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+60-R02,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 573 K row (sigma_y column)"
+60-R02,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R02,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 573 K row (sigma_max column)"
+60-R02,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 573 K curve"
+60-R02,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 573 K row (epsilon_p column)"
+60-R02,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R02,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 573 K curve"
+60-R03,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 773 K row (HV0.1 column)"
+60-R03,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+60-R03,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+60-R03,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 773 K row (sigma_y column)"
+60-R03,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R03,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 773 K row (sigma_max column)"
+60-R03,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 773 K curve"
+60-R03,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 773 K row (epsilon_p column)"
+60-R03,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R03,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 773 K curve"
+60-R04,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 973 K row (HV0.1 column)"
+60-R04,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+60-R04,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+60-R04,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 973 K row (sigma_y column)"
+60-R04,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R04,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 973 K row (sigma_max column)"
+60-R04,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 973 K curve"
+60-R04,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 973 K row (epsilon_p column)"
+60-R04,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R04,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 973 K curve"
+60-R05,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 1173 K row (HV0.1 column)"
+60-R05,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+60-R05,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+60-R05,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 1173 K row (sigma_y column)"
+60-R05,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R05,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 1173 K row (sigma_max column)"
+60-R05,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 1173 K curve"
+60-R05,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20V20 annealed 1173 K row (epsilon_p column)"
+60-R05,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R05,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, V alloy annealed 1173 K curve"
+60-R06,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 as-cast row (HV0.1 column)"
+60-R06,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+60-R06,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+60-R06,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 as-cast row (sigma_y column)"
+60-R06,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R06,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 as-cast row (sigma_max column)"
+60-R06,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy as-cast curve"
+60-R06,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 as-cast row (epsilon_p column)"
+60-R06,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R06,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy as-cast curve"
+60-R06,E,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 as-cast row (E column)"
+60-R06,E,text,1-s2.0-S0263436814001516-main.md,"Sec. Theoretical calculations, line 184"
+60-R06,E,other image,_page_6_Figure_8.jpeg,"Fig. 9, Ti20Zr20Hf20Nb20Cr20 E surface"
+60-R07,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 573 K row (HV0.1 column)"
+60-R07,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+60-R07,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+60-R07,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 573 K row (sigma_y column)"
+60-R07,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R07,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 573 K row (sigma_max column)"
+60-R07,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 573 K curve"
+60-R07,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 573 K row (epsilon_p column)"
+60-R07,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R07,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 573 K curve"
+60-R08,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 773 K row (HV0.1 column)"
+60-R08,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+60-R08,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+60-R08,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 773 K row (sigma_y column)"
+60-R08,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R08,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 773 K row (sigma_max column)"
+60-R08,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 773 K curve"
+60-R08,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 773 K row (epsilon_p column)"
+60-R08,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R08,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 773 K curve"
+60-R09,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 973 K row (HV0.1 column)"
+60-R09,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+60-R09,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+60-R09,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 973 K row (sigma_y column)"
+60-R09,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R09,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 973 K row (sigma_max column)"
+60-R09,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 973 K curve"
+60-R09,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 973 K row (epsilon_p column)"
+60-R09,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R09,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 973 K curve"
+60-R10,HV,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 1173 K row (HV0.1 column)"
+60-R10,HV,text,1-s2.0-S0263436814001516-main.md,"Methods, line 84"
+60-R10,HV,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 162"
+60-R10,sy,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 1173 K row (sigma_y column)"
+60-R10,sy,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R10,smax,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 1173 K row (sigma_max column)"
+60-R10,smax,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 1173 K curve"
+60-R10,eps,text,1-s2.0-S0263436814001516-main.md,"Table 3, Ti20Zr20Hf20Nb20Cr20 annealed 1173 K row (epsilon_p column)"
+60-R10,eps,text,1-s2.0-S0263436814001516-main.md,"Sec. Mechanical properties, line 133"
+60-R10,eps,line plot,_page_3_Figure_10.jpeg,"Fig. 4, Cr alloy annealed 1173 K curve"
+61-R01,sy,text,1-s2.0-S0966979515300728-main.md,"Sec. 3.3, line 90"
+61-R01,sy,line plot,_page_3_Figure_2.jpeg,"Fig. 4, C0.1 curve"
+61-R01,smax,text,1-s2.0-S0966979515300728-main.md,"Sec. 3.3, line 90"
+61-R01,smax,line plot,_page_3_Figure_2.jpeg,"Fig. 4, C0.1 curve"
+61-R01,eps,text,1-s2.0-S0966979515300728-main.md,"Sec. 3.3, line 90"
+61-R01,eps,line plot,_page_3_Figure_2.jpeg,"Fig. 4, C0.1 curve"
+61-R02,sy,text,1-s2.0-S0966979515300728-main.md,"Sec. 3.3, line 90"
+61-R02,sy,line plot,_page_3_Figure_2.jpeg,"Fig. 4, C0.3 curve"
+61-R02,smax,text,1-s2.0-S0966979515300728-main.md,"Sec. 3.3, line 90"
+61-R02,smax,line plot,_page_3_Figure_2.jpeg,"Fig. 4, C0.3 curve"
+61-R02,eps,text,1-s2.0-S0966979515300728-main.md,"Sec. 3.3, line 90"
+61-R02,eps,line plot,_page_3_Figure_2.jpeg,"Fig. 4, C0.3 curve"
+61-R03,sy,text,1-s2.0-S0966979515300728-main.md,"Sec. 3.3, line 90"
+61-R03,sy,line plot,_page_3_Figure_2.jpeg,"Fig. 4, master alloy curve"
+61-R03,smax,text,1-s2.0-S0966979515300728-main.md,"Sec. 3.3, line 90"
+61-R03,smax,line plot,_page_3_Figure_2.jpeg,"Fig. 4, master alloy curve"
+61-R03,eps,text,1-s2.0-S0966979515300728-main.md,"Sec. 3.3, line 90"
+61-R03,eps,line plot,_page_3_Figure_2.jpeg,"Fig. 4, master alloy curve"
+62-R01,rho,text,1-s2.0-S0167577X16304669-main.md,"Table 1, Mo-0 column (Density row)"
+62-R01,HV,text,1-s2.0-S0167577X16304669-main.md,"Table 1, Mo-0 column (Vickers hardness row)"
+62-R01,sy,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0 column (s0.2 row)"
+62-R01,sy,line plot,_page_3_Figure_2.jpeg,"Fig. 3a, Mo-0 curve"
+62-R01,sy,scatter plot,_page_3_Figure_2.jpeg,"Fig. 3b, Mo-0 point (this work)"
+62-R01,eps,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0 column (fracture strain row)"
+62-R01,eps,text,1-s2.0-S0167577X16304669-main.md,"Sec. 3, line 60"
+62-R01,eps,text,1-s2.0-S0167577X16304669-main.md,Abstract
+62-R01,E,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0 column (E row)"
+62-R01,E,text,1-s2.0-S0167577X16304669-main.md,"Sec. 3, line 70"
+62-R02,rho,text,1-s2.0-S0167577X16304669-main.md,"Table 1, Mo-0.25 column (Density row)"
+62-R02,HV,text,1-s2.0-S0167577X16304669-main.md,"Table 1, Mo-0.25 column (Vickers hardness row)"
+62-R02,sy,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0.25 column (s0.2 row)"
+62-R02,sy,line plot,_page_3_Figure_2.jpeg,"Fig. 3a, Mo-0.25 curve"
+62-R02,sy,scatter plot,_page_3_Figure_2.jpeg,"Fig. 3b, Mo-0.25 point (this work)"
+62-R02,eps,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0.25 column (fracture strain row)"
+62-R02,eps,text,1-s2.0-S0167577X16304669-main.md,"Sec. 3, line 60"
+62-R02,eps,text,1-s2.0-S0167577X16304669-main.md,Abstract
+62-R02,E,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0.25 column (E row)"
+62-R02,E,text,1-s2.0-S0167577X16304669-main.md,"Sec. 3, line 70"
+62-R03,rho,text,1-s2.0-S0167577X16304669-main.md,"Table 1, Mo-0.5 column (Density row)"
+62-R03,HV,text,1-s2.0-S0167577X16304669-main.md,"Table 1, Mo-0.5 column (Vickers hardness row)"
+62-R03,sy,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0.5 column (s0.2 row)"
+62-R03,sy,line plot,_page_3_Figure_2.jpeg,"Fig. 3a, Mo-0.5 curve"
+62-R03,sy,scatter plot,_page_3_Figure_2.jpeg,"Fig. 3b, Mo-0.5 point (this work)"
+62-R03,eps,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0.5 column (fracture strain row)"
+62-R03,eps,text,1-s2.0-S0167577X16304669-main.md,"Sec. 3, line 60"
+62-R03,eps,text,1-s2.0-S0167577X16304669-main.md,Abstract
+62-R03,E,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0.5 column (E row)"
+62-R03,E,text,1-s2.0-S0167577X16304669-main.md,"Sec. 3, line 70"
+62-R04,rho,text,1-s2.0-S0167577X16304669-main.md,"Table 1, Mo-0.75 column (Density row)"
+62-R04,HV,text,1-s2.0-S0167577X16304669-main.md,"Table 1, Mo-0.75 column (Vickers hardness row)"
+62-R04,sy,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0.75 column (s0.2 row)"
+62-R04,sy,line plot,_page_3_Figure_2.jpeg,"Fig. 3a, Mo-0.75 curve"
+62-R04,sy,scatter plot,_page_3_Figure_2.jpeg,"Fig. 3b, Mo-0.75 point (this work)"
+62-R04,eps,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0.75 column (fracture strain row)"
+62-R04,eps,text,1-s2.0-S0167577X16304669-main.md,"Sec. 3, line 60"
+62-R04,eps,text,1-s2.0-S0167577X16304669-main.md,Abstract
+62-R04,E,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-0.75 column (E row)"
+62-R04,E,text,1-s2.0-S0167577X16304669-main.md,"Sec. 3, line 70"
+62-R05,rho,text,1-s2.0-S0167577X16304669-main.md,"Table 1, Mo-1 column (Density row)"
+62-R05,HV,text,1-s2.0-S0167577X16304669-main.md,"Table 1, Mo-1 column (Vickers hardness row)"
+62-R05,sy,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-1 column (s0.2 row)"
+62-R05,sy,line plot,_page_3_Figure_2.jpeg,"Fig. 3a, Mo-1 curve"
+62-R05,sy,scatter plot,_page_3_Figure_2.jpeg,"Fig. 3b, Mo-1 point (this work)"
+62-R05,eps,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-1 column (fracture strain row)"
+62-R05,eps,line plot,_page_3_Figure_2.jpeg,"Fig. 3a, Mo-1 curve"
+62-R05,E,text,1-s2.0-S0167577X16304669-main.md,"Table 3, Mo-1 column (E row)"
+62-R05,E,text,1-s2.0-S0167577X16304669-main.md,"Sec. 3, line 70"
+63-R01,rho,text,1-s2.0-S0966979515000643-main.md,"Sec. 3.1, line 72"
+63-R01,rho,text,1-s2.0-S0966979515000643-main.md,"Table 1, HfMoTaTiZr column (Density row)"
+63-R01,HV,text,1-s2.0-S0966979515000643-main.md,"Sec. 3.1, line 74"
+63-R01,HV,text,1-s2.0-S0966979515000643-main.md,"Table 1, HfMoTaTiZr column (Vickers hardness row)"
+63-R01,HV,text,1-s2.0-S0966979515000643-main.md,"Sec. 2 Experimental procedures, line 52"
+63-R01,sy,text,1-s2.0-S0966979515000643-main.md,"Table 3, HfMoTaTiZr 25 C row (yield strength column)"
+63-R01,sy,text,1-s2.0-S0966979515000643-main.md,Sec. 3.3
+63-R01,sy,line plot,_page_3_Figure_2.jpeg,Fig. 3a RT curve
+63-R01,smax,text,1-s2.0-S0966979515000643-main.md,"Sec. 3.3, line 104"
+63-R01,smax,line plot,_page_3_Figure_2.jpeg,Fig. 3a RT curve
+63-R01,eps,text,1-s2.0-S0966979515000643-main.md,"Table 3, HfMoTaTiZr 25 C row (fracture strain column)"
+63-R01,eps,text,1-s2.0-S0966979515000643-main.md,"Sec. 3.3, line 104"
+63-R05,rho,text,1-s2.0-S0966979515000643-main.md,"Sec. 3.1, line 72"
+63-R05,rho,text,1-s2.0-S0966979515000643-main.md,"Table 1, HfMoNbTaTiZr column (Density row)"
+63-R05,HV,text,1-s2.0-S0966979515000643-main.md,"Sec. 3.1, line 74"
+63-R05,HV,text,1-s2.0-S0966979515000643-main.md,"Table 1, HfMoNbTaTiZr column (Vickers hardness row)"
+63-R05,HV,text,1-s2.0-S0966979515000643-main.md,"Sec. 2 Experimental procedures, line 52"
+63-R05,sy,text,1-s2.0-S0966979515000643-main.md,"Table 3, HfMoNbTaTiZr 25 C row (yield strength column)"
+63-R05,sy,text,1-s2.0-S0966979515000643-main.md,Sec. 3.3
+63-R05,sy,line plot,_page_3_Figure_2.jpeg,Fig. 3b RT curve
+63-R05,smax,text,1-s2.0-S0966979515000643-main.md,"Sec. 3.3, line 104"
+63-R05,smax,line plot,_page_3_Figure_2.jpeg,Fig. 3b RT curve
+63-R05,eps,text,1-s2.0-S0966979515000643-main.md,"Table 3, HfMoNbTaTiZr 25 C row (fracture strain column)"
+63-R05,eps,text,1-s2.0-S0966979515000643-main.md,"Sec. 3.3, line 104"
+64-R01,sy,text,1-s2.0-S0261306915002575-main.md,"Table 2, 296-C column (sigma_0.2 row)"
+64-R01,sy,text,1-s2.0-S0261306915002575-main.md,Abstract / Conclusions item (3)-(4)
+64-R01,sy,line plot,_page_3_Figure_4.jpeg,Fig. 5a As-cast curve
+64-R01,smax,text,1-s2.0-S0261306915002575-main.md,"Table 2, 296-C column (sigma_p row)"
+64-R01,smax,line plot,_page_3_Figure_4.jpeg,Fig. 5a As-cast curve
+64-R01,eps,text,1-s2.0-S0261306915002575-main.md,"Table 2, 296-C column (delta row)"
+64-R01,eps,line plot,_page_3_Figure_4.jpeg,Fig. 5a As-cast curve
+64-R02,sy,text,1-s2.0-S0261306915002575-main.md,"Table 2, 296-H column (sigma_0.2 row)"
+64-R02,sy,text,1-s2.0-S0261306915002575-main.md,Abstract / Conclusions item (3)-(4)
+64-R02,sy,line plot,_page_3_Figure_4.jpeg,Fig. 5a As-homogenized curve
+64-R02,smax,text,1-s2.0-S0261306915002575-main.md,"Table 2, 296-H column (sigma_p row)"
+64-R02,smax,line plot,_page_3_Figure_4.jpeg,Fig. 5a As-homogenized curve
+64-R02,eps,text,1-s2.0-S0261306915002575-main.md,"Table 2, 296-H column (delta row)"
+64-R02,eps,line plot,_page_3_Figure_4.jpeg,Fig. 5a As-homogenized curve
+65-R01,rho,text,1-s2.0-S0167577X16304141-main.md,"Sec. 3, line 87 / Conclusions"
+65-R01,rho,text,1-s2.0-S0167577X16304141-main.md,Abstract
+65-R01,HV,text,1-s2.0-S0167577X16304141-main.md,"Sec. 3, line 87"
+65-R01,HV,text,1-s2.0-S0167577X16304141-main.md,Conclusions
+65-R01,HV,text,1-s2.0-S0167577X16304141-main.md,"Sec. 2 Experimental procedures, line 48"
+65-R01,sy,text,1-s2.0-S0167577X16304141-main.md,"Abstract / Sec. 3, line 89"
+65-R01,sy,line plot,_page_1_Figure_11.jpeg,Fig. 2a 20 C curve
+65-R01,smax,text,1-s2.0-S0167577X16304141-main.md,"Sec. 3, line 89"
+65-R01,smax,line plot,_page_1_Figure_11.jpeg,Fig. 2a 20 C curve
+65-R01,eps,text,1-s2.0-S0167577X16304141-main.md,"Abstract / Sec. 3, line 89"
+65-R01,eps,line plot,_page_1_Figure_11.jpeg,Fig. 2a 20 C curve
+66-R01,rho,text,MSF.849.76.md,"Sec. Hardness and density, line 98"
+66-R01,rho,text,MSF.849.76.md,"Table 3, Alloy exp. column"
+66-R01,HV,text,MSF.849.76.md,"Sec. Hardness and density, line 89"
+66-R01,HV,text,MSF.849.76.md,"Table 3, (as cast) column"
+66-R01,HV,text,MSF.849.76.md,"Experimental Procedures, line 31"
+66-R01,HV,text,MSF.849.76.md,Conclusions
+66-R01,sy,text,MSF.849.76.md,"Table 4, as-cast 273 K row (Yield strength column)"
+66-R01,sy,line plot,_page_5_Figure_4.jpeg,Fig. 6 298 K curve
+66-R01,smax,text,MSF.849.76.md,"Table 4, as-cast 273 K row (Peak stress column)"
+66-R01,smax,line plot,_page_5_Figure_4.jpeg,Fig. 6 298 K curve
+66-R01,eps,text,MSF.849.76.md,"Table 4, as-cast 273 K row (Fracture strain column)"
+66-R01,eps,line plot,_page_5_Figure_4.jpeg,Fig. 6 298 K curve
+66-R04,rho,text,MSF.849.76.md,"Sec. Hardness and density, line 98"
+66-R04,rho,text,MSF.849.76.md,"Table 3, Alloy exp. column"
+66-R04,HV,text,MSF.849.76.md,"Sec. Hardness and density, line 89"
+66-R04,HV,text,MSF.849.76.md,"Table 3, (annealed) column"
+66-R04,HV,text,MSF.849.76.md,"Experimental Procedures, line 31"
+66-R04,HV,text,MSF.849.76.md,Conclusions
+66-R04,sy,text,MSF.849.76.md,"Table 4, annealed 273 K row (Yield strength column)"
+66-R04,sy,line plot,_page_6_Figure_6.jpeg,Fig. 7 298 K curve
+66-R04,smax,text,MSF.849.76.md,"Table 4, annealed 273 K row (Peak stress column)"
+66-R04,smax,line plot,_page_6_Figure_6.jpeg,Fig. 7 298 K curve
+66-R04,eps,text,MSF.849.76.md,"Table 4, annealed 273 K row (Fracture strain column)"
+66-R04,eps,line plot,_page_6_Figure_6.jpeg,Fig. 7 298 K curve
+67-R01,HV,text,1-s2.0-S1359645416300179-main.md,"Sec. 4.5, line 185"
+67-R01,HV,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R01,sy,text,1-s2.0-S1359645416300179-main.md,"Sec. 4.5, line 185"
+67-R01,sy,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R01,smax,line plot,_page_8_Figure_2.jpeg,"Fig. 8c (engineering stress-strain curves, 0-3000 MPa; pixel-digitized at original resolution)"
+67-R01,eps,text,1-s2.0-S1359645416300179-main.md,"Sec. 4.5, line 185"
+67-R01,eps,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R02,HV,line plot,_page_8_Figure_2.jpeg,"Fig. 8 a (black hardness markers, 0-7000 MPa) (pixel-digitized at original resolution; axis calibration cross-checked against text-stated anchors: 3575/5598 MPa hardness, 1315/2310 MPa yield strength, 21.6/0.35/3.5% peak strain)"
+67-R02,HV,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R02,sy,text,1-s2.0-S1359645416300179-main.md,"Sec. 4.5, line 187"
+67-R02,sy,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R02,smax,line plot,_page_8_Figure_2.jpeg,Fig. 8c (engineering stress-strain curves; pixel-digitized at original resolution)
+67-R02,eps,text,1-s2.0-S1359645416300179-main.md,"Sec. 4.5, line 187"
+67-R02,eps,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R04,HV,text,1-s2.0-S1359645416300179-main.md,"Sec. 4.5, line 185"
+67-R04,HV,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R04,sy,text,1-s2.0-S1359645416300179-main.md,"Sec. 4.5, line 185"
+67-R04,sy,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R04,smax,line plot,_page_8_Figure_2.jpeg,Fig. 8c (engineering stress-strain curves; pixel-digitized at original resolution)
+67-R04,eps,text,1-s2.0-S1359645416300179-main.md,"Sec. 4.5, line 185"
+67-R04,eps,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R05,HV,line plot,_page_8_Figure_2.jpeg,"Fig. 8 a (black hardness markers, 0-7000 MPa) (pixel-digitized at original resolution; axis calibration cross-checked against text-stated anchors: 3575/5598 MPa hardness, 1315/2310 MPa yield strength, 21.6/0.35/3.5% peak strain)"
+67-R05,HV,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R06,HV,line plot,_page_8_Figure_2.jpeg,"Fig. 8 a (black hardness markers, 0-7000 MPa) (pixel-digitized at original resolution; axis calibration cross-checked against text-stated anchors: 3575/5598 MPa hardness, 1315/2310 MPa yield strength, 21.6/0.35/3.5% peak strain)"
+67-R06,HV,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R06,sy,line plot,_page_8_Figure_2.jpeg,"Fig. 8 b (blue yield-strength markers, 0-3000 MPa) (pixel-digitized at original resolution; axis calibration cross-checked against text-stated anchors: 3575/5598 MPa hardness, 1315/2310 MPa yield strength, 21.6/0.35/3.5% peak strain)"
+67-R06,sy,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R06,smax,line plot,_page_8_Figure_2.jpeg,Fig. 8c (engineering stress-strain curves; pixel-digitized at original resolution)
+67-R07,HV,line plot,_page_8_Figure_2.jpeg,"Fig. 8 a (black hardness markers, 0-7000 MPa) (pixel-digitized at original resolution; axis calibration cross-checked against text-stated anchors: 3575/5598 MPa hardness, 1315/2310 MPa yield strength, 21.6/0.35/3.5% peak strain)"
+67-R07,HV,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R07,sy,text,1-s2.0-S1359645416300179-main.md,"Sec. 4.5, line 203"
+67-R07,sy,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+67-R07,smax,line plot,_page_8_Figure_2.jpeg,Fig. 8c (engineering stress-strain curves; pixel-digitized at original resolution)
+67-R07,eps,text,1-s2.0-S1359645416300179-main.md,"Sec. 4.5, line 203"
+67-R07,eps,text,1-s2.0-S1359645416300179-main.md,"Sec. 2 Experiments, line 71"
+68-R01,rho,text,164902_1_online.md,"Sec. III, line 109 and Sec. IV, line 119"
+68-R01,HV,text,164902_1_online.md,"Sec. III, line 75 and Sec. II, line 63"
+68-R01,sy,text,164902_1_online.md,"Sec. III, line 95"
+68-R01,smax,text,164902_1_online.md,"Sec. III, line 95 and Sec. IV, line 119"
+68-R01,eps,text,164902_1_online.md,"Sec. III, line 95 and Sec. IV, line 119"
+69-R01,rho,text,s10853-012-6260-2.md,"Introduction, line 23"
+69-R01,sy,table,s10853-012-6260-2.md,Table 2 (lines 56-62) and Abstract (line 7)
+69-R01,sy,text,s10853-012-6260-2.md,"Experimental procedures, line 38"
+69-R01,eps,text,s10853-012-6260-2.md,Abstract (line 7) and Conclusions (line 250)
+70-R01,rho,text,1-s2.0-S0925838811005536-main.md,"Sec. 3 Results, line 63"
+70-R01,HV,text,1-s2.0-S0925838811005536-main.md,"Sec. 3 Results, line 63 and Sec. 2, line 57"
+70-R01,sy,text,1-s2.0-S0925838811005536-main.md,"Sec. 3 Results, line 65 and Abstract"
+70-R01,eps,text,1-s2.0-S0925838811005536-main.md,"Sec. 3 Results, line 65, Abstract and Conclusions"
+72-R01,HV,text,entropy-18-00189-v2.md,Table 1 (line 70) and Sec. 2 (line 43)
+72-R01,HV,text,entropy-18-00189-v2.md,Abstract (line 21)
+72-R01,sy,text,entropy-18-00189-v2.md,Table 1 (line 71) and Fig. 10
+72-R01,sy,text,entropy-18-00189-v2.md,Sec. 3.3 (line 133) and Abstract
+72-R01,smax,text,entropy-18-00189-v2.md,Sec. 3.3 (line 133)
+72-R01,smax,line plot,_page_6_Figure_4.jpeg,"Fig. 7a (engineering stress-strain curve, RT)"
+72-R01,eps,text,entropy-18-00189-v2.md,Sec. 3.3 (line 133) and Conclusions (line 272)
+73-R01,sy,table,1-s2.0-S0966979511000185-main.md,"Table 2 (lines 69-81), 23 degC row"
+73-R01,sy,text,1-s2.0-S0966979511000185-main.md,"Sec. 2 Experimental procedures, line 43"
+73-R01,smax,text,1-s2.0-S0966979511000185-main.md,Sec. 3.1.1 (line 65)
+73-R01,eps,text,1-s2.0-S0966979511000185-main.md,Table 2 footnote a (line 81) and Sec. 3.1.1 (line 65)
+73-R01,eps,text,1-s2.0-S0966979511000185-main.md,"Sec. 2 Experimental procedures, line 43"
+73-R01,E,text,1-s2.0-S0966979511000185-main.md,Sec. 3.1.1 (line 65)
+73-R08,sy,table,1-s2.0-S0966979511000185-main.md,"Table 3 (lines 91-101), 23 degC row"
+73-R08,sy,text,1-s2.0-S0966979511000185-main.md,"Sec. 2 Experimental procedures, line 43"
+73-R08,smax,text,1-s2.0-S0966979511000185-main.md,Sec. 3.1.2 (line 85)
+73-R08,eps,table,1-s2.0-S0966979511000185-main.md,"Table 3 (lines 91-101), 23 degC row"
+73-R08,eps,text,1-s2.0-S0966979511000185-main.md,"Sec. 2 Experimental procedures, line 43"
+73-R08,E,text,1-s2.0-S0966979511000185-main.md,Sec. 3.1.2 (line 85)
+74-R01,rho,text,74.md,"Table 3, TiZrNbV (M0V10) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R01,sy,table,74.md,"Table 3, TiZrNbV (M0V10) row"
+74-R01,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R01,eps,text,74.md,Sec. 3.5 (line 232)
+74-R01,eps,table,74.md,"Table 3, TiZrNbV (M0V10) row"
+74-R02,rho,text,74.md,"Table 3, TiZrNbVMo0.3 (M3V10) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R02,sy,table,74.md,"Table 3, TiZrNbVMo0.3 (M3V10) row"
+74-R02,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R02,eps,table,74.md,"Table 3, TiZrNbVMo0.3 (M3V10) row"
+74-R02,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R03,rho,text,74.md,"Table 3, TiZrNbVMo0.5 (M5V10) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R03,sy,table,74.md,"Table 3, TiZrNbVMo0.5 (M5V10) row"
+74-R03,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R03,eps,table,74.md,"Table 3, TiZrNbVMo0.5 (M5V10) row"
+74-R03,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R04,rho,text,74.md,"Table 3, TiZrNbVMo0.7 (M7V10) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R04,sy,table,74.md,"Table 3, TiZrNbVMo0.7 (M7V10) row"
+74-R04,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R04,eps,table,74.md,"Table 3, TiZrNbVMo0.7 (M7V10) row"
+74-R04,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R05,rho,text,74.md,"Table 3, TiZrNbVMo1.0 (M10V10) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R05,sy,table,74.md,"Table 3, TiZrNbVMo1.0 (M10V10) row"
+74-R05,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R05,eps,table,74.md,"Table 3, TiZrNbVMo1.0 (M10V10) row"
+74-R05,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R06,rho,text,74.md,"Table 3, TiZrNbVMo1.3 (M13V10) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R06,sy,table,74.md,"Table 3, TiZrNbVMo1.3 (M13V10) row"
+74-R06,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R06,eps,table,74.md,"Table 3, TiZrNbVMo1.3 (M13V10) row"
+74-R06,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R07,rho,text,74.md,"Table 3, TiZrNbVMo1.5 (M15V10) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R07,sy,table,74.md,"Table 3, TiZrNbVMo1.5 (M15V10) row"
+74-R07,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R07,eps,table,74.md,"Table 3, TiZrNbVMo1.5 (M15V10) row"
+74-R07,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R08,rho,text,74.md,"Table 3, TiZrNbVMo1.7 (M17V10) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R08,sy,table,74.md,"Table 3, TiZrNbVMo1.7 (M17V10) row"
+74-R08,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R08,eps,table,74.md,"Table 3, TiZrNbVMo1.7 (M17V10) row"
+74-R08,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R09,rho,text,74.md,"Table 3, TiZrNbVMo2.0 (M20V10) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R09,sy,table,74.md,"Table 3, TiZrNbVMo2.0 (M20V10) row"
+74-R09,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R09,eps,table,74.md,"Table 3, TiZrNbVMo2.0 (M20V10) row"
+74-R09,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R10,rho,text,74.md,"Table 3, TiZrNbV0.3 (M0V3) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R10,sy,table,74.md,"Table 3, TiZrNbV0.3 (M0V3) row"
+74-R10,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R10,eps,table,74.md,"Table 3, TiZrNbV0.3 (M0V3) row"
+74-R10,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R11,rho,text,74.md,"Table 3, TiZrNbV0.3Mo0.1 (M1V3) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R11,sy,table,74.md,"Table 3, TiZrNbV0.3Mo0.1 (M1V3) row"
+74-R11,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R11,eps,table,74.md,"Table 3, TiZrNbV0.3Mo0.1 (M1V3) row"
+74-R11,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R12,rho,text,74.md,"Table 3, TiZrNbV0.3Mo0.3 (M3V3) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R12,sy,table,74.md,"Table 3, TiZrNbV0.3Mo0.3 (M3V3) row"
+74-R12,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R12,eps,text,74.md,Sec. 3.5 (line 232)
+74-R12,eps,table,74.md,"Table 3, TiZrNbV0.3Mo0.3 (M3V3) row"
+74-R13,rho,text,74.md,"Table 3, TiZrNbV0.3Mo0.5 (M5V3) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R13,sy,table,74.md,"Table 3, TiZrNbV0.3Mo0.5 (M5V3) row"
+74-R13,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R13,eps,table,74.md,"Table 3, TiZrNbV0.3Mo0.5 (M5V3) row"
+74-R13,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R14,rho,text,74.md,"Table 3, TiZrNbV0.3Mo0.7 (M7V3) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R14,sy,table,74.md,"Table 3, TiZrNbV0.3Mo0.7 (M7V3) row"
+74-R14,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R14,eps,table,74.md,"Table 3, TiZrNbV0.3Mo0.7 (M7V3) row"
+74-R14,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R15,rho,text,74.md,"Table 3, TiZrNbV0.3Mo1.0 (M10V3) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R15,sy,table,74.md,"Table 3, TiZrNbV0.3Mo1.0 (M10V3) row"
+74-R15,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R15,eps,table,74.md,"Table 3, TiZrNbV0.3Mo1.0 (M10V3) row"
+74-R15,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R16,rho,text,74.md,"Table 3, TiZrNbV0.3Mo1.3 (M13V3) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R16,sy,table,74.md,"Table 3, TiZrNbV0.3Mo1.3 (M13V3) row"
+74-R16,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R16,eps,table,74.md,"Table 3, TiZrNbV0.3Mo1.3 (M13V3) row"
+74-R16,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R17,rho,text,74.md,"Table 3, TiZrNbV0.3Mo1.5 (M15V3) row (rho_mix column); Sec. 3.5 (line 181)"
+74-R17,sy,table,74.md,"Table 3, TiZrNbV0.3Mo1.5 (M15V3) row"
+74-R17,sy,text,74.md,"Sec. 2 Experimental details, line 101"
+74-R17,eps,table,74.md,"Table 3, TiZrNbV0.3Mo1.5 (M15V3) row"
+74-R17,eps,text,74.md,"Sec. 2 Experimental details, line 101"
+75-R01,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_0.2 (black stars, right axis) curve, x = 0.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R01,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_max (red circles, right axis) curve, x = 0.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R01,smax,line plot,_page_4_Figure_1.jpeg,"Fig. 3a (stress-strain curves, x = 0.0)"
+75-R01,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (epsilon_p (blue squares, left axis) curve, x = 0.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R02,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_0.2 (black stars, right axis) curve, x = 0.25; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R02,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_max (red circles, right axis) curve, x = 0.25; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R02,smax,line plot,_page_4_Figure_1.jpeg,"Fig. 3a (stress-strain curves, x = 0.25)"
+75-R02,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (epsilon_p (blue squares, left axis) curve, x = 0.25; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R03,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_0.2 (black stars, right axis) curve, x = 0.5; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R03,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_max (red circles, right axis) curve, x = 0.5; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R03,smax,line plot,_page_4_Figure_1.jpeg,"Fig. 3a (stress-strain curves, x = 0.5)"
+75-R03,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (epsilon_p (blue squares, left axis) curve, x = 0.5; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R04,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_0.2 (black stars, right axis) curve, x = 0.75; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R04,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_max (red circles, right axis) curve, x = 0.75; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R04,smax,line plot,_page_4_Figure_1.jpeg,"Fig. 3a (stress-strain curves, x = 0.75)"
+75-R04,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (epsilon_p (blue squares, left axis) curve, x = 0.75; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R05,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_0.2 (black stars, right axis) curve, x = 1.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R05,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_max (red circles, right axis) curve, x = 1.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R05,smax,line plot,_page_4_Figure_1.jpeg,"Fig. 3a (stress-strain curves, x = 1.0)"
+75-R05,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (epsilon_p (blue squares, left axis) curve, x = 1.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R06,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_0.2 (black stars, right axis) curve, x = 1.5; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R06,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_max (red circles, right axis) curve, x = 1.5; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R06,smax,line plot,_page_4_Figure_1.jpeg,"Fig. 3a (stress-strain curves, x = 1.5)"
+75-R06,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (epsilon_p (blue squares, left axis) curve, x = 1.5; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R07,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_0.2 (black stars, right axis) curve, x = 2.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R07,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_max (red circles, right axis) curve, x = 2.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R07,smax,line plot,_page_4_Figure_1.jpeg,"Fig. 3a (stress-strain curves, x = 2.0)"
+75-R07,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (epsilon_p (blue squares, left axis) curve, x = 2.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R08,sy,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_0.2 (black stars, right axis) curve, x = 3.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R08,smax,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (sigma_max (red circles, right axis) curve, x = 3.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R08,smax,line plot,_page_4_Figure_1.jpeg,"Fig. 3a (stress-strain curves, x = 3.0)"
+75-R08,eps,line plot,_page_4_Figure_2.jpeg,"Fig. 3b (epsilon_p (blue squares, left axis) curve, x = 3.0; pixel-digitized at original resolution; axes: plasticity 18-44 pct left, strength 1200-4000 MPa right)"
+75-R15,sy,text,s11837-012-0366-5.md,Sec. Mechanical Performance (line 122)
+75-R15,sy,text,s11837-012-0366-5.md,"Experimental procedures, line 27"
+75-R15,smax,text,s11837-012-0366-5.md,Sec. Mechanical Performance (line 122)
+75-R15,smax,line plot,_page_7_Figure_2.jpeg,Fig. 10 a (true stress-strain curves)
+75-R15,eps,text,s11837-012-0366-5.md,Sec. Mechanical Performance (line 122)
+76-R01,HV,table,1-s2.0-S0921509316308772-main.md,"Table 2, NbTaTiV (Est/Exp) column"
+76-R01,HV,text,1-s2.0-S0921509316308772-main.md,"Sec. 2, line 53"
+76-R01,sy,table,1-s2.0-S0921509316308772-main.md,"Table 2, NbTaTiV (Est/Exp) column"
+76-R01,sy,text,1-s2.0-S0921509316308772-main.md,"Sec. 2, line 53"
+76-R01,eps,text,1-s2.0-S0921509316308772-main.md,Sec. 3.4 (line 108) and Conclusions (line 240)
+76-R02,HV,table,1-s2.0-S0921509316308772-main.md,"Table 2, NbTaVW (Est/Exp) column"
+76-R02,HV,text,1-s2.0-S0921509316308772-main.md,"Sec. 2, line 53"
+76-R02,sy,table,1-s2.0-S0921509316308772-main.md,"Table 2, NbTaVW (Est/Exp) column"
+76-R02,sy,text,1-s2.0-S0921509316308772-main.md,"Sec. 2, line 53"
+76-R02,eps,text,1-s2.0-S0921509316308772-main.md,Sec. 3.4 (line 108)
+76-R02,eps,line plot,_page_5_Figure_7.jpeg,Fig. 6 (true stress-strain curves)
+76-R03,HV,table,1-s2.0-S0921509316308772-main.md,"Table 2, NbTaTiVW (Est/Exp) column"
+76-R03,HV,text,1-s2.0-S0921509316308772-main.md,"Sec. 2, line 53"
+76-R03,sy,table,1-s2.0-S0921509316308772-main.md,"Table 2, NbTaTiVW (Est/Exp) column"
+76-R03,sy,text,1-s2.0-S0921509316308772-main.md,"Sec. 2, line 53"
+76-R03,eps,text,1-s2.0-S0921509316308772-main.md,Sec. 3.4 (line 108)
+76-R03,eps,line plot,_page_5_Figure_7.jpeg,Fig. 6 (true stress-strain curves)
+77-R01,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Mo0 row"
+77-R01,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R01,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R01,sy,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106)
+77-R01,sy,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R01,eps,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106) and Abstract
+77-R02,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Mo02 row"
+77-R02,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R02,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R02,sy,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106)
+77-R02,sy,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R02,eps,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106) and Abstract
+77-R03,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Mo04 row"
+77-R03,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R03,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R03,eps,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106)
+77-R03,eps,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R04,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Mo06 row"
+77-R04,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R04,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R04,eps,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106)
+77-R05,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Mo08 row"
+77-R05,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R05,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R05,smax,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106)
+77-R05,smax,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R05,eps,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106)
+77-R06,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Mo1/Ni1 row"
+77-R06,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R06,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R06,eps,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106)
+77-R07,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Ni1.2 row"
+77-R07,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R07,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R08,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Ni1.4 row"
+77-R08,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R08,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R09,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Ni1.6 row"
+77-R09,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R09,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R10,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Ni1.8 row"
+77-R10,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R10,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R11,HV,line plot,_page_4_Figure_4.jpeg,"Fig. 5 embedded table, Ni2 row"
+77-R11,HV,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 94) and Conclusions (line 183)
+77-R11,HV,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R11,sy,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106)
+77-R11,sy,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R11,smax,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106)
+77-R11,smax,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+77-R11,eps,text,1-s2.0-S092583881530582X-main.md,Sec. 3.3 (line 106)
+77-R11,eps,text,1-s2.0-S092583881530582X-main.md,"Sec. 2 Experimental, line 58"
+79-R01,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]95Al5 (as-cast)"
+79-R01,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R02,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]95Al5 (heat treated)"
+79-R02,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R02,sy,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 yield strength column, [CuMnNi]95Al5"
+79-R02,sy,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R02,sy,line plot,_page_6_Figure_9.jpeg,"Fig. compression curves (heat treated, [CuMnNi]95Al5)"
+79-R02,eps,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 ductility column and Sec. 4 text, [CuMnNi]95Al5"
+79-R02,eps,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R03,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]90Al10 (as-cast)"
+79-R03,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R04,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]90Al10 (heat treated)"
+79-R04,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R04,sy,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 yield strength column, [CuMnNi]90Al10"
+79-R04,sy,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R04,sy,line plot,_page_6_Figure_9.jpeg,"Fig. compression curves (heat treated, [CuMnNi]90Al10)"
+79-R04,eps,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 ductility column, [CuMnNi]90Al10"
+79-R04,eps,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R05,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]80Al20 (as-cast)"
+79-R05,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R06,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]80Al20 (heat treated)"
+79-R06,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R07,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]75Al25 (as-cast)"
+79-R07,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R08,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]75Al25 (heat treated)"
+79-R08,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R09,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]70Al30 (as-cast)"
+79-R09,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R10,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]70Al30 (heat treated)"
+79-R10,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R11,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]60Al40 (as-cast)"
+79-R11,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R12,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]60Al40 (heat treated)"
+79-R12,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R13,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]95Sn5 (as-cast)"
+79-R13,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R14,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]95Sn5 (heat treated)"
+79-R14,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R14,sy,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 yield strength column, [CuMnNi]95Sn5"
+79-R14,sy,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R14,sy,line plot,_page_8_Figure_2.jpeg,"Fig. compression curves (heat treated, [CuMnNi]95Sn5)"
+79-R14,eps,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 ductility column and Sec. 4 text, [CuMnNi]95Sn5"
+79-R14,eps,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R15,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]90Sn10 (as-cast)"
+79-R15,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R16,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]90Sn10 (heat treated)"
+79-R16,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R16,sy,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 yield strength column, [CuMnNi]90Sn10"
+79-R16,sy,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R16,sy,line plot,_page_8_Figure_2.jpeg,"Fig. compression curves (heat treated, [CuMnNi]90Sn10)"
+79-R16,eps,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 ductility column, [CuMnNi]90Sn10"
+79-R16,eps,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R17,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]80Sn20 (as-cast)"
+79-R17,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R18,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]80Sn20 (heat treated)"
+79-R18,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R19,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]75Sn25 (as-cast)"
+79-R19,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R20,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]75Sn25 (heat treated)"
+79-R20,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R21,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]80Zn20 (as-cast)"
+79-R21,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R22,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]80Zn20 (heat treated)"
+79-R22,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R22,sy,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 yield strength column, [CuMnNi]80Zn20"
+79-R22,sy,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R22,sy,line plot,_page_8_Figure_6.jpeg,"Fig. compression curves (heat treated, [CuMnNi]80Zn20)"
+79-R22,eps,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 ductility column and Sec. 4 text, [CuMnNi]80Zn20"
+79-R22,eps,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R23,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]75Zn25 (as-cast)"
+79-R23,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R24,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]75Zn25 (heat treated)"
+79-R24,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R24,sy,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 yield strength column, [CuMnNi]75Zn25"
+79-R24,sy,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R24,sy,line plot,_page_8_Figure_6.jpeg,"Fig. compression curves (heat treated, [CuMnNi]75Zn25)"
+79-R24,eps,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 ductility column and Sec. 4 text, [CuMnNi]75Zn25"
+79-R24,eps,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R25,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]65Zn35 (as-cast)"
+79-R25,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R26,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]65Zn35 (heat treated)"
+79-R26,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R27,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]60Zn40 (as-cast)"
+79-R27,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R28,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]60Zn40 (heat treated)"
+79-R28,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R29,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]90Al5Sn5 (as-cast)"
+79-R29,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R30,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]90Al5Sn5 (heat treated)"
+79-R30,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R31,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]75Al5Zn20 (as-cast)"
+79-R31,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R32,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]75Al5Zn20 (heat treated)"
+79-R32,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R33,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]60Al5Zn35 (as-cast)"
+79-R33,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R34,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]60Al5Zn35 (heat treated)"
+79-R34,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R35,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]80Al10Zn10 (as-cast)"
+79-R35,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R36,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]80Al10Zn10 (heat treated)"
+79-R36,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R37,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]70Al10Zn20 (as-cast)"
+79-R37,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R38,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]70Al10Zn20 (heat treated)"
+79-R38,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R39,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]75Sn5Zn20 (as-cast)"
+79-R39,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R40,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]75Sn5Zn20 (heat treated)"
+79-R40,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R41,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]60Sn5Zn35 (as-cast)"
+79-R41,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R42,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]60Sn5Zn35 (heat treated)"
+79-R42,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R43,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]70Sn10Zn20 (as-cast)"
+79-R43,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R44,HV,text,1-s2.0-S0925838815306836-main.md,"Tables 1-4 hardness column, [CuMnNi]70Sn10Zn20 (heat treated)"
+79-R44,HV,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R45,sy,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 yield strength column, CuMnNi (ternary base)"
+79-R45,sy,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)
+79-R45,sy,line plot,_page_6_Figure_9.jpeg,"Fig. compression curves (heat treated, CuMnNi (ternary base))"
+79-R45,eps,text,1-s2.0-S0925838815306836-main.md,"Tables 1-3 ductility column and Sec. 4 text, CuMnNi (ternary base)"
+79-R45,eps,text,1-s2.0-S0925838815306836-main.md,Sec. 3.3 Mechanical testing (line 161)

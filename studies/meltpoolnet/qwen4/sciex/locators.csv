@@ -1,0 +1,1862 @@
+row_id,field,modality,file,locator
+1/file1/0,Power,text,file1.md,chunk L50.1
+1/file1/0,Velocity,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/0,layer thickness,text,file1.md,chunk L50.2
+1/file1/0,Hatch spacing,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/0,depth of meltpool,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/0,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/0,d/w,derived,derived,derived from evidenced operands
+1/file1/0,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/0,E (J/mm3),derived,derived,derived from evidenced operands
+1/file1/1,Power,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/1,Velocity,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/1,layer thickness,text,file1.md,chunk L50.2
+1/file1/1,Hatch spacing,table,file1.md,Table 1 row Sample 6
+1/file1/1,depth of meltpool,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/1,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/1,d/w,derived,derived,derived from evidenced operands
+1/file1/1,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/1,E (J/mm3),derived,derived,derived from evidenced operands
+1/file1/2,Power,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/2,Velocity,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/2,layer thickness,text,file1.md,chunk L50.2
+1/file1/2,Hatch spacing,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/2,depth of meltpool,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/2,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/2,d/w,derived,derived,derived from evidenced operands
+1/file1/2,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/2,E (J/mm3),derived,derived,derived from evidenced operands
+1/file1/3,Power,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/3,Velocity,table,file1.md,chunk L58.2 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/3,layer thickness,text,file1.md,chunk L50.2
+1/file1/3,Hatch spacing,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/3,depth of meltpool,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/3,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/3,d/w,derived,derived,derived from evidenced operands
+1/file1/3,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/3,E (J/mm3),derived,derived,derived from evidenced operands
+1/file1/4,Power,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/4,Velocity,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/4,layer thickness,text,file1.md,chunk L50.2
+1/file1/4,Hatch spacing,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/4,depth of meltpool,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/4,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/4,d/w,derived,derived,derived from evidenced operands
+1/file1/4,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/4,E (J/mm3),table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/5,Power,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/5,Velocity,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/5,layer thickness,text,file1.md,chunk L50.2
+1/file1/5,Hatch spacing,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/5,depth of meltpool,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/5,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/5,d/w,derived,derived,derived from evidenced operands
+1/file1/5,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/5,E (J/mm3),derived,derived,derived from evidenced operands
+1/file1/6,Power,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/6,Velocity,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/6,layer thickness,text,file1.md,chunk L50.2
+1/file1/6,Hatch spacing,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/6,depth of meltpool,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/6,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/6,d/w,derived,derived,derived from evidenced operands
+1/file1/6,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/6,E (J/mm3),derived,derived,derived from evidenced operands
+1/file1/7,Power,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/7,Velocity,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/7,layer thickness,text,file1.md,chunk L50.2
+1/file1/7,Hatch spacing,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/7,depth of meltpool,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/7,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/7,d/w,derived,derived,derived from evidenced operands
+1/file1/7,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/7,E (J/mm3),derived,derived,derived from evidenced operands
+1/file1/8,Power,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/8,Velocity,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/8,layer thickness,text,file1.md,chunk L50.2
+1/file1/8,Hatch spacing,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/8,depth of meltpool,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/8,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/8,d/w,derived,derived,derived from evidenced operands
+1/file1/8,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/8,E (J/mm3),derived,derived,derived from evidenced operands
+1/file1/9,Power,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/9,Velocity,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/9,layer thickness,text,file1.md,chunk L50.2
+1/file1/9,Hatch spacing,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/9,depth of meltpool,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/9,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/9,d/w,derived,derived,derived from evidenced operands
+1/file1/9,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/9,E (J/mm3),derived,derived,derived from evidenced operands
+1/file1/10,Power,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/10,Velocity,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/10,layer thickness,text,file1.md,chunk L50.2
+1/file1/10,Hatch spacing,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/10,depth of meltpool,table,file1.md,chunk L58.0 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/10,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/10,d/w,derived,derived,derived from evidenced operands
+1/file1/10,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/10,E (J/mm3),derived,derived,derived from evidenced operands
+1/file1/11,Power,table,file1.md,chunk L58.1 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/11,Velocity,table,file1.md,chunk L58.2 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/11,layer thickness,text,file1.md,chunk L50.2
+1/file1/11,Hatch spacing,table,file1.md,chunk L58.2 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/11,depth of meltpool,table,file1.md,chunk L58.2 (#### *2.2. Synchrotron-based micro-tomography*)
+1/file1/11,width of melt pool,derived,derived,derived from evidenced operands
+1/file1/11,d/w,derived,derived,derived from evidenced operands
+1/file1/11,E (J/mm),derived,derived,derived from evidenced operands
+1/file1/11,E (J/mm3),derived,derived,derived from evidenced operands
+10/file10/0,Power,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/0,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/0,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/0,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/1,Power,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/1,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/1,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/1,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/2,Power,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/2,Velocity,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/2,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/2,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/3,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/3,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/3,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/3,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/4,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/4,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/4,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/4,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/5,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/5,Velocity,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/5,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/5,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/6,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/6,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/6,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/6,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/7,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/7,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/7,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/7,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/8,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/8,Velocity,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/8,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/8,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/9,Power,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/9,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/9,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/9,width of melt pool,line_plot,_page_4_Figure_9.jpeg,FIG/_page_4_Figure_9.jpeg — Fig. 6 Experimental melt pool widths as a function of processing condition laser power and speed
+10/file10/9,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/10,Power,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/10,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/10,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/10,width of melt pool,line_plot,_page_4_Figure_9.jpeg,FIG/_page_4_Figure_9.jpeg — Fig. 6 Experimental melt pool widths as a function of processing condition laser power and speed
+10/file10/10,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/11,Power,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/11,Velocity,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/11,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/11,width of melt pool,line_plot,_page_4_Figure_9.jpeg,FIG/_page_4_Figure_9.jpeg — Fig. 6 Experimental melt pool widths as a function of processing condition laser power and speed
+10/file10/11,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/12,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/12,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/12,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/12,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/13,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/13,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/13,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/13,width of melt pool,line_plot,_page_4_Figure_9.jpeg,FIG/_page_4_Figure_9.jpeg — Fig. 6 Experimental melt pool widths as a function of processing condition laser power and speed
+10/file10/13,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/14,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/14,Velocity,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/14,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/14,width of melt pool,line_plot,_page_4_Figure_9.jpeg,FIG/_page_4_Figure_9.jpeg — Fig. 6 Experimental melt pool widths as a function of processing condition laser power and speed
+10/file10/14,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/15,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/15,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/15,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/15,width of melt pool,line_plot,_page_4_Figure_9.jpeg,FIG/_page_4_Figure_9.jpeg — Fig. 6 Experimental melt pool widths as a function of processing condition laser power and speed
+10/file10/15,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/16,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/16,Velocity,table,file10.md,chunk L53.0 (## 2.3 Modeling approach)
+10/file10/16,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/16,width of melt pool,line_plot,_page_4_Figure_9.jpeg,FIG/_page_4_Figure_9.jpeg — Fig. 6 Experimental melt pool widths as a function of processing condition laser power and speed
+10/file10/16,E (J/mm),derived,derived,derived from evidenced operands
+10/file10/17,Power,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/17,Velocity,table,file10.md,chunk L53.1 (## 2.3 Modeling approach)
+10/file10/17,beam D,text,file10.md,"chunk L170.0 (NOT committed - model spot diameter 70 um, pending confirmation as process parameter)"
+10/file10/17,width of melt pool,line_plot,_page_4_Figure_9.jpeg,FIG/_page_4_Figure_9.jpeg — Fig. 6 Experimental melt pool widths as a function of processing condition laser power and speed
+10/file10/17,E (J/mm),derived,derived,derived from evidenced operands
+11/file11/0,Velocity,table,file11.md,chunk L104.3 (## 3.1 Melt pool characteristics)
+11/file11/0,layer thickness,table,file11.md,"chunks L104.3, L83.2"
+11/file11/1,Power,table,file11.md,chunk L104.3 (## 3.1 Melt pool characteristics)
+11/file11/1,Velocity,table,file11.md,chunk L104.3 (## 3.1 Melt pool characteristics)
+11/file11/1,layer thickness,table,file11.md,"chunks L104.3, L83.2"
+11/file11/1,E (J/mm),derived,derived,derived from evidenced operands
+11/file11/1,E (J/mm3),table,file11.md,chunk L104.3 (## 3.1 Melt pool characteristics)
+11/file11/2,Power,table,file11.md,chunk L104.3 (## 3.1 Melt pool characteristics)
+11/file11/2,Velocity,table,file11.md,chunk L104.3 (## 3.1 Melt pool characteristics)
+11/file11/2,layer thickness,table,file11.md,"chunks L104.3, L83.2"
+11/file11/2,E (J/mm),derived,derived,derived from evidenced operands
+11/file11/2,E (J/mm3),table,file11.md,chunk L104.3 (## 3.1 Melt pool characteristics)
+11/file11/3,Power,table,file11.md,chunk L104.3 (## 3.1 Melt pool characteristics)
+11/file11/3,Velocity,table,file11.md,chunk L104.3 (## 3.1 Melt pool characteristics)
+11/file11/3,layer thickness,table,file11.md,"chunks L104.3, L83.2"
+11/file11/3,E (J/mm),derived,derived,derived from evidenced operands
+11/file11/3,E (J/mm3),table,file11.md,chunk L104.3 (## 3.1 Melt pool characteristics)
+11/file11/4,Power,table,file11.md,chunk L83.2 (## 3.1 Melt pool characteristics)
+11/file11/4,Velocity,table,file11.md,chunk L83.2 (## 3.1 Melt pool characteristics)
+11/file11/4,layer thickness,table,file11.md,"chunks L104.3, L83.2"
+11/file11/4,E (J/mm),derived,derived,derived from evidenced operands
+11/file11/4,E (J/mm3),table,file11.md,chunk L83.2 (## 3.1 Melt pool characteristics)
+12/file12/0,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/0,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/0,layer thickness,text,file12.md,chunk L65.0
+12/file12/0,beam D,text,file12.md,chunk L65.0
+12/file12/0,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/0,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/0,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/0,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/0,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/0,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/0,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/0,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/0,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/0,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/1,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/1,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/1,layer thickness,text,file12.md,chunk L65.0
+12/file12/1,beam D,text,file12.md,chunk L65.0
+12/file12/1,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/1,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/1,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/1,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/1,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/1,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/1,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/1,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/1,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/1,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/2,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/2,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/2,layer thickness,text,file12.md,chunk L65.0
+12/file12/2,beam D,text,file12.md,chunk L65.0
+12/file12/2,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/2,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/2,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/2,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/2,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/2,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/2,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/2,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/2,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/2,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/3,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/3,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/3,layer thickness,text,file12.md,chunk L65.0
+12/file12/3,beam D,text,file12.md,chunk L65.0
+12/file12/3,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/3,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/3,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/3,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/3,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/3,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/3,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/3,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/3,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/3,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/4,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/4,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/4,layer thickness,text,file12.md,chunk L65.0
+12/file12/4,beam D,text,file12.md,chunk L65.0
+12/file12/4,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/4,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/4,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/4,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/4,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/4,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/4,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/4,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/4,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/4,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/5,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/5,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/5,layer thickness,text,file12.md,chunk L65.0
+12/file12/5,beam D,text,file12.md,chunk L65.0
+12/file12/5,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/5,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/5,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/5,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/5,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/5,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/5,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/5,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/5,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/5,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/6,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/6,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/6,layer thickness,text,file12.md,chunk L65.0
+12/file12/6,beam D,text,file12.md,chunk L65.0
+12/file12/6,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/6,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/6,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/6,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/6,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/6,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/6,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/6,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/6,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/6,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/7,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/7,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/7,layer thickness,text,file12.md,chunk L65.0
+12/file12/7,beam D,text,file12.md,chunk L65.0
+12/file12/7,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/7,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/7,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/7,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/7,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/7,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/7,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/7,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/7,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/7,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/8,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/8,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/8,layer thickness,text,file12.md,chunk L65.0
+12/file12/8,beam D,text,file12.md,chunk L65.0
+12/file12/8,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/8,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/8,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/8,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/8,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/8,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/8,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/8,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/8,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/8,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/9,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/9,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/9,layer thickness,text,file12.md,chunk L65.0
+12/file12/9,beam D,text,file12.md,chunk L65.0
+12/file12/9,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/9,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/9,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/9,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/9,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/9,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/9,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/9,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/9,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/9,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/10,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/10,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/10,layer thickness,text,file12.md,chunk L65.0
+12/file12/10,beam D,text,file12.md,chunk L65.0
+12/file12/10,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/10,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/10,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/10,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/10,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/10,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/10,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/10,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/10,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/10,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/11,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/11,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/11,layer thickness,text,file12.md,chunk L65.0
+12/file12/11,beam D,text,file12.md,chunk L65.0
+12/file12/11,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/11,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/11,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/11,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/11,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/11,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/11,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/11,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/11,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/11,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/12,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/12,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/12,layer thickness,text,file12.md,chunk L65.0
+12/file12/12,beam D,text,file12.md,chunk L65.0
+12/file12/12,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/12,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/12,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/12,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/12,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/12,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/12,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/12,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/12,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/12,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/13,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/13,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/13,layer thickness,text,file12.md,chunk L65.0
+12/file12/13,beam D,text,file12.md,chunk L65.0
+12/file12/13,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/13,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/13,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/13,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/13,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/13,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/13,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/13,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/13,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/13,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/14,Power,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/14,Velocity,table,file12.md,chunk L111.0 (#### 3.1. Melting regime change under a constant IED level)
+12/file12/14,layer thickness,text,file12.md,chunk L65.0
+12/file12/14,beam D,text,file12.md,chunk L65.0
+12/file12/14,E (J/mm),derived,derived,derived from evidenced operands
+12/file12/14,Zn (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/14,Mg (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/14,Si (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/14,Ti (wt%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/14,V (wt%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/14,Ni (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/14,Cr (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/file12/14,Fe (wt.%),table,file12.md,chunk L79.0 (#### 2.1. Experimental approach and materials)
+12/file12/14,Mn (wt.%),table,file12.md,chunk L79.1 (#### 2.1. Experimental approach and materials)
+12/supp12/0,Power,text,supp12.md,chunk L43.0 (#### **Supplementary Figure 1**)
+12/supp12/0,Velocity,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/0,depth of meltpool,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/0,width of melt pool,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/0,length of melt pool,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/0,d/w,derived,derived,derived from evidenced operands
+12/supp12/0,l/w,derived,derived,derived from evidenced operands
+12/supp12/0,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/0,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/0,melting T,derived,supp12.md,chunk L102.0
+12/supp12/1,Power,text,supp12.md,chunk L43.0 (#### **Supplementary Figure 1**)
+12/supp12/1,Velocity,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/1,depth of meltpool,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/1,width of melt pool,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/1,length of melt pool,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/1,d/w,derived,derived,derived from evidenced operands
+12/supp12/1,l/w,derived,derived,derived from evidenced operands
+12/supp12/1,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/1,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/1,melting T,derived,supp12.md,chunk L102.0
+12/supp12/2,Power,text,supp12.md,chunk L43.0 (#### **Supplementary Figure 1**)
+12/supp12/2,Velocity,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/2,width of melt pool,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/2,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/2,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/2,melting T,derived,supp12.md,chunk L102.0
+12/supp12/3,Power,text,supp12.md,chunk L47.0 (#### **Supplementary Figure 1**)
+12/supp12/3,Velocity,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/3,depth of meltpool,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/3,width of melt pool,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/3,length of melt pool,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/3,d/w,derived,derived,derived from evidenced operands
+12/supp12/3,l/w,derived,derived,derived from evidenced operands
+12/supp12/3,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/3,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/3,melting T,derived,supp12.md,chunk L102.0
+12/supp12/4,Power,text,supp12.md,chunk L47.0 (#### **Supplementary Figure 1**)
+12/supp12/4,Velocity,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/4,depth of meltpool,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/4,width of melt pool,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/4,length of melt pool,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/4,d/w,derived,derived,derived from evidenced operands
+12/supp12/4,l/w,derived,derived,derived from evidenced operands
+12/supp12/4,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/4,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/4,melting T,derived,supp12.md,chunk L102.0
+12/supp12/5,Power,text,supp12.md,chunk L47.0 (#### **Supplementary Figure 1**)
+12/supp12/5,Velocity,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/5,depth of meltpool,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/5,width of melt pool,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/5,length of melt pool,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/5,d/w,derived,derived,derived from evidenced operands
+12/supp12/5,l/w,derived,derived,derived from evidenced operands
+12/supp12/5,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/5,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/5,melting T,derived,supp12.md,chunk L102.0
+12/supp12/6,Power,text,supp12.md,chunk L51.0 (#### **Supplementary Figure 1**)
+12/supp12/6,Velocity,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/6,depth of meltpool,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/6,width of melt pool,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/6,length of melt pool,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/6,d/w,derived,derived,derived from evidenced operands
+12/supp12/6,l/w,derived,derived,derived from evidenced operands
+12/supp12/6,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/6,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/6,melting T,derived,supp12.md,chunk L102.0
+12/supp12/7,Power,text,supp12.md,chunk L51.0 (#### **Supplementary Figure 1**)
+12/supp12/7,Velocity,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/7,depth of meltpool,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/7,width of melt pool,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/7,length of melt pool,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/7,d/w,derived,derived,derived from evidenced operands
+12/supp12/7,l/w,derived,derived,derived from evidenced operands
+12/supp12/7,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/7,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/7,melting T,derived,supp12.md,chunk L102.0
+12/supp12/8,Power,text,supp12.md,chunk L51.0 (#### **Supplementary Figure 1**)
+12/supp12/8,Velocity,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/8,depth of meltpool,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/8,width of melt pool,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/8,length of melt pool,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/8,d/w,derived,derived,derived from evidenced operands
+12/supp12/8,l/w,derived,derived,derived from evidenced operands
+12/supp12/8,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/8,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/8,melting T,derived,supp12.md,chunk L102.0
+12/supp12/9,Power,text,supp12.md,chunk L55.0 (#### **Supplementary Figure 1**)
+12/supp12/9,Velocity,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/9,depth of meltpool,line_plot,_page_5_Figure_1.jpeg,FIG/_page_5_Figure_1.jpeg — Supplementary Figure 5 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/9,width of melt pool,line_plot,_page_5_Figure_1.jpeg,FIG/_page_5_Figure_1.jpeg — Supplementary Figure 5 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/9,length of melt pool,line_plot,_page_5_Figure_1.jpeg,FIG/_page_5_Figure_1.jpeg — Supplementary Figure 5 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/9,d/w,derived,derived,derived from evidenced operands
+12/supp12/9,l/w,derived,derived,derived from evidenced operands
+12/supp12/9,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/9,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/9,melting T,derived,supp12.md,chunk L102.0
+12/supp12/10,Power,text,supp12.md,chunk L55.0 (#### **Supplementary Figure 1**)
+12/supp12/10,Velocity,line_plot,_page_3_Figure_1.jpeg,FIG/_page_3_Figure_1.jpeg — Supplementary Figure 3 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/10,depth of meltpool,line_plot,_page_2_Figure_1.jpeg,FIG/_page_2_Figure_1.jpeg — Supplementary Figure 2 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/10,width of melt pool,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/10,length of melt pool,line_plot,_page_5_Figure_1.jpeg,FIG/_page_5_Figure_1.jpeg — Supplementary Figure 5 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/10,d/w,derived,derived,derived from evidenced operands
+12/supp12/10,l/w,derived,derived,derived from evidenced operands
+12/supp12/10,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/10,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/10,melting T,derived,supp12.md,chunk L102.0
+12/supp12/11,Power,text,supp12.md,chunk L55.0 (#### **Supplementary Figure 1**)
+12/supp12/11,Velocity,line_plot,_page_5_Figure_1.jpeg,FIG/_page_5_Figure_1.jpeg — Supplementary Figure 5 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/11,depth of meltpool,line_plot,_page_5_Figure_1.jpeg,FIG/_page_5_Figure_1.jpeg — Supplementary Figure 5 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/11,width of melt pool,line_plot,_page_5_Figure_1.jpeg,FIG/_page_5_Figure_1.jpeg — Supplementary Figure 5 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/11,length of melt pool,line_plot,_page_5_Figure_1.jpeg,FIG/_page_5_Figure_1.jpeg — Supplementary Figure 5 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/11,d/w,derived,derived,derived from evidenced operands
+12/supp12/11,l/w,derived,derived,derived from evidenced operands
+12/supp12/11,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/11,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/11,melting T,derived,supp12.md,chunk L102.0
+12/supp12/12,Power,text,supp12.md,chunk L59.0 (#### **Supplementary Figure 1**)
+12/supp12/12,Velocity,line_plot,_page_6_Figure_1.jpeg,FIG/_page_6_Figure_1.jpeg — Supplementary Figure 6 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/12,depth of meltpool,line_plot,_page_5_Figure_1.jpeg,FIG/_page_5_Figure_1.jpeg — Supplementary Figure 5 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/12,width of melt pool,line_plot,_page_6_Figure_1.jpeg,FIG/_page_6_Figure_1.jpeg — Supplementary Figure 6 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/12,length of melt pool,line_plot,_page_6_Figure_1.jpeg,FIG/_page_6_Figure_1.jpeg — Supplementary Figure 6 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/12,d/w,derived,derived,derived from evidenced operands
+12/supp12/12,l/w,derived,derived,derived from evidenced operands
+12/supp12/12,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/12,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/12,melting T,derived,supp12.md,chunk L102.0
+12/supp12/13,Power,text,supp12.md,chunk L59.0 (#### **Supplementary Figure 1**)
+12/supp12/13,Velocity,line_plot,_page_4_Figure_1.jpeg,FIG/_page_4_Figure_1.jpeg — Supplementary Figure 4 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/13,depth of meltpool,line_plot,_page_6_Figure_1.jpeg,FIG/_page_6_Figure_1.jpeg — Supplementary Figure 6 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/13,width of melt pool,line_plot,_page_6_Figure_1.jpeg,FIG/_page_6_Figure_1.jpeg — Supplementary Figure 6 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/13,d/w,derived,derived,derived from evidenced operands
+12/supp12/13,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/13,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/13,melting T,derived,supp12.md,chunk L102.0
+12/supp12/14,Power,text,supp12.md,chunk L59.0 (#### **Supplementary Figure 1**)
+12/supp12/14,Velocity,line_plot,_page_6_Figure_1.jpeg,FIG/_page_6_Figure_1.jpeg — Supplementary Figure 6 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/14,depth of meltpool,line_plot,_page_6_Figure_1.jpeg,FIG/_page_6_Figure_1.jpeg — Supplementary Figure 6 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/14,width of melt pool,line_plot,_page_6_Figure_1.jpeg,FIG/_page_6_Figure_1.jpeg — Supplementary Figure 6 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/14,length of melt pool,line_plot,_page_6_Figure_1.jpeg,FIG/_page_6_Figure_1.jpeg — Supplementary Figure 6 | Melt pool dimensions and dimension ratios as functions of laser scan speed under a constant las
+12/supp12/14,d/w,derived,derived,derived from evidenced operands
+12/supp12/14,l/w,derived,derived,derived from evidenced operands
+12/supp12/14,E (J/mm),derived,derived,derived from evidenced operands
+12/supp12/14,Cp,text,supp12.md,chunk L102.0 (#### Supplementary Note 1 | Melting efficiency variation under constant *IED* levels)
+12/supp12/14,melting T,derived,supp12.md,chunk L102.0
+13/file13/0,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/0,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/1,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/1,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/2,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/2,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/3,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/3,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/4,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/4,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/5,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/5,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/6,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/6,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/7,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/7,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/8,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/8,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/9,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/9,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/10,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/10,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/11,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/11,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/12,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/12,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/13,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/13,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/14,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/14,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/15,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/15,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/16,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/16,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/17,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/17,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/18,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/18,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/19,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/19,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/20,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/20,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/21,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/21,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/22,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/22,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/23,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/23,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/24,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/24,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/25,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/25,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/26,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/26,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/27,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/27,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/28,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/28,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/29,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/29,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/30,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/30,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/31,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/31,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/32,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/32,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/33,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/33,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/34,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/34,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/35,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/35,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/36,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/36,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/37,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/37,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/38,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/38,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/39,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/39,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/40,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/40,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/41,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/41,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/42,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/42,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/43,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/43,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/44,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/44,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/45,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/45,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/46,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/46,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/47,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/47,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/48,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/48,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/49,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/49,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/50,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/50,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/51,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/51,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/52,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/52,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/53,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/53,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/54,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/54,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/55,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/55,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/56,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/56,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/57,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/57,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/58,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/58,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/59,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/59,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/60,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/60,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/61,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/61,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/62,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/62,minimum absorptivity,table,file13.md,chunk L41.0
+13/file13/63,layer thickness,table,file13.md,chunk L41.0 (Table 2)
+13/file13/63,minimum absorptivity,table,file13.md,chunk L41.0
+14/file14/0,depth of meltpool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/0,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/0,d/w,derived,derived,derived from evidenced operands
+14/file14/1,depth of meltpool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/1,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/1,d/w,derived,derived,derived from evidenced operands
+14/file14/2,depth of meltpool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/2,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/2,d/w,derived,derived,derived from evidenced operands
+14/file14/3,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/4,depth of meltpool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/4,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/4,d/w,derived,derived,derived from evidenced operands
+14/file14/5,Power,text,file14.md,chunk L235.0
+14/file14/5,Velocity,text,file14.md,chunk L235.0 (## 3.2. Experimental)
+14/file14/5,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/5,E (J/mm),derived,derived,derived from evidenced operands
+14/file14/6,Velocity,text,file14.md,chunk L281.0 (## 4.3. Melt pool dimensions)
+14/file14/6,depth of meltpool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/6,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/6,d/w,derived,derived,derived from evidenced operands
+14/file14/7,Velocity,text,file14.md,chunk L281.0 (## 4.3. Melt pool dimensions)
+14/file14/7,depth of meltpool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/7,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/7,d/w,derived,derived,derived from evidenced operands
+14/file14/8,depth of meltpool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/8,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/8,d/w,derived,derived,derived from evidenced operands
+14/file14/9,depth of meltpool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/9,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/9,d/w,derived,derived,derived from evidenced operands
+14/file14/10,depth of meltpool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/10,width of melt pool,other_image,_page_7_Figure_2.jpeg,FIG/_page_7_Figure_2.jpeg — Fig. 9. Summary of the model validation results showing experimental average values and standard deviations in compariso
+14/file14/10,d/w,derived,derived,derived from evidenced operands
+15/file15/0,width of melt pool,line_plot,_page_11_Figure_2.jpeg,"FIG/_page_11_Figure_2.jpeg — Fig. 10. Predictions of length, width and depth of the melt pool during SLM of TiAl6V4 powder with different processing "
+15/file15/1,length of melt pool,line_plot,_page_11_Figure_2.jpeg,"FIG/_page_11_Figure_2.jpeg — Fig. 10. Predictions of length, width and depth of the melt pool during SLM of TiAl6V4 powder with different processing "
+15/file15/2,depth of meltpool,line_plot,_page_11_Figure_2.jpeg,"FIG/_page_11_Figure_2.jpeg — Fig. 10. Predictions of length, width and depth of the melt pool during SLM of TiAl6V4 powder with different processing "
+15/file15/2,length of melt pool,line_plot,_page_11_Figure_2.jpeg,"FIG/_page_11_Figure_2.jpeg — Fig. 10. Predictions of length, width and depth of the melt pool during SLM of TiAl6V4 powder with different processing "
+15/file15/3,Velocity,table,file15.md,chunk L613.1 (# 5. Conclusions)
+15/file15/3,width of melt pool,line_plot,_page_11_Figure_2.jpeg,"FIG/_page_11_Figure_2.jpeg — Fig. 10. Predictions of length, width and depth of the melt pool during SLM of TiAl6V4 powder with different processing "
+15/file15/3,length of melt pool,line_plot,_page_11_Figure_2.jpeg,"FIG/_page_11_Figure_2.jpeg — Fig. 10. Predictions of length, width and depth of the melt pool during SLM of TiAl6V4 powder with different processing "
+15/file15/3,l/w,derived,derived,derived from evidenced operands
+15/file15/4,width of melt pool,line_plot,_page_11_Figure_2.jpeg,"FIG/_page_11_Figure_2.jpeg — Fig. 10. Predictions of length, width and depth of the melt pool during SLM of TiAl6V4 powder with different processing "
+16/file16/0,width of melt pool,text,file16.md,chunk L243.0 (## 5.1. Single-track laser scan without powder bed)
+16/file16/0,k,text,file16.md,chunk L101.1 (#### 2.1. Energy balance equation)
+16/file16/1,layer thickness,text,file16.md,"chunk L288.0 (#### <span id=""page-8-0""></span>5.2. Single-track laser scan with powder bed)"
+16/file16/1,beam D,text,file16.md,"chunk L288.0 (#### <span id=""page-8-0""></span>5.2. Single-track laser scan with powder bed)"
+16/file16/1,k,text,file16.md,chunk L101.1 (#### 2.1. Energy balance equation)
+16/file16/2,layer thickness,text,file16.md,"chunk L288.0 (#### <span id=""page-8-0""></span>5.2. Single-track laser scan with powder bed)"
+16/file16/2,beam D,text,file16.md,"chunk L288.0 (#### <span id=""page-8-0""></span>5.2. Single-track laser scan with powder bed)"
+16/file16/2,k,text,file16.md,chunk L101.1 (#### 2.1. Energy balance equation)
+16/file16/3,layer thickness,text,file16.md,"chunk L288.0 (#### <span id=""page-8-0""></span>5.2. Single-track laser scan with powder bed)"
+16/file16/3,beam D,text,file16.md,"chunk L288.0 (#### <span id=""page-8-0""></span>5.2. Single-track laser scan with powder bed)"
+16/file16/3,k,text,file16.md,chunk L101.1 (#### 2.1. Energy balance equation)
+16/file16/4,layer thickness,text,file16.md,"chunk L288.0 (#### <span id=""page-8-0""></span>5.2. Single-track laser scan with powder bed)"
+16/file16/4,beam D,text,file16.md,"chunk L288.0 (#### <span id=""page-8-0""></span>5.2. Single-track laser scan with powder bed)"
+16/file16/4,k,text,file16.md,chunk L101.1 (#### 2.1. Energy balance equation)
+17/file17/0,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/0,beam D,text,file17.md,chunk L118.0
+17/file17/1,beam D,text,file17.md,chunk L118.0
+17/file17/2,Power,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/2,beam D,text,file17.md,chunk L118.0
+17/file17/3,Power,text,file17.md,chunk L52.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/3,beam D,text,file17.md,chunk L118.0
+17/file17/4,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/4,beam D,text,file17.md,chunk L118.0
+17/file17/5,beam D,text,file17.md,chunk L118.0
+17/file17/6,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/6,beam D,text,file17.md,chunk L118.0
+17/file17/7,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/7,beam D,text,file17.md,chunk L118.0
+17/file17/8,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/8,beam D,text,file17.md,chunk L118.0
+17/file17/9,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/9,beam D,text,file17.md,chunk L118.0
+17/file17/10,Power,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/10,Velocity,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/10,beam D,text,file17.md,chunk L118.0
+17/file17/10,E (J/mm),derived,derived,derived from evidenced operands
+17/file17/11,Power,text,file17.md,chunk L52.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/11,Velocity,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/11,beam D,text,file17.md,chunk L118.0
+17/file17/11,E (J/mm),derived,derived,derived from evidenced operands
+17/file17/12,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/12,Velocity,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/12,beam D,text,file17.md,chunk L118.0
+17/file17/12,E (J/mm),derived,derived,derived from evidenced operands
+17/file17/13,Velocity,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/13,beam D,text,file17.md,chunk L118.0
+17/file17/14,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/14,Velocity,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/14,beam D,text,file17.md,chunk L118.0
+17/file17/14,E (J/mm),derived,derived,derived from evidenced operands
+17/file17/15,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/15,Velocity,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/15,beam D,text,file17.md,chunk L118.0
+17/file17/15,E (J/mm),derived,derived,derived from evidenced operands
+17/file17/16,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/16,Velocity,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/16,beam D,text,file17.md,chunk L118.0
+17/file17/16,E (J/mm),derived,derived,derived from evidenced operands
+17/file17/17,Power,line_plot,_page_1_Figure_14.jpeg,FIG/_page_1_Figure_14.jpeg — Figure 1. The frequency of void defect formation within the fixed field of view (2.048 mm) as the laser power is increas
+17/file17/17,Velocity,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/17,beam D,text,file17.md,chunk L118.0
+17/file17/17,E (J/mm),derived,derived,derived from evidenced operands
+17/file17/18,Power,text,file17.md,chunk L118.0 (# 4. Experimental Section)
+17/file17/18,Velocity,text,file17.md,chunk L44.0 (### 2.1. Identifying Keyhole Regime and Void Formation)
+17/file17/18,beam D,text,file17.md,chunk L118.0
+17/file17/18,E (J/mm),derived,derived,derived from evidenced operands
+18/file18/0,Power,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/0,Velocity,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/0,layer thickness,table,file18.md,chunk L128.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/0,beam D,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/0,E (J/mm),derived,derived,derived from evidenced operands
+18/file18/0,E (J/mm3),table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/1,Power,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/1,Velocity,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/1,layer thickness,table,file18.md,chunk L128.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/1,beam D,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/1,depth of meltpool,text,file18.md,chunk L120.1 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/1,E (J/mm),derived,derived,derived from evidenced operands
+18/file18/1,E (J/mm3),table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/2,Power,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/2,Velocity,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/2,layer thickness,table,file18.md,chunk L128.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/2,beam D,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/2,E (J/mm),derived,derived,derived from evidenced operands
+18/file18/2,E (J/mm3),table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/3,Power,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/3,Velocity,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/3,layer thickness,table,file18.md,chunk L128.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/3,beam D,table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+18/file18/3,E (J/mm),derived,derived,derived from evidenced operands
+18/file18/3,E (J/mm3),table,file18.md,chunk L96.0 (#### 3.2. Melt pool and vapor cavity dynamics)
+19/file19/0,Power,text,file19.md,chunk L56.1 (#### *2.1. Laser powder bed fusion apparatus and sample preparation*)
+19/file19/0,Velocity,text,file19.md,chunk L94.0 (# 2.7. Calculation of normalized enthalpy)
+19/file19/0,E (J/mm),derived,derived,derived from evidenced operands
+19/file19/0,k,text,file19.md,chunk L96.0
+19/file19/1,Power,text,file19.md,chunk L94.0 (# 2.7. Calculation of normalized enthalpy)
+19/file19/1,Velocity,text,file19.md,chunk L94.0 (# 2.7. Calculation of normalized enthalpy)
+19/file19/1,E (J/mm),derived,derived,derived from evidenced operands
+19/file19/1,k,text,file19.md,chunk L96.0
+19/file19/2,Power,text,file19.md,chunk L94.0 (# 2.7. Calculation of normalized enthalpy)
+19/file19/2,Velocity,text,file19.md,chunk L94.0 (# 2.7. Calculation of normalized enthalpy)
+19/file19/2,E (J/mm),derived,derived,derived from evidenced operands
+19/file19/2,k,text,file19.md,chunk L96.0
+2/file2/0,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/0,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/0,layer thickness,text,file2.md,chunk L51.0
+2/file2/0,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/0,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/1,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/1,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/1,layer thickness,text,file2.md,chunk L51.0
+2/file2/1,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/1,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/2,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/2,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/2,layer thickness,text,file2.md,chunk L51.0
+2/file2/2,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/2,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/3,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/3,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/3,layer thickness,text,file2.md,chunk L51.0
+2/file2/3,width of melt pool,text,file2.md,chunk L51.0 (#### 2 Experimental work)
+2/file2/3,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/3,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/4,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/4,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/4,layer thickness,text,file2.md,chunk L51.0
+2/file2/4,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/4,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/5,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/5,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/5,layer thickness,text,file2.md,chunk L51.0
+2/file2/5,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/5,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/6,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/6,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/6,layer thickness,text,file2.md,chunk L51.0
+2/file2/6,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/6,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/7,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/7,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/7,layer thickness,text,file2.md,chunk L51.0
+2/file2/7,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/7,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/8,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/8,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/8,layer thickness,text,file2.md,chunk L51.0
+2/file2/8,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/8,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/9,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/9,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/9,layer thickness,text,file2.md,chunk L51.0
+2/file2/9,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/9,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/10,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/10,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/10,layer thickness,text,file2.md,chunk L51.0
+2/file2/10,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/10,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/11,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/11,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/11,layer thickness,text,file2.md,chunk L51.0
+2/file2/11,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/11,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/12,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/12,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/12,layer thickness,text,file2.md,chunk L51.0
+2/file2/12,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/12,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/13,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/13,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/13,layer thickness,text,file2.md,chunk L51.0
+2/file2/13,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/13,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/14,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/14,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/14,layer thickness,text,file2.md,chunk L51.0
+2/file2/14,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/14,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+2/file2/15,Power,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/15,Velocity,table,file2.md,chunk L57.0 (#### 2 Experimental work)
+2/file2/15,layer thickness,text,file2.md,chunk L51.0
+2/file2/15,E (J/mm),derived,derived,derived from evidenced operands
+2/file2/15,E (J/mm3),table,file2.md,chunk L117.0 (### 3 Results and discussion)
+20/file20/0,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/0,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/0,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/0,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/0,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/0,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/0,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/0,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/0,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/0,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/1,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/1,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/1,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/1,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/1,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/1,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/1,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/1,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/1,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/1,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/2,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/2,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/2,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/2,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/2,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/2,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/2,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/2,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/2,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/2,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/3,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/3,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/3,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/3,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/3,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/3,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/3,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/3,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/4,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/4,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/4,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/4,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/4,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/4,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/4,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/4,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/5,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/5,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/5,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/5,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/5,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/5,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/5,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/5,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/6,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/6,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/6,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/6,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/6,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/6,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/6,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/6,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/7,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/7,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/7,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/7,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/7,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/7,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/7,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/7,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/8,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/8,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/8,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/8,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/8,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/8,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/8,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/8,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/8,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/8,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/9,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/9,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/9,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/9,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/9,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/9,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/9,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/9,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/9,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/9,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/10,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/10,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/10,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/10,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/10,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/10,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/10,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/10,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/10,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/10,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/11,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/11,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/11,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/11,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/11,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/11,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/11,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/11,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/12,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/12,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/12,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/12,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/12,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/12,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/12,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/12,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/13,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/13,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/13,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/13,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/13,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/13,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/13,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/13,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/14,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/14,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/14,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/14,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/14,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/14,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/14,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/14,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/15,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/15,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/15,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/15,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/15,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/15,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/15,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/15,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/16,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/16,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/16,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/16,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/16,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/16,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/16,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/16,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/16,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/16,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/17,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/17,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/17,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/17,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/17,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/17,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/17,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/17,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/17,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/17,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/18,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/18,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/18,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/18,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/18,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/18,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/18,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/18,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/18,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/18,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/19,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/19,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/19,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/19,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/19,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/19,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/19,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/19,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/20,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/20,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/20,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/20,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/20,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/20,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/20,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/20,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/21,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/21,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/21,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/21,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/21,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/21,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/21,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/21,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/22,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/22,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/22,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/22,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/22,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/22,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/22,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/22,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/23,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/23,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/23,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/23,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/23,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/23,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/23,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/23,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/24,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/24,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/24,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/24,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/24,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/24,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/24,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/24,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/24,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/24,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/25,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/25,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/25,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/25,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/25,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/25,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/25,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/25,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/25,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/25,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/26,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/26,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/26,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/26,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/26,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/26,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/26,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/26,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/26,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/26,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/27,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/27,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/27,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/27,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/27,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/27,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/27,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/27,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/28,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/28,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/28,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/28,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/28,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/28,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/28,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/28,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/29,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/29,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/29,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/29,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/29,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/29,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/29,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/29,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/30,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/30,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/30,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/30,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/30,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/30,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/30,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/30,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/31,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/31,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/31,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/31,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/31,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/31,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/31,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/31,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/32,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/32,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/32,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/32,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/32,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/32,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/32,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/32,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/32,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/32,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/33,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/33,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/33,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/33,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/33,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/33,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/33,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/33,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/33,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/33,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/34,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/34,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/34,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/34,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/34,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/34,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/34,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/34,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/34,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/34,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/35,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/35,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/35,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/35,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/35,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/35,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/35,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/35,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/36,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/36,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/36,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/36,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/36,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/36,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/36,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/36,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/37,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/37,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/37,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/37,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/37,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/37,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/37,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/37,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/38,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/38,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/38,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/38,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/38,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/38,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/38,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/38,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/39,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/39,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/39,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/39,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/39,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/39,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/39,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/39,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/40,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/40,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/40,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/40,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/40,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/40,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/40,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/40,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/40,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/40,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/41,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/41,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/41,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/41,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/41,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/41,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/41,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/41,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/41,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/41,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/42,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/42,Velocity,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/42,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/42,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/42,E (J/mm),derived,derived,derived from evidenced operands
+20/file20/42,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/42,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/42,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/42,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/42,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/43,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/43,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/43,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/43,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/43,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/43,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/43,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/43,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/44,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/44,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/44,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/44,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/44,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/44,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/44,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/44,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/45,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/45,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/45,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/45,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/45,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/45,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/45,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/45,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/46,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/46,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/46,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/46,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/46,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/46,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/46,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/46,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+20/file20/47,Power,table,file20.md,chunk L280.4 (## **Appendix A Metallographic and camera extracted melt-pool dimensions**)
+20/file20/47,layer thickness,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/47,Hatch spacing,text,file20.md,"chunk L68.1 (### *2.1. Materials, thermophysical properties and process parameters*)"
+20/file20/47,density,table,file20.md,chunk L53.0 (Table 1)
+20/file20/47,Cp,table,file20.md,chunk L53.0 (Table 1)
+20/file20/47,k,table,file20.md,chunk L53.0 (Table 1)
+20/file20/47,melting T,table,file20.md,chunk L53.0 (Table 1)
+20/file20/47,minimum absorptivity,table,file20.md,chunk L53.1 (Table 1)
+21/file21/0,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/0,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/0,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/0,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/0,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/0,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/1,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/1,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/1,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/1,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/1,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/1,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/2,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/2,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/2,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/2,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/2,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/2,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/3,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/3,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/3,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/3,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/3,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/3,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/4,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/4,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/4,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/4,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/4,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/4,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/5,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/5,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/5,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/5,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/5,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/5,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/6,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/6,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/6,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/6,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/6,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/6,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/7,Power,table,file21.md,chunk L196.0 (Table 1)
+21/file21/7,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/7,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/7,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/7,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/7,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/8,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/8,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/8,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/8,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/8,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/8,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/9,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/9,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/9,layer thickness,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/9,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/9,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/9,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/9,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/10,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/10,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/10,layer thickness,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/10,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/10,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/10,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/10,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/11,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/11,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/11,layer thickness,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/11,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/11,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/11,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/11,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/12,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/12,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/12,layer thickness,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/12,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/12,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/12,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/12,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/13,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/13,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/13,layer thickness,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/13,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/13,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/13,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/13,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/14,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/14,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/14,layer thickness,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/14,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/14,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/14,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/14,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/15,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/15,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/15,layer thickness,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/15,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/15,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/15,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/15,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/16,Power,table,file21.md,chunk L196.0 (Table 1)
+21/file21/16,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/16,layer thickness,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/16,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/16,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/16,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/16,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/17,Power,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/17,Velocity,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/17,layer thickness,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/17,beam D,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/17,D10,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/17,D50,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+21/file21/17,D90,table,file21.md,chunk L196.0 (# 3.1.1. Dynamic Reflected Laser Power)
+22/file22/0,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/0,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/0,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/0,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/1,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/1,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/1,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/1,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/2,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/2,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/2,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/2,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/3,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/3,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/3,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/3,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/4,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/4,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/4,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/4,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/5,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/5,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/5,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/5,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/6,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/6,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/6,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/6,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/7,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/7,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/7,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/7,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/8,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/8,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/8,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/8,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/9,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/9,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/9,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/9,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/10,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/10,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/10,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/10,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/11,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/11,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/11,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/11,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/12,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/12,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/12,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/12,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/13,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/13,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/13,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/13,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/14,Power,text,file22.md,chunk L63.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/14,layer thickness,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/14,beam D,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+22/file22/14,Hatch spacing,text,file22.md,chunk L61.0 (#### 2.1. Sample definition and LPBF parameters)
+23/file23/0,Velocity,text,file23.md,chunk L61.0 (#### 2. Methods)
+23/file23/1,Velocity,text,file23.md,chunk L99.0 (#### 3.3. Al6061 melt pool behavior as a function of pressure)
+23/file23/2,Velocity,text,file23.md,chunk L61.0 (#### 2. Methods)
+23/file23/3,Velocity,text,file23.md,chunk L61.0 (#### 2. Methods)
+23/file23/4,Velocity,text,file23.md,chunk L61.0 (#### 2. Methods)
+23/file23/5,Velocity,text,file23.md,chunk L121.0 (#### 3.4. Ti-64 melt pool behavior as a function of pressure and oxygen partial pressure)
+24/file24/0,Power,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/0,Velocity,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/0,layer thickness,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/0,depth of meltpool,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/0,E (J/mm),derived,24/file24/file24.md,derived from evidenced operands
+24/file24/0,minimum absorptivity,text,file24.md,chunk L128.0
+24/file24/0,Al (wt%),text,file24.md,chunk L128.1 (#### 4. Validation)
+24/file24/1,Power,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/1,Velocity,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/1,layer thickness,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/1,depth of meltpool,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/1,E (J/mm),derived,24/file24/file24.md,derived from evidenced operands
+24/file24/1,minimum absorptivity,text,file24.md,chunk L128.0
+24/file24/1,Al (wt%),text,file24.md,chunk L128.1 (#### 4. Validation)
+24/file24/2,Velocity,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/2,layer thickness,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/2,minimum absorptivity,text,file24.md,chunk L128.0
+24/file24/2,Al (wt%),text,file24.md,chunk L128.1 (#### 4. Validation)
+24/file24/3,Power,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/3,layer thickness,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/3,depth of meltpool,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/3,minimum absorptivity,text,file24.md,chunk L128.0
+24/file24/3,Al (wt%),text,file24.md,chunk L128.1 (#### 4. Validation)
+24/file24/4,layer thickness,table,file24.md,chunk L130.0 (#### 4. Validation)
+24/file24/4,depth of meltpool,scatter_plot,_page_6_Figure_9.jpeg,"Fig. 5 melt pool depth vs line energy — Experiment (0 mm) series, highest point at line energy 0.47 J/mm"
+24/file24/4,minimum absorptivity,text,file24.md,chunk L128.0
+24/file24/4,Al (wt%),text,file24.md,chunk L128.1 (#### 4. Validation)
+25/file25/0,Power,text,file25.md,chunk L110.1 (### 3.1.2. High-Power System)
+25/file25/0,D10,text,file25.md,chunk L42.0 (Section 2.1)
+25/file25/0,D50,text,file25.md,chunk L42.0 (Section 2.1)
+25/file25/0,D90,text,file25.md,chunk L42.0 (Section 2.1)
+25/file25/0,Si (wt%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/0,Cu (wt%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/0,Nb (wt%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/0,Ni (wt.%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/0,Cr (wt.%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/0,Fe (wt.%),derived,25/file25/file25.md,derived from evidenced composition operands
+25/file25/0,Mn (wt.%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/1,Power,text,file25.md,chunk L110.1 (Section 3.1.2)
+25/file25/1,D10,text,file25.md,chunk L42.0 (Section 2.1)
+25/file25/1,D50,text,file25.md,chunk L42.0 (Section 2.1)
+25/file25/1,D90,text,file25.md,chunk L42.0 (Section 2.1)
+25/file25/1,Si (wt%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/1,Cu (wt%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/1,Nb (wt%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/1,Ni (wt.%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/1,Cr (wt.%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/1,Fe (wt.%),derived,25/file25/file25.md,derived from evidenced composition operands
+25/file25/1,Mn (wt.%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/2,Power,text,file25.md,chunk L110.1 (### 3.1.2. High-Power System)
+25/file25/2,D10,text,file25.md,chunk L42.0 (Section 2.1)
+25/file25/2,D50,text,file25.md,chunk L42.0 (Section 2.1)
+25/file25/2,D90,text,file25.md,chunk L42.0 (Section 2.1)
+25/file25/2,Si (wt%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/2,Cu (wt%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/2,Nb (wt%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/2,Ni (wt.%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/2,Cr (wt.%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+25/file25/2,Fe (wt.%),derived,25/file25/file25.md,derived from evidenced composition operands
+25/file25/2,Mn (wt.%),text,file25.md,chunk L42.0 (#### 2.1. Material)
+26/file26/0,Power,text,file26.md,"chunk L91.0 (Section 2.1: single-track LPBF simulations with laser powers of 100, 150, 200 and 250 W)"
+26/file26/0,beam D,text,file26.md,chunk L91.0 (Section 2.1: a beam diameter of 200 um)
+26/file26/1,Power,text,file26.md,"chunk L91.0 (Section 2.1: single-track LPBF simulations with laser powers of 100, 150, 200 and 250 W)"
+26/file26/1,beam D,text,file26.md,chunk L91.0 (Section 2.1: a beam diameter of 200 um)
+26/file26/2,Power,text,file26.md,"chunk L91.0 (Section 2.1: single-track LPBF simulations with laser powers of 100, 150, 200 and 250 W)"
+26/file26/2,beam D,text,file26.md,chunk L91.0 (Section 2.1: a beam diameter of 200 um)
+26/file26/3,Power,text,file26.md,"chunk L91.0 (Section 2.1: single-track LPBF simulations with laser powers of 100, 150, 200 and 250 W)"
+26/file26/3,beam D,text,file26.md,chunk L91.0 (Section 2.1: a beam diameter of 200 um)
+26/file26/4,Velocity,text,file26.md,"chunk L91.0 (Section 2.1: scanning velocities of 100, 200, 300, 400 mm/s)"
+26/file26/4,beam D,text,file26.md,chunk L91.0 (Section 2.1: a beam diameter of 200 um)
+26/file26/5,Velocity,text,file26.md,"chunk L91.0 (Section 2.1: scanning velocities of 100, 200, 300, 400 mm/s)"
+26/file26/5,beam D,text,file26.md,chunk L91.0 (Section 2.1: a beam diameter of 200 um)
+26/file26/6,Velocity,text,file26.md,"chunk L91.0 (Section 2.1: scanning velocities of 100, 200, 300, 400 mm/s)"
+26/file26/6,beam D,text,file26.md,chunk L91.0 (Section 2.1: a beam diameter of 200 um)
+26/file26/7,Velocity,text,file26.md,"chunk L91.0 (Section 2.1: scanning velocities of 100, 200, 300, 400 mm/s)"
+26/file26/7,beam D,text,file26.md,chunk L91.0 (Section 2.1: a beam diameter of 200 um)
+26/file26/8,Power,text,file26.md,"chunk L238.1 (Section 3.4: P = 150 W and v = 150 mm/s, E = 1 J/mm)"
+26/file26/8,Velocity,text,file26.md,"chunk L238.1 (Section 3.4: P = 150 W and v = 150 mm/s, E = 1 J/mm)"
+26/file26/8,beam D,text,file26.md,chunk L91.0 (Section 2.1: a beam diameter of 200 um)
+26/file26/8,E (J/mm),derived,26/file26/file26.md,derived from evidenced operands
+26/file26/9,Power,text,file26.md,"chunk L298.0 (Section 3.6: laser power of 125, 175 and 200 W)"
+26/file26/9,Velocity,text,file26.md,chunk L286.0 / L294.0 / L306.0 (Section 3.6 and Figs. 11-13: constant scanning velocity of 20 mm/s)
+26/file26/9,layer thickness,text,file26.md,chunk L158.0 (Section 2.4: 150-um-thick powder layer)
+26/file26/10,Power,text,file26.md,"chunk L91.0 (Section 2.1: laser powers of 100, 150, 200 and 250 W)"
+26/file26/10,Velocity,text,file26.md,chunk L286.0 / L294.0 / L306.0 (Section 3.6 and Figs. 11-13: constant scanning velocity of 20 mm/s)
+26/file26/10,layer thickness,text,file26.md,chunk L158.0 (Section 2.4: 150-um-thick powder layer)
+26/file26/11,Power,text,file26.md,"chunk L298.0 (Section 3.6: laser power of 125, 175 and 200 W)"
+26/file26/11,Velocity,text,file26.md,chunk L286.0 / L294.0 / L306.0 (Section 3.6 and Figs. 11-13: constant scanning velocity of 20 mm/s)
+26/file26/11,layer thickness,text,file26.md,chunk L158.0 (Section 2.4: 150-um-thick powder layer)
+26/file26/12,Power,text,file26.md,"chunk L91.0 (Section 2.1: laser powers of 100, 150, 200 and 250 W)"
+26/file26/12,Velocity,text,file26.md,chunk L286.0 / L294.0 / L306.0 (Section 3.6 and Figs. 11-13: constant scanning velocity of 20 mm/s)
+26/file26/12,layer thickness,text,file26.md,chunk L158.0 (Section 2.4: 150-um-thick powder layer)
+28/file28/0,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/0,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/0,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/1,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/1,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/1,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/2,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/2,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/2,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/3,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/3,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/3,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/4,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/4,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/4,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/5,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/5,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/5,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/6,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/6,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/6,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/7,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/7,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/7,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/8,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/8,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/8,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/9,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/9,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/9,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/10,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/10,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/10,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/11,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/11,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/11,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/12,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/12,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/12,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/13,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/13,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/13,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/14,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/14,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/14,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/15,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/15,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/15,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/16,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/16,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/16,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/17,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/17,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/17,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/18,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/18,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/18,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/19,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/19,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/19,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/20,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/20,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/20,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/21,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/21,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/21,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/22,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/22,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/22,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+28/file28/23,Power,table,file28.md,"chunk L362.0 (Table 2: Laser power, P [W] 170 / 195 / 220) / L366.0 (laser powers 170, 195, and 220 W)"
+28/file28/23,Velocity,table,file28.md,"chunk L362.0 (Table 2: Scanning speed, v [mm/s] 600-1300) / L366.0 (scanning speed range 600 to 1300 mm/s)"
+28/file28/23,k,text,file28.md,chunk L252.0 (Section 2.3: bulk thermal conductivity 10.5 W/mK)
+3/file3/0,Power,table,file3.md,Table 2 (chunk L108.0)
+3/file3/0,layer thickness,table,file3.md,Table 2 powder layer thickness d
+3/file3/0,beam D,table,file3.md,Table 2 diameter of laser beam R0
+3/file3/0,Hatch spacing,table,file3.md,Table 2 hatch spacing s
+3/file3/0,melting T,table,file3.md,"Table 1 chunk L84.1, Melting temperature Tm [K]"
+3/file3/0,minimum absorptivity,table,file3.md,"Table 1 chunk L84.1, Absorption coefficient A"
+3/file3/1,Power,table,file3.md,Table 2 (chunk L108.0)
+3/file3/1,layer thickness,table,file3.md,Table 2 powder layer thickness d
+3/file3/1,beam D,table,file3.md,Table 2 diameter of laser beam R0
+3/file3/1,Hatch spacing,table,file3.md,Table 2 hatch spacing s
+3/file3/1,melting T,table,file3.md,"Table 1 chunk L84.1, Melting temperature Tm [K]"
+3/file3/1,minimum absorptivity,table,file3.md,"Table 1 chunk L84.1, Absorption coefficient A"
+3/file3/2,Power,table,file3.md,Table 2 (chunk L108.0)
+3/file3/2,layer thickness,table,file3.md,Table 2 powder layer thickness d
+3/file3/2,beam D,table,file3.md,Table 2 diameter of laser beam R0
+3/file3/2,Hatch spacing,table,file3.md,Table 2 hatch spacing s
+3/file3/2,melting T,table,file3.md,"Table 1 chunk L84.1, Melting temperature Tm [K]"
+3/file3/2,minimum absorptivity,table,file3.md,"Table 1 chunk L84.1, Absorption coefficient A"
+3/file3/3,Power,table,file3.md,Table 2 (chunk L108.0)
+3/file3/3,layer thickness,table,file3.md,Table 2 powder layer thickness d
+3/file3/3,beam D,table,file3.md,Table 2 diameter of laser beam R0
+3/file3/3,Hatch spacing,table,file3.md,Table 2 hatch spacing s
+3/file3/3,melting T,table,file3.md,"Table 1 chunk L84.1, Melting temperature Tm [K]"
+3/file3/3,minimum absorptivity,table,file3.md,"Table 1 chunk L84.1, Absorption coefficient A"
+3/file3/4,Power,table,file3.md,Table 2 (chunk L108.0)
+3/file3/4,layer thickness,table,file3.md,Table 2 powder layer thickness d
+3/file3/4,beam D,table,file3.md,Table 2 diameter of laser beam R0
+3/file3/4,Hatch spacing,table,file3.md,Table 2 hatch spacing s
+3/file3/4,melting T,table,file3.md,"Table 1 chunk L84.1, Melting temperature Tm [K]"
+3/file3/4,minimum absorptivity,table,file3.md,"Table 1 chunk L84.1, Absorption coefficient A"
+3/file3/5,Power,table,file3.md,Table 2 (chunk L108.0)
+3/file3/5,layer thickness,table,file3.md,Table 2 powder layer thickness d
+3/file3/5,beam D,table,file3.md,Table 2 diameter of laser beam R0
+3/file3/5,Hatch spacing,table,file3.md,Table 2 hatch spacing s
+3/file3/5,melting T,table,file3.md,"Table 1 chunk L84.1, Melting temperature Tm [K]"
+3/file3/5,minimum absorptivity,table,file3.md,"Table 1 chunk L84.1, Absorption coefficient A"
+31/file31/0,Power,table,file31.md,chunk L73.0 (Table 2: laser power 150-200-250 W) and L248.0 (laser power from 150 W to 250 W)
+31/file31/0,layer thickness,table,file31.md,chunk L73.0 (Table 2: Layer thickness 20 um)
+31/file31/0,beam D,table,file31.md,chunk L73.0 (Table 2: Laser spot diameter 100 um) and L54.0 (laser spot size of 100 um)
+31/file31/1,Power,table,file31.md,chunk L73.0 (Table 2) and L349.0 (fixed laser power 200 W for the speed series)
+31/file31/1,Velocity,table,file31.md,chunk L73.0 (Table 2: scanning speed 800-1000-1200-1300 mm/s) and L248.0 (scanning speed from 800 to 1300 mm/s)
+31/file31/1,layer thickness,table,file31.md,chunk L73.0 (Table 2: Layer thickness 20 um)
+31/file31/1,beam D,table,file31.md,chunk L73.0 (Table 2: Laser spot diameter 100 um) and L54.0 (laser spot size of 100 um)
+31/file31/2,layer thickness,table,file31.md,chunk L73.0 (Table 2: Layer thickness 20 um)
+31/file31/2,beam D,table,file31.md,chunk L73.0 (Table 2: Laser spot diameter 100 um) and L54.0 (laser spot size of 100 um)
+31/file31/3,Power,table,file31.md,chunk L73.0 (Table 2: laser power 150-200-250 W)
+31/file31/3,Velocity,table,file31.md,chunk L73.0 (Table 2: scanning speed 800-1000-1200-1300 mm/s)
+31/file31/3,layer thickness,table,file31.md,chunk L73.0 (Table 2: Layer thickness 20 um)
+31/file31/3,beam D,table,file31.md,chunk L73.0 (Table 2: Laser spot diameter 100 um) and L54.0 (laser spot size of 100 um)
+31/file31/4,Power,table,file31.md,chunk L73.0 (Table 2) and L248.0 (fixed 200 W context of the speed series)
+31/file31/4,Velocity,table,file31.md,chunk L73.0 (Table 2) and L248.1 (scanning speed from 800 to 1300 mm/s)
+31/file31/4,layer thickness,table,file31.md,chunk L73.0 (Table 2: Layer thickness 20 um)
+31/file31/4,beam D,table,file31.md,chunk L73.0 (Table 2: Laser spot diameter 100 um) and L54.0 (laser spot size of 100 um)
+31/file31/5,Power,table,file31.md,chunk L73.0 (Table 2: laser power 150-200-250 W) and L248.0 (laser power from 150 W to 250 W)
+31/file31/5,layer thickness,table,file31.md,chunk L73.0 (Table 2: Layer thickness 20 um)
+31/file31/5,beam D,table,file31.md,chunk L73.0 (Table 2: Laser spot diameter 100 um) and L54.0 (laser spot size of 100 um)
+31/file31/6,Power,table,file31.md,chunk L73.0 (Table 2: laser power 150-200-250 W)
+31/file31/6,Velocity,table,file31.md,chunk L73.0 (Table 2: scanning speed 800-1000-1200-1300 mm/s)
+31/file31/6,layer thickness,table,file31.md,chunk L73.0 (Table 2: Layer thickness 20 um)
+31/file31/6,beam D,table,file31.md,chunk L73.0 (Table 2: Laser spot diameter 100 um) and L54.0 (laser spot size of 100 um)
+33/file33/0,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/1,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/2,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/3,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/4,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/5,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/6,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/7,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/8,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/9,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/10,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+33/file33/11,layer thickness,table,file33.md,chunk L199.0 (Section 4: simulations were run using a single scan and a layer thickness of 0.04 mm; experiments used two scans with 0.02 mm layer thickness)
+4/file4/0,Power,text,file4.md,chunk L231.0 (#### 3.4. Phase composition analysis)
+4/file4/0,powder flowrate,text,file4.md,chunk L56.0
+4/file4/0,Al (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/0,Zr (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/0,W (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/0,Ti (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/0,Co (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/0,Cr (wt.%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/0,Mo (wt.%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/1,Power,text,file4.md,chunk L231.0 (#### 3.4. Phase composition analysis)
+4/file4/1,powder flowrate,text,file4.md,chunk L56.0
+4/file4/1,Al (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/1,Zr (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/1,W (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/1,Ti (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/1,Co (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/1,Cr (wt.%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/1,Mo (wt.%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/2,Power,text,file4.md,chunk L56.0 (#### 2.2. Experimental processes)
+4/file4/2,powder flowrate,text,file4.md,chunk L56.0
+4/file4/2,Al (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/2,Zr (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/2,W (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/2,Ti (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/2,Co (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/2,Cr (wt.%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/2,Mo (wt.%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/3,Power,text,file4.md,chunk L231.0 (#### 3.4. Phase composition analysis)
+4/file4/3,powder flowrate,text,file4.md,chunk L56.0
+4/file4/3,Al (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/3,Zr (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/3,W (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/3,Ti (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/3,Co (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/3,Cr (wt.%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/3,Mo (wt.%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/4,Power,text,file4.md,chunk L56.0 (#### 2.2. Experimental processes)
+4/file4/4,powder flowrate,text,file4.md,chunk L56.0
+4/file4/4,Al (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/4,Zr (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/4,W (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/4,Ti (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/4,Co (wt%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/4,Cr (wt.%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+4/file4/4,Mo (wt.%),table,file4.md,chunk L66.0 (## 2.3. Mechanical testing and microstructure characterization)
+5/file5/0,Hatch spacing,text,file5.md,chunk L56.0 (# 2. Laser powder bed fusion of nickel alloy 625)
+5/file5/0,D10,text,file5.md,chunk L60.1
+5/file5/0,D90,text,file5.md,chunk L60.1
+5/file5/0,Nb (wt%),text,file5.md,chunk L60.1 (### 3. Experimental design)
+5/file5/0,Cr (wt.%),text,file5.md,chunk L60.1 (### 3. Experimental design)
+5/file5/0,Fe (wt.%),text,file5.md,chunk L60.1 (### 3. Experimental design)
+5/file5/0,Mn (wt.%),text,file5.md,chunk L60.1 (### 3. Experimental design)
+5/file5/0,Mo (wt.%),text,file5.md,chunk L60.1 (### 3. Experimental design)
+6/file6/0,Power,text,file6.md,chunk L156.0
+6/file6/0,Velocity,text,file6.md,chunk L156.0 (### 3.1. Melt Pool Dimensions (Single Track))
+6/file6/0,E (J/mm),derived,derived,derived from evidenced operands
+6/file6/0,density,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/0,Cp,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/0,k,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/0,melting T,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/1,Velocity,text,file6.md,chunk L156.0 (### 3.1. Melt Pool Dimensions (Single Track))
+6/file6/1,density,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/1,Cp,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/1,k,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/1,melting T,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/2,Velocity,text,file6.md,chunk L156.0 (### 3.1. Melt Pool Dimensions (Single Track))
+6/file6/2,density,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/2,Cp,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/2,k,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/2,melting T,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/3,Velocity,text,file6.md,chunk L156.0 (### 3.1. Melt Pool Dimensions (Single Track))
+6/file6/3,density,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/3,Cp,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/3,k,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/3,melting T,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/4,Velocity,text,file6.md,chunk L156.0 (### 3.1. Melt Pool Dimensions (Single Track))
+6/file6/4,density,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/4,Cp,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/4,k,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/4,melting T,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/5,Power,text,file6.md,chunk L156.0 (### 3.1. Melt Pool Dimensions (Single Track))
+6/file6/5,Velocity,text,file6.md,chunk L156.0 (### 3.1. Melt Pool Dimensions (Single Track))
+6/file6/5,E (J/mm),derived,derived,derived from evidenced operands
+6/file6/5,density,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/5,Cp,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/5,k,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+6/file6/5,melting T,table,file6.md,"chunk L75.0 (# 2.2.1. Materials, Equipment and Plan of Experiment)"
+8/file8/0,depth of meltpool,text,file8.md,chunk L56.0 (## 2. Materials and methods)
+8/file8/0,D10,text,file8.md,chunk L56.0 (## 2. Materials and methods)
+8/file8/0,D50,text,file8.md,chunk L56.0 (## 2. Materials and methods)
+8/file8/0,D90,text,file8.md,chunk L56.0 (## 2. Materials and methods)
+9/file9/0,layer thickness,text,file9.md,chunk L63.0
+9/file9/0,beam D,text,file9.md,chunk L49.2
+9/file9/1,layer thickness,text,file9.md,chunk L63.0
+9/file9/1,beam D,text,file9.md,chunk L49.2
+9/file9/2,layer thickness,text,file9.md,chunk L63.0
+9/file9/2,beam D,text,file9.md,chunk L49.2
+9/file9/3,layer thickness,text,file9.md,chunk L63.0
+9/file9/3,beam D,text,file9.md,chunk L49.2
+9/file9/4,layer thickness,text,file9.md,chunk L63.0
+9/file9/4,beam D,text,file9.md,chunk L49.2
+9/file9/5,layer thickness,text,file9.md,chunk L63.0
+9/file9/5,beam D,text,file9.md,chunk L49.2

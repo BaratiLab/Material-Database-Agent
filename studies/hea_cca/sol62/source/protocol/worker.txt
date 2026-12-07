@@ -1,0 +1,1 @@
+You are the single blind worker assigned the one paper in input/. Follow contract.txt, using kit.py if helpful. Inspect source text, tables and original pixels, write out/<id>/inference.txt and manifest.json and verify both. No delegation, network or external lookup. Finish this paper in this session.

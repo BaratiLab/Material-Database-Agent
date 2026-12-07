@@ -1,0 +1,13 @@
+modality,populated_numeric_cells,distinct_source_paths
+text,4825,1989
+table,3798,2262
+derived,3191,2511
+scatter_plot,1645,1645
+other_image,988,988
+line_plot,652,577
+micrograph,273,273
+other_image+scatter_plot,22,22
+bar_chart,6,6
+micrograph+table,4,4
+scatter_plot+table,4,4
+line_plot+text,2,2

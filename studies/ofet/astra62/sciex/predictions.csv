@@ -1,0 +1,315 @@
+row_id,paper_id,RTMob,Mn,RR,Solv1,InitConc,Depo
+P01-MAIN-figure-1-main-experiment-1-open-squares-sonicationtime-0,P01,≈0.0002 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-1-open-squares-sonicationtime-0.5,P01,≈0.0071 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-1-open-squares-sonicationtime-1.5,P01,≈0.029 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-1-open-squares-sonicationtime-2.5,P01,≈0.049 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-1-open-squares-sonicationtime-3.5,P01,≈0.03 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-1-open-squares-sonicationtime-5,P01,≈0.035 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-1-open-squares-sonicationtime-8,P01,≈0.015 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-2-filled-circles-sonicationtime-0,P01,≈0.00016 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-2-filled-circles-sonicationtime-0.5,P01,≈0.0012 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-2-filled-circles-sonicationtime-1,P01,≈0.014 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-2-filled-circles-sonicationtime-3,P01,≈0.0065 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-2-filled-circles-sonicationtime-5,P01,≈0.0071 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P01-MAIN-figure-1-main-experiment-2-filled-circles-sonicationtime-10,P01,≈0.013 cm²/(V·s),24 kD,92–94%,chloroform (CHCl3),ca. 4 mg mL⁻¹,spin coating
+P02-MAIN-figure-1-a-ht94-process-pristine-sc,P02,(1.16 ± 0.67) × 10^-3,24 kDa,ca. 94 %HT,CHCl3,,SC
+P02-MAIN-figure-1-a-ht94-process-pristine-dc,P02,(3.45 ± 3.11) × 10^-3,24 kDa,ca. 94 %HT,,,DC
+P02-MAIN-figure-1-a-ht94-process-sonic-sc,P02,(2.73 ± 1.25) × 10^-2,24 kDa,ca. 94 %HT,CHCl3,,SC
+P02-MAIN-figure-1-a-ht94-process-sonic-dc,P02,(4.94 ± 1.41) × 10^-2,24 kDa,ca. 94 %HT,,,DC
+P02-MAIN-figure-1-a-ht98-process-pristine-sc,P02,(2.05 ± 0.71) × 10^-2,12.7 kDa,>98%,,,SC
+P02-MAIN-figure-1-a-ht98-process-pristine-dc,P02,(1.48 ± 0.95) × 10^-2,12.7 kDa,>98%,,,DC
+P02-MAIN-figure-1-a-ht98-process-sonic-sc,P02,(6.08 ± 1.01) × 10^-2,12.7 kDa,>98%,,,SC
+P02-MAIN-figure-1-a-ht98-process-sonic-dc,P02,(4.36 ± 1.46) × 10^-2,12.7 kDa,>98%,,,DC
+P02-SI01-figure-s6-a-ht94-chloroform-methanol-0,P02,≈0.0003 cm²/(V·s),24 kDa,ca. 94 %HT,chloroform,,
+P02-SI01-figure-s6-a-ht94-chloroform-methanol-5,P02,≈0.00077 cm²/(V·s),24 kDa,ca. 94 %HT,chloroform,,
+P02-SI01-figure-s6-a-ht94-chloroform-methanol-10,P02,≈0.005 cm²/(V·s),24 kDa,ca. 94 %HT,chloroform,,
+P02-SI01-figure-s6-a-ht94-chloroform-methanol-12,P02,≈0.0021 cm²/(V·s),24 kDa,ca. 94 %HT,chloroform,,
+P02-SI01-figure-s6-a-ht94-chloroform-methanol-15,P02,≈0.00056 cm²/(V·s),24 kDa,ca. 94 %HT,chloroform,,
+P02-SI01-figure-s6-b-ht94-toluene-methanol-0,P02,≈0.00015 cm²/(V·s),24 kDa,ca. 94 %HT,toluene,,
+P02-SI01-figure-s6-b-ht94-toluene-methanol-1,P02,≈0.00074 cm²/(V·s),24 kDa,ca. 94 %HT,toluene,,
+P02-SI01-figure-s6-b-ht94-toluene-methanol-5,P02,≈0.0042 cm²/(V·s),24 kDa,ca. 94 %HT,toluene,,
+P02-SI01-figure-s6-b-ht94-toluene-methanol-10,P02,≈0.0013 cm²/(V·s),24 kDa,ca. 94 %HT,toluene,,
+P02-SI01-figure-s6-b-ht94-toluene-methanol-15,P02,≈0.00056 cm²/(V·s),24 kDa,ca. 94 %HT,toluene,,
+P02-SI01-figure-s6-c-ht94-mcb-methanol-0,P02,≈0.0001 cm²/(V·s),24 kDa,ca. 94 %HT,MCB,,
+P02-SI01-figure-s6-c-ht94-mcb-methanol-5,P02,≈0.00031 cm²/(V·s),24 kDa,ca. 94 %HT,MCB,,
+P02-SI01-figure-s6-c-ht94-mcb-methanol-10,P02,≈0.0028 cm²/(V·s),24 kDa,ca. 94 %HT,MCB,,
+P02-SI01-figure-s6-c-ht94-mcb-methanol-12,P02,≈0.0038 cm²/(V·s),24 kDa,ca. 94 %HT,MCB,,
+P02-SI01-figure-s6-c-ht94-mcb-methanol-15,P02,≈0.00027 cm²/(V·s),24 kDa,ca. 94 %HT,MCB,,
+P02-SI01-figure-s7-main-ht98-chloroform-methanol-0,P02,≈0.0073 cm²/(V·s),12.7 kDa,>98%,chloroform,,
+P02-SI01-figure-s7-main-ht98-chloroform-methanol-5,P02,≈0.053 cm²/(V·s),12.7 kDa,>98%,chloroform,,
+P02-SI01-figure-s7-main-ht98-chloroform-methanol-10,P02,≈0.0075 cm²/(V·s),12.7 kDa,>98%,chloroform,,
+P02-SI01-figure-s7-main-ht98-chloroform-methanol-15,P02,≈0.0021 cm²/(V·s),12.7 kDa,>98%,chloroform,,
+P02-SI01-s3-pristine-air,P02,,,,,,spin coating
+P02-SI01-s3-ultrasonicated-air,P02,,,,,,spin coating
+P02-SI01-s3-pristine-nitrogen-glove-box,P02,,,,,,spin coating
+P02-SI01-s3-ultrasonicated-nitrogen-glove-box,P02,,,,,,spin coating
+P02-SI01-s3-pristine-vacuum-of-10-torr,P02,,,,,,spin coating
+P02-SI01-s3-ultrasonicated-vacuum-of-10-torr,P02,,,,,,spin coating
+P02-SI01-surface-treatment-hmds,P02,ca. 2.6×10⁻³,12.7 kDa,>98%,chloroform,,spin coating
+P02-SI01-surface-treatment-ots,P02,ca. 2×10⁻⁴,12.7 kDa,>98%,chloroform,,spin coating
+P02-SI01-s9-unmodified-ht98-device,P02,,12.7 kDa,>98%,chloroform,,spin coating
+P03-MAIN-fresh-spin-average,P03,0.5 ± 0.1 ×10⁻³ cm²/Vs,,96.6%,Chloroform,10 mg/ml,spin coating
+P03-MAIN-fresh-spin-highest,P03,0.73 ×10⁻³ cm²/Vs,,96.6%,Chloroform,10 mg/ml,spin coating
+P03-MAIN-aged-spin-average,P03,7 ± 5 ×10⁻³ cm²/Vs,,96.6%,Chloroform,10 mg/ml,spin coating
+P03-MAIN-aged-spin-highest,P03,15.6 ×10⁻³ cm²/Vs,,96.6%,Chloroform,10 mg/ml,spin coating
+P03-MAIN-fresh-spray-average,P03,0.4 ± 0.2 ×10⁻³ cm²/Vs,,96.6%,Chloroform,10 mg/ml,spray coating
+P03-MAIN-fresh-spray-highest,P03,0.76 ×10⁻³ cm²/Vs,,96.6%,Chloroform,10 mg/ml,spray coating
+P03-MAIN-aged-spray-average,P03,1.5 ± 0.5 ×10⁻³ cm²/Vs,,96.6%,Chloroform,10 mg/ml,spray coating
+P03-MAIN-aged-spray-highest,P03,1.92 ×10⁻³ cm²/Vs,,96.6%,Chloroform,10 mg/ml,spray coating
+P03-MAIN-aged-spin-perpendicular-arrow-1,P03,≈0.004 cm²/(V·s),,96.6%,Chloroform,10 mg/ml,spin coating
+P03-MAIN-aged-spin-perpendicular-arrow-2,P03,≈0.005 cm²/(V·s),,96.6%,Chloroform,10 mg/ml,spin coating
+P03-MAIN-aged-spin-parallel-arrow-3,P03,≈0.012 cm²/(V·s),,96.6%,Chloroform,10 mg/ml,spin coating
+P03-MAIN-aged-spin-parallel-arrow-4,P03,≈0.014 cm²/(V·s),,96.6%,Chloroform,10 mg/ml,spin coating
+P04-MAIN-hmds-chloroform,P04,0.012,,RR ≈98%,chloroform,10 mg/mL,spin-coated
+P04-MAIN-hmds-xylene,P04,0.042,,RR ≈98%,xylene,10 mg/mL,spin-coated
+P04-MAIN-hmds-chb,P04,0.022,,RR ≈98%,CHB,10 mg/mL,spin-coated
+P04-MAIN-hmds-tcb,P04,0.12,,RR ≈98%,TCB,10 mg/mL,spin-coated
+P04-MAIN-fdts-chloroform,P04,0.0076,,RR ≈98%,chloroform,10 mg/mL,spin-coated
+P04-MAIN-fdts-thiophene,P04,0.03,,RR ≈98%,thiophene,10 mg/mL,spin-coated
+P04-MAIN-fdts-xylene,P04,0.041,,RR ≈98%,xylene,10 mg/mL,spin-coated
+P04-MAIN-fdts-chb,P04,0.049,,RR ≈98%,CHB,10 mg/mL,spin-coated
+P04-MAIN-fdts-tcb,P04,0.063,,RR ≈98%,TCB,10 mg/mL,spin-coated
+P05-MAIN-figure-1-a-tcb-spin-cast-mw-15.4,P05,≈0.0017 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-1-a-tcb-spin-cast-mw-20,P05,≈0.0015 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-1-a-tcb-spin-cast-mw-22,P05,≈0.03 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-1-a-tcb-spin-cast-mw-29,P05,≈0.062 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-1-a-tcb-spin-cast-mw-42,P05,≈0.078 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-1-a-tcb-spin-cast-mw-52,P05,≈0.097 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-1-a-tcb-spin-cast-mw-76,P05,≈0.12 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-1-a-tcb-spin-cast-mw-270,P05,≈0.14 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-1-a-chloroform-drop-cast-mw-15.4,P05,≈0.0098 cm²/(V·s),,,chloroform,,drop casting
+P05-MAIN-figure-1-a-chloroform-drop-cast-mw-20,P05,≈0.018 cm²/(V·s),,,chloroform,,drop casting
+P05-MAIN-figure-1-a-chloroform-drop-cast-mw-22,P05,≈0.027 cm²/(V·s),,,chloroform,,drop casting
+P05-MAIN-figure-1-a-chloroform-drop-cast-mw-29,P05,≈0.052 cm²/(V·s),,,chloroform,,drop casting
+P05-MAIN-figure-1-a-chloroform-drop-cast-mw-42,P05,≈0.06 cm²/(V·s),,,chloroform,,drop casting
+P05-MAIN-figure-1-a-chloroform-drop-cast-mw-52,P05,≈0.066 cm²/(V·s),,,chloroform,,drop casting
+P05-MAIN-figure-1-a-chloroform-drop-cast-mw-76,P05,≈0.064 cm²/(V·s),,,chloroform,,drop casting
+P05-MAIN-figure-1-a-chloroform-drop-cast-mw-270,P05,≈0.081 cm²/(V·s),,,chloroform,,drop casting
+P05-MAIN-figure-1-a-chloroform-spin-cast-mw-15.4,P05,≈0.0074 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-1-a-chloroform-spin-cast-mw-20,P05,≈0.005 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-1-a-chloroform-spin-cast-mw-22,P05,≈0.0092 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-1-a-chloroform-spin-cast-mw-29,P05,≈0.012 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-1-a-chloroform-spin-cast-mw-42,P05,≈0.0052 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-1-a-chloroform-spin-cast-mw-52,P05,≈0.0055 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-1-a-chloroform-spin-cast-mw-76,P05,≈0.0029 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-1-a-chloroform-spin-cast-mw-270,P05,≈0.0081 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-solid-triangles-chanlen-2,P05,≈0.14 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-triangles-chanlen-5,P05,≈0.13 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-triangles-chanlen-10,P05,≈0.12 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-triangles-chanlen-20,P05,≈0.12 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-squares-chanlen-2,P05,≈0.077 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-squares-chanlen-5,P05,≈0.067 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-squares-chanlen-10,P05,≈0.065 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-squares-chanlen-20,P05,≈0.061 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-circles-chanlen-2,P05,≈0.0075 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-circles-chanlen-5,P05,≈0.0038 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-circles-chanlen-10,P05,≈0.0025 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-solid-circles-chanlen-20,P05,≈0.0017 cm²/(V·s),,,TCB,,spin coating
+P05-MAIN-figure-2-main-open-triangles-chanlen-2,P05,≈0.015 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-triangles-chanlen-5,P05,≈0.0054 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-triangles-chanlen-10,P05,≈0.0036 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-triangles-chanlen-20,P05,≈0.0029 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-squares-chanlen-2,P05,≈0.023 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-squares-chanlen-5,P05,≈0.018 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-squares-chanlen-10,P05,≈0.014 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-squares-chanlen-20,P05,≈0.012 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-circles-chanlen-2,P05,≈0.017 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-circles-chanlen-5,P05,≈0.012 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-circles-chanlen-10,P05,≈0.0098 cm²/(V·s),,,chloroform,,spin coating
+P05-MAIN-figure-2-main-open-circles-chanlen-20,P05,≈0.0075 cm²/(V·s),,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-acetone-additionalsolvent-0,P06,4.3 × 10⁻³,,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-acetone-additionalsolvent-0.5,P06,≈0.0079 cm²/(V·s),,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-acetone-additionalsolvent-1,P06,≈0.011 cm²/(V·s),,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-acetone-additionalsolvent-2,P06,1.7 × 10⁻²,,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-acetone-additionalsolvent-3,P06,≈0.0099 cm²/(V·s),,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-acetone-additionalsolvent-5,P06,≈0.0087 cm²/(V·s),,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-2-3-dimethylbutane-additionalsolvent-0.5,P06,≈0.0047 cm²/(V·s),,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-2-3-dimethylbutane-additionalsolvent-1,P06,≈0.004 cm²/(V·s),,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-2-3-dimethylbutane-additionalsolvent-2,P06,≈0.0021 cm²/(V·s),,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-2-3-dimethylbutane-additionalsolvent-3,P06,≈0.0023 cm²/(V·s),,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chloroform-2-3-dimethylbutane-additionalsolvent-5,P06,≈0.0028 cm²/(V·s),,,chloroform,,spin coating
+P06-MAIN-figure-1-a-chlorobenzene-acetone-additionalsolvent-0,P06,≈0.00054 cm²/(V·s),,,chlorobenzene,,spin coating
+P06-MAIN-figure-1-a-chlorobenzene-acetone-additionalsolvent-0.5,P06,≈0.00041 cm²/(V·s),,,chlorobenzene,,spin coating
+P06-MAIN-figure-1-a-chlorobenzene-acetone-additionalsolvent-1,P06,≈0.00043 cm²/(V·s),,,chlorobenzene,,spin coating
+P06-MAIN-figure-1-a-chlorobenzene-acetone-additionalsolvent-2,P06,≈0.00025 cm²/(V·s),,,chlorobenzene,,spin coating
+P06-MAIN-figure-1-a-chlorobenzene-acetone-additionalsolvent-3,P06,≈0.00031 cm²/(V·s),,,chlorobenzene,,spin coating
+P06-MAIN-figure-1-a-chlorobenzene-acetone-additionalsolvent-5,P06,≈0.00038 cm²/(V·s),,,chlorobenzene,,spin coating
+P06-SI01-figure-s6-main-1000-rpm-acetone-0,P06,≈0.015 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-1000-rpm-acetone-0.5,P06,≈0.022 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-1000-rpm-acetone-1,P06,≈0.024 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-1000-rpm-acetone-2,P06,≈0.019 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-1000-rpm-acetone-3,P06,≈0.015 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-1000-rpm-acetone-5,P06,≈0.015 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-2000-rpm-acetone-0,P06,≈0.0058 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-2000-rpm-acetone-0.5,P06,≈0.0075 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-2000-rpm-acetone-1,P06,≈0.02 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-2000-rpm-acetone-2,P06,≈0.023 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-2000-rpm-acetone-3,P06,≈0.019 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-2000-rpm-acetone-5,P06,≈0.016 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-3000-rpm-acetone-0,P06,≈0.00089 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-3000-rpm-acetone-0.5,P06,≈0.0035 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-3000-rpm-acetone-1,P06,≈0.0065 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-3000-rpm-acetone-2,P06,≈0.0088 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-3000-rpm-acetone-3,P06,≈0.011 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-3000-rpm-acetone-5,P06,≈0.0091 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-4000-rpm-acetone-0,P06,≈0.00053 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-4000-rpm-acetone-0.5,P06,≈0.0019 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-4000-rpm-acetone-1,P06,≈0.0078 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-4000-rpm-acetone-2,P06,≈0.0089 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-4000-rpm-acetone-3,P06,≈0.0089 cm²/(V·s),,,chloroform,,spin coating
+P06-SI01-figure-s6-main-4000-rpm-acetone-5,P06,≈0.0099 cm²/(V·s),,,chloroform,,spin coating
+P07-MAIN-figure-3-a-pt-anntemp-25,P07,≈0.23 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-pt-anntemp-60,P07,≈0.24 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-pt-anntemp-90,P07,≈0.26 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-pt-anntemp-120,P07,≈0.26 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-pt-anntemp-150,P07,≈0.28 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-pt-anntemp-160,P07,≈0.21 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-pt-anntemp-170,P07,≈0.16 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-au-anntemp-25,P07,≈0.15 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-au-anntemp-60,P07,≈0.16 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-au-anntemp-90,P07,≈0.18 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-au-anntemp-120,P07,≈0.22 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-au-anntemp-150,P07,≈0.24 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-au-anntemp-160,P07,≈0.12 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-a-au-anntemp-170,P07,≈0.038 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-pt-anntime-0,P07,≈0.23 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-pt-anntime-5,P07,≈0.26 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-pt-anntime-10,P07,≈0.28 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-pt-anntime-15,P07,≈0.27 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-pt-anntime-20,P07,≈0.27 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-pt-anntime-25,P07,≈0.23 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-pt-anntime-30,P07,≈0.17 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-au-anntime-0,P07,≈0.15 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-au-anntime-5,P07,≈0.18 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-au-anntime-10,P07,≈0.24 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-au-anntime-15,P07,≈0.24 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-au-anntime-20,P07,≈0.2 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-au-anntime-25,P07,≈0.17 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P07-MAIN-figure-3-b-au-anntime-30,P07,≈0.12 cm²/(V·s),,regioregular,chloroform,1.0 mg/ml,dip coating
+P08-MAIN-figure-2-b-2-min-irradiation-2-methylpentane-0,P08,≈0.035 cm²/(V·s),,96% regioregularity,chloroform,10 mg of P3HT ... 2 mL of chloroform,spin coating
+P08-MAIN-figure-2-b-2-min-irradiation-2-methylpentane-5,P08,≈0.052 cm²/(V·s),,96% regioregularity,chloroform,10 mg of P3HT ... 2 mL of chloroform,spin coating
+P08-MAIN-figure-2-b-2-min-irradiation-2-methylpentane-10,P08,≈0.055 cm²/(V·s),,96% regioregularity,chloroform,10 mg of P3HT ... 2 mL of chloroform,spin coating
+P08-MAIN-figure-2-b-2-min-irradiation-2-methylpentane-15,P08,0.103 cm² V⁻¹ s⁻¹,,96% regioregularity,chloroform,10 mg of P3HT ... 2 mL of chloroform,spin coating
+P08-MAIN-figure-2-b-2-min-irradiation-2-methylpentane-20,P08,≈0.054 cm²/(V·s),,96% regioregularity,chloroform,10 mg of P3HT ... 2 mL of chloroform,spin coating
+P08-MAIN-figure-2-b-2-min-irradiation-2-methylpentane-30,P08,≈0.021 cm²/(V·s),,96% regioregularity,chloroform,10 mg of P3HT ... 2 mL of chloroform,spin coating
+P08-MAIN-figure-2-b-2-min-irradiation-2-methylpentane-40,P08,≈0.011 cm²/(V·s),,96% regioregularity,chloroform,10 mg of P3HT ... 2 mL of chloroform,spin coating
+P09-MAIN-0.5-mg-ml-ofet,P09,6.3 × 10⁻⁵,,,chloroform (CHCl3),0.5 mg/mL,spin coating
+P09-MAIN-1-mg-ml-ofet,P09,1.6 × 10⁻⁴,,,chloroform (CHCl3),1 mg/mL,spin coating
+P09-MAIN-2-mg-ml-ofet,P09,1.4 × 10⁻²,,,chloroform (CHCl3),2 mg/mL,spin coating
+P09-MAIN-4-mg-ml-ofet,P09,5.6 × 10⁻⁴,,,chloroform (CHCl3),4 mg/mL,spin coating
+P09-MAIN-8-mg-ml-ofet,P09,1.8 × 10⁻⁴,,,chloroform (CHCl3),8 mg/mL,spin coating
+P10-MAIN-figure-1-b-group-a-mnplot-4,P10,≈5.4e-06 cm²/(V·s),4.0 kD,>99%,,,
+P10-MAIN-figure-1-b-group-a-mnplot-9,P10,≈0.00035 cm²/(V·s),9.0 kD,>99%,,,
+P10-MAIN-figure-1-b-group-a-mnplot-11.6,P10,≈0.00071 cm²/(V·s),11.6 kD,>99%,,,
+P10-MAIN-figure-1-b-group-a-mnplot-33.8,P10,≈0.0074 cm²/(V·s),33.8 kD,>98%,,,
+P10-MAIN-figure-1-b-group-b-mnplot-4.6,P10,≈1.6e-05 cm²/(V·s),4.6 kD,,,,
+P10-MAIN-figure-1-b-group-b-mnplot-13.4,P10,≈0.00056 cm²/(V·s),13.4 kD,>95%,,,
+P10-MAIN-figure-1-b-group-b-mnplot-29.8,P10,≈0.0042 cm²/(V·s),29.8 kD,>98%,,,
+P10-MAIN-figure-1-b-group-b-mnplot-36.5,P10,≈0.0094 cm²/(V·s),36.5 kD,,,,
+P10-MAIN-figure-1-b-group-c-mnplot-3.2,P10,≈1.7e-06 cm²/(V·s),3.2 kD,>98%,,,
+P10-MAIN-figure-1-b-group-c-mnplot-16.2,P10,≈0.0081 cm²/(V·s),16.2 kD,>98%,,,
+P10-MAIN-figure-1-b-group-c-mnplot-31.1,P10,≈0.0078 cm²/(V·s),31.1 kD,>98%,,,
+P11-MAIN-figure-1-main-sc-chcl3-mnplot-3.2,P11,≈1.7e-06 cm²/(V·s),≈3.2 kD,,chloroform,2–5 mg/mL,spin coating
+P11-MAIN-figure-1-main-sc-chcl3-mnplot-9.6,P11,≈0.00064 cm²/(V·s),≈8.9 kD,,chloroform,2–5 mg/mL,spin coating
+P11-MAIN-figure-1-main-sc-chcl3-mnplot-31,P11,≈0.0074 cm²/(V·s),≈30.0 kD,,chloroform,2–5 mg/mL,spin coating
+P11-MAIN-figure-1-main-sc-chcl3-an-mnplot-3.2,P11,≈0.00019 cm²/(V·s),≈3.2 kD,,chloroform,2–5 mg/mL,spin coating
+P11-MAIN-figure-1-main-sc-chcl3-an-mnplot-9.6,P11,≈0.00052 cm²/(V·s),≈8.9 kD,,chloroform,2–5 mg/mL,spin coating
+P11-MAIN-figure-1-main-sc-chcl3-an-mnplot-31,P11,≈0.0061 cm²/(V·s),≈30.0 kD,,chloroform,2–5 mg/mL,spin coating
+P11-MAIN-figure-1-main-dc-chcl3-mnplot-3.2,P11,≈5e-05 cm²/(V·s),≈3.2 kD,,chloroform,0.5 mg/mL,drop casting
+P11-MAIN-figure-1-main-dc-chcl3-mnplot-9.6,P11,≈0.0036 cm²/(V·s),≈8.9 kD,,chloroform,0.5 mg/mL,drop casting
+P11-MAIN-figure-1-main-dc-chcl3-mnplot-31,P11,≈0.0067 cm²/(V·s),≈30.0 kD,,chloroform,0.5 mg/mL,drop casting
+P11-MAIN-figure-1-main-sc-xylene-mnplot-3.2,P11,≈6.4e-05 cm²/(V·s),≈3.2 kD,,xylene,,spin coating
+P11-MAIN-figure-1-main-sc-xylene-mnplot-9.6,P11,≈0.00092 cm²/(V·s),≈8.9 kD,,xylene,,spin coating
+P11-MAIN-figure-1-main-sc-xylene-mnplot-31,P11,≈0.027 cm²/(V·s),≈30.0 kD,,xylene,,spin coating
+P12-MAIN-p-xylene-crystallized-network,P12,0.0239 ± 0.0048,,,p-xylene,,drop-cast
+P12-MAIN-toluene-crystallized-network,P12,0.0305 ± 0.0027,,,toluene,,drop-cast
+P12-MAIN-styrene-crystallized-network,P12,0.0335 ± 0.0049,,,styrene,,drop-cast
+P12-MAIN-benzene-crystallized-network,P12,0.0145 ± 0.0024,,,benzene,,drop-cast
+P12-SI01-p-xylene-crystallized-network,P12,,,,p-xylene,,
+P12-SI01-toluene-crystallized-network,P12,,,,toluene,,
+P12-SI01-styrene-crystallized-network,P12,,,,styrene,,
+P12-SI01-benzene-crystallized-network,P12,,,,benzene,,
+P13-MAIN-figure-4-a-annealed-red-circles-chanlen-100,P13,≈0.0029 cm²/(V·s),,~90%,chloroform (CHCl3),,spin-coating
+P13-MAIN-figure-4-a-annealed-red-circles-chanlen-150,P13,≈0.0028 cm²/(V·s),,~90%,chloroform (CHCl3),,spin-coating
+P13-MAIN-figure-4-a-annealed-red-circles-chanlen-200,P13,≈0.0027 cm²/(V·s),,~90%,chloroform (CHCl3),,spin-coating
+P13-MAIN-figure-4-a-annealed-red-circles-chanlen-250,P13,≈0.0027 cm²/(V·s),,~90%,chloroform (CHCl3),,spin-coating
+P13-MAIN-figure-4-a-as-spun-black-squares-chanlen-100,P13,≈0.00031 cm²/(V·s),,~90%,chloroform (CHCl3),,spin-coating
+P13-MAIN-figure-4-a-as-spun-black-squares-chanlen-150,P13,≈0.00032 cm²/(V·s),,~90%,chloroform (CHCl3),,spin-coating
+P13-MAIN-figure-4-a-as-spun-black-squares-chanlen-200,P13,≈0.0003 cm²/(V·s),,~90%,chloroform (CHCl3),,spin-coating
+P13-MAIN-figure-4-a-as-spun-black-squares-chanlen-250,P13,≈0.00032 cm²/(V·s),,~90%,chloroform (CHCl3),,spin-coating
+P13-MAIN-as-spun-average,P13,3.2 × 10⁻⁴,,~90%,chloroform (CHCl3),,spin-coating
+P13-MAIN-thermally-treated-average,P13,3.5 × 10⁻³,,~90%,chloroform (CHCl3),,spin-coating
+P14-MAIN-pristine-linear-fet,P14,0.005 cm²/(V s),,,,,spincoating
+P14-MAIN-sonicated-linear-fet,P14,0.042 cm²/(V s),,,,,spincoating
+P14-MAIN-sonicated-cryostat-293-k,P14,0.042 ± 0.015 cm²/(V s),,,,,spincoating
+P14-MAIN-pristine-cryostat-293-k,P14,≈0.005 cm²/(V·s),,,,,spincoating
+P14-MAIN-figure-4-sonicated-cryostat-293-k-marker,P14,≈0.042 cm²/(V·s),,,,,
+P15-MAIN-figure-7-main-defined-mnplot-5.1,P15,≈4.5e-05 cm²/(V·s),"5,100 Da",rrP3HT,100% chloroform,10 mg/mL,spin coating
+P15-MAIN-figure-7-main-defined-mnplot-11.3,P15,≈0.019 cm²/(V·s),"11,300 Da",rrP3HT,100% chloroform,10 mg/mL,spin coating
+P15-MAIN-figure-7-main-defined-mnplot-18.6,P15,≈0.015 cm²/(V·s),"18,600 Da",rrP3HT,100% chloroform,10 mg/mL,spin coating
+P15-MAIN-figure-7-main-extracted-mnplot-5.6,P15,≈1.3e-06 cm²/(V·s),≈5.6 kD,rrP3HT,100% chloroform,10 mg/mL,spin coating
+P15-MAIN-figure-7-main-extracted-mnplot-13.8,P15,≈0.00063 cm²/(V·s),≈14.0 kD,rrP3HT,100% chloroform,10 mg/mL,spin coating
+P15-MAIN-figure-7-main-extracted-mnplot-19,P15,≈0.011 cm²/(V·s),≈19.0 kD,rrP3HT,100% chloroform,10 mg/mL,spin coating
+P16-MAIN-tcb-dip-coating,P16,(2.4 ± 0.7) ×10^-3,,regioregular (RR-P3HT),TCB,,Dip coating
+P16-MAIN-tcb-drop-casting,P16,(1.5 ± 1) ×10^-4,,regioregular (RR-P3HT),TCB,,Drop casting
+P16-MAIN-tcb-spin-coating,P16,(2.3 ± 0.2) ×10^-2,,regioregular (RR-P3HT),TCB,,Spin coating
+P16-MAIN-p-xylene-dip-coating,P16,(1.5 ± 0.4) ×10^-2,,regioregular (RR-P3HT),p-xylene,,Dip coating
+P16-MAIN-p-xylene-drop-casting,P16,(1.4 ± 0.5) ×10^-3,,regioregular (RR-P3HT),p-xylene,,Drop casting
+P16-MAIN-p-xylene-spin-coating,P16,(1.5 ± 0.2) ×10^-2,,regioregular (RR-P3HT),p-xylene,,Spin coating
+P16-MAIN-chloroform-dip-coating,P16,(8.5 ± 2) ×10^-2,,regioregular (RR-P3HT),chloroform,,Dip coating
+P16-MAIN-chloroform-drop-casting,P16,(2.1 ± 0.3) ×10^-2,,regioregular (RR-P3HT),chloroform,,Drop casting
+P16-MAIN-chloroform-spin-coating,P16,(1.1 ± 0.3) ×10^-3,,regioregular (RR-P3HT),chloroform,,Spin coating
+P16-MAIN-chloroform-on-hmds-treated-sio2-dip-coating,P16,(1.5 ± 0.2) ×10^-1,,regioregular (RR-P3HT),chloroform,,Dip coating
+P16-MAIN-chloroform-on-hmds-treated-sio2-drop-casting,P16,(2.3 ± 0.2) ×10^-3,,regioregular (RR-P3HT),chloroform,,Drop casting
+P16-MAIN-chloroform-on-hmds-treated-sio2-spin-coating,P16,(1.6 ± 0.4) ×10^-3,,regioregular (RR-P3HT),chloroform,,Spin coating
+P16-MAIN-chloroform-hmds-dip-coated-annealed-150-c,P16,almost 0.25 cm² V⁻¹ s⁻¹,,RR-P3HT,polymer/chloroform solution,,dip coating
+P17-MAIN-figure-6-main-spun-mnplot-1.9,P17,≈4.9e-05 cm²/(V·s),1.9 kDa (SEC corrected),RR-P3HT,,,spin coating
+P17-MAIN-figure-6-main-spun-mnplot-5.6,P17,≈0.00055 cm²/(V·s),5.6 kDa (SEC corrected),RR-P3HT,,,spin coating
+P17-MAIN-figure-6-main-spun-mnplot-27,P17,≈0.023 cm²/(V·s),27 kDa (SEC corrected),RR-P3HT,,,spin coating
+P17-MAIN-figure-6-main-dipped-mnplot-1.9,P17,≈0.00012 cm²/(V·s),1.9 kDa (SEC corrected),RR-P3HT,,,dip coating
+P17-MAIN-figure-6-main-dipped-mnplot-5.6,P17,≈0.0009 cm²/(V·s),5.6 kDa (SEC corrected),RR-P3HT,,,dip coating
+P17-MAIN-figure-6-main-dipped-mnplot-10.8,P17,≈0.0069 cm²/(V·s),10.8 kDa (SEC corrected),RR-P3HT,,,dip coating
+P17-MAIN-figure-6-main-dipped-mnplot-27,P17,≈0.017 cm²/(V·s),27 kDa (SEC corrected),RR-P3HT,,,dip coating
+P17-MAIN-figure-6-main-dropped-mnplot-1.1,P17,≈1.5e-05 cm²/(V·s),1.09 kDa (SEC corrected),RR-P3HT,,,drop casting
+P17-MAIN-figure-6-main-dropped-mnplot-1.9,P17,≈3.4e-05 cm²/(V·s),1.9 kDa (SEC corrected),RR-P3HT,,,drop casting
+P17-MAIN-figure-6-main-dropped-mnplot-5.6,P17,≈0.00072 cm²/(V·s),5.6 kDa (SEC corrected),RR-P3HT,,,drop casting
+P17-MAIN-figure-6-main-dropped-mnplot-10.8,P17,≈0.0042 cm²/(V·s),10.8 kDa (SEC corrected),RR-P3HT,,,drop casting
+P17-MAIN-figure-6-main-dropped-mnplot-27,P17,≈0.036 cm²/(V·s),27 kDa (SEC corrected),RR-P3HT,,,drop casting
+P17-MAIN-figure-6-spin-coated-10.8-kda-overlapping-marker,P17,,10.8 kDa (SEC corrected),RR-P3HT,,,Spin-coating
+P18-MAIN-figure-9-main-chloroform-squares-marker-1-temperature-25,P18,≈0.0046 cm²/(V·s),"19,000 g mol⁻¹",,,,
+P18-MAIN-figure-9-main-chloroform-squares-marker-2-temperature-25,P18,≈0.0032 cm²/(V·s),"19,000 g mol⁻¹",,,,
+P18-MAIN-figure-9-main-dichloromethane-circles-marker-1-temperature-25,P18,≈0.00055 cm²/(V·s),"13,800 g mol⁻¹",,,,
+P18-MAIN-figure-9-main-dichloromethane-circles-marker-2-temperature-25,P18,≈0.00038 cm²/(V·s),"13,800 g mol⁻¹",,,,
+P18-MAIN-figure-9-main-hexane-filled-triangle-marker-1-temperature-25,P18,≈5e-05 cm²/(V·s),"5,600 g mol⁻¹",,,,
+P18-MAIN-figure-9-main-hexane-open-triangles-marker-1-temperature-25,P18,≈8.1e-06 cm²/(V·s),"5,600 g mol⁻¹",,,,
+P18-MAIN-figure-9-main-hexane-open-triangles-marker-2-temperature-25,P18,≈5.1e-06 cm²/(V·s),"5,600 g mol⁻¹",,,,
+P18-MAIN-chloroform-fraction-as-prepared,P18,2.6 × 10^-03,"19,000 g mol⁻¹",,,,
+P18-MAIN-chloroform-fraction-annealed,P18,4.2 × 10^-03,"19,000 g mol⁻¹",,,,
+P18-MAIN-dichloromethane-fraction-as-prepared,P18,1.3 × 10^-03,"13,800 g mol⁻¹",,,,
+P18-MAIN-dichloromethane-fraction-annealed,P18,4.7 × 10^-04,"13,800 g mol⁻¹",,,,
+P18-MAIN-hexane-fraction-as-prepared,P18,1.6 × 10^-05,"5,600 g mol⁻¹",,,,
+P18-MAIN-hexane-fraction-annealed,P18,4.3 × 10^-05,"5,600 g mol⁻¹",,,,
+P18-MAIN-ethyl-acetate-fraction-as-prepared,P18,5.5 × 10^-07,"2,200 g mol⁻¹",,,,
+P18-MAIN-ethyl-acetate-fraction-annealed,P18,2.5 × 10^-06,"2,200 g mol⁻¹",,,,
+P18-MAIN-dcm-output-characteristic-at-25-c,P18,,"13,800 g mol⁻¹",,,,
+P19-MAIN-figure-8-a-high-mw-squares-sonicationtime-0,P19,≈0.001 cm²/(V·s),,,toluene,,spin-cast
+P19-MAIN-figure-8-a-high-mw-squares-sonicationtime-2,P19,≈0.0029 cm²/(V·s),,,toluene,,spin-cast
+P19-MAIN-figure-8-a-high-mw-squares-sonicationtime-4,P19,≈0.008 cm²/(V·s),,,toluene,,spin-cast
+P19-MAIN-figure-8-a-high-mw-squares-sonicationtime-6,P19,≈0.0095 cm²/(V·s),,,toluene,,spin-cast
+P19-MAIN-figure-8-a-high-mw-squares-sonicationtime-8,P19,≈0.0091 cm²/(V·s),,,toluene,,spin-cast
+P19-MAIN-figure-8-a-low-mw-triangles-sonicationtime-0,P19,≈0.0036 cm²/(V·s),,,toluene,,spin-cast
+P19-MAIN-figure-8-a-low-mw-triangles-sonicationtime-2,P19,≈0.0014 cm²/(V·s),,,toluene,,spin-cast
+P19-MAIN-figure-8-a-low-mw-triangles-sonicationtime-4,P19,≈0.00057 cm²/(V·s),,,toluene,,spin-cast
+P19-MAIN-figure-8-a-low-mw-triangles-sonicationtime-6,P19,≈0.00079 cm²/(V·s),,,toluene,,spin-cast
+P19-MAIN-figure-8-a-low-mw-triangles-sonicationtime-8,P19,≈0.001 cm²/(V·s),,,toluene,,spin-cast
+P19-SI01-figure-s8a-0-min-transfer,P19,,,,toluene,,spin csat
+P19-SI01-figure-s8a-2-min-transfer,P19,,,,toluene,,spin csat
+P19-SI01-figure-s8a-4-min-transfer,P19,,,,toluene,,spin csat
+P19-SI01-figure-s8a-6-min-transfer,P19,,,,toluene,,spin csat
+P19-SI01-figure-s8a-8-min-transfer,P19,,,,toluene,,spin csat
+P19-SI01-figure-s8b-0-min-transfer,P19,,,,,,spin csat
+P19-SI01-figure-s8b-2-min-transfer,P19,,,,,,spin csat
+P19-SI01-figure-s8b-4-min-transfer,P19,,,,,,spin csat
+P19-SI01-figure-s8b-6-min-transfer,P19,,,,,,spin csat
+P19-SI01-figure-s8b-8-min-transfer,P19,,,,,,spin csat
+P19-SI01-figure-s8c-high-mw-4-min-output,P19,,,,toluene,,spin-cast

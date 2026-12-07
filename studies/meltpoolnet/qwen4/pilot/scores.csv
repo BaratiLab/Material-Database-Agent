@@ -1,0 +1,26 @@
+run,field,raw_rows,reference_rows,matched,tp,fp,fn,precision,recall,f1
+decomposed_multimodal,beam D,39,14,10,10,0,0,100.0,100.0,100.0
+decomposed_multimodal,Hatch spacing,39,14,10,0,0,0,,,
+decomposed_multimodal,E (J/mm),39,14,10,10,0,0,100.0,100.0,100.0
+decomposed_multimodal,depth of meltpool,39,14,10,1,9,0,10.0,100.0,18.181818181818183
+decomposed_multimodal,d/w,39,14,10,1,9,0,10.0,100.0,18.181818181818183
+multimodal_1,beam D,21,14,13,13,0,0,100.0,100.0,100.0
+multimodal_1,Hatch spacing,21,14,13,0,0,0,,,
+multimodal_1,E (J/mm),21,14,13,13,0,0,100.0,100.0,100.0
+multimodal_1,depth of meltpool,21,14,13,4,9,0,30.76923076923077,100.0,47.05882352941177
+multimodal_1,d/w,21,14,13,3,10,0,23.076923076923077,100.0,37.5
+multimodal_2,beam D,24,14,10,10,0,0,100.0,100.0,100.0
+multimodal_2,Hatch spacing,24,14,10,0,0,0,,,
+multimodal_2,E (J/mm),24,14,10,10,0,0,100.0,100.0,100.0
+multimodal_2,depth of meltpool,24,14,10,0,10,0,0.0,,0.0
+multimodal_2,d/w,24,14,10,0,10,0,0.0,,0.0
+multimodal_3,beam D,24,14,10,10,0,0,100.0,100.0,100.0
+multimodal_3,Hatch spacing,24,14,10,0,0,0,,,
+multimodal_3,E (J/mm),24,14,10,10,0,0,100.0,100.0,100.0
+multimodal_3,depth of meltpool,24,14,10,1,9,0,10.0,100.0,18.181818181818183
+multimodal_3,d/w,24,14,10,0,10,0,0.0,,0.0
+markdown_1,beam D,24,14,10,10,0,0,100.0,100.0,100.0
+markdown_1,Hatch spacing,24,14,10,0,0,0,,,
+markdown_1,E (J/mm),24,14,10,10,0,0,100.0,100.0,100.0
+markdown_1,depth of meltpool,24,14,10,0,0,10,,0.0,0.0
+markdown_1,d/w,24,14,10,0,0,10,,0.0,0.0

@@ -1,0 +1,43 @@
+cohort,model,field,n,tp,fp,fn,precision_pct,recall_pct,f1_pct,mae_K
+original_frozen_shared,single_agent,beam D,35,19,0,16,100.0,54.285714285714285,70.37037037037037,
+original_frozen_shared,single_agent,Hatch spacing,35,9,0,16,100.0,36.0,52.94117647058824,
+original_frozen_shared,single_agent,E (J/mm),35,10,0,25,100.0,28.57142857142857,44.44444444444445,
+original_frozen_shared,single_agent,depth of meltpool,35,16,10,9,61.53846153846154,64.0,62.745098039215684,
+original_frozen_shared,single_agent,d/w,35,10,16,0,38.46153846153847,100.0,55.55555555555556,
+original_frozen_shared,single_agent,melting T,26,,,,,,,150.86538461538458
+original_frozen_shared,mda,beam D,35,19,0,16,100.0,54.285714285714285,70.37037037037037,
+original_frozen_shared,mda,Hatch spacing,35,9,0,16,100.0,36.0,52.94117647058824,
+original_frozen_shared,mda,E (J/mm),35,35,0,0,100.0,100.0,100.0,
+original_frozen_shared,mda,depth of meltpool,35,21,14,0,60.0,100.0,74.99999999999999,
+original_frozen_shared,mda,d/w,35,12,23,0,34.285714285714285,100.0,51.06382978723404,
+original_frozen_shared,mda,melting T,16,,,,,,,49.0
+original_frozen_shared,sciex_reconstructed,beam D,35,10,0,25,100.0,28.57142857142857,44.44444444444445,
+original_frozen_shared,sciex_reconstructed,Hatch spacing,35,9,0,16,100.0,36.0,52.94117647058824,
+original_frozen_shared,sciex_reconstructed,E (J/mm),35,35,0,0,100.0,100.0,100.0,
+original_frozen_shared,sciex_reconstructed,depth of meltpool,35,9,0,26,100.0,25.71428571428571,40.90909090909091,
+original_frozen_shared,sciex_reconstructed,d/w,35,0,9,26,0.0,0.0,0.0,
+original_frozen_shared,sciex_reconstructed,melting T,0,,,,,,,
+original_frozen_shared,single_agent,"melting T, numeric in all systems",0,,,,,,,
+original_frozen_shared,mda,"melting T, numeric in all systems",0,,,,,,,
+original_frozen_shared,sciex_reconstructed,"melting T, numeric in all systems",0,,,,,,,
+shared_random_100,single_agent,beam D,66,31,0,34,100.0,47.69230769230769,64.58333333333334,
+shared_random_100,single_agent,Hatch spacing,66,27,0,18,100.0,60.0,74.99999999999999,
+shared_random_100,single_agent,E (J/mm),66,29,2,35,93.54838709677419,45.3125,61.05263157894737,
+shared_random_100,single_agent,depth of meltpool,66,40,16,10,71.42857142857143,80.0,75.47169811320757,
+shared_random_100,single_agent,d/w,66,31,23,1,57.407407407407405,96.875,72.09302325581396,
+shared_random_100,single_agent,melting T,46,,,,,,,88.87391304347825
+shared_random_100,mda,beam D,66,49,0,16,100.0,75.38461538461539,85.96491228070175,
+shared_random_100,mda,Hatch spacing,66,27,0,18,100.0,60.0,74.99999999999999,
+shared_random_100,mda,E (J/mm),66,64,2,0,96.96969696969697,100.0,98.46153846153847,
+shared_random_100,mda,depth of meltpool,66,42,23,1,64.61538461538461,97.67441860465115,77.77777777777779,
+shared_random_100,mda,d/w,66,33,30,1,52.38095238095239,97.05882352941177,68.04123711340205,
+shared_random_100,mda,melting T,36,,,,,,,26.38055555555555
+shared_random_100,sciex_reconstructed,beam D,66,20,0,45,100.0,30.76923076923077,47.05882352941176,
+shared_random_100,sciex_reconstructed,Hatch spacing,66,27,0,18,100.0,60.0,74.99999999999999,
+shared_random_100,sciex_reconstructed,E (J/mm),66,54,2,10,96.42857142857143,84.375,89.99999999999999,
+shared_random_100,sciex_reconstructed,depth of meltpool,66,9,2,55,81.81818181818183,14.0625,24.000000000000004,
+shared_random_100,sciex_reconstructed,d/w,66,0,9,55,0.0,0.0,0.0,
+shared_random_100,sciex_reconstructed,melting T,18,,,,,,,2.0
+shared_random_100,single_agent,"melting T, numeric in all systems",18,,,,,,,2.0
+shared_random_100,mda,"melting T, numeric in all systems",18,,,,,,,2.0
+shared_random_100,sciex_reconstructed,"melting T, numeric in all systems",18,,,,,,,2.0

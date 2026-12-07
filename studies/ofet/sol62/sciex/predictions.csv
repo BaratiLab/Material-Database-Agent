@@ -1,0 +1,294 @@
+row_id,paper_id,RTMob,Mn,RR,Solv1,InitConc,Depo
+P01-MAIN-experiment-1-0min,P01,≈0.0002,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-1-0.5min,P01,≈0.0071,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-1-1.5min,P01,≈0.029,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-1-2.5min,P01,≈0.05,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-1-3.5min,P01,≈0.03,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-1-5min,P01,≈0.035,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-1-8min,P01,≈0.015,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-2-0min,P01,≈0.00016,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-2-0.5min,P01,≈0.0012,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-2-1min,P01,≈0.013,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-2-3min,P01,≈0.0064,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-2-5min,P01,≈0.007,24 kg/mol,,chloroform,4,SPUN
+P01-MAIN-experiment-2-10min,P01,≈0.013,24 kg/mol,,chloroform,4,SPUN
+P02-MAIN-HT94-pristine-SC,P02,0.00116,24,94,chloroform,,SPUN
+P02-MAIN-HT94-pristine-DC,P02,0.00345,24,94,chloroform,,DIPPED
+P02-MAIN-HT94-sonicated-SC,P02,0.0273,24,94,chloroform,,SPUN
+P02-MAIN-HT94-sonicated-DC,P02,0.0494,24,94,chloroform,,DIPPED
+P02-MAIN-HT98-pristine-SC,P02,0.0205,12.7,>98 %HT,chloroform,,SPUN
+P02-MAIN-HT98-pristine-DC,P02,0.0148,12.7,>98 %HT,chloroform,,DIPPED
+P02-MAIN-HT98-sonicated-SC,P02,0.0608,12.7,>98 %HT,chloroform,,SPUN
+P02-MAIN-HT98-sonicated-DC,P02,0.0436,12.7,>98 %HT,chloroform,,DIPPED
+P02-SI01-s3-pristine-1,P02,,,,,,SPUN
+P02-SI01-s3-pristine-2,P02,,,,,,SPUN
+P02-SI01-s3-pristine-3,P02,,,,,,SPUN
+P02-SI01-s3-ultrasonicated-1,P02,,,,,,SPUN
+P02-SI01-s3-ultrasonicated-2,P02,,,,,,SPUN
+P02-SI01-s3-ultrasonicated-3,P02,,,,,,SPUN
+P02-SI01-treatment-HMDS,P02,0.0026,12.7,>98 %HT,chloroform,,SPUN
+P02-SI01-treatment-OTS,P02,0.0002,12.7,>98 %HT,chloroform,,SPUN
+P02-SI01-treatment-bare,P02,,12.7,>98 %HT,chloroform,,SPUN
+P03-MAIN-spin-fresh,P03,0.0005,,96.6,chloroform,10,SPUN
+P03-MAIN-spin-aged,P03,0.007,,96.6,chloroform,10,SPUN
+P03-MAIN-spray-fresh,P03,0.0004,,96.6,chloroform,10,spray coating
+P03-MAIN-spray-aged,P03,0.0015,,96.6,chloroform,10,spray coating
+P03-MAIN-spin-fresh-max,P03,0.00073,,96.6,chloroform,10,SPUN
+P03-MAIN-spin-aged-max,P03,0.0156,,96.6,chloroform,10,SPUN
+P03-MAIN-spray-fresh-max,P03,0.00076,,96.6,chloroform,10,spray coating
+P03-MAIN-spray-aged-max,P03,0.0019199999999999998,,96.6,chloroform,10,spray coating
+P04-MAIN-HMDS-chloroform,P04,0.012,,98,chloroform,10,SPUN
+P04-MAIN-HMDS-xylene,P04,0.042,,98,xylene,10,SPUN
+P04-MAIN-HMDS-CHB,P04,0.022,,98,cyclohexylbenzene,10,SPUN
+P04-MAIN-HMDS-TCB,P04,0.12,,98,"1,2,4-trichlorobenzene",10,SPUN
+P04-MAIN-FDTS-chloroform,P04,0.0076,,98,chloroform,10,SPUN
+P04-MAIN-FDTS-thiophene,P04,0.030,,98,thiophene,10,SPUN
+P04-MAIN-FDTS-xylene,P04,0.041,,98,xylene,10,SPUN
+P04-MAIN-FDTS-CHB,P04,0.049,,98,cyclohexylbenzene,10,SPUN
+P04-MAIN-FDTS-TCB,P04,0.063,,98,"1,2,4-trichlorobenzene",10,SPUN
+P05-MAIN-F2-TCB-15.4-2um,P05,≈0.0076,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-15.4-5um,P05,≈0.0038,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-15.4-10um,P05,≈0.0026,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-15.4-20um,P05,≈0.0017,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-29-2um,P05,≈0.077,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-29-5um,P05,≈0.067,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-29-10um,P05,≈0.064,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-29-20um,P05,≈0.062,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-76-2um,P05,≈0.14,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-76-5um,P05,≈0.13,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-76-10um,P05,≈0.12,,high,TCB,,SPUN
+P05-MAIN-F2-TCB-76-20um,P05,≈0.12,,high,TCB,,SPUN
+P05-MAIN-F2-chloroform-15.4-2um,P05,≈0.017,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-15.4-5um,P05,≈0.012,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-15.4-10um,P05,≈0.0098,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-15.4-20um,P05,≈0.0076,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-29-2um,P05,≈0.023,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-29-5um,P05,≈0.018,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-29-10um,P05,≈0.014,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-29-20um,P05,≈0.012,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-76-2um,P05,≈0.014,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-76-5um,P05,≈0.0055,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-76-10um,P05,≈0.0036,,high,chloroform,,SPUN
+P05-MAIN-F2-chloroform-76-20um,P05,≈0.0029,,high,chloroform,,SPUN
+P05-MAIN-F1-TCB-spin-15.4,P05,≈0.0017,,high,TCB,,SPUN
+P05-MAIN-F1-TCB-spin-20,P05,≈0.0015,,high,TCB,,SPUN
+P05-MAIN-F1-TCB-spin-22,P05,≈0.03,,high,TCB,,SPUN
+P05-MAIN-F1-TCB-spin-29,P05,≈0.062,,high,TCB,,SPUN
+P05-MAIN-F1-TCB-spin-42,P05,≈0.078,,high,TCB,,SPUN
+P05-MAIN-F1-TCB-spin-52,P05,≈0.096,,high,TCB,,SPUN
+P05-MAIN-F1-TCB-spin-76,P05,≈0.12,,high,TCB,,SPUN
+P05-MAIN-F1-TCB-spin-270,P05,≈0.14,,high,TCB,,SPUN
+P05-MAIN-F1-chloroform-drop-15.4,P05,≈0.0098,,high,chloroform,,DROPPED
+P05-MAIN-F1-chloroform-drop-20,P05,≈0.019,,high,chloroform,,DROPPED
+P05-MAIN-F1-chloroform-drop-22,P05,≈0.027,,high,chloroform,,DROPPED
+P05-MAIN-F1-chloroform-drop-29,P05,≈0.053,,high,chloroform,,DROPPED
+P05-MAIN-F1-chloroform-drop-42,P05,≈0.06,,high,chloroform,,DROPPED
+P05-MAIN-F1-chloroform-drop-52,P05,≈0.066,,high,chloroform,,DROPPED
+P05-MAIN-F1-chloroform-drop-76,P05,≈0.064,,high,chloroform,,DROPPED
+P05-MAIN-F1-chloroform-drop-270,P05,≈0.082,,high,chloroform,,DROPPED
+P05-MAIN-F1-chloroform-spin-15.4,P05,≈0.0073,,high,chloroform,,SPUN
+P05-MAIN-F1-chloroform-spin-20,P05,≈0.0049,,high,chloroform,,SPUN
+P05-MAIN-F1-chloroform-spin-22,P05,≈0.0091,,high,chloroform,,SPUN
+P05-MAIN-F1-chloroform-spin-29,P05,≈0.012,,high,chloroform,,SPUN
+P05-MAIN-F1-chloroform-spin-42,P05,≈0.0052,,high,chloroform,,SPUN
+P05-MAIN-F1-chloroform-spin-52,P05,≈0.0055,,high,chloroform,,SPUN
+P05-MAIN-F1-chloroform-spin-76,P05,≈0.003,,high,chloroform,,SPUN
+P05-MAIN-F1-chloroform-spin-270,P05,≈0.008,,high,chloroform,,SPUN
+P06-MAIN-chlorobenzene-acetone-0,P06,≈0.00054,,,chlorobenzene,,SPUN
+P06-MAIN-chlorobenzene-acetone-0.5,P06,≈0.00041,,,chlorobenzene,,SPUN
+P06-MAIN-chlorobenzene-acetone-1,P06,≈0.00042,,,chlorobenzene,,SPUN
+P06-MAIN-chlorobenzene-acetone-2,P06,≈0.00026,,,chlorobenzene,,SPUN
+P06-MAIN-chlorobenzene-acetone-3,P06,≈0.00031,,,chlorobenzene,,SPUN
+P06-MAIN-chlorobenzene-acetone-5,P06,≈0.00038,,,chlorobenzene,,SPUN
+"P06-MAIN-chloroform-2,3-dimethylbutane-0",P06,≈0.0042,,,chloroform,,SPUN
+"P06-MAIN-chloroform-2,3-dimethylbutane-0.5",P06,≈0.0047,,,chloroform,,SPUN
+"P06-MAIN-chloroform-2,3-dimethylbutane-1",P06,≈0.0041,,,chloroform,,SPUN
+"P06-MAIN-chloroform-2,3-dimethylbutane-2",P06,≈0.0021,,,chloroform,,SPUN
+"P06-MAIN-chloroform-2,3-dimethylbutane-3",P06,≈0.0022,,,chloroform,,SPUN
+"P06-MAIN-chloroform-2,3-dimethylbutane-5",P06,≈0.0027,,,chloroform,,SPUN
+P06-MAIN-chloroform-acetone-0,P06,0.0043,,,chloroform,,SPUN
+P06-MAIN-chloroform-acetone-0.5,P06,≈0.0078,,,chloroform,,SPUN
+P06-MAIN-chloroform-acetone-1,P06,≈0.011,,,chloroform,,SPUN
+P06-MAIN-chloroform-acetone-2,P06,0.017,,,chloroform,,SPUN
+P06-MAIN-chloroform-acetone-3,P06,≈0.0099,,,chloroform,,SPUN
+P06-MAIN-chloroform-acetone-5,P06,≈0.0088,,,chloroform,,SPUN
+P06-SI01-S6-1000-0,P06,≈0.015,,,chloroform,,SPUN
+P06-SI01-S6-1000-0.5,P06,≈0.022,,,chloroform,,SPUN
+P06-SI01-S6-1000-1,P06,≈0.024,,,chloroform,,SPUN
+P06-SI01-S6-1000-2,P06,≈0.019,,,chloroform,,SPUN
+P06-SI01-S6-1000-3,P06,≈0.015,,,chloroform,,SPUN
+P06-SI01-S6-1000-5,P06,≈0.015,,,chloroform,,SPUN
+P06-SI01-S6-2000-0,P06,≈0.0058,,,chloroform,,SPUN
+P06-SI01-S6-2000-0.5,P06,≈0.0074,,,chloroform,,SPUN
+P06-SI01-S6-2000-1,P06,≈0.02,,,chloroform,,SPUN
+P06-SI01-S6-2000-2,P06,≈0.022,,,chloroform,,SPUN
+P06-SI01-S6-2000-3,P06,≈0.018,,,chloroform,,SPUN
+P06-SI01-S6-2000-5,P06,≈0.016,,,chloroform,,SPUN
+P06-SI01-S6-3000-0,P06,≈0.00088,,,chloroform,,SPUN
+P06-SI01-S6-3000-0.5,P06,≈0.0034,,,chloroform,,SPUN
+P06-SI01-S6-3000-1,P06,≈0.0065,,,chloroform,,SPUN
+P06-SI01-S6-3000-2,P06,≈0.0086,,,chloroform,,SPUN
+P06-SI01-S6-3000-3,P06,≈0.011,,,chloroform,,SPUN
+P06-SI01-S6-3000-5,P06,≈0.0092,,,chloroform,,SPUN
+P06-SI01-S6-4000-0,P06,≈0.00053,,,chloroform,,SPUN
+P06-SI01-S6-4000-0.5,P06,≈0.0019,,,chloroform,,SPUN
+P06-SI01-S6-4000-1,P06,≈0.0076,,,chloroform,,SPUN
+P06-SI01-S6-4000-2,P06,≈0.0088,,,chloroform,,SPUN
+P06-SI01-S6-4000-3,P06,≈0.0088,,,chloroform,,SPUN
+P06-SI01-S6-4000-5,P06,≈0.0098,,,chloroform,,SPUN
+P07-MAIN-f3a-Au-25,P07,≈0.151,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Au-60,P07,≈0.160,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Au-90,P07,≈0.183,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Au-120,P07,≈0.219,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Au-150,P07,≈0.244,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Au-160,P07,≈0.120,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Au-170,P07,≈0.040,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Pt-25,P07,≈0.237,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Pt-60,P07,≈0.243,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Pt-90,P07,≈0.259,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Pt-120,P07,≈0.267,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Pt-150,P07,≈0.283,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Pt-160,P07,≈0.213,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3a-Pt-170,P07,≈0.167,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Au-0,P07,≈0.150,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Au-5,P07,≈0.178,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Au-10,P07,≈0.243,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Au-15,P07,≈0.240,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Au-20,P07,≈0.204,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Au-25,P07,≈0.176,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Au-30,P07,≈0.120,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Pt-0,P07,≈0.235,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Pt-5,P07,≈0.261,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Pt-10,P07,≈0.280,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Pt-15,P07,≈0.274,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Pt-20,P07,≈0.271,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Pt-25,P07,≈0.234,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-f3b-Pt-30,P07,≈0.170,,regioregular,chloroform,1.0,DIPPED
+P07-MAIN-top-25um-as-prepared,P07,0.06,,,,,
+P07-MAIN-top-25um-annealed,P07,0.12,,,,,
+P08-MAIN-2min-0pct,P08,0.0352,,96,chloroform,5,SPUN
+P08-MAIN-2min-5pct,P08,0.0516,,96,chloroform,5,SPUN
+P08-MAIN-2min-10pct,P08,0.0544,,96,chloroform,5,SPUN
+P08-MAIN-2min-15pct,P08,0.103,,96,chloroform,5,SPUN
+P08-MAIN-2min-20pct,P08,0.0536,,96,chloroform,5,SPUN
+P08-MAIN-2min-30pct,P08,0.0208,,96,chloroform,5,SPUN
+P08-MAIN-2min-40pct,P08,0.0108,,96,chloroform,5,SPUN
+P09-MAIN-conc-2,P09,0.014,,,chloroform,2,SPUN
+P09-MAIN-conc-0.5,P09,6.3e-05,,,chloroform,0.5,SPUN
+P09-MAIN-conc-1,P09,0.00016,,,chloroform,1,SPUN
+P09-MAIN-conc-4,P09,0.00056,,,chloroform,4,SPUN
+P09-MAIN-conc-8,P09,0.00018,,,chloroform,8,SPUN
+P10-MAIN-A1,P10,≈5.5e-06,4.0,>99%,,,
+P10-MAIN-A2,P10,≈0.00035,9.0,>99%,,,
+P10-MAIN-A3,P10,≈0.00073,11.6,>99%,,,
+P10-MAIN-A4,P10,≈0.0074,33.8,>98%,,,
+P10-MAIN-B1,P10,≈1.6e-05,4.6,,,,
+P10-MAIN-B2,P10,≈0.00055,13.4,>95%,,,
+P10-MAIN-B3,P10,≈0.0042,29.8,>98%,,,
+P10-MAIN-B4,P10,≈0.0095,36.5,,,,
+P10-MAIN-C1,P10,≈1.7e-06,3.2,>98%,,,
+P10-MAIN-C2,P10,≈0.0078,16.2,>98%,,,
+P10-MAIN-C3,P10,≈0.0076,31.1,>98%,,,
+P11-MAIN-dc-chloroform-low,P11,≈5.3e-05,≈3.2,regioregular,chloroform,0.5,DROPPED
+P11-MAIN-dc-chloroform-medium,P11,≈0.0037,≈9,regioregular,chloroform,0.5,DROPPED
+P11-MAIN-dc-chloroform-high,P11,≈0.0066,≈31,regioregular,chloroform,0.5,DROPPED
+P11-MAIN-sc-chloroform-low,P11,≈1.7e-06,≈3.2,regioregular,chloroform,2–5 mg/mL,SPUN
+P11-MAIN-sc-chloroform-medium,P11,≈0.00068,≈9,regioregular,chloroform,2–5 mg/mL,SPUN
+P11-MAIN-sc-chloroform-high,P11,≈0.0076,≈31,regioregular,chloroform,2–5 mg/mL,SPUN
+P11-MAIN-sc-chloroform-annealed-low,P11,≈0.00019,≈3.2,regioregular,chloroform,2–5 mg/mL,SPUN
+P11-MAIN-sc-chloroform-annealed-medium,P11,≈0.00053,≈9,regioregular,chloroform,2–5 mg/mL,SPUN
+P11-MAIN-sc-chloroform-annealed-high,P11,≈0.0064,≈31,regioregular,chloroform,2–5 mg/mL,SPUN
+P11-MAIN-sc-xylene-low,P11,≈6.4e-05,≈3.2,regioregular,xylene,,SPUN
+P11-MAIN-sc-xylene-medium,P11,≈0.00096,≈9,regioregular,xylene,,SPUN
+P11-MAIN-sc-xylene-high,P11,≈0.026,≈31,regioregular,xylene,,SPUN
+P12-MAIN-p-xylene,P12,0.0239,,greater than 98%,p-xylene,,DROPPED
+P12-MAIN-toluene,P12,0.0305,,greater than 98%,toluene,,DROPPED
+P12-MAIN-styrene,P12,0.0335,,greater than 98%,styrene,,DROPPED
+P12-MAIN-benzene,P12,0.0145,,greater than 98%,benzene,,DROPPED
+P12-MAIN-amorphous,P12,,,greater than 98%,p-xylene,,SPUN
+P12-MAIN-annealed,P12,0.0276,,greater than 98%,,,
+P12-SI01-p-xylene,P12,,,greater than 98%,p-xylene,,DROPPED
+P12-SI01-toluene,P12,,,greater than 98%,toluene,,DROPPED
+P12-SI01-styrene,P12,,,greater than 98%,styrene,,DROPPED
+P12-SI01-benzene,P12,,,greater than 98%,benzene,,DROPPED
+P13-MAIN-annealed-100,P13,≈0.003,,90,chloroform,,SPUN
+P13-MAIN-annealed-150,P13,≈0.0028,,90,chloroform,,SPUN
+P13-MAIN-annealed-200,P13,≈0.0027,,90,chloroform,,SPUN
+P13-MAIN-annealed-250,P13,≈0.0027,,90,chloroform,,SPUN
+P13-MAIN-as-spun-100,P13,≈0.00031,,90,chloroform,,SPUN
+P13-MAIN-as-spun-150,P13,≈0.00033,,90,chloroform,,SPUN
+P13-MAIN-as-spun-200,P13,≈0.00032,,90,chloroform,,SPUN
+P13-MAIN-as-spun-250,P13,≈0.00032,,90,chloroform,,SPUN
+P13-MAIN-as-spun-typical-average,P13,0.00032,,90,chloroform,,SPUN
+P13-MAIN-annealed-typical-average,P13,0.0035,,90,chloroform,,SPUN
+P14-MAIN-pristine-glovebox,P14,0.005,24,92−94%,chloroform,3,SPUN
+P14-MAIN-sonicated-glovebox,P14,0.042,24,92−94%,chloroform,3,SPUN
+P14-MAIN-pristine-cryostat-293K,P14,≈0.005,24,92−94%,chloroform,3,SPUN
+P14-MAIN-sonicated-cryostat-293K,P14,0.042,24,92−94%,chloroform,3,SPUN
+P15-MAIN-defined-1,P15,≈4.5e-05,5.1,regioregular,chloroform,,SPUN
+P15-MAIN-defined-2,P15,≈0.019,11.3,regioregular,chloroform,,SPUN
+P15-MAIN-defined-3,P15,≈0.016,18.6,regioregular,chloroform,,SPUN
+P15-MAIN-extracted-1,P15,≈1.2e-06,5.6,regioregular,chloroform,,SPUN
+P15-MAIN-extracted-2,P15,≈0.00066,13.8,regioregular,chloroform,,SPUN
+P15-MAIN-extracted-3,P15,≈0.011,19.0,regioregular,chloroform,,SPUN
+P16-MAIN-tcb-dipped,P16,0.0024,,regioregular,"1,2,4-trichlorobenzene",,DIPPED
+P16-MAIN-tcb-dropped,P16,0.00015,,regioregular,"1,2,4-trichlorobenzene",,DROPPED
+P16-MAIN-tcb-spun,P16,0.023,,regioregular,"1,2,4-trichlorobenzene",,SPUN
+P16-MAIN-p-xylene-dipped,P16,0.015,,regioregular,p-xylene,,DIPPED
+P16-MAIN-p-xylene-dropped,P16,0.0014,,regioregular,p-xylene,,DROPPED
+P16-MAIN-p-xylene-spun,P16,0.015,,regioregular,p-xylene,,SPUN
+P16-MAIN-chloroform-dipped,P16,0.085,,regioregular,chloroform,,DIPPED
+P16-MAIN-chloroform-dropped,P16,0.021,,regioregular,chloroform,,DROPPED
+P16-MAIN-chloroform-spun,P16,0.0011,,regioregular,chloroform,,SPUN
+P16-MAIN-chloroform-hmds-dipped,P16,0.15,,regioregular,chloroform,,DIPPED
+P16-MAIN-chloroform-hmds-dropped,P16,0.0023,,regioregular,chloroform,,DROPPED
+P16-MAIN-chloroform-hmds-spun,P16,0.0016,,regioregular,chloroform,,SPUN
+P16-MAIN-chloroform-hmds-dipped-annealed,P16,0.25,,regioregular,chloroform,,DIPPED
+P17-MAIN-dip-1.9,P17,≈0.00011,1.9,regioregular,chloroform,1,DIPPED
+P17-MAIN-dip-5.6,P17,≈0.0009,5.6,regioregular,chloroform,1,DIPPED
+P17-MAIN-dip-10.8,P17,≈0.0068,10.8,regioregular,chloroform,1,DIPPED
+P17-MAIN-dip-27,P17,≈0.017,27,regioregular,chloroform,1,DIPPED
+P17-MAIN-drop-1.09,P17,≈1.5e-05,1.09,regioregular,chloroform,0.5,DROPPED
+P17-MAIN-drop-1.9,P17,≈3.4e-05,1.9,regioregular,chloroform,0.5,DROPPED
+P17-MAIN-drop-5.6,P17,≈0.00071,5.6,regioregular,chloroform,0.5,DROPPED
+P17-MAIN-drop-10.8,P17,≈0.0041,10.8,regioregular,chloroform,0.5,DROPPED
+P17-MAIN-drop-27,P17,≈0.036,27,regioregular,chloroform,0.5,DROPPED
+P17-MAIN-spin-1.9,P17,≈4.8e-05,1.9,regioregular,chloroform,2,SPUN
+P17-MAIN-spin-5.6,P17,≈0.00054,5.6,regioregular,chloroform,2,SPUN
+P17-MAIN-spin-27,P17,≈0.023,27,regioregular,chloroform,2,SPUN
+P18-MAIN-chloroform-as-prepared,P18,0.0026,19.0,,,,
+P18-MAIN-chloroform-annealed,P18,0.0042,19.0,,,,
+P18-MAIN-dichloromethane-as-prepared,P18,0.0013,13.8,,,,
+P18-MAIN-dichloromethane-annealed,P18,0.00047,13.8,,,,
+P18-MAIN-hexane-as-prepared,P18,1.6e-05,5.6,,,,
+P18-MAIN-hexane-annealed,P18,4.3e-05,5.6,,,,
+P18-MAIN-ethyl-acetate-as-prepared,P18,5.5e-07,2.2,,,,
+P18-MAIN-ethyl-acetate-annealed,P18,2.5e-06,2.2,,,,
+P18-MAIN-f9-chloroform-1,P18,≈0.0048,19.0,,,,
+P18-MAIN-f9-chloroform-2,P18,≈0.0031,19.0,,,,
+P18-MAIN-f9-dichloromethane-1,P18,≈0.00054,13.8,,,,
+P18-MAIN-f9-dichloromethane-2,P18,≈0.00037,13.8,,,,
+P18-MAIN-f9-hexane-filled-1,P18,≈5.1e-05,5.6,,,,
+P18-MAIN-f9-hexane-open-1,P18,≈7.5e-06,5.6,,,,
+P18-MAIN-f9-hexane-open-2,P18,≈4.9e-06,5.6,,,,
+P19-MAIN-high-Mw-0min,P19,≈0.001,,,,,SPUN
+P19-MAIN-high-Mw-2min,P19,≈0.003,,,,,SPUN
+P19-MAIN-high-Mw-4min,P19,≈0.0079,,,,,SPUN
+P19-MAIN-high-Mw-6min,P19,≈0.0094,,,,,SPUN
+P19-MAIN-high-Mw-8min,P19,≈0.0091,,,,,SPUN
+P19-MAIN-low-Mw-0min,P19,≈0.0036,,,,,
+P19-MAIN-low-Mw-2min,P19,≈0.0013,,,,,
+P19-MAIN-low-Mw-4min,P19,≈0.00058,,,,,
+P19-MAIN-low-Mw-6min,P19,≈0.00079,,,,,
+P19-MAIN-low-Mw-8min,P19,≈0.00096,,,,,
+P19-SI01-S8a-0min,P19,,,,,,SPUN
+P19-SI01-S8a-2min,P19,,,,,,SPUN
+P19-SI01-S8a-4min,P19,,,,,,SPUN
+P19-SI01-S8a-6min,P19,,,,,,SPUN
+P19-SI01-S8a-8min,P19,,,,,,SPUN
+P19-SI01-S8b-0min,P19,,,,,,SPUN
+P19-SI01-S8b-2min,P19,,,,,,SPUN
+P19-SI01-S8b-4min,P19,,,,,,SPUN
+P19-SI01-S8b-6min,P19,,,,,,SPUN
+P19-SI01-S8b-8min,P19,,,,,,SPUN
+P19-SI01-S8c-high-4min,P19,,,,,,SPUN

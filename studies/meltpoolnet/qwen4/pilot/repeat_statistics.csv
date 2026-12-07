@@ -1,0 +1,44 @@
+group,field,metric,n_available,n_runs,mean,sample_sd,status
+field,beam D,raw_rows,3,3,23,1.7320508075688772,available
+field,beam D,matched,3,3,11,1.7320508075688772,available
+field,beam D,tp,3,3,11,1.7320508075688772,available
+field,beam D,fp,3,3,0,0.0,available
+field,beam D,fn,3,3,0,0.0,available
+field,beam D,f1,3,3,100.0,0.0,available
+field,beam D,precision,3,3,100.0,0.0,available
+field,beam D,recall,3,3,100.0,0.0,available
+field,Hatch spacing,raw_rows,3,3,23,1.7320508075688772,available
+field,Hatch spacing,matched,3,3,11,1.7320508075688772,available
+field,Hatch spacing,tp,3,3,0,0.0,available
+field,Hatch spacing,fp,3,3,0,0.0,available
+field,Hatch spacing,fn,3,3,0,0.0,available
+field,Hatch spacing,f1,0,3,,,unavailable_empty_denominator
+field,Hatch spacing,precision,0,3,,,unavailable_empty_denominator
+field,Hatch spacing,recall,0,3,,,unavailable_empty_denominator
+field,E (J/mm),raw_rows,3,3,23,1.7320508075688772,available
+field,E (J/mm),matched,3,3,11,1.7320508075688772,available
+field,E (J/mm),tp,3,3,11,1.7320508075688772,available
+field,E (J/mm),fp,3,3,0,0.0,available
+field,E (J/mm),fn,3,3,0,0.0,available
+field,E (J/mm),f1,3,3,100.0,0.0,available
+field,E (J/mm),precision,3,3,100.0,0.0,available
+field,E (J/mm),recall,3,3,100.0,0.0,available
+field,depth of meltpool,raw_rows,3,3,23,1.7320508075688772,available
+field,depth of meltpool,matched,3,3,11,1.7320508075688772,available
+field,depth of meltpool,tp,3,3,1.6666666666666667,2.0816659994661326,available
+field,depth of meltpool,fp,3,3,9.333333333333334,0.5773502691896257,available
+field,depth of meltpool,fn,3,3,0,0.0,available
+field,depth of meltpool,f1,3,3,21.746880570409985,23.73110765154028,available
+field,depth of meltpool,precision,3,3,13.58974358974359,15.695575325951683,available
+field,depth of meltpool,recall,2,3,100.0,0.0,available
+field,d/w,raw_rows,3,3,23,1.7320508075688772,available
+field,d/w,matched,3,3,11,1.7320508075688772,available
+field,d/w,tp,3,3,1,1.7320508075688772,available
+field,d/w,fp,3,3,10,0.0,available
+field,d/w,fn,3,3,0,0.0,available
+field,d/w,f1,3,3,12.5,21.650635094610966,available
+field,d/w,precision,3,3,7.6923076923076925,13.323467750529826,available
+field,d/w,recall,1,3,100.0,,available
+melting_T,melting T,n,3,3,11,1.7320508075688772,available
+melting_T,melting T,mae_K,3,3,313.84999999999997,0.0,available
+melting_T,melting T,max_abs_err_K,3,3,313.85,0.0,available

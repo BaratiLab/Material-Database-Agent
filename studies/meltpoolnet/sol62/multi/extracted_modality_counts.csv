@@ -1,0 +1,162 @@
+field,modality,n
+Al (wt%),derived,56
+Al (wt%),table,10
+Al (wt%),text,90
+Co (wt%),table,81
+Co (wt%),text,77
+Cp,derived,6
+Cp,line_plot,63
+Cp,table,406
+Cp,text,182
+Cr (wt.%),derived,6
+Cr (wt.%),table,107
+Cr (wt.%),text,300
+Cu (wt%),table,24
+Cu (wt%),text,132
+D10,derived,35
+D10,other_image,56
+D10,table,63
+D10,text,249
+D50,derived,35
+D50,other_image,56
+D50,table,63
+D50,text,262
+D90,derived,35
+D90,other_image,56
+D90,table,63
+D90,text,249
+E (J/mm),derived,1728
+E (J/mm),derived+text,2
+E (J/mm),scatter_plot,67
+E (J/mm3),derived,262
+E (J/mm3),scatter_plot,31
+E (J/mm3),table,245
+E (J/mm3),text,1
+Fe (wt.%),derived,13
+Fe (wt.%),table,122
+Fe (wt.%),text,217
+Hatch spacing,derived,16
+Hatch spacing,line_plot+text,11
+Hatch spacing,table,150
+Hatch spacing,text,305
+Mg (wt%),table,24
+Mn (wt.%),table,24
+Mn (wt.%),text,300
+Mo (wt.%),derived,6
+Mo (wt.%),table,83
+Mo (wt.%),text,224
+Nb (wt%),derived,6
+Nb (wt%),text,90
+Ni (wt.%),derived,103
+Ni (wt.%),table,28
+Ni (wt.%),text,203
+Power,bar_chart,139
+Power,derived,94
+Power,line_plot,197
+Power,line_plot+scatter_plot,5
+Power,micrograph,87
+Power,micrograph+scatter_plot,6
+Power,other_image,47
+Power,scatter_plot,735
+Power,scatter_plot+text,9
+Power,table,420
+Power,table+text,8
+Power,text,125
+Si (wt%),table,50
+Si (wt%),text,173
+Ti (wt%),table,35
+Ti (wt%),text,77
+V (wt%),table,24
+Velocity,bar_chart,121
+Velocity,derived,25
+Velocity,line_plot,131
+Velocity,line_plot+scatter_plot,18
+Velocity,micrograph,65
+Velocity,other_image,47
+Velocity,scatter_plot,594
+Velocity,scatter_plot+text,2
+Velocity,table,480
+Velocity,table+text,8
+Velocity,text,270
+W (wt%),table,83
+Zn (wt%),table,24
+Zr (wt%),table,31
+beam D,derived,133
+beam D,line_plot,10
+beam D,table,421
+beam D,text,705
+d/w,derived,626
+d/w,derived+line_plot,2
+d/w,derived+other_image+table,2
+d/w,derived+other_image+table+text,2
+d/w,line_plot,14
+d/w,other_image,71
+d/w,scatter_plot,18
+d/w,table,41
+d/w,table+text,1
+density,derived,55
+density,line_plot,49
+density,scatter_plot,31
+density,table,419
+density,text,266
+depth of meltpool,bar_chart,18
+depth of meltpool,bar_chart+line_plot,1
+depth of meltpool,derived,91
+depth of meltpool,line_plot,118
+depth of meltpool,line_plot+micrograph+other_image,1
+depth of meltpool,line_plot+other_image,5
+depth of meltpool,line_plot+other_image+text,1
+depth of meltpool,line_plot+scatter_plot,13
+depth of meltpool,micrograph,120
+depth of meltpool,micrograph+text,1
+depth of meltpool,other_image,63
+depth of meltpool,scatter_plot,352
+depth of meltpool,scatter_plot+table,6
+depth of meltpool,table,118
+depth of meltpool,text,11
+k,derived,6
+k,line_plot,13
+k,scatter_plot,31
+k,table,425
+k,text,185
+l/w,derived,122
+l/w,line_plot,13
+l/w,line_plot+scatter_plot,12
+l/w,scatter_plot,1
+l/w,table,45
+layer thickness,derived,73
+layer thickness,derived+text,11
+layer thickness,line_plot,17
+layer thickness,micrograph,16
+layer thickness,other_image,131
+layer thickness,scatter_plot,84
+layer thickness,table,156
+layer thickness,text,912
+length of melt pool,line_plot,20
+length of melt pool,line_plot+scatter_plot,13
+length of melt pool,micrograph,4
+length of melt pool,other_image,98
+length of melt pool,scatter_plot,23
+melting T,derived,54
+melting T,line_plot,27
+melting T,table,482
+melting T,text,366
+minimum absorptivity,derived,18
+minimum absorptivity,derived+text,36
+minimum absorptivity,line_plot,1
+minimum absorptivity,table,139
+minimum absorptivity,text,33
+powder flowrate,derived,63
+powder flowrate,text,11
+width of melt pool,bar_chart,21
+width of melt pool,bar_chart+line_plot,1
+width of melt pool,bar_chart+text,3
+width of melt pool,derived,90
+width of melt pool,line_plot,110
+width of melt pool,line_plot+scatter_plot,13
+width of melt pool,micrograph,138
+width of melt pool,other_image,119
+width of melt pool,other_image+scatter_plot,9
+width of melt pool,scatter_plot,340
+width of melt pool,table,107
+width of melt pool,text,8

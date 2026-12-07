@@ -1,0 +1,91 @@
+kind,row_id,field,verdict,citation_supported,fabricated
+row,20/file20/20,row_existence,supported,NA,NA
+row,25/file25/64,row_existence,supported,NA,NA
+row,1/file1/11,row_existence,supported,NA,NA
+row,2/file2/0,row_existence,supported,NA,NA
+row,6/file6/33,row_existence,supported,NA,NA
+row,23/file23/10,row_existence,supported,NA,NA
+row,23/file23/9,row_existence,supported,NA,NA
+row,1/file1/8,row_existence,supported,NA,NA
+row,25/file25/54,row_existence,supported,NA,NA
+row,6/file6/0,row_existence,supported,NA,NA
+row,11/file11/13,row_existence,supported,NA,NA
+row,28/file28/6,row_existence,supported,NA,NA
+row,20/file20/3,row_existence,supported,NA,NA
+row,20/file20/8,row_existence,supported,NA,NA
+row,12/file12/21,row_existence,supported,NA,NA
+row,12/file12/13,row_existence,supported,NA,NA
+row,25/file25/63,row_existence,supported,NA,NA
+row,30/file30/15,row_existence,supported,NA,NA
+row,6/file6/25,row_existence,supported,NA,NA
+row,37/file37/5,row_existence,supported,NA,NA
+row,22/file22/12,row_existence,supported,NA,NA
+row,4/file4/6,row_existence,supported,NA,NA
+row,8/file8/9,row_existence,supported,NA,NA
+row,25/file25/42,row_existence,supported,NA,NA
+row,39/file39/2,row_existence,supported,NA,NA
+row,17/file17/10,row_existence,supported,NA,NA
+row,31/file31/2,row_existence,supported,NA,NA
+row,2/file2/3,row_existence,supported,NA,NA
+row,30/file30/20,row_existence,supported,NA,NA
+row,20/file20/27,row_existence,supported,NA,NA
+cell,25/file25/23,Si (wt%),supported,yes,no
+cell,20/file20/16,Hatch spacing,supported,yes,no
+cell,22/file22/8,layer thickness,supported,yes,no
+cell,3/file3/2,width of melt pool,supported,yes,no
+cell,3/file3/5,Velocity,supported,indeterminate,no
+cell,20/file20/17,d/w,supported,yes,no
+cell,25/file25/69,Mn (wt.%),supported,yes,no
+cell,25/file25/12,E (J/mm),supported,indeterminate,no
+cell,20/file20/28,depth of meltpool,supported,yes,no
+cell,12/file12/13,width of melt pool,supported,yes,no
+cell,12/file12/22,Zr (wt%),supported,indeterminate,no
+cell,7/file7/2,width of melt pool,supported,yes,no
+cell,22/file22/5,Hatch spacing,supported,yes,no
+cell,21/file21/15,Velocity,supported,yes,no
+cell,25/file25/70,Cr (wt.%),supported,yes,no
+cell,25/file25/27,Velocity,supported,yes,no
+cell,25/file25/43,D50,supported,yes,no
+cell,5/file5/8,Power,supported,yes,no
+cell,28/file28/17,depth of meltpool,supported,yes,no
+cell,22/file22/7,layer thickness,supported,yes,no
+cell,21/file21/9,d/w,supported,yes,no
+cell,28/file28/8,depth of meltpool,supported,yes,no
+cell,18/file18/6,D50,supported,yes,no
+cell,22/file22/2,Hatch spacing,supported,yes,no
+cell,3/file3/0,Hatch spacing,supported,indeterminate,no
+cell,1/file1/0,Power,supported,yes,no
+cell,25/file25/51,Velocity,supported,yes,no
+cell,20/file20/13,Velocity,supported,yes,no
+cell,28/file28/23,width of melt pool,supported,yes,no
+cell,24/file24/9,Cr (wt.%),supported,yes,no
+cell,20/file20/5,density,supported,yes,no
+cell,6/file6/20,density,supported,indeterminate,no
+cell,25/file25/40,beam D,supported,yes,no
+cell,36/file36/2,E (J/mm),supported,yes,no
+cell,6/file6/30,melting T,supported,indeterminate,no
+cell,8/file8/8,Power,supported,indeterminate,no
+cell,16/file16/9,depth of meltpool,supported,yes,no
+cell,14/file14/9,depth of meltpool,supported,yes,no
+cell,12/file12/8,Mn (wt.%),supported,indeterminate,no
+cell,37/file37/3,width of melt pool,supported,yes,no
+cell,25/file25/8,D10,supported,yes,no
+cell,2/file2/1,layer thickness,supported,yes,no
+cell,36/file36/4,depth of meltpool,supported,yes,no
+cell,38/file38/2,layer thickness,supported,yes,no
+cell,12/file12/10,Ti (wt%),supported,indeterminate,no
+cell,7/file7/4,density,supported,yes,no
+cell,5/file5/18,density,supported,yes,no
+cell,28/file28/4,k,supported,yes,no
+cell,39/file39/8,layer thickness,supported,yes,no
+cell,20/file20/46,Hatch spacing,supported,yes,no
+cell,20/file20/34,depth of meltpool,supported,yes,no
+cell,6/file6/5,Cp,supported,indeterminate,no
+cell,25/file25/56,D90,supported,yes,no
+cell,25/file25/11,Si (wt%),supported,yes,no
+cell,12/file12/17,V (wt%),supported,indeterminate,no
+cell,17/file17/15,Cp,supported,yes,no
+cell,25/file25/68,D90,supported,yes,no
+cell,5/file5/22,depth of meltpool,supported,yes,no
+cell,28/file28/7,k,supported,yes,no
+cell,20/file20/2,d/w,supported,yes,no

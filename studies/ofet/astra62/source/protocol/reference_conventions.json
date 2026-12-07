@@ -1,0 +1,1185 @@
+{
+  "version": "1.0",
+  "scope": "Evaluation only, fixed before inference. All field comparisons target compiled cells; separate eligibility flags express documented source and derivation limitations.",
+  "target_order": [
+    "RTMob",
+    "Mn",
+    "RR",
+    "Solv1",
+    "InitConc",
+    "Depo"
+  ],
+  "units": {
+    "RTMob": "cm²/(V·s)",
+    "Mn": "kg/mol",
+    "RR": "%",
+    "Solv1": "",
+    "InitConc": "mg/mL",
+    "Depo": ""
+  },
+  "dictionary_source": "reference/database_repository/Process Variables.xlsx, Sheet1",
+  "data_dictionary": {
+    "Author": {
+      "cell": "A2",
+      "full_name": null,
+      "unit": null,
+      "categories": []
+    },
+    "Year": {
+      "cell": "A3",
+      "full_name": null,
+      "unit": null,
+      "categories": []
+    },
+    "DOI": {
+      "cell": "A4",
+      "full_name": null,
+      "unit": null,
+      "categories": []
+    },
+    "Mn": {
+      "cell": "A5",
+      "full_name": "Number Average Molecular Weight",
+      "unit": "kD",
+      "categories": []
+    },
+    "Mw": {
+      "cell": "A6",
+      "full_name": "Weight Average MW",
+      "unit": "kD",
+      "categories": []
+    },
+    "PDI": {
+      "cell": "A7",
+      "full_name": "Polydispersity Index",
+      "unit": "unitless",
+      "categories": []
+    },
+    "RR": {
+      "cell": "A8",
+      "full_name": "Regioregularity",
+      "unit": "%",
+      "categories": []
+    },
+    "InitConc": {
+      "cell": "A9",
+      "full_name": "Initial Concentration",
+      "unit": "mg/mL",
+      "categories": []
+    },
+    "Solv1": {
+      "cell": "A10",
+      "full_name": "Solvent 1",
+      "unit": null,
+      "categories": [
+        "CHCl3",
+        "THF",
+        "P-Xylene",
+        "Toluene",
+        "CB",
+        "C2Cl4",
+        "C2H2Cl4",
+        "CHB",
+        "Thiophene",
+        "TCB",
+        "DCB",
+        "Styrene",
+        "Benzene",
+        "2-MP"
+      ]
+    },
+    "Solv2": {
+      "cell": "A11",
+      "full_name": "Solvent 2",
+      "unit": null,
+      "categories": []
+    },
+    "VFSolv1": {
+      "cell": "A12",
+      "full_name": "Volume Fraction Solvent 1",
+      "unit": null,
+      "categories": []
+    },
+    "BP": {
+      "cell": "A13",
+      "full_name": "Boiling Point",
+      "unit": "Kelvin",
+      "categories": []
+    },
+    "HR": {
+      "cell": "A14",
+      "full_name": "Hansen Radius",
+      "unit": "Hansen space units",
+      "categories": []
+    },
+    "SolTreat": {
+      "cell": "A15",
+      "full_name": "Solution Treatment",
+      "unit": null,
+      "categories": []
+    },
+    "AgeTime": {
+      "cell": "A16",
+      "full_name": "Solution Aging Time",
+      "unit": "Hours",
+      "categories": []
+    },
+    "AgeTemp": {
+      "cell": "A17",
+      "full_name": "Solution Aging Temperature",
+      "unit": "C",
+      "categories": []
+    },
+    "SubsTreat": {
+      "cell": "A18",
+      "full_name": "Substrate Treatment",
+      "unit": null,
+      "categories": [
+        "HMDS",
+        "OTS",
+        "FDTS"
+      ]
+    },
+    "ProcEnv": {
+      "cell": "A19",
+      "full_name": "Processing Environment",
+      "unit": null,
+      "categories": [
+        "N2",
+        "Ambient Pressure",
+        "Vacuum",
+        "Atmospheric Pressure"
+      ]
+    },
+    "SpinRate": {
+      "cell": "A20",
+      "full_name": "Spin Coating Rate",
+      "unit": "RPM",
+      "categories": []
+    },
+    "SpinTime": {
+      "cell": "A21",
+      "full_name": "Spin Coating Time",
+      "unit": "S",
+      "categories": []
+    },
+    "BladeVel": {
+      "cell": "A22",
+      "full_name": "Blade Velocity",
+      "unit": "mm/s",
+      "categories": []
+    },
+    "BladeH": {
+      "cell": "A23",
+      "full_name": "Blade Height",
+      "unit": "mm",
+      "categories": []
+    },
+    "DropSize": {
+      "cell": "A24",
+      "full_name": "Droplet Size for Casting",
+      "unit": "µL",
+      "categories": []
+    },
+    "EvapCont": {
+      "cell": "A25",
+      "full_name": "Evaporation Control",
+      "unit": null,
+      "categories": []
+    },
+    "DipRate": {
+      "cell": "A26",
+      "full_name": "Dip Coating Rate",
+      "unit": "mm/min",
+      "categories": []
+    },
+    "DipTime": {
+      "cell": "A27",
+      "full_name": "Dip Coating Time",
+      "unit": "min",
+      "categories": []
+    },
+    "FilmThick": {
+      "cell": "A28",
+      "full_name": "Film Thickness",
+      "unit": "nm",
+      "categories": []
+    },
+    "FilmRange": {
+      "cell": "A29",
+      "full_name": "Range of Film Thicknesses",
+      "unit": "nm",
+      "categories": []
+    },
+    "AnnTemp": {
+      "cell": "A30",
+      "full_name": "Annealing Temperature",
+      "unit": "C",
+      "categories": []
+    },
+    "AnnTime": {
+      "cell": "A31",
+      "full_name": "Annealing Time",
+      "unit": "Hrs",
+      "categories": []
+    },
+    "AnnCool": {
+      "cell": "A32",
+      "full_name": "Annealing Cooling",
+      "unit": "C",
+      "categories": []
+    },
+    "MobEnv": {
+      "cell": "A33",
+      "full_name": "Mobility Environment",
+      "unit": null,
+      "categories": [
+        "N2",
+        "Vacuum",
+        "Ambient Air"
+      ]
+    },
+    "OFETReg": {
+      "cell": "A34",
+      "full_name": "OFET Regime",
+      "unit": null,
+      "categories": [
+        "Linear",
+        "Saturation",
+        "Vissenberg-Matters"
+      ]
+    },
+    "OFETConfig": {
+      "cell": "A35",
+      "full_name": "OFET Electrode Configuration",
+      "unit": null,
+      "categories": [
+        "BGBC",
+        "TGBC",
+        "BGTC",
+        "TGTC",
+        "Other"
+      ]
+    },
+    "ChanLen": {
+      "cell": "A36",
+      "full_name": "Channel Length",
+      "unit": "µm",
+      "categories": []
+    },
+    "ChanWid": {
+      "cell": "A37",
+      "full_name": "Channel Width",
+      "unit": "mm",
+      "categories": []
+    },
+    "Vds": {
+      "cell": "A38",
+      "full_name": "Drain-Source Voltage used for transfer curve",
+      "unit": "V",
+      "categories": []
+    },
+    "RTMob": {
+      "cell": "A39",
+      "full_name": "Room Temp. Mobility",
+      "unit": "cm^2/V*s",
+      "categories": []
+    },
+    "NozzleDis": {
+      "cell": "A40",
+      "full_name": "Nozzle Displacement",
+      "unit": "cm",
+      "categories": []
+    },
+    "SprayTime": {
+      "cell": "A41",
+      "full_name": "Spray Time",
+      "unit": "s",
+      "categories": []
+    },
+    "ElectrodeMat": {
+      "cell": "A42",
+      "full_name": "Electrode Material",
+      "unit": null,
+      "categories": [
+        "Au",
+        "Pt"
+      ]
+    },
+    "Depo": {
+      "cell": "A43",
+      "full_name": "Deposition Method",
+      "unit": null,
+      "categories": [
+        "SPUN",
+        "DIPPED",
+        "DROPPED",
+        "CAST",
+        "SPRAY"
+      ]
+    },
+    "Notes": {
+      "cell": "A44",
+      "full_name": null,
+      "unit": null,
+      "categories": []
+    },
+    "SonicationTime": {
+      "cell": "A45",
+      "full_name": "Sonication Time",
+      "unit": "min",
+      "categories": []
+    },
+    "CastCond": {
+      "cell": "A46",
+      "full_name": "Casting Conditions",
+      "unit": null,
+      "categories": []
+    },
+    "SubSlope": {
+      "cell": "A47",
+      "full_name": null,
+      "unit": "V/dec",
+      "categories": []
+    },
+    "OnOff": {
+      "cell": "A48",
+      "full_name": "On/Off Ratio",
+      "unit": null,
+      "categories": []
+    },
+    "Vt": {
+      "cell": "A49",
+      "full_name": "Threshold Voltage",
+      "unit": "V",
+      "categories": []
+    },
+    "WtPer": {
+      "cell": "A50",
+      "full_name": null,
+      "unit": "%",
+      "categories": []
+    },
+    "ChanLenRange": {
+      "cell": "A51",
+      "full_name": null,
+      "unit": null,
+      "categories": []
+    }
+  },
+  "numeric": {
+    "rounding": "ROUND_HALF_UP on both numbers at the cell-specific positive power-of-ten quantum. Only use diagnostics for equality; retain full normalized numbers for MAE. Units converted first.",
+    "per_cell_precision_and_evidence": "setup/reference_analysis/reference_cells.csv",
+    "plain_cells": "Unit of last stored decimal after removing floating serialization tails at 12 significant digits; integers resolve to units. For RTMob limit to 3 significant digits following Persson et al. §2; coarser literal precision takes precedence. Scientific-notation formula mantissas set their own quantum.",
+    "derived": "Chang 2006 Mw/PDI limited to two significant digits; Park,Ko exp(-3.45) round to 0.001. Conventions define diagnostic resolution only; individual source digitization error and instrument precision are generally unknown.",
+    "fractions": "RR cells only: Zen lines 202–209 have workbook 0.91 and Excel 0% display. Multiply those eight raw tokens by 100. External HT report >91% is not a per-sample numeric measurement. Retain bound sign and number when present.",
+    "measured_sensitivity": "Require measured_uncensored_eligible=1 for reference and an uncensored measured numerical point for prediction. Here measured refers to a compiled nominal or experimentally based estimate with no known unresolved definition, source bound, range or derivation. Ordinary plot estimates retain their status as measured estimates; an independent audit is required for source support. Approximate uncensored point labels retained. Scientific-notation Excel formulas represent literal numbers. Absence of a caveat is not evidence that a cell was audited.",
+    "point_mae": "Finite CSV point after normalization, regardless of known curator derivations, compared to finite predicted point. Bounds compared separately (direction for diagnostic agreement; first endpoint for bound-inclusive MAE)."
+  },
+  "category_normalization": "Strip surrounding whitespace, casefold; normalize Unicode subscript digits, dashes, internal whitespace, and hyphenation of coating terms. Preserve isomer numbers, chemical locants, word boundaries and sample-specific context.",
+  "solvent_aliases_canonical_to_labels": {
+    "CHCl3": [
+      "CHCl3",
+      "chloroform",
+      "trichloromethane",
+      "CHCl₃"
+    ],
+    "TCB": [
+      "TCB",
+      "1,2,4-trichlorobenzene",
+      "1,2,4-TCB"
+    ],
+    "CHB": [
+      "CHB",
+      "cyclohexylbenzene",
+      "phenylcyclohexane"
+    ],
+    "CB": [
+      "CB",
+      "chlorobenzene",
+      "monochlorobenzene"
+    ],
+    "P-Xylene": [
+      "P-Xylene",
+      "para-xylene",
+      "1,4-dimethylbenzene"
+    ],
+    "Toluene": [
+      "toluene",
+      "methylbenzene"
+    ],
+    "Thiophene": [
+      "thiophene"
+    ],
+    "Styrene": [
+      "styrene",
+      "vinylbenzene"
+    ],
+    "Benzene": [
+      "benzene"
+    ],
+    "THF": [
+      "THF",
+      "tetrahydrofuran"
+    ],
+    "2-MP": [
+      "2-MP",
+      "2-methylpentane"
+    ],
+    "Acetone": [
+      "acetone",
+      "propan-2-one"
+    ],
+    "2,3-dimethylbutane": [
+      "2,3-dimethylbutane"
+    ]
+  },
+  "deposition_aliases_canonical_to_labels": {
+    "SPUN": [
+      "SPUN",
+      "spin coating",
+      "spin coat",
+      "spin coated",
+      "spin casting",
+      "spin cast",
+      "spincoating",
+      "spincoated",
+      "spincasting",
+      "spincast"
+    ],
+    "DIPPED": [
+      "DIPPED",
+      "dip coating",
+      "dip coat",
+      "dip coated",
+      "dip casting",
+      "dip cast",
+      "dipcoating",
+      "dipcoated"
+    ],
+    "DROPPED": [
+      "DROPPED",
+      "drop casting",
+      "drop cast",
+      "drop coating",
+      "drop coated",
+      "dropcasting",
+      "dropcast"
+    ],
+    "CAST": [
+      "CAST",
+      "casting",
+      "solution casting",
+      "solution cast"
+    ],
+    "SPRAY": [
+      "SPRAY",
+      "spraying",
+      "spray coating",
+      "spray coated",
+      "spraycoating",
+      "spraycoated"
+    ]
+  },
+  "rr_text_aliases": {
+    "high": [
+      "high",
+      "high regioregularity",
+      "highly regioregular"
+    ],
+    "low": [
+      "low",
+      "low regioregularity"
+    ],
+    "regioregular": [
+      "regioregular",
+      "regio-regular",
+      "rr-p3ht",
+      "rrp3ht"
+    ]
+  },
+  "solvent_library_source": "reference/database_repository/Functions/Solvs.xlsx Sheet1; stored solvent abbreviations and coordinates",
+  "solvent_library": {
+    "P3HT": {
+      "row": 1,
+      "cells_B_F": [
+        19.45,
+        3.97,
+        4.19,
+        null,
+        null
+      ]
+    },
+    "2,3-dimethylbutane": {
+      "row": 2,
+      "cells_B_F": [
+        14.9,
+        0,
+        0,
+        null,
+        331
+      ]
+    },
+    "Acetone": {
+      "row": 3,
+      "cells_B_F": [
+        15.5,
+        10.4,
+        7,
+        70.4,
+        329
+      ]
+    },
+    "CB": {
+      "row": 4,
+      "cells_B_F": [
+        19,
+        4.3,
+        2,
+        100,
+        405
+      ]
+    },
+    "CHCl3": {
+      "row": 5,
+      "cells_B_F": [
+        17.8,
+        3.1,
+        5.7,
+        80.5,
+        334
+      ]
+    },
+    "DCB": {
+      "row": 6,
+      "cells_B_F": [
+        19.2,
+        6.3,
+        3.3,
+        112.8,
+        405
+      ]
+    },
+    "P-Xylene": {
+      "row": 7,
+      "cells_B_F": [
+        17.6,
+        1,
+        3.1,
+        123.2,
+        411
+      ]
+    },
+    "TCB": {
+      "row": 8,
+      "cells_B_F": [
+        20.2,
+        6,
+        3.2,
+        125.5,
+        487
+      ]
+    },
+    "THF": {
+      "row": 9,
+      "cells_B_F": [
+        16.8,
+        5,
+        8,
+        81.7,
+        339
+      ]
+    },
+    "C2H2Cl4": {
+      "row": 10,
+      "cells_B_F": [
+        18.8,
+        5.1,
+        5.3,
+        105.2,
+        420
+      ]
+    },
+    "Toluene": {
+      "row": 11,
+      "cells_B_F": [
+        18,
+        1.4,
+        2,
+        106,
+        384
+      ]
+    },
+    "C2Cl4": {
+      "row": 12,
+      "cells_B_F": [
+        18.3,
+        5.7,
+        0,
+        101.2,
+        394
+      ]
+    },
+    "CHB": {
+      "row": 13,
+      "cells_B_F": [
+        17.5,
+        0.5,
+        1,
+        169,
+        513
+      ]
+    },
+    "Thiophene": {
+      "row": 14,
+      "cells_B_F": [
+        18.4,
+        2.4,
+        7.8,
+        79,
+        357
+      ]
+    },
+    "Styrene": {
+      "row": 15,
+      "cells_B_F": [
+        18.6,
+        1,
+        4.1,
+        115.6,
+        418
+      ]
+    },
+    "Benzene": {
+      "row": 16,
+      "cells_B_F": [
+        18.4,
+        0,
+        2,
+        89.4,
+        353
+      ]
+    },
+    "2-MP": {
+      "row": 17,
+      "cells_B_F": [
+        14.9,
+        0,
+        0,
+        131.6,
+        334
+      ]
+    }
+  },
+  "solvent_evidence": {
+    "CHB/TCB": "P04, Experimental p1 names cyclohexylbenzene (CHB) and 1,2,4-trichlorobenzene (TCB). P05 §II and P16 §II likewise verify TCB. Generic trichlorobenzene can inherit the isomer only from explicit same-paper definitions; other isomers remain distinct.",
+    "xylene": "P04 and P11 say xylene without a positional isomer (records 20,25,150,151,152); library row 7 and compiled records choose P-Xylene. Generic xylene is not a strict synonym for para. P12 Experimental and P16 §II explicitly specify p-xylene.",
+    "CHCl3/CB": "P01 Experimental identifies chloroform as primary. P06 Methods distinguishes chloroform and chlorobenzene in the solvent/additive series. CHB differs from CB.",
+    "mixtures": "P06 sections on mixing and device fabrication: majority chloroform or chlorobenzene; acetone or 2,3-dimethylbutane additives. P08 §4 adds 2-methylpentane (2-MP) to a CHCl3 stock; P17 §2.2 drop-casting is 14:3 chloroform:THF v/v, consistent with rounded 0.824. Solv2 and VFSolv1 retained in the raw sidecar. Do not reorder an ambiguous pair or equate isotopologues with the device solvent without device evidence.",
+    "other": "P12 §2.1 explicitly names hydrogenated p-xylene, toluene, styrene and benzene vs deuterated scattering solvents. P04 names thiophene. Unlisted solvents or ambiguous mixtures remain distinct."
+  },
+  "deposition_evidence": "Process Variables.xlsx Sheet1 row 43 lists five classes. P03 compares spin and spray separately; P05 §II distinguishes spin casting from drop casting; P16 methods distinguish drop, spin and dip. Preserve other explicitly identified deposition methods verbatim. Generic casting maps to CAST only when referring to the active-layer fabrication; as-cast after spin coating describes a treatment state.",
+  "local_doi_aliases": [
+    {
+      "paper_folder": 5,
+      "study_workbook": "Chang 2006",
+      "raw_doi": "10.1103/PhysRevB.74.115319",
+      "normalized_doi": "10.1103/physrevb.74.115319",
+      "canonical_native_doi": "10.1103/PhysRevB.74.115318",
+      "decision": "workbook_verified_alias",
+      "reference_records": "[74]",
+      "n": 1,
+      "frozen_records": "[]",
+      "native_title": "Molecular-weight dependence of interchain polaron delocalization and exciton bandwidth in high-mobility conjugated polymers",
+      "authors": "Jui-Fen Chang",
+      "workbook_year": "2006",
+      "evidence": "Chang 2006.xlsx AW/AV are the last two of 48 device columns. The preceding 46 carry 115318. Native title and authors, Phys. Rev. B 74, 115318 (2006) p1; Fig 2 has saturation mobility versus channel length for TCB and chloroform spin-cast series. CSV lines 74/75 preserve the 76 kD Mw, 10/20 µm L, and spin recipe. Methods paper ref 24. Column headers retain the erroneous incrementing suffixes."
+    },
+    {
+      "paper_folder": 5,
+      "study_workbook": "Chang 2006",
+      "raw_doi": "10.1103/PhysRevB.74.115320",
+      "normalized_doi": "10.1103/physrevb.74.115320",
+      "canonical_native_doi": "10.1103/PhysRevB.74.115318",
+      "decision": "workbook_verified_alias",
+      "reference_records": "[75]",
+      "n": 1,
+      "frozen_records": "[]",
+      "native_title": "Molecular-weight dependence of interchain polaron delocalization and exciton bandwidth in high-mobility conjugated polymers",
+      "authors": "Jui-Fen Chang",
+      "workbook_year": "2006",
+      "evidence": "Chang 2006.xlsx AW/AV are the last two of 48 device columns. The preceding 46 carry 115318. Native title and authors, Phys. Rev. B 74, 115318 (2006) p1; Fig 2 has saturation mobility versus channel length for TCB and chloroform spin-cast series. CSV lines 74/75 preserve the 76 kD Mw, 10/20 µm L, and spin recipe. Methods paper ref 24. Column headers retain the erroneous incrementing suffixes."
+    },
+    {
+      "paper_folder": 13,
+      "study_workbook": "Park 2014",
+      "raw_doi": "10.5012/bkcs.2014.35.88.22770",
+      "normalized_doi": "10.5012/bkcs.2014.35.88.22770",
+      "canonical_native_doi": "10.5012/bkcs.2014.35.8.2277",
+      "decision": "workbook_verified_alias",
+      "reference_records": "[160, 161, 162, 163, 164, 165, 166, 167]",
+      "n": 8,
+      "frozen_records": "[166, 167, 162]",
+      "native_title": "The Molecular Structures of Poly(3-hexylthiophene) Films Determine the Contact Properties at the Electrode/Semiconductor Interface",
+      "authors": "Yeong Don Park",
+      "workbook_year": "2014",
+      "evidence": "Park 2014.xlsx B:I. Native p1 prints Yeong Don Park (sole author), Bull. Korean Chem. Soc. 35 issue 8, p2277, 2014 and DOI ending .35.8.2277. Its annealed/as-spun comparison and patterned lengths align with the workbook. Methods ref 33. Both issue and terminal page digits differ in the compiled string."
+    },
+    {
+      "paper_folder": 17,
+      "study_workbook": "Verilhac 2006",
+      "raw_doi": "10.1016/j.synthmet.2006.04.013",
+      "normalized_doi": "10.1016/j.synthmet.2006.04.013",
+      "canonical_native_doi": "10.1016/j.synthmet.2006.04.012",
+      "decision": "workbook_verified_alias",
+      "reference_records": "[189, 193, 194, 195, 196, 197, 198, 199, 200, 201]",
+      "n": 10,
+      "frozen_records": "[193, 194, 198, 189]",
+      "native_title": "Effect of macromolecular parameters and processing conditions on supramolecular organisation, morphology and electrical transport properties in thin layers of regioregular poly(3-hexylthiophene)",
+      "authors": "Jean-Marie Verilhac",
+      "workbook_year": "2006",
+      "evidence": "Verilhac 2006.xlsx B:N. Native p1 prints Synth. Met. 156, 815–823 (2006), Jean-Marie Verilhac et al., DOI ending .012. Section 2.2 names spin, dip and drop preparations, Table 1 gives the corrected molar-mass series, and Fig 6 compares its three methods. All 13 workbook columns share that experimental series. Methods ref 37 independently gives .012. Four other terminal strings occur only as study-local row errors."
+    },
+    {
+      "paper_folder": 17,
+      "study_workbook": "Verilhac 2006",
+      "raw_doi": "10.1016/j.synthmet.2006.04.014",
+      "normalized_doi": "10.1016/j.synthmet.2006.04.014",
+      "canonical_native_doi": "10.1016/j.synthmet.2006.04.012",
+      "decision": "workbook_verified_alias",
+      "reference_records": "[190]",
+      "n": 1,
+      "frozen_records": "[]",
+      "native_title": "Effect of macromolecular parameters and processing conditions on supramolecular organisation, morphology and electrical transport properties in thin layers of regioregular poly(3-hexylthiophene)",
+      "authors": "Jean-Marie Verilhac",
+      "workbook_year": "2006",
+      "evidence": "Verilhac 2006.xlsx B:N. Native p1 prints Synth. Met. 156, 815–823 (2006), Jean-Marie Verilhac et al., DOI ending .012. Section 2.2 names spin, dip and drop preparations, Table 1 gives the corrected molar-mass series, and Fig 6 compares its three methods. All 13 workbook columns share that experimental series. Methods ref 37 independently gives .012. Four other terminal strings occur only as study-local row errors."
+    },
+    {
+      "paper_folder": 17,
+      "study_workbook": "Verilhac 2006",
+      "raw_doi": "10.1016/j.synthmet.2006.04.016",
+      "normalized_doi": "10.1016/j.synthmet.2006.04.016",
+      "canonical_native_doi": "10.1016/j.synthmet.2006.04.012",
+      "decision": "workbook_verified_alias",
+      "reference_records": "[191]",
+      "n": 1,
+      "frozen_records": "[]",
+      "native_title": "Effect of macromolecular parameters and processing conditions on supramolecular organisation, morphology and electrical transport properties in thin layers of regioregular poly(3-hexylthiophene)",
+      "authors": "Jean-Marie Verilhac",
+      "workbook_year": "2006",
+      "evidence": "Verilhac 2006.xlsx B:N. Native p1 prints Synth. Met. 156, 815–823 (2006), Jean-Marie Verilhac et al., DOI ending .012. Section 2.2 names spin, dip and drop preparations, Table 1 gives the corrected molar-mass series, and Fig 6 compares its three methods. All 13 workbook columns share that experimental series. Methods ref 37 independently gives .012. Four other terminal strings occur only as study-local row errors."
+    },
+    {
+      "paper_folder": 17,
+      "study_workbook": "Verilhac 2006",
+      "raw_doi": "10.1016/j.synthmet.2006.04.017",
+      "normalized_doi": "10.1016/j.synthmet.2006.04.017",
+      "canonical_native_doi": "10.1016/j.synthmet.2006.04.012",
+      "decision": "workbook_verified_alias",
+      "reference_records": "[192]",
+      "n": 1,
+      "frozen_records": "[]",
+      "native_title": "Effect of macromolecular parameters and processing conditions on supramolecular organisation, morphology and electrical transport properties in thin layers of regioregular poly(3-hexylthiophene)",
+      "authors": "Jean-Marie Verilhac",
+      "workbook_year": "2006",
+      "evidence": "Verilhac 2006.xlsx B:N. Native p1 prints Synth. Met. 156, 815–823 (2006), Jean-Marie Verilhac et al., DOI ending .012. Section 2.2 names spin, dip and drop preparations, Table 1 gives the corrected molar-mass series, and Fig 6 compares its three methods. All 13 workbook columns share that experimental series. Methods ref 37 independently gives .012. Four other terminal strings occur only as study-local row errors."
+    }
+  ],
+  "locality": "Require matching study workbook provenance. Invalid study-local tokens are not global DOI replacements.",
+  "caveats_by_study": [
+    {
+      "paper_folder": 1,
+      "field": "RR",
+      "status": "range_midpoint",
+      "native_evidence": "NMR 92–94%; CSV records 93.",
+      "locator": "Experimental §5, Materials",
+      "selector": {}
+    },
+    {
+      "paper_folder": 1,
+      "field": "InitConc",
+      "status": "approximate_point",
+      "native_evidence": "ca. 4 mg/mL explicitly stated.",
+      "locator": "OFET fabrication",
+      "selector": {}
+    },
+    {
+      "paper_folder": 2,
+      "field": "InitConc",
+      "status": "range_midpoint",
+      "native_evidence": "Ca. 3–4 mg/mL; workbook copies 3.5 to eight records.",
+      "locator": "Experimental §2",
+      "selector": {}
+    },
+    {
+      "paper_folder": 2,
+      "field": "RR",
+      "status": "approximate_point",
+      "native_evidence": "HT94 ca. 94% in Table 1.",
+      "locator": "Table 1",
+      "selector": {
+        "RR": "94"
+      }
+    },
+    {
+      "paper_folder": 2,
+      "field": "RR",
+      "status": "source_bound_stripped",
+      "native_evidence": "HT98 >98% in Table 1.",
+      "locator": "Table 1",
+      "selector": {
+        "RR": "98"
+      }
+    },
+    {
+      "paper_folder": 3,
+      "field": "Mn",
+      "status": "wrong_or_unspecified_mass_average",
+      "native_evidence": "Materials lists MW 65.5 kDa; database methods paper Table 1 places 65.5 under Mw with Mn empty.",
+      "locator": "Materials and Methods; Persson et al. Table 1",
+      "selector": {}
+    },
+    {
+      "paper_folder": 4,
+      "field": "Mn",
+      "status": "unspecified_mass_average",
+      "native_evidence": "37 K identified as MW; no Mn specification in preparation passage.",
+      "locator": "Experimental p1",
+      "selector": {}
+    },
+    {
+      "paper_folder": 4,
+      "field": "RR",
+      "status": "approximate_point",
+      "native_evidence": "RR approximately 98%.",
+      "locator": "Experimental p1",
+      "selector": {}
+    },
+    {
+      "paper_folder": 5,
+      "field": "Mn",
+      "status": "workbook_derived",
+      "native_evidence": "Workbook =Mw/PDI; source Table I gives Mw and PD. Retain the spreadsheet result and both operands.",
+      "locator": "Table I; sample synthesis",
+      "selector": {}
+    },
+    {
+      "paper_folder": 6,
+      "field": "RR",
+      "status": "approximate_point",
+      "native_evidence": "Estimated approximately 92% by NMR.",
+      "locator": "Methods, Materials",
+      "selector": {}
+    },
+    {
+      "paper_folder": 7,
+      "field": "Mn",
+      "status": "unspecified_mass_average",
+      "native_evidence": "GPC molecular weight 39.5 kD; averaging convention unspecified in methods.",
+      "locator": "Experimental §II",
+      "selector": {}
+    },
+    {
+      "paper_folder": 8,
+      "field": "Mn",
+      "status": "wrong_mass_average",
+      "native_evidence": "Article specifies Mw 90 kDa and PDI 2.3.",
+      "locator": "Experimental §4, Materials",
+      "selector": {}
+    },
+    {
+      "paper_folder": 8,
+      "field": "InitConc",
+      "status": "source_operand_derived",
+      "native_evidence": "10 mg in 2 mL chloroform before addition of 2-methylpentane. Derived stock concentration, independent of final volume.",
+      "locator": "Experimental §4, Controlled Assembly",
+      "selector": {}
+    },
+    {
+      "paper_folder": 8,
+      "field": "RTMob",
+      "status": "regime_conflict",
+      "native_evidence": "Materials call the regime saturation; equation is the linear-regime model and small VD = −3 V. Reference calls it Linear.",
+      "locator": "Experimental §4, Organic Field-Effect Transistor; mobility equation",
+      "selector": {}
+    },
+    {
+      "paper_folder": 9,
+      "field": "RR",
+      "status": "different_property",
+      "native_evidence": "98.5% is a lower bound on material purity in paper, not measured RR.",
+      "locator": "Experimental p2",
+      "selector": {}
+    },
+    {
+      "paper_folder": 9,
+      "field": "Mn",
+      "status": "unspecified_mass_average",
+      "native_evidence": "68000 g/mol molecular weight; Mn/Mw unspecified.",
+      "locator": "Experimental p2",
+      "selector": {}
+    },
+    {
+      "paper_folder": 10,
+      "field": "InitConc",
+      "status": "weight_percent_unresolved",
+      "native_evidence": "0.5 wt.% P3HT in chloroform; workbook pairs WtPer=0.5 with InitConc=5. Density/basis for 5 mg/mL unresolved.",
+      "locator": "Methods p2",
+      "selector": {}
+    },
+    {
+      "paper_folder": 10,
+      "field": "RR",
+      "status": "source_bound_or_unknown",
+      "native_evidence": "Table 1 lists >99%, >98%, >95%, or dash by individual sample; 98 entered uniformly. See sample-specific bounds in separate value alternative.",
+      "locator": "Table 1 and discussion p2",
+      "selector": {}
+    },
+    {
+      "paper_folder": 11,
+      "field": "RR",
+      "status": "source_bound_stripped",
+      "native_evidence": "Material described as >98%; workbook 98.",
+      "locator": "Materials p2",
+      "selector": {}
+    },
+    {
+      "paper_folder": 11,
+      "field": "InitConc",
+      "status": "range_midpoint",
+      "native_evidence": "Spin solution range 2–5 mg/mL; workbook assigns 3.5. Source discusses chloroform unless noted, transfer of range to xylene uncertain.",
+      "locator": "Experimental p2",
+      "selector": {
+        "InitConc": "3.5"
+      }
+    },
+    {
+      "paper_folder": 12,
+      "field": "Mn",
+      "status": "wrong_mass_average",
+      "native_evidence": "GPC Mw=24,060 g/mol, PDI=2.04; workbook Mn=24.",
+      "locator": "Experimental §2.1",
+      "selector": {}
+    },
+    {
+      "paper_folder": 12,
+      "field": "InitConc",
+      "status": "weight_percent_unresolved",
+      "native_evidence": "0.2 wt% in different solvents, single CSV value 2; no common density conversion demonstrated.",
+      "locator": "Experimental §2.2",
+      "selector": {}
+    },
+    {
+      "paper_folder": 13,
+      "field": "Mn",
+      "status": "wrong_mass_average_range_midpoint",
+      "native_evidence": "Mw range 20–30 kDa; workbook Mn=25.",
+      "locator": "Device Fabrication p1",
+      "selector": {}
+    },
+    {
+      "paper_folder": 13,
+      "field": "RR",
+      "status": "approximate_point",
+      "native_evidence": "Paper uses ~90%.",
+      "locator": "Device Fabrication p1",
+      "selector": {}
+    },
+    {
+      "paper_folder": 13,
+      "field": "RTMob",
+      "status": "aggregate_copied_across_geometry",
+      "native_evidence": "Two reported condition-average mobilities repeated across four channel lengths each. Article does not assign each average to each length.",
+      "locator": "Electrical properties, p2, Fig 3–4",
+      "selector": {}
+    },
+    {
+      "paper_folder": 14,
+      "field": "RR",
+      "status": "range_endpoint",
+      "native_evidence": "92–94% in paper. Workbook takes 92.",
+      "locator": "Experimental p2",
+      "selector": {}
+    },
+    {
+      "paper_folder": 14,
+      "field": "RTMob",
+      "status": "workbook_fit",
+      "native_evidence": "Notes field expressly says RT mobility taken from line fit.",
+      "locator": "Workbook column B, Notes; Fig 2c",
+      "selector": {
+        "Notes": "RT Mob. taken from line fit"
+      }
+    },
+    {
+      "paper_folder": 14,
+      "field": "RTMob",
+      "status": "workbook_derived",
+      "native_evidence": "Workbook writes =EXP(-3.45); linear mobility vs inverse temperature on log scale.",
+      "locator": "Workbook column C, RTMob; Fig 2c",
+      "selector": {
+        "SonicationTime": "20"
+      }
+    },
+    {
+      "paper_folder": 15,
+      "field": "InitConc",
+      "status": "source_conflict",
+      "native_evidence": "Source gives 10 mg/mL for OFETs; workbook gives 15.",
+      "locator": "Experimental, Organic field effect transistors",
+      "selector": {}
+    },
+    {
+      "paper_folder": 15,
+      "field": "Depo",
+      "status": "source_conflict",
+      "native_evidence": "Mobility figure describes spin-coated films from neat chloroform; compiled record says DIPPED.",
+      "locator": "Fig 7 caption; experimental fabrication",
+      "selector": {
+        "Depo": "DIPPED"
+      }
+    },
+    {
+      "paper_folder": 15,
+      "field": "RR",
+      "status": "text_unverified",
+      "native_evidence": "Paper describes regioregular material (rrP3HT). Low molecular weight or low polydispersity do not establish low RR.",
+      "locator": "Experimental; Tables 1–2",
+      "selector": {}
+    },
+    {
+      "paper_folder": 16,
+      "field": "RR",
+      "status": "source_bound_stripped",
+      "native_evidence": "Paper gives >98.5% (Rieke material).",
+      "locator": "Experimental, PDF p3",
+      "selector": {}
+    },
+    {
+      "paper_folder": 17,
+      "field": "Mn",
+      "status": "source_corrected_derived",
+      "native_evidence": "Table 1 reports both uncorrected SEC Mn and corrected SEC Mn; database selects corrected values for calibrated chains.",
+      "locator": "Table 1, notes b–c; Fig 6",
+      "selector": {}
+    },
+    {
+      "paper_folder": 17,
+      "field": "RR",
+      "status": "unresolved_source_point",
+      "native_evidence": "Reference 98; article identifies RR-P3HT and multiple supplies without a sample-specific numerical determination in Materials.",
+      "locator": "§2.1 Polymer preparation; Persson et al. Table 1",
+      "selector": {}
+    },
+    {
+      "paper_folder": 18,
+      "field": "RR",
+      "status": "fraction_unresolved_source_point",
+      "native_evidence": "0.91 stored with 0% number format. Article introduction cites >91% for previously studied polymers; it reports slight variation in structural defects across its own fractions without an exact common 91%.",
+      "locator": "Native pp1,3; Zen workbook RR",
+      "selector": {}
+    },
+    {
+      "paper_folder": 19,
+      "field": "Mn",
+      "status": "wrong_mass_average",
+      "native_evidence": "Study design uses GPC Mw 35/68 kDa; workbook records as Mn.",
+      "locator": "Experimental §4 Materials, Fig S9",
+      "selector": {}
+    },
+    {
+      "paper_folder": 19,
+      "field": "InitConc",
+      "status": "weight_percent_unresolved",
+      "native_evidence": "0.5 wt% preparation in toluene; reference 3.5 mg/mL, no documented mass-to-volume basis for this value.",
+      "locator": "Experimental §4 Solution Preparation",
+      "selector": {}
+    },
+    {
+      "paper_folder": 19,
+      "field": "RR",
+      "status": "unresolved_source_point",
+      "native_evidence": "Paper lists catalog IDs and calls the materials regioregular; measured numeric RR for the series is unresolved.",
+      "locator": "Experimental §4 Materials",
+      "selector": {
+        "RR": "97"
+      }
+    },
+    {
+      "paper_folder": 4,
+      "field": "Solv1",
+      "status": "isomer_unspecified",
+      "native_evidence": "Source says xylene. Workbook encodes P-Xylene; plain xylene does not establish the para isomer.",
+      "locator": "Solvent series (Chang p1; Kline Fig 1)",
+      "selector": {
+        "Solv1": "P-Xylene"
+      }
+    },
+    {
+      "paper_folder": 11,
+      "field": "Solv1",
+      "status": "isomer_unspecified",
+      "native_evidence": "Source says xylene. Workbook encodes P-Xylene; plain xylene does not establish the para isomer.",
+      "locator": "Solvent series (Chang p1; Kline Fig 1)",
+      "selector": {
+        "Solv1": "P-Xylene"
+      }
+    }
+  ],
+  "independent_condition_sidecar": "setup/reference_analysis/independent_conditions.csv",
+  "key_restrictions": "Only independent measured fabrication/test conditions can identify a device. Route from P10 Notes is preserved. Blank is unknown, including treatment times; never supply zero by default. Derived features (BP/HR), target proxies (Mw, PDI, WtPer), other measured outcomes, solvent identity and the targets are excluded. Solv2/dose are separately retained for interpretation; require an explicitly independent additive treatment if used. A range midpoint is not evidence of a distinct device. Units and uncoded composite strings preserved by header.",
+  "duplicate_group": [
+    [
+      39,
+      67
+    ]
+  ],
+  "inputs_sha256": {
+    "papers/1/1.pdf": "14cecb6fa2f3f42dc23cd365d12ac3abc1d3f0453507ec975ca6542feae0355d",
+    "papers/10/10.pdf": "601d5ae53305f3379538ac17227b8c263b42b30ce2e17db51e7c39c2892d22f5",
+    "papers/11/11.pdf": "7cdee5056114cd355c5ea58f3a5e3d1b94fd18f60cf48676544a14f9e628c1a8",
+    "papers/12/12.pdf": "5e321c4010928fbee43a456b55b20b89473bf3abca0d3b54e64fa5ee6f52ec3b",
+    "papers/13/13.pdf": "7b2351540e54e2c708fe207090d75a4ba52e112ad83fb09e9659b07718b35caa",
+    "papers/14/14.pdf": "855ba6d663fe407e63f2c6fbee1b1f3105cd2d846274b195a6c6fead2636d95d",
+    "papers/15/15.pdf": "0eabf22fd7721f4d300fe9db992cf1c312b2aafb79d9f92b3bf38b80bbc38846",
+    "papers/16/16.pdf": "135859150d8727483ffe5a39b371292a59782ab56e3184286e2b01c716812a8f",
+    "papers/17/17.pdf": "a0028aa19d32a90fb292e1f5fded6d51dfe3382845f01968eca4f35dd9f557de",
+    "papers/18/18.pdf": "61aba73eb9d8ecf1ab827627c8a5ed96e74792bc9b816b453c28899f7cd65f9d",
+    "papers/19/19.pdf": "f90544691433238d6787763e46daf0dee8b60469efd8ae3e6bbf05a6f60f6497",
+    "papers/2/2.pdf": "6aa170a4c80a90a6b0c67cbf5dc873a779ee499654f73a2a6002451c6df0b9f1",
+    "papers/3/3.pdf": "73499554a32c356bd85fc68b5b8164feb2c4d17e9e9b799081e9bef63d7f9951",
+    "papers/4/4.pdf": "5c4bd657212db17ac77f3150bd5ec874034e5850fcf34152f34bce0c32caa05e",
+    "papers/5/5.pdf": "53b8307f6e2703f103305e9d587049559f29a8fef85f4ee6ef477c9f20932523",
+    "papers/6/6.pdf": "ced861379ccab3c9f2e4330e2be636b5ed2e066f3dd844e0e8535b22d1bf620e",
+    "papers/7/7.pdf": "992bce93f7138c923927aa56b073b9e37bb8eb829a684b4c14f2bd5720633aff",
+    "papers/8/8.pdf": "076621dad9cc0071e066e109b718b1fe1027077fcc9589a3363886eb09178750",
+    "papers/9/9.pdf": "6c6a4eb6220d3463e768bcd18d291a8c8ea6b6cb3a6b0fbae209eb4210e8664d",
+    "reference/1-s2.0-S1359028616300614-main.pdf": "277eee0cf41ff6f235606e75605e6485d28d110d94786539065d434965a3b102",
+    "reference/OFETDatabase.csv": "901884b4dcc96234df7a7072da90ae4f94022ca95177cb6bc9a2feb5a0f68b70",
+    "reference/database_repository/Functions/Solvs.xlsx": "2e81540a1b367a935e772dc94dcab367b69da67583a3e8d382b1cd1fbf7482f4",
+    "reference/database_repository/Papers/Aiyar 2011/Aiyar 2011.xlsx": "7a964f2db990578ede9017ab87cb07795609bccd062603e1c950e72794fe6eec",
+    "reference/database_repository/Papers/Aiyar 2013/Aiyar 2013.xlsx": "e46eff15dfc1711ac26bbac2291fffa241c942fb1318dfe82fa8fc53a936bb37",
+    "reference/database_repository/Papers/Bielecka 2011/Bielecka 2011.xlsx": "1568f48f5f264438bcc9b393907122b64bc0b94911341e805f2569d7212734e2",
+    "reference/database_repository/Papers/Chang 2004/Chang 2004.xlsx": "9ab3ac2371f84f9700e7bb3b77f1f2bec539896848e1d94b01d51fc72ec7621a",
+    "reference/database_repository/Papers/Chang 2006/Chang 2006.xlsx": "fd91bc04ae024aa31e6613a1b6f7bf6c0265849e82f4acbb1ac8c4dcda35a927",
+    "reference/database_repository/Papers/Chang 2013/Chang 2013.xlsx": "83c2b3dfa760fe98409ceede1d82016740ed1260900467d8ffb73d724d3c6f90",
+    "reference/database_repository/Papers/Cho 2006/Cho 2006.xlsx": "c97c217e184870b68eb00debecfab3d201596e8045479e4778d571219d7f5095",
+    "reference/database_repository/Papers/Choi 2014/Choi 2014.xlsx": "a2a89ec4d05a05405aa7ffd36988fdade7b792c9b7a99166e1830a767e2f0b7d",
+    "reference/database_repository/Papers/Directory.xlsx": "39f0cbd8780cf58afc3c5f307e07ee1a6568c85bbd2ebff24bcecdc9251b447a",
+    "reference/database_repository/Papers/Jiang 2011/Jiang 2011.xlsx": "7ac27409571efd4bf9d550364abae5b248be856df18ab7140721924a424f4674",
+    "reference/database_repository/Papers/Kline 2003/Kline 2003.xlsx": "b23e91b2c1049951e251768d00202b48d3081a2d24887ebb364c61d605ec810c",
+    "reference/database_repository/Papers/Kline 2005/Kline 2005.xlsx": "bdc03f4341b961d04b0c0cb16d11400b569a81f8b9d2f9576a3d0bb3eaff5a68",
+    "reference/database_repository/Papers/Newbloom 2011/Newbloom 2011.xlsx": "8adba140d2e30b1be4d2b55386b6999222587af43f3324ac38d71f6daa0356bd",
+    "reference/database_repository/Papers/Park 2014/Park 2014.xlsx": "810567038e1d294b50403df609bfa20cbf5be6e1ccf5b766112a7041bb461aa7",
+    "reference/database_repository/Papers/Park,Ko 2014/Park,Ko 2014.xlsx": "0d0ef94cc5d4d3ebbdd2239a058cd6c4a6d0510280133ed6b0d36ccd74483887",
+    "reference/database_repository/Papers/Scharsich 2012/Scharsich 2012.xlsx": "c923ee126bb0e62f7f125e6cb17fabb93a00781ce2cfc510eb752f0484cfa778",
+    "reference/database_repository/Papers/Surin 2006/Surin 2006.xlsx": "395e9b5576254dc6ee5fdd9f256a97988a624b46f8886e8fdb91a49e3265e829",
+    "reference/database_repository/Papers/Verilhac 2006/Verilhac 2006.xlsx": "8db4bbcfe9e4966297376c742b2095bffd87c4454501018590f679f939d4c32b",
+    "reference/database_repository/Papers/Zen 2004/Zen 2004.xlsx": "bcbf5aff0ad68ae90d67beb8a1589535b5946db7aed56c041766467b2f3ecf07",
+    "reference/database_repository/Papers/Zhao 2013/Zhao 2013.xlsx": "6996b09e5df68d93a6ab3c5cbc6059eb4c4c84c9b02dd13b45e7bf18ddafd2de",
+    "reference/database_repository/Process Variables.xlsx": "d209277e96cc61a5ae5648d0a43ca4974f97bcef3297470ff1c1a0832adfd4d3",
+    "reference/ofet_paper_dois.csv": "c146caeff673af0870fbc5668c79fdc3d066f75d9e413c98be28b60b96408c4f",
+    "setup/frozen_reference_100.csv": "e3c334469b15abe6cca3a0fc820fd428cc062087f5ef0306d9746874d98789e0"
+  }
+}

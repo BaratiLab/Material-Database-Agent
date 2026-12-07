@@ -1,0 +1,1716 @@
+row_id,field,modality,file,locator
+P01-MAIN-1,RTMob,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0019-0021; 1.md line 39"
+P01-MAIN-1,RTMob,scatter plot,input/P01-MAIN/marker/_page_1_Figure_10.jpeg,"Figure 1, physical page 2 (p.2653), physical/page-002-view-01.jpg + physical/page-002-view-02.jpg and marker/_page_1_Figure_10.jpeg; page-native-lines.md page 2 lines 0094-0120; 1.md lines 41-43"
+P01-MAIN-1,Mn,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0030-0034; 1.md line 133"
+P01-MAIN-1,Mn,text,papers/1/adfm_201002729_sm_suppl.pdf,"page 4, paragraph below Table T1"
+P01-MAIN-1,RR,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0035-0038; 1.md line 133"
+P01-MAIN-1,RR,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0070-0071; 1.md line 33"
+P01-MAIN-1,Solv1,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-1,Solv1,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0038-0039; 1.md line 133"
+P01-MAIN-1,InitConc,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-1,InitConc,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0055-0057; 1.md line 135"
+P01-MAIN-1,Depo,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-1,Depo,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0067-0068; 1.md line 135"
+P01-MAIN-2,RTMob,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0020-0021; 1.md line 39"
+P01-MAIN-2,RTMob,scatter plot,input/P01-MAIN/marker/_page_1_Figure_10.jpeg,"Figure 1, physical page 2 (p.2653), physical/page-002-view-01.jpg + physical/page-002-view-02.jpg and marker/_page_1_Figure_10.jpeg; page-native-lines.md page 2 lines 0094-0120; 1.md lines 41-43"
+P01-MAIN-2,Mn,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0030-0034; 1.md line 133"
+P01-MAIN-2,Mn,text,papers/1/adfm_201002729_sm_suppl.pdf,"page 4, paragraph below Table T1"
+P01-MAIN-2,RR,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0035-0038; 1.md line 133"
+P01-MAIN-2,RR,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0070-0071; 1.md line 33"
+P01-MAIN-2,Solv1,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-2,Solv1,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0038-0039; 1.md line 133"
+P01-MAIN-2,InitConc,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-2,InitConc,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0055-0057; 1.md line 135"
+P01-MAIN-2,Depo,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-2,Depo,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0067-0068; 1.md line 135"
+P01-MAIN-3,RTMob,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0023-0028; 1.md line 39"
+P01-MAIN-3,RTMob,text,input/P01-MAIN/physical/page-005-view-02.jpg,"physical page 5 (p.2656), physical/page-005-view-02.jpg; page-native-lines.md page 5 lines 0115-0116; 1.md line 113"
+P01-MAIN-3,RTMob,text,input/P01-MAIN/physical/page-001-view-01.jpg,"Abstract, physical page 1, physical/page-001-view-01.jpg; page-native-lines.md page 1 lines 0076-0077; 1.md line 9"
+P01-MAIN-3,RTMob,scatter plot,input/P01-MAIN/marker/_page_1_Figure_10.jpeg,"Figure 1, physical page 2 (p.2653), physical/page-002-view-01.jpg + physical/page-002-view-02.jpg and marker/_page_1_Figure_10.jpeg; page-native-lines.md page 2 lines 0094-0120; 1.md lines 41-43"
+P01-MAIN-3,Mn,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0030-0034; 1.md line 133"
+P01-MAIN-3,Mn,text,papers/1/adfm_201002729_sm_suppl.pdf,"page 4, paragraph below Table T1"
+P01-MAIN-3,RR,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0035-0038; 1.md line 133"
+P01-MAIN-3,RR,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0070-0071; 1.md line 33"
+P01-MAIN-3,Solv1,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-3,Solv1,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0038-0039; 1.md line 133"
+P01-MAIN-3,InitConc,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-3,InitConc,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0055-0057; 1.md line 135"
+P01-MAIN-3,Depo,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-3,Depo,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0067-0068; 1.md line 135"
+P01-MAIN-4,RTMob,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0021-0022; 1.md line 39"
+P01-MAIN-4,RTMob,scatter plot,input/P01-MAIN/marker/_page_1_Figure_10.jpeg,"Figure 1, physical page 2 (p.2653), physical/page-002-view-01.jpg + physical/page-002-view-02.jpg and marker/_page_1_Figure_10.jpeg; page-native-lines.md page 2 lines 0094-0120; 1.md lines 41-43"
+P01-MAIN-4,Mn,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0030-0034; 1.md line 133"
+P01-MAIN-4,Mn,text,papers/1/adfm_201002729_sm_suppl.pdf,"page 4, paragraph below Table T1"
+P01-MAIN-4,RR,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0035-0038; 1.md line 133"
+P01-MAIN-4,RR,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0070-0071; 1.md line 33"
+P01-MAIN-4,Solv1,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-4,Solv1,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0038-0039; 1.md line 133"
+P01-MAIN-4,InitConc,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-4,InitConc,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0055-0057; 1.md line 135"
+P01-MAIN-4,Depo,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-4,Depo,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0067-0068; 1.md line 135"
+P01-MAIN-5,RTMob,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0022-0023; 1.md line 39"
+P01-MAIN-5,RTMob,scatter plot,input/P01-MAIN/marker/_page_1_Figure_10.jpeg,"Figure 1, physical page 2 (p.2653), physical/page-002-view-01.jpg + physical/page-002-view-02.jpg and marker/_page_1_Figure_10.jpeg; page-native-lines.md page 2 lines 0094-0120; 1.md lines 41-43"
+P01-MAIN-5,Mn,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0030-0034; 1.md line 133"
+P01-MAIN-5,Mn,text,papers/1/adfm_201002729_sm_suppl.pdf,"page 4, paragraph below Table T1"
+P01-MAIN-5,RR,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0035-0038; 1.md line 133"
+P01-MAIN-5,RR,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0070-0071; 1.md line 33"
+P01-MAIN-5,Solv1,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-5,Solv1,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0038-0039; 1.md line 133"
+P01-MAIN-5,InitConc,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-5,InitConc,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0055-0057; 1.md line 135"
+P01-MAIN-5,Depo,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-5,Depo,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0067-0068; 1.md line 135"
+P01-MAIN-6,RTMob,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0023-0028; 1.md line 39"
+P01-MAIN-6,RTMob,text,input/P01-MAIN/physical/page-005-view-02.jpg,"physical page 5 (p.2656), physical/page-005-view-02.jpg; page-native-lines.md page 5 lines 0115-0116; 1.md line 113"
+P01-MAIN-6,RTMob,scatter plot,input/P01-MAIN/marker/_page_1_Figure_10.jpeg,"Figure 1, physical page 2 (p.2653), physical/page-002-view-01.jpg + physical/page-002-view-02.jpg and marker/_page_1_Figure_10.jpeg; page-native-lines.md page 2 lines 0094-0120; 1.md lines 41-43"
+P01-MAIN-6,Mn,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0030-0034; 1.md line 133"
+P01-MAIN-6,Mn,text,papers/1/adfm_201002729_sm_suppl.pdf,"page 4, paragraph below Table T1"
+P01-MAIN-6,RR,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0035-0038; 1.md line 133"
+P01-MAIN-6,RR,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0070-0071; 1.md line 33"
+P01-MAIN-6,Solv1,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-6,Solv1,text,input/P01-MAIN/physical/page-006-view-01.jpg,"physical page 6 (p.2657), physical/page-006-view-01.jpg; page-native-lines.md page 6 lines 0038-0039; 1.md line 133"
+P01-MAIN-6,InitConc,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-6,InitConc,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0055-0057; 1.md line 135"
+P01-MAIN-6,Depo,text,input/P01-MAIN/physical/page-002-view-01.jpg,"physical page 2 (p.2653), physical/page-002-view-01.jpg; page-native-lines.md page 2 lines 0010-0012; 1.md line 39"
+P01-MAIN-6,Depo,text,input/P01-MAIN/physical/page-006-view-02.jpg,"physical page 6 (p.2657), physical/page-006-view-02.jpg; page-native-lines.md page 6 lines 0067-0068; 1.md line 135"
+P02-MAIN-D1,RTMob,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, rows 'pristine SC/pristine DC/ultrasonicated SC/ultrasonicated DC', mobility columns"
+P02-MAIN-D1,RTMob,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0085-0103 (Table II)"
+P02-MAIN-D1,Mn,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT94"
+P02-MAIN-D1,Mn,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D1,Mn,text,input/P02-MAIN/2.md,"p.2, Materials and Table 1 (md lines 41-55)"
+P02-MAIN-D1,RR,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT94"
+P02-MAIN-D1,RR,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D1,Solv1,text,input/P02-MAIN/2.md,"p.3, Results and Discussion (md line 75)"
+P02-MAIN-D1,Solv1,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0042-0046"
+P02-MAIN-D1,InitConc,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0097-0100"
+P02-MAIN-D1,InitConc,text,input/P02-MAIN/physical/page-002-view-01.jpg,"Experimental Methods, left column"
+P02-MAIN-D1,Depo,text,input/P02-MAIN/2.md,p.2 md line 57
+P02-MAIN-D1,Depo,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0044-0046"
+P02-MAIN-D1,Depo,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, row key 'pristine SC'"
+P02-MAIN-D2,RTMob,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, rows 'pristine SC/pristine DC/ultrasonicated SC/ultrasonicated DC', mobility columns"
+P02-MAIN-D2,RTMob,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0085-0103 (Table II)"
+P02-MAIN-D2,Mn,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT94"
+P02-MAIN-D2,Mn,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D2,Mn,text,input/P02-MAIN/2.md,"p.2, Materials and Table 1 (md lines 41-55)"
+P02-MAIN-D2,RR,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT94"
+P02-MAIN-D2,RR,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D2,Solv1,text,input/P02-MAIN/2.md,"p.3, Results and Discussion (md line 75)"
+P02-MAIN-D2,Solv1,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0042-0046"
+P02-MAIN-D2,InitConc,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0097-0100"
+P02-MAIN-D2,InitConc,text,input/P02-MAIN/physical/page-002-view-01.jpg,"Experimental Methods, left column"
+P02-MAIN-D2,Depo,text,input/P02-MAIN/2.md,p.2 md line 59
+P02-MAIN-D2,Depo,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0107-0108"
+P02-MAIN-D2,Depo,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, row key 'pristine DC'"
+P02-MAIN-D3,RTMob,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, rows 'pristine SC/pristine DC/ultrasonicated SC/ultrasonicated DC', mobility columns"
+P02-MAIN-D3,RTMob,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0085-0103 (Table II)"
+P02-MAIN-D3,Mn,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT94"
+P02-MAIN-D3,Mn,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D3,Mn,text,input/P02-MAIN/2.md,"p.2, Materials and Table 1 (md lines 41-55)"
+P02-MAIN-D3,RR,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT94"
+P02-MAIN-D3,RR,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D3,Solv1,text,input/P02-MAIN/2.md,"p.3, Results and Discussion (md line 75)"
+P02-MAIN-D3,Solv1,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0042-0046"
+P02-MAIN-D3,InitConc,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0097-0100"
+P02-MAIN-D3,InitConc,text,input/P02-MAIN/physical/page-002-view-01.jpg,"Experimental Methods, left column"
+P02-MAIN-D3,Depo,text,input/P02-MAIN/2.md,p.2 md line 59
+P02-MAIN-D3,Depo,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0044-0046"
+P02-MAIN-D3,Depo,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, row key 'ultrasonicated SC'"
+P02-MAIN-D4,RTMob,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, rows 'pristine SC/pristine DC/ultrasonicated SC/ultrasonicated DC', mobility columns"
+P02-MAIN-D4,RTMob,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0085-0103 (Table II)"
+P02-MAIN-D4,Mn,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT94"
+P02-MAIN-D4,Mn,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D4,Mn,text,input/P02-MAIN/2.md,"p.2, Materials and Table 1 (md lines 41-55)"
+P02-MAIN-D4,RR,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT94"
+P02-MAIN-D4,RR,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D4,Solv1,text,input/P02-MAIN/2.md,"p.3, Results and Discussion (md line 75)"
+P02-MAIN-D4,Solv1,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0042-0046"
+P02-MAIN-D4,InitConc,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0097-0100"
+P02-MAIN-D4,InitConc,text,input/P02-MAIN/physical/page-002-view-01.jpg,"Experimental Methods, left column"
+P02-MAIN-D4,Depo,text,input/P02-MAIN/2.md,p.2 md line 59
+P02-MAIN-D4,Depo,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0044-0046"
+P02-MAIN-D4,Depo,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, row key 'ultrasonicated DC'"
+P02-MAIN-D5,RTMob,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, rows 'pristine SC/pristine DC/ultrasonicated SC/ultrasonicated DC', mobility columns"
+P02-MAIN-D5,RTMob,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0085-0103 (Table II)"
+P02-MAIN-D5,Mn,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT98"
+P02-MAIN-D5,Mn,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D5,Mn,text,input/P02-MAIN/2.md,"p.2, Materials and Table 1 (md lines 41-55)"
+P02-MAIN-D5,RR,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT98"
+P02-MAIN-D5,RR,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D5,Solv1,text,input/P02-MAIN/2.md,"p.3, Results and Discussion (md line 75)"
+P02-MAIN-D5,Solv1,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0042-0046"
+P02-MAIN-D5,InitConc,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0097-0100"
+P02-MAIN-D5,InitConc,text,input/P02-MAIN/physical/page-002-view-01.jpg,"Experimental Methods, left column"
+P02-MAIN-D5,Depo,text,input/P02-MAIN/2.md,p.2 md line 57
+P02-MAIN-D5,Depo,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0044-0046"
+P02-MAIN-D5,Depo,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, row key 'pristine SC'"
+P02-MAIN-D6,RTMob,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, rows 'pristine SC/pristine DC/ultrasonicated SC/ultrasonicated DC', mobility columns"
+P02-MAIN-D6,RTMob,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0085-0103 (Table II)"
+P02-MAIN-D6,Mn,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT98"
+P02-MAIN-D6,Mn,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D6,Mn,text,input/P02-MAIN/2.md,"p.2, Materials and Table 1 (md lines 41-55)"
+P02-MAIN-D6,RR,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT98"
+P02-MAIN-D6,RR,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D6,Solv1,text,input/P02-MAIN/2.md,"p.3, Results and Discussion (md line 75)"
+P02-MAIN-D6,Solv1,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0042-0046"
+P02-MAIN-D6,InitConc,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0097-0100"
+P02-MAIN-D6,InitConc,text,input/P02-MAIN/physical/page-002-view-01.jpg,"Experimental Methods, left column"
+P02-MAIN-D6,Depo,text,input/P02-MAIN/2.md,p.2 md line 59
+P02-MAIN-D6,Depo,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0044-0046"
+P02-MAIN-D6,Depo,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, row key 'pristine DC'"
+P02-MAIN-D7,RTMob,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, rows 'pristine SC/pristine DC/ultrasonicated SC/ultrasonicated DC', mobility columns"
+P02-MAIN-D7,RTMob,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0085-0103 (Table II)"
+P02-MAIN-D7,Mn,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT98"
+P02-MAIN-D7,Mn,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D7,Mn,text,input/P02-MAIN/2.md,"p.2, Materials and Table 1 (md lines 41-55)"
+P02-MAIN-D7,RR,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT98"
+P02-MAIN-D7,RR,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D7,Solv1,text,input/P02-MAIN/2.md,"p.3, Results and Discussion (md line 75)"
+P02-MAIN-D7,Solv1,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0042-0046"
+P02-MAIN-D7,InitConc,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0097-0100"
+P02-MAIN-D7,InitConc,text,input/P02-MAIN/physical/page-002-view-01.jpg,"Experimental Methods, left column"
+P02-MAIN-D7,Depo,text,input/P02-MAIN/2.md,p.2 md line 59
+P02-MAIN-D7,Depo,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0044-0046"
+P02-MAIN-D7,Depo,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, row key 'ultrasonicated SC'"
+P02-MAIN-D8,RTMob,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, rows 'pristine SC/pristine DC/ultrasonicated SC/ultrasonicated DC', mobility columns"
+P02-MAIN-D8,RTMob,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0085-0103 (Table II)"
+P02-MAIN-D8,Mn,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT98"
+P02-MAIN-D8,Mn,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D8,Mn,text,input/P02-MAIN/2.md,"p.2, Materials and Table 1 (md lines 41-55)"
+P02-MAIN-D8,RR,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT98"
+P02-MAIN-D8,RR,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D8,Solv1,text,input/P02-MAIN/2.md,"p.3, Results and Discussion (md line 75)"
+P02-MAIN-D8,Solv1,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0042-0046"
+P02-MAIN-D8,InitConc,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0097-0100"
+P02-MAIN-D8,InitConc,text,input/P02-MAIN/physical/page-002-view-01.jpg,"Experimental Methods, left column"
+P02-MAIN-D8,Depo,text,input/P02-MAIN/2.md,p.2 md line 59
+P02-MAIN-D8,Depo,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0044-0046"
+P02-MAIN-D8,Depo,table,input/P02-MAIN/physical/page-003-view-01.jpg,"Table II, row key 'ultrasonicated DC'"
+P02-MAIN-D9,RTMob,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 7, lines 0080-0088"
+P02-MAIN-D9,Mn,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT98"
+P02-MAIN-D9,Mn,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D9,Mn,text,input/P02-MAIN/2.md,"p.2, Materials and Table 1 (md lines 41-55)"
+P02-MAIN-D9,RR,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT98"
+P02-MAIN-D9,RR,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D9,Solv1,text,input/P02-MAIN/2.md,"p.3, Results and Discussion (md line 75)"
+P02-MAIN-D9,Solv1,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 3, lines 0042-0046"
+P02-MAIN-D9,InitConc,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0097-0100"
+P02-MAIN-D9,InitConc,text,input/P02-MAIN/physical/page-002-view-01.jpg,"Experimental Methods, left column"
+P02-MAIN-D9,Depo,text,input/P02-MAIN/2.md,p.7 md line 150
+P02-MAIN-D9,Depo,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 7, lines 0080-0082"
+P02-MAIN-D9,Depo,text,input/P02-MAIN/physical/page-008-view-01.jpg,Figure 6 caption
+P02-MAIN-D10,RTMob,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 9, lines 0003-0007"
+P02-MAIN-D10,Mn,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT94"
+P02-MAIN-D10,Mn,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D10,Mn,text,input/P02-MAIN/2.md,"p.2, Materials and Table 1 (md lines 41-55)"
+P02-MAIN-D10,RR,table,input/P02-MAIN/physical/page-002-view-01.jpg,"Table 1, row HT94"
+P02-MAIN-D10,RR,table,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0134-0148 (Table 1)"
+P02-MAIN-D10,Solv1,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 9, lines 0004-0007"
+P02-MAIN-D10,Solv1,text,input/P02-MAIN/2.md,p.8 md line 162
+P02-MAIN-D10,InitConc,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 2, lines 0097-0100"
+P02-MAIN-D10,InitConc,text,input/P02-MAIN/physical/page-002-view-01.jpg,"Experimental Methods, left column"
+P02-MAIN-D10,Depo,text,input/P02-MAIN/physical/page-native-lines.md,"physical page 9, lines 0005-0007"
+P02-SI01-S3a-i,Solv1,text,physical/page-native-lines.md,"physical page 3, native lines 0006-0007"
+P02-SI01-S3a-i,Depo,text,physical/page-native-lines.md,"physical page 4, native lines 0001-0003"
+P02-SI01-S3a-ii,Solv1,text,physical/page-native-lines.md,"physical page 3, native lines 0006-0007"
+P02-SI01-S3a-ii,Depo,text,physical/page-native-lines.md,"physical page 4, native lines 0001-0003"
+P02-SI01-S3a-iii,Solv1,text,physical/page-native-lines.md,"physical page 3, native lines 0006-0007"
+P02-SI01-S3a-iii,Depo,text,physical/page-native-lines.md,"physical page 4, native lines 0001-0003"
+P02-SI01-S3b-i,Solv1,text,physical/page-native-lines.md,"physical page 3, native lines 0006-0007"
+P02-SI01-S3b-i,Depo,text,physical/page-native-lines.md,"physical page 4, native lines 0001-0003"
+P02-SI01-S3b-ii,Solv1,text,physical/page-native-lines.md,"physical page 3, native lines 0006-0007"
+P02-SI01-S3b-ii,Depo,text,physical/page-native-lines.md,"physical page 4, native lines 0001-0003"
+P02-SI01-S3b-iii,Solv1,text,physical/page-native-lines.md,"physical page 3, native lines 0006-0007"
+P02-SI01-S3b-iii,Depo,text,physical/page-native-lines.md,"physical page 4, native lines 0001-0003"
+P02-SI01-S6a,RTMob,text,physical/page-native-lines.md,"physical page 7, native lines 0014-0016"
+P02-SI01-S6a,RTMob,line plot,marker/_page_8_Figure_0.jpeg,marker/_page_8_Figure_0.jpeg (physical page 8)
+P02-SI01-S6a,Solv1,text,physical/page-native-lines.md,"physical page 9, native lines 0029-0031"
+P02-SI01-S6b,RTMob,line plot,marker/_page_8_Figure_0.jpeg,marker/_page_8_Figure_0.jpeg (physical page 8)
+P02-SI01-S6b,Solv1,text,physical/page-native-lines.md,"physical page 9, native lines 0029-0031"
+P02-SI01-S6c,RTMob,line plot,marker/_page_8_Figure_0.jpeg,marker/_page_8_Figure_0.jpeg (physical page 9)
+P02-SI01-S6c,Solv1,text,physical/page-native-lines.md,"physical page 9, native lines 0029-0031"
+P02-SI01-S7,RTMob,text,physical/page-native-lines.md,"physical page 7, native lines 0014-0016"
+P02-SI01-S7,RTMob,line plot,marker/_page_8_Figure_2.jpeg,marker/_page_8_Figure_2.jpeg (physical page 9)
+P02-SI01-S7,Solv1,text,physical/page-native-lines.md,"physical page 9, native lines 0055-0057"
+P02-SI01-S9-bare,RTMob,line plot,marker/_page_10_Figure_1.jpeg,marker/_page_10_Figure_1.jpeg (physical page 11)
+P02-SI01-S9-bare,Solv1,text,physical/page-native-lines.md,"physical page 11, native lines 0025-0026"
+P02-SI01-S9-bare,Depo,text,physical/page-native-lines.md,"physical page 11, native lines 0025-0026"
+P02-SI01-S9-OTS,RTMob,text,physical/page-native-lines.md,"physical page 10, native lines 0019-0022"
+P02-SI01-S9-OTS,RTMob,line plot,marker/_page_10_Figure_1.jpeg,marker/_page_10_Figure_1.jpeg (physical page 11)
+P02-SI01-S9-OTS,Solv1,text,physical/page-native-lines.md,"physical page 11, native lines 0025-0026"
+P02-SI01-S9-OTS,Depo,text,physical/page-native-lines.md,"physical page 11, native lines 0025-0026"
+P02-SI01-S9-HMDS,RTMob,text,physical/page-native-lines.md,"physical page 10, native lines 0019-0022"
+P02-SI01-S9-HMDS,RTMob,line plot,marker/_page_10_Figure_1.jpeg,marker/_page_10_Figure_1.jpeg (physical page 11)
+P02-SI01-S9-HMDS,Solv1,text,physical/page-native-lines.md,"physical page 11, native lines 0025-0026"
+P02-SI01-S9-HMDS,Depo,text,physical/page-native-lines.md,"physical page 11, native lines 0025-0026"
+P03-MAIN-1,RTMob,text,papers/3/3.pdf,md 3.md lines 134-136; physical page 6 lines 0006-0021 (journal page 1773)
+P03-MAIN-1,RTMob,table,papers/3/3.pdf,md 3.md lines 152-159; physical page 7 Table 2 (journal page 1774)
+P03-MAIN-1,RTMob,text,papers/3/3.pdf,md 3.md lines 59-63; physical page 2 lines 0096-0111
+P03-MAIN-1,Mn,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0041-0042
+P03-MAIN-1,RR,text,papers/3/3.pdf,md 3.md line 49; physical page 2 line 0042
+P03-MAIN-1,Solv1,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-1,InitConc,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-1,Depo,text,papers/3/3.pdf,md 3.md line 49; physical page 2 line 0048
+P03-MAIN-2,RTMob,text,papers/3/3.pdf,md 3.md lines 134-136; physical page 6 lines 0006-0021 (journal page 1773)
+P03-MAIN-2,RTMob,table,papers/3/3.pdf,md 3.md lines 152-159; physical page 7 Table 2 (journal page 1774)
+P03-MAIN-2,RTMob,text,papers/3/3.pdf,md 3.md lines 59-63; physical page 2 lines 0096-0111
+P03-MAIN-2,Mn,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0041-0042
+P03-MAIN-2,RR,text,papers/3/3.pdf,md 3.md line 49; physical page 2 line 0042
+P03-MAIN-2,Solv1,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-2,InitConc,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-2,Depo,text,papers/3/3.pdf,"md 3.md lines 45, 49; physical page 2 lines 0034-0035, 0047-0051"
+P03-MAIN-3,RTMob,text,papers/3/3.pdf,md 3.md lines 134-136; physical page 6 lines 0006-0021 (journal page 1773)
+P03-MAIN-3,RTMob,table,papers/3/3.pdf,md 3.md lines 152-159; physical page 7 Table 2 (journal page 1774)
+P03-MAIN-3,RTMob,text,papers/3/3.pdf,md 3.md lines 59-63; physical page 2 lines 0096-0111
+P03-MAIN-3,Mn,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0041-0042
+P03-MAIN-3,RR,text,papers/3/3.pdf,md 3.md line 49; physical page 2 line 0042
+P03-MAIN-3,Solv1,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-3,InitConc,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-3,Depo,text,papers/3/3.pdf,"md 3.md lines 45, 49; physical page 2 lines 0034-0035, 0047-0051"
+P03-MAIN-4,RTMob,text,papers/3/3.pdf,md 3.md lines 134-136; physical page 6 lines 0006-0021 (journal page 1773)
+P03-MAIN-4,RTMob,table,papers/3/3.pdf,md 3.md lines 152-159; physical page 7 Table 2 (journal page 1774)
+P03-MAIN-4,RTMob,text,papers/3/3.pdf,md 3.md lines 59-63; physical page 2 lines 0096-0111
+P03-MAIN-4,RTMob,bar chart,papers/3/3.pdf,md 3.md lines 144-148; physical page 7 Fig. 6 (journal page 1774)
+P03-MAIN-4,RTMob,text,papers/3/3.pdf,"md 3.md lines 136, 142; physical page 6 line 0021 / physical page 7 lines 0001-0003"
+P03-MAIN-4,Mn,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0041-0042
+P03-MAIN-4,RR,text,papers/3/3.pdf,md 3.md line 49; physical page 2 line 0042
+P03-MAIN-4,Solv1,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-4,InitConc,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-4,Depo,text,papers/3/3.pdf,md 3.md line 49; physical page 2 line 0048
+P03-MAIN-5,RTMob,text,papers/3/3.pdf,"md 3.md lines 150, 161; physical page 7 line 0018 / physical page 8 lines 0001-0003"
+P03-MAIN-5,RTMob,bar chart,papers/3/3.pdf,md 3.md line 134 (Fig. 6); physical page 7 Fig. 6 panel (journal page 1774)
+P03-MAIN-5,Mn,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0041-0042
+P03-MAIN-5,RR,text,papers/3/3.pdf,md 3.md line 49; physical page 2 line 0042
+P03-MAIN-5,Solv1,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-5,InitConc,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-5,Depo,text,papers/3/3.pdf,md 3.md line 49; physical page 2 line 0048
+P03-MAIN-6,RTMob,text,papers/3/3.pdf,"md 3.md lines 150, 161; physical page 7 line 0018 / physical page 8 lines 0001-0003"
+P03-MAIN-6,RTMob,bar chart,papers/3/3.pdf,md 3.md line 134 (Fig. 6); physical page 7 Fig. 6 panel (journal page 1774)
+P03-MAIN-6,Mn,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0041-0042
+P03-MAIN-6,RR,text,papers/3/3.pdf,md 3.md line 49; physical page 2 line 0042
+P03-MAIN-6,Solv1,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-6,InitConc,text,papers/3/3.pdf,md 3.md line 49; physical page 2 lines 0043-0046
+P03-MAIN-6,Depo,text,papers/3/3.pdf,md 3.md line 49; physical page 2 line 0048
+P04-MAIN-1,RTMob,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1, row chloroform, column mobility (cm2/(V s)), HMDS block, physical page 3 (journal p. 4774; 4.md lines 71-100)"
+P04-MAIN-1,RTMob,text,input/P04-MAIN/physical/page-native-lines.md,"Figure 1 caption, physical page 2 lines 0096-0100 (4.md line 49)"
+P04-MAIN-1,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-1,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0019-0021 (4.md line 144)"
+P04-MAIN-1,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-1,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0021-0022 (4.md line 144)"
+P04-MAIN-1,Solv1,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1 row chloroform, bp column, physical page 3 (native lines 0105-0106; 4.md line 71)"
+P04-MAIN-1,InitConc,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0010-0012 (4.md line 43)"
+P04-MAIN-1,Depo,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0029-0030 (4.md line 43)"
+P04-MAIN-2,RTMob,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1, row xylene, column mobility (cm2/(V s)), HMDS block, physical page 3 (journal p. 4774; 4.md lines 71-100)"
+P04-MAIN-2,RTMob,text,input/P04-MAIN/physical/page-native-lines.md,"Figure 1 caption, physical page 2 lines 0096-0100 (4.md line 49)"
+P04-MAIN-2,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-2,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0019-0021 (4.md line 144)"
+P04-MAIN-2,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-2,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0021-0022 (4.md line 144)"
+P04-MAIN-2,Solv1,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1 row xylene, bp column, physical page 3 (native lines 0118-0119)"
+P04-MAIN-2,InitConc,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0010-0012 (4.md line 43)"
+P04-MAIN-2,Depo,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0029-0030 (4.md line 43)"
+P04-MAIN-3,RTMob,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1, row CHB, column mobility (cm2/(V s)), HMDS block, physical page 3 (journal p. 4774; 4.md lines 71-100)"
+P04-MAIN-3,RTMob,text,input/P04-MAIN/physical/page-native-lines.md,"Figure 1 caption, physical page 2 lines 0096-0100 (4.md line 49)"
+P04-MAIN-3,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-3,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0019-0021 (4.md line 144)"
+P04-MAIN-3,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-3,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0021-0022 (4.md line 144)"
+P04-MAIN-3,Solv1,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1 row CHB, bp column, physical page 3 (native lines 0126-0127)"
+P04-MAIN-3,InitConc,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0010-0012 (4.md line 43)"
+P04-MAIN-3,Depo,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0029-0030 (4.md line 43)"
+P04-MAIN-4,RTMob,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1, row TCB, column mobility (cm2/(V s)), HMDS block, physical page 3 (journal p. 4774; 4.md lines 71-100)"
+P04-MAIN-4,RTMob,text,input/P04-MAIN/physical/page-native-lines.md,"Figure 1 caption, physical page 2 lines 0096-0100 (4.md line 49)"
+P04-MAIN-4,RTMob,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0078-0082 (4.md line 53)"
+P04-MAIN-4,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-4,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0019-0021 (4.md line 144)"
+P04-MAIN-4,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-4,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0021-0022 (4.md line 144)"
+P04-MAIN-4,Solv1,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1 row TCB, bp column, physical page 3 (native lines 0134-0135)"
+P04-MAIN-4,InitConc,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0010-0012 (4.md line 43)"
+P04-MAIN-4,Depo,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0029-0030 (4.md line 43)"
+P04-MAIN-5,RTMob,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1, row chloroform, column mobility (cm2/(V s)), FDTS block, physical page 3 (journal p. 4774; 4.md lines 71-100)"
+P04-MAIN-5,RTMob,text,input/P04-MAIN/physical/page-native-lines.md,"Figure 1 caption, physical page 2 lines 0096-0100 (4.md line 49)"
+P04-MAIN-5,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-5,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0019-0021 (4.md line 144)"
+P04-MAIN-5,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-5,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0021-0022 (4.md line 144)"
+P04-MAIN-5,Solv1,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1 row chloroform, bp column, physical page 3 (native lines 0105-0106; 4.md line 71)"
+P04-MAIN-5,InitConc,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0010-0012 (4.md line 43)"
+P04-MAIN-5,Depo,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0029-0030 (4.md line 43)"
+P04-MAIN-6,RTMob,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1, row thiophene, column mobility (cm2/(V s)), FDTS block, physical page 3 (journal p. 4774; 4.md lines 71-100)"
+P04-MAIN-6,RTMob,text,input/P04-MAIN/physical/page-native-lines.md,"Figure 1 caption, physical page 2 lines 0096-0100 (4.md line 49)"
+P04-MAIN-6,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-6,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0019-0021 (4.md line 144)"
+P04-MAIN-6,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-6,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0021-0022 (4.md line 144)"
+P04-MAIN-6,Solv1,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1 row thiophene, bp column, physical page 3 (native lines 0113-0114)"
+P04-MAIN-6,InitConc,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0010-0012 (4.md line 43)"
+P04-MAIN-6,Depo,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0029-0030 (4.md line 43)"
+P04-MAIN-7,RTMob,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1, row xylene, column mobility (cm2/(V s)), FDTS block, physical page 3 (journal p. 4774; 4.md lines 71-100)"
+P04-MAIN-7,RTMob,text,input/P04-MAIN/physical/page-native-lines.md,"Figure 1 caption, physical page 2 lines 0096-0100 (4.md line 49)"
+P04-MAIN-7,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-7,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0019-0021 (4.md line 144)"
+P04-MAIN-7,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-7,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0021-0022 (4.md line 144)"
+P04-MAIN-7,Solv1,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1 row xylene, bp column, physical page 3 (native lines 0118-0119)"
+P04-MAIN-7,InitConc,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0010-0012 (4.md line 43)"
+P04-MAIN-7,Depo,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0029-0030 (4.md line 43)"
+P04-MAIN-8,RTMob,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1, row CHB, column mobility (cm2/(V s)), FDTS block, physical page 3 (journal p. 4774; 4.md lines 71-100)"
+P04-MAIN-8,RTMob,text,input/P04-MAIN/physical/page-native-lines.md,"Figure 1 caption, physical page 2 lines 0096-0100 (4.md line 49)"
+P04-MAIN-8,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-8,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0019-0021 (4.md line 144)"
+P04-MAIN-8,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-8,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0021-0022 (4.md line 144)"
+P04-MAIN-8,Solv1,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1 row CHB, bp column, physical page 3 (native lines 0126-0127)"
+P04-MAIN-8,InitConc,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0010-0012 (4.md line 43)"
+P04-MAIN-8,Depo,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0029-0030 (4.md line 43)"
+P04-MAIN-9,RTMob,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1, row TCB, column mobility (cm2/(V s)), FDTS block, physical page 3 (journal p. 4774; 4.md lines 71-100)"
+P04-MAIN-9,RTMob,text,input/P04-MAIN/physical/page-native-lines.md,"Figure 1 caption, physical page 2 lines 0096-0100 (4.md line 49)"
+P04-MAIN-9,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-9,Mn,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0019-0021 (4.md line 144)"
+P04-MAIN-9,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text line 0005 (4.md line 43)"
+P04-MAIN-9,RR,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 4, main text lines 0021-0022 (4.md line 144)"
+P04-MAIN-9,Solv1,table,input/P04-MAIN/physical/page-native-lines.md,"Table 1 row TCB, bp column, physical page 3 (native lines 0134-0135)"
+P04-MAIN-9,InitConc,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0010-0012 (4.md line 43)"
+P04-MAIN-9,Depo,text,input/P04-MAIN/physical/page-native-lines.md,"physical page 2, main text lines 0029-0030 (4.md line 43)"
+P05-MAIN-F1A-ch_spin-S1,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S1,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S1,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_spin-S1,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_spin-S1,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S1,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S1,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_spin-S1,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_spin-S1,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S1,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S1,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S1,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S1,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_spin-S1,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_spin-S1,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S2,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S2,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S2,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_spin-S2,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_spin-S2,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S2,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S2,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_spin-S2,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_spin-S2,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S2,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S2,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S2,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S2,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_spin-S2,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_spin-S2,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S3,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S3,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S3,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_spin-S3,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_spin-S3,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S3,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S3,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_spin-S3,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_spin-S3,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S3,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S3,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S3,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S3,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_spin-S3,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_spin-S3,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S4,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S4,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S4,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_spin-S4,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_spin-S4,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S4,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S4,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_spin-S4,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_spin-S4,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S4,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S4,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S4,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S4,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_spin-S4,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_spin-S4,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S5,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S5,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S5,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_spin-S5,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_spin-S5,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S5,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S5,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_spin-S5,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_spin-S5,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S5,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S5,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S5,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S5,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_spin-S5,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_spin-S5,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S6,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S6,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S6,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_spin-S6,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_spin-S6,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S6,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S6,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_spin-S6,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_spin-S6,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S6,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S6,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S6,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S6,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_spin-S6,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_spin-S6,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S7,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S7,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S7,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_spin-S7,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_spin-S7,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S7,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S7,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_spin-S7,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_spin-S7,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S7,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S7,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S7,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S7,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_spin-S7,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_spin-S7,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S8,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S8,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S8,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_spin-S8,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_spin-S8,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S8,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S8,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_spin-S8,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_spin-S8,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S8,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_spin-S8,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_spin-S8,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_spin-S8,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_spin-S8,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_spin-S8,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S1,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S1,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S1,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_drop-S1,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_drop-S1,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S1,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_drop-S1,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_drop-S1,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S1,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S1,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S1,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S1,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_drop-S1,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_drop-S1,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S2,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S2,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S2,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_drop-S2,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_drop-S2,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S2,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_drop-S2,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_drop-S2,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S2,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S2,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S2,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S2,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_drop-S2,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_drop-S2,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S3,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S3,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S3,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_drop-S3,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_drop-S3,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S3,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_drop-S3,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_drop-S3,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S3,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S3,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S3,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S3,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_drop-S3,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_drop-S3,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S4,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S4,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S4,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_drop-S4,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_drop-S4,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S4,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_drop-S4,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_drop-S4,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S4,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S4,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S4,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S4,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_drop-S4,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_drop-S4,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S5,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S5,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S5,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_drop-S5,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_drop-S5,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S5,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_drop-S5,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_drop-S5,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S5,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S5,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S5,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S5,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_drop-S5,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_drop-S5,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S6,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S6,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S6,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_drop-S6,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_drop-S6,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S6,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_drop-S6,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_drop-S6,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S6,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S6,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S6,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S6,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_drop-S6,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_drop-S6,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S7,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S7,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S7,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_drop-S7,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_drop-S7,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S7,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_drop-S7,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_drop-S7,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S7,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S7,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S7,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S7,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_drop-S7,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_drop-S7,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S8,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S8,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S8,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-ch_drop-S8,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-ch_drop-S8,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S8,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-ch_drop-S8,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-ch_drop-S8,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S8,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-ch_drop-S8,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-ch_drop-S8,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-ch_drop-S8,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-ch_drop-S8,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-ch_drop-S8,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S1,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S1,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S1,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-tcb_spin-S1,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-tcb_spin-S1,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S1,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 68"
+P05-MAIN-F1A-tcb_spin-S1,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S1,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-tcb_spin-S1,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-tcb_spin-S1,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S1,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S1,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S1,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S1,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-tcb_spin-S1,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-tcb_spin-S1,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S2,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S2,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S2,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-tcb_spin-S2,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-tcb_spin-S2,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S2,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 68"
+P05-MAIN-F1A-tcb_spin-S2,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S2,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-tcb_spin-S2,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-tcb_spin-S2,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S2,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S2,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S2,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S2,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-tcb_spin-S2,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-tcb_spin-S2,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S3,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S3,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S3,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-tcb_spin-S3,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-tcb_spin-S3,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S3,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-tcb_spin-S3,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-tcb_spin-S3,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S3,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S3,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S3,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S3,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-tcb_spin-S3,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-tcb_spin-S3,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S4,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S4,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S4,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-tcb_spin-S4,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-tcb_spin-S4,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S4,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-tcb_spin-S4,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-tcb_spin-S4,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S4,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S4,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S4,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S4,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-tcb_spin-S4,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-tcb_spin-S4,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S5,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S5,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S5,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-tcb_spin-S5,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-tcb_spin-S5,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S5,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-tcb_spin-S5,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-tcb_spin-S5,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S5,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S5,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S5,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S5,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-tcb_spin-S5,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-tcb_spin-S5,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S6,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S6,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S6,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-tcb_spin-S6,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-tcb_spin-S6,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S6,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S6,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-tcb_spin-S6,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-tcb_spin-S6,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S6,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S6,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S6,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S6,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-tcb_spin-S6,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-tcb_spin-S6,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S7,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S7,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S7,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-tcb_spin-S7,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-tcb_spin-S7,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S7,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-tcb_spin-S7,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-tcb_spin-S7,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S7,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S7,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S7,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S7,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-tcb_spin-S7,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-tcb_spin-S7,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S8,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S8,RTMob,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S8,RTMob,mixed,input/P05-MAIN/physical/page-003-view-01.jpg,"physical page 3, FIG. 1(a) panel"
+P05-MAIN-F1A-tcb_spin-S8,RTMob,scatter plot,input/P05-MAIN/marker/_page_2_Figure_6.jpeg,FIG. 1(a) original figure crop
+P05-MAIN-F1A-tcb_spin-S8,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S8,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1A-tcb_spin-S8,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1A-tcb_spin-S8,Solv1,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S8,Solv1,text,input/P05-MAIN/5.md,"Sec. III, md line 50"
+P05-MAIN-F1A-tcb_spin-S8,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1A-tcb_spin-S8,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1A-tcb_spin-S8,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1A-tcb_spin-S8,Depo,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 38"
+P05-MAIN-F1A-tcb_spin-S8,Depo,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1B-tcb_spin-S7,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 60"
+P05-MAIN-F1B-tcb_spin-S7,RTMob,line plot,input/P05-MAIN/marker/_page_2_Figure_7.jpeg,FIG. 1(b) original figure crop
+P05-MAIN-F1B-tcb_spin-S7,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1B-tcb_spin-S7,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1B-tcb_spin-S7,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1B-tcb_spin-S7,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1B-tcb_spin-S7,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1B-tcb_spin-S7,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1B-tcb_spin-S7,Depo,line plot,input/P05-MAIN/marker/_page_2_Figure_7.jpeg,FIG. 1(b) legend
+P05-MAIN-F1B-ch_drop-S7,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 60"
+P05-MAIN-F1B-ch_drop-S7,RTMob,line plot,input/P05-MAIN/marker/_page_2_Figure_7.jpeg,FIG. 1(b) original figure crop
+P05-MAIN-F1B-ch_drop-S7,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1B-ch_drop-S7,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1B-ch_drop-S7,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1B-ch_drop-S7,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1B-ch_drop-S7,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1B-ch_drop-S7,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1B-ch_drop-S7,Depo,line plot,input/P05-MAIN/marker/_page_2_Figure_7.jpeg,FIG. 1(b) legend
+P05-MAIN-F1B-ch_spin-S7,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 60"
+P05-MAIN-F1B-ch_spin-S7,RTMob,line plot,input/P05-MAIN/marker/_page_2_Figure_7.jpeg,FIG. 1(b) original figure crop
+P05-MAIN-F1B-ch_spin-S7,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1B-ch_spin-S7,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F1B-ch_spin-S7,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F1B-ch_spin-S7,Solv1,text,input/P05-MAIN/5.md,"FIG. 1 caption, md line 56"
+P05-MAIN-F1B-ch_spin-S7,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F1B-ch_spin-S7,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F1B-ch_spin-S7,Depo,line plot,input/P05-MAIN/marker/_page_2_Figure_7.jpeg,FIG. 1(b) legend
+P05-MAIN-F2-tcb_spin-S7,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 70"
+P05-MAIN-F2-tcb_spin-S7,RTMob,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-tcb_spin-S7,RTMob,scatter plot,input/P05-MAIN/marker/_page_3_Figure_2.jpeg,FIG. 2 original figure crop
+P05-MAIN-F2-tcb_spin-S7,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-tcb_spin-S7,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F2-tcb_spin-S7,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F2-tcb_spin-S7,Solv1,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-tcb_spin-S7,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-tcb_spin-S7,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F2-tcb_spin-S7,Depo,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-tcb_spin-S4,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 70"
+P05-MAIN-F2-tcb_spin-S4,RTMob,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-tcb_spin-S4,RTMob,scatter plot,input/P05-MAIN/marker/_page_3_Figure_2.jpeg,FIG. 2 original figure crop
+P05-MAIN-F2-tcb_spin-S4,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-tcb_spin-S4,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F2-tcb_spin-S4,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F2-tcb_spin-S4,Solv1,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-tcb_spin-S4,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-tcb_spin-S4,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F2-tcb_spin-S4,Depo,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-ch_spin-S3,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 70"
+P05-MAIN-F2-ch_spin-S3,RTMob,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-ch_spin-S3,RTMob,scatter plot,input/P05-MAIN/marker/_page_3_Figure_2.jpeg,FIG. 2 original figure crop
+P05-MAIN-F2-ch_spin-S3,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-ch_spin-S3,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F2-ch_spin-S3,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F2-ch_spin-S3,Solv1,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-ch_spin-S3,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-ch_spin-S3,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F2-ch_spin-S3,Depo,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-ch_spin-S1,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 70"
+P05-MAIN-F2-ch_spin-S1,RTMob,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-ch_spin-S1,RTMob,scatter plot,input/P05-MAIN/marker/_page_3_Figure_2.jpeg,FIG. 2 original figure crop
+P05-MAIN-F2-ch_spin-S1,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-ch_spin-S1,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F2-ch_spin-S1,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F2-ch_spin-S1,Solv1,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-ch_spin-S1,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-ch_spin-S1,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F2-ch_spin-S1,Depo,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-ch_spin-S7,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 70"
+P05-MAIN-F2-ch_spin-S7,RTMob,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-ch_spin-S7,RTMob,scatter plot,input/P05-MAIN/marker/_page_3_Figure_2.jpeg,FIG. 2 original figure crop
+P05-MAIN-F2-ch_spin-S7,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-ch_spin-S7,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F2-ch_spin-S7,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F2-ch_spin-S7,Solv1,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-ch_spin-S7,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-ch_spin-S7,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F2-ch_spin-S7,Depo,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-tcb_spin-S1,RTMob,text,input/P05-MAIN/5.md,"Sec. III, md line 70"
+P05-MAIN-F2-tcb_spin-S1,RTMob,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-tcb_spin-S1,RTMob,scatter plot,input/P05-MAIN/marker/_page_3_Figure_2.jpeg,FIG. 2 original figure crop
+P05-MAIN-F2-tcb_spin-S1,RR,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-tcb_spin-S1,RR,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, Sec. II left column"
+P05-MAIN-F2-tcb_spin-S1,RR,text,input/P05-MAIN/5.md,"TABLE I, md lines 17-28"
+P05-MAIN-F2-tcb_spin-S1,Solv1,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P05-MAIN-F2-tcb_spin-S1,InitConc,text,input/P05-MAIN/5.md,"Sec. II EXPERIMENTAL, md line 36"
+P05-MAIN-F2-tcb_spin-S1,InitConc,text,input/P05-MAIN/physical/page-002-view-01.jpg,"physical page 2, right column (Sec. II continuation)"
+P05-MAIN-F2-tcb_spin-S1,Depo,text,input/P05-MAIN/5.md,"FIG. 2 caption, md line 66"
+P06-MAIN-1,RTMob,text,papers/6/6.pdf,physical page 3 native lines 0047-0050; markdown 6.md line 57
+P06-MAIN-1,RTMob,line plot,papers/6/6.pdf,Figure 1a panel; crop marker/_page_2_Figure_7.jpeg read natively; also physical/page-003-view-01.jpg
+P06-MAIN-1,Mn,text,papers/6/6.pdf,physical page 9 (journal p. 5410) native lines 0090-0094; markdown 6.md line 194; Materials section
+P06-MAIN-1,RR,text,papers/6/6.pdf,physical page 9 native line 0096 and physical page 10 native lines 0008-0009; markdown 6.md lines 196-200; Materials section
+P06-MAIN-1,Solv1,text,papers/6/6.pdf,physical page 2 native lines 0116-0117 and physical page 3 native lines 0022-0023; physical page 10 native lines 0022-0023; markdown 6.md lines 47 and 51 and 202
+P06-MAIN-1,InitConc,text,papers/6/6.pdf,physical page 10 native lines 0021-0026; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-1,Depo,text,papers/6/6.pdf,physical page 10 native lines 0026-0028; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-2,RTMob,line plot,papers/6/6.pdf,Figure 1a panel; crop marker/_page_2_Figure_7.jpeg read natively; also physical/page-003-view-01.jpg
+P06-MAIN-2,Mn,text,papers/6/6.pdf,physical page 9 (journal p. 5410) native lines 0090-0094; markdown 6.md line 194; Materials section
+P06-MAIN-2,RR,text,papers/6/6.pdf,physical page 9 native line 0096 and physical page 10 native lines 0008-0009; markdown 6.md lines 196-200; Materials section
+P06-MAIN-2,Solv1,text,papers/6/6.pdf,physical page 2 native lines 0116-0117 and physical page 3 native lines 0022-0023; physical page 10 native lines 0022-0023; markdown 6.md lines 47 and 51 and 202
+P06-MAIN-2,InitConc,text,papers/6/6.pdf,physical page 10 native lines 0021-0026; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-2,Depo,text,papers/6/6.pdf,physical page 10 native lines 0026-0028; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-3,RTMob,line plot,papers/6/6.pdf,Figure 1a panel; crop marker/_page_2_Figure_7.jpeg read natively; also physical/page-003-view-01.jpg
+P06-MAIN-3,Mn,text,papers/6/6.pdf,physical page 9 (journal p. 5410) native lines 0090-0094; markdown 6.md line 194; Materials section
+P06-MAIN-3,RR,text,papers/6/6.pdf,physical page 9 native line 0096 and physical page 10 native lines 0008-0009; markdown 6.md lines 196-200; Materials section
+P06-MAIN-3,Solv1,text,papers/6/6.pdf,physical page 2 native lines 0116-0117 and physical page 3 native lines 0022-0023; physical page 10 native lines 0022-0023; markdown 6.md lines 47 and 51 and 202
+P06-MAIN-3,InitConc,text,papers/6/6.pdf,physical page 10 native lines 0021-0026; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-3,Depo,text,papers/6/6.pdf,physical page 10 native lines 0026-0028; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-4,RTMob,text,papers/6/6.pdf,physical page 3 native lines 0047-0050; markdown 6.md line 57
+P06-MAIN-4,RTMob,line plot,papers/6/6.pdf,Figure 1a panel; crop marker/_page_2_Figure_7.jpeg read natively; also physical/page-003-view-01.jpg
+P06-MAIN-4,RTMob,text,papers/6/6.pdf,physical page 3 native lines 0063-0066; markdown 6.md line 57
+P06-MAIN-4,RTMob,line plot,papers/6/6.pdf,Figure 1c panel; crop marker/_page_2_Figure_9.jpeg read natively; Figure 1 caption
+P06-MAIN-4,Mn,text,papers/6/6.pdf,physical page 9 (journal p. 5410) native lines 0090-0094; markdown 6.md line 194; Materials section
+P06-MAIN-4,RR,text,papers/6/6.pdf,physical page 9 native line 0096 and physical page 10 native lines 0008-0009; markdown 6.md lines 196-200; Materials section
+P06-MAIN-4,Solv1,text,papers/6/6.pdf,physical page 2 native lines 0116-0117 and physical page 3 native lines 0022-0023; physical page 10 native lines 0022-0023; markdown 6.md lines 47 and 51 and 202
+P06-MAIN-4,InitConc,text,papers/6/6.pdf,physical page 10 native lines 0021-0026; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-4,Depo,text,papers/6/6.pdf,physical page 10 native lines 0026-0028; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-5,RTMob,line plot,papers/6/6.pdf,Figure 1a panel; crop marker/_page_2_Figure_7.jpeg read natively; also physical/page-003-view-01.jpg
+P06-MAIN-5,RTMob,text,papers/6/6.pdf,physical page 3 native lines 0063-0066; markdown 6.md line 57
+P06-MAIN-5,Mn,text,papers/6/6.pdf,physical page 9 (journal p. 5410) native lines 0090-0094; markdown 6.md line 194; Materials section
+P06-MAIN-5,RR,text,papers/6/6.pdf,physical page 9 native line 0096 and physical page 10 native lines 0008-0009; markdown 6.md lines 196-200; Materials section
+P06-MAIN-5,Solv1,text,papers/6/6.pdf,physical page 2 native lines 0116-0117 and physical page 3 native lines 0022-0023; physical page 10 native lines 0022-0023; markdown 6.md lines 47 and 51 and 202
+P06-MAIN-5,InitConc,text,papers/6/6.pdf,physical page 10 native lines 0021-0026; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-5,Depo,text,papers/6/6.pdf,physical page 10 native lines 0026-0028; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-6,RTMob,line plot,papers/6/6.pdf,Figure 1a panel; crop marker/_page_2_Figure_7.jpeg read natively; also physical/page-003-view-01.jpg
+P06-MAIN-6,RTMob,text,papers/6/6.pdf,physical page 3 native lines 0063-0066; markdown 6.md line 57
+P06-MAIN-6,Mn,text,papers/6/6.pdf,physical page 9 (journal p. 5410) native lines 0090-0094; markdown 6.md line 194; Materials section
+P06-MAIN-6,RR,text,papers/6/6.pdf,physical page 9 native line 0096 and physical page 10 native lines 0008-0009; markdown 6.md lines 196-200; Materials section
+P06-MAIN-6,Solv1,text,papers/6/6.pdf,physical page 2 native lines 0116-0117 and physical page 3 native lines 0022-0023; physical page 10 native lines 0022-0023; markdown 6.md lines 47 and 51 and 202
+P06-MAIN-6,InitConc,text,papers/6/6.pdf,physical page 10 native lines 0021-0026; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-6,Depo,text,papers/6/6.pdf,physical page 10 native lines 0026-0028; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-7,RTMob,text,papers/6/6.pdf,physical page 4 native lines 0012-0018; markdown 6.md line 73
+P06-MAIN-7,RTMob,line plot,papers/6/6.pdf,Figure 1a panel; crop marker/_page_2_Figure_7.jpeg read natively; also physical/page-003-view-01.jpg
+P06-MAIN-7,Mn,text,papers/6/6.pdf,physical page 9 (journal p. 5410) native lines 0090-0094; markdown 6.md line 194; Materials section
+P06-MAIN-7,RR,text,papers/6/6.pdf,physical page 9 native line 0096 and physical page 10 native lines 0008-0009; markdown 6.md lines 196-200; Materials section
+P06-MAIN-7,Solv1,text,papers/6/6.pdf,physical page 2 native lines 0116-0117 and physical page 3 native lines 0022-0023; physical page 10 native lines 0022-0023; markdown 6.md lines 47 and 51 and 202
+P06-MAIN-7,InitConc,text,papers/6/6.pdf,physical page 10 native lines 0021-0026; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-7,Depo,text,papers/6/6.pdf,physical page 10 native lines 0026-0028; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-8,RTMob,text,papers/6/6.pdf,physical page 4 native lines 0012-0018; markdown 6.md line 73
+P06-MAIN-8,RTMob,line plot,papers/6/6.pdf,Figure 1a panel; crop marker/_page_2_Figure_7.jpeg read natively; also physical/page-003-view-01.jpg
+P06-MAIN-8,Mn,text,papers/6/6.pdf,physical page 9 (journal p. 5410) native lines 0090-0094; markdown 6.md line 194; Materials section
+P06-MAIN-8,RR,text,papers/6/6.pdf,physical page 9 native line 0096 and physical page 10 native lines 0008-0009; markdown 6.md lines 196-200; Materials section
+P06-MAIN-8,Solv1,text,papers/6/6.pdf,physical page 2 native lines 0116-0117 and physical page 3 native lines 0022-0023; markdown 6.md lines 47 and 51
+P06-MAIN-8,InitConc,text,papers/6/6.pdf,physical page 10 native lines 0021-0026; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-MAIN-8,Depo,text,papers/6/6.pdf,physical page 10 native lines 0026-0028; markdown 6.md line 202; OFET Fabrication and Characterization
+P06-SI01-S6-1000rpm-0,RTMob,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 plot (marker crop; also shown on physical page 8)
+P06-SI01-S6-1000rpm-0,RTMob,line plot,marker/_page_7_Figure_1.jpeg,"Figure S6, 1000 series, data point at acetone volume ratio 0 %"
+P06-SI01-S6-1000rpm-0,Solv1,mixed,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-1000rpm-0,Solv1,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 X axis
+P06-SI01-S6-1000rpm-0,Depo,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-1000rpm-max,RTMob,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 plot (marker crop; also shown on physical page 8)
+P06-SI01-S6-1000rpm-max,RTMob,line plot,marker/_page_7_Figure_1.jpeg,"Figure S6, 1000 series, data point at acetone volume ratio 1 %"
+P06-SI01-S6-1000rpm-max,Solv1,text,physical/page-009-view-01.jpg,"Physical page 9, lines 0003-0005"
+P06-SI01-S6-1000rpm-max,Solv1,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-1000rpm-max,Depo,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-2000rpm-0,RTMob,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 plot (marker crop; also shown on physical page 8)
+P06-SI01-S6-2000rpm-0,RTMob,line plot,marker/_page_7_Figure_1.jpeg,"Figure S6, 2000 series, data point at acetone volume ratio 0 %"
+P06-SI01-S6-2000rpm-0,Solv1,mixed,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-2000rpm-0,Solv1,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 X axis
+P06-SI01-S6-2000rpm-0,Depo,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-2000rpm-2,RTMob,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 plot (marker crop; also shown on physical page 8)
+P06-SI01-S6-2000rpm-2,RTMob,line plot,marker/_page_7_Figure_1.jpeg,"Figure S6, 2000 series, data point at acetone volume ratio 2 %"
+P06-SI01-S6-2000rpm-2,Solv1,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-2000rpm-2,Solv1,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 X axis and legend
+P06-SI01-S6-2000rpm-2,Depo,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-3000rpm-0,RTMob,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 plot (marker crop; also shown on physical page 8)
+P06-SI01-S6-3000rpm-0,RTMob,line plot,marker/_page_7_Figure_1.jpeg,"Figure S6, 3000 series, data point at acetone volume ratio 0 %"
+P06-SI01-S6-3000rpm-0,Solv1,mixed,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-3000rpm-0,Depo,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-3000rpm-3,RTMob,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 plot (marker crop; also shown on physical page 8)
+P06-SI01-S6-3000rpm-3,RTMob,line plot,marker/_page_7_Figure_1.jpeg,"Figure S6, 3000 series, data point at acetone volume ratio 3 %"
+P06-SI01-S6-3000rpm-3,Solv1,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-3000rpm-3,Depo,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-4000rpm-0,RTMob,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 plot (marker crop; also shown on physical page 8)
+P06-SI01-S6-4000rpm-0,RTMob,line plot,marker/_page_7_Figure_1.jpeg,"Figure S6, 4000 series, data point at acetone volume ratio 0 %"
+P06-SI01-S6-4000rpm-0,Solv1,mixed,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-4000rpm-0,Depo,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-4000rpm-2,RTMob,line plot,marker/_page_7_Figure_1.jpeg,Figure S6 plot (marker crop; also shown on physical page 8)
+P06-SI01-S6-4000rpm-2,RTMob,line plot,marker/_page_7_Figure_1.jpeg,"Figure S6, 4000 series, data point at acetone volume ratio 2 %"
+P06-SI01-S6-4000rpm-2,Solv1,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-4000rpm-2,Depo,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P06-SI01-S6-text-critical-acetone,Solv1,text,physical/page-009-view-01.jpg,"Physical page 9, lines 0002-0005"
+P06-SI01-S6-text-critical-acetone,Depo,line plot,marker/_page_7_Figure_1.jpeg,"Physical page 8, Figure S6 caption, lines 0008-0009"
+P07-MAIN-1,RTMob,line plot,input/P07-MAIN/marker/_page_3_Figure_3.jpeg,"FIG. 3(b), p.114503-3 (physical page 4); marker/_page_3_Figure_3.jpeg"
+P07-MAIN-1,RTMob,text,papers/7/7.pdf,7.md L98
+P07-MAIN-1,Mn,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73-75
+P07-MAIN-1,Mn,text,papers/7/7.pdf,7.md L73
+P07-MAIN-1,RR,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-1,RR,text,papers/7/7.pdf,p.114503-1 (physical page 2); 7.md L53
+P07-MAIN-1,Solv1,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-1,InitConc,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-1,Depo,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73
+P07-MAIN-1,Depo,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-2,RTMob,line plot,input/P07-MAIN/marker/_page_3_Figure_3.jpeg,"FIG. 3(a), p.114503-3 (physical page 4); marker/_page_3_Figure_3.jpeg"
+P07-MAIN-2,RTMob,text,papers/7/7.pdf,7.md L98
+P07-MAIN-2,Mn,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73-75
+P07-MAIN-2,Mn,text,papers/7/7.pdf,7.md L73
+P07-MAIN-2,RR,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-2,RR,text,papers/7/7.pdf,p.114503-1 (physical page 2); 7.md L53
+P07-MAIN-2,Solv1,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-2,InitConc,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-2,Depo,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73
+P07-MAIN-2,Depo,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-3,RTMob,line plot,input/P07-MAIN/marker/_page_3_Figure_3.jpeg,"FIG. 3(b), p.114503-3 (physical page 4); marker/_page_3_Figure_3.jpeg"
+P07-MAIN-3,RTMob,text,papers/7/7.pdf,7.md L98
+P07-MAIN-3,Mn,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73-75
+P07-MAIN-3,Mn,text,papers/7/7.pdf,7.md L73
+P07-MAIN-3,RR,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-3,RR,text,papers/7/7.pdf,p.114503-1 (physical page 2); 7.md L53
+P07-MAIN-3,Solv1,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-3,InitConc,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-3,Depo,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73
+P07-MAIN-3,Depo,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-4,RTMob,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-4,RTMob,text,papers/7/7.pdf,p.114503-1 (physical page 2); 7.md L59
+P07-MAIN-4,RTMob,line plot,input/P07-MAIN/marker/_page_3_Figure_3.jpeg,"FIG. 3(a), p.114503-3 (physical page 4); marker/_page_3_Figure_3.jpeg"
+P07-MAIN-4,RTMob,text,papers/7/7.pdf,7.md L146
+P07-MAIN-4,Mn,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73-75
+P07-MAIN-4,Mn,text,papers/7/7.pdf,7.md L73
+P07-MAIN-4,RR,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-4,RR,text,papers/7/7.pdf,p.114503-1 (physical page 2); 7.md L53
+P07-MAIN-4,Solv1,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-4,InitConc,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-4,Depo,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73
+P07-MAIN-4,Depo,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-5,RTMob,text,papers/7/7.pdf,7.md L104
+P07-MAIN-5,Mn,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73-75
+P07-MAIN-5,Mn,text,papers/7/7.pdf,7.md L73
+P07-MAIN-5,RR,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-5,RR,text,papers/7/7.pdf,p.114503-1 (physical page 2); 7.md L53
+P07-MAIN-5,Solv1,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-5,InitConc,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-5,Depo,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73
+P07-MAIN-5,Depo,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-6,RTMob,text,papers/7/7.pdf,7.md L104
+P07-MAIN-6,Mn,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73-75
+P07-MAIN-6,Mn,text,papers/7/7.pdf,7.md L73
+P07-MAIN-6,RR,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P07-MAIN-6,RR,text,papers/7/7.pdf,p.114503-1 (physical page 2); 7.md L53
+P07-MAIN-6,Solv1,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-6,InitConc,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L75
+P07-MAIN-6,Depo,text,input/P07-MAIN/physical/page-003-view-01.jpg,p.114503-2 (physical page 3); 7.md L73
+P07-MAIN-6,Depo,text,papers/7/7.pdf,p.114503-1 abstract (physical page 2); 7.md L49
+P08-MAIN-1,RTMob,text,input/P08-MAIN/8.md,Figure 2 caption
+P08-MAIN-1,RTMob,text,input/P08-MAIN/8.md,"Section 4, p.926 (native page 7 lines 0074-0097; md L131, L135)"
+P08-MAIN-1,RTMob,text,input/P08-MAIN/8.md,"md L27, L43, L109; Figure 2b"
+P08-MAIN-1,RR,text,input/P08-MAIN/8.md,md L127; native page 7 lines 0036-0037
+P08-MAIN-1,Solv1,text,input/P08-MAIN/8.md,"md L39, L127, L129"
+P08-MAIN-1,InitConc,text,input/P08-MAIN/8.md,md L129; native page 7 lines 0045-0051
+P08-MAIN-1,Depo,text,input/P08-MAIN/8.md,"md L41, L131"
+P08-MAIN-2,RTMob,text,input/P08-MAIN/8.md,Figure 2 caption
+P08-MAIN-2,RTMob,text,input/P08-MAIN/8.md,"Section 4, p.926 (native page 7 lines 0074-0097; md L131, L135)"
+P08-MAIN-2,RR,text,input/P08-MAIN/8.md,md L127; native page 7 lines 0036-0037
+P08-MAIN-2,Solv1,text,input/P08-MAIN/8.md,"md L39, L127, L129"
+P08-MAIN-2,InitConc,text,input/P08-MAIN/8.md,md L129; native page 7 lines 0045-0051
+P08-MAIN-2,Depo,text,input/P08-MAIN/8.md,"md L41, L131"
+P08-MAIN-3,RTMob,text,input/P08-MAIN/8.md,Figure 2 caption
+P08-MAIN-3,RTMob,text,input/P08-MAIN/8.md,"Section 4, p.926 (native page 7 lines 0074-0097; md L131, L135)"
+P08-MAIN-3,RR,text,input/P08-MAIN/8.md,md L127; native page 7 lines 0036-0037
+P08-MAIN-3,Solv1,text,input/P08-MAIN/8.md,"md L39, L127, L129"
+P08-MAIN-3,InitConc,text,input/P08-MAIN/8.md,md L129; native page 7 lines 0045-0051
+P08-MAIN-3,Depo,text,input/P08-MAIN/8.md,"md L41, L131"
+P08-MAIN-4,RTMob,text,input/P08-MAIN/8.md,Figure 2 caption
+P08-MAIN-4,RTMob,text,input/P08-MAIN/8.md,"Section 4, p.926 (native page 7 lines 0074-0097; md L131, L135)"
+P08-MAIN-4,RR,text,input/P08-MAIN/8.md,md L127; native page 7 lines 0036-0037
+P08-MAIN-4,Solv1,text,input/P08-MAIN/8.md,"md L39, L127, L129"
+P08-MAIN-4,InitConc,text,input/P08-MAIN/8.md,md L129; native page 7 lines 0045-0051
+P08-MAIN-4,Depo,text,input/P08-MAIN/8.md,"md L41, L131"
+P08-MAIN-5,RTMob,text,input/P08-MAIN/8.md,Figure 2 caption
+P08-MAIN-5,RTMob,text,input/P08-MAIN/8.md,"Section 4, p.926 (native page 7 lines 0074-0097; md L131, L135)"
+P08-MAIN-5,RR,text,input/P08-MAIN/8.md,md L127; native page 7 lines 0036-0037
+P08-MAIN-5,Solv1,text,input/P08-MAIN/8.md,"md L39, L127, L129"
+P08-MAIN-5,InitConc,text,input/P08-MAIN/8.md,md L129; native page 7 lines 0045-0051
+P08-MAIN-5,Depo,text,input/P08-MAIN/8.md,"md L41, L131"
+P08-MAIN-6,RTMob,text,input/P08-MAIN/8.md,Figure 2 caption
+P08-MAIN-6,RTMob,text,input/P08-MAIN/8.md,"Section 4, p.926 (native page 7 lines 0074-0097; md L131, L135)"
+P08-MAIN-6,RR,text,input/P08-MAIN/8.md,md L127; native page 7 lines 0036-0037
+P08-MAIN-6,Solv1,text,input/P08-MAIN/8.md,"md L39, L127, L129"
+P08-MAIN-6,InitConc,text,input/P08-MAIN/8.md,md L129; native page 7 lines 0045-0051
+P08-MAIN-6,Depo,text,input/P08-MAIN/8.md,"md L41, L131"
+P08-MAIN-7,RTMob,text,input/P08-MAIN/8.md,Figure 2 caption
+P08-MAIN-7,RTMob,text,input/P08-MAIN/8.md,"Section 4, p.926 (native page 7 lines 0074-0097; md L131, L135)"
+P08-MAIN-7,RR,text,input/P08-MAIN/8.md,md L127; native page 7 lines 0036-0037
+P08-MAIN-7,Solv1,text,input/P08-MAIN/8.md,"md L39, L127, L129"
+P08-MAIN-7,InitConc,text,input/P08-MAIN/8.md,md L129; native page 7 lines 0045-0051
+P08-MAIN-7,Depo,text,input/P08-MAIN/8.md,"md L41, L131"
+P08-MAIN-8,RTMob,text,input/P08-MAIN/8.md,Figure 2 caption
+P08-MAIN-8,RTMob,text,input/P08-MAIN/8.md,"Section 4, p.926 (native page 7 lines 0074-0097; md L131, L135)"
+P08-MAIN-8,RTMob,text,input/P08-MAIN/8.md,md L63; Figure 4a panel 20%
+P08-MAIN-8,RR,text,input/P08-MAIN/8.md,md L127; native page 7 lines 0036-0037
+P08-MAIN-8,Solv1,text,input/P08-MAIN/8.md,"md L39, L127, L129"
+P08-MAIN-8,InitConc,text,input/P08-MAIN/8.md,md L129; native page 7 lines 0045-0051
+P08-MAIN-8,Depo,text,input/P08-MAIN/8.md,"md L41, L131"
+P09-MAIN-1,RTMob,table,papers/9/9.pdf,"physical page 2, Tab.1, row ""0.5"""
+P09-MAIN-1,RTMob,table,papers/9/9.pdf,"input/P09-MAIN/9.md lines 51-57, Tab.1"
+P09-MAIN-1,RTMob,line plot,papers/9/9.pdf,"p.2, Fig.3 (marker crop _page_1_Figure_8.jpeg)"
+P09-MAIN-1,Mn,text,papers/9/9.pdf,"p.2, left col., experimental paragraph, lines 0005-0006"
+P09-MAIN-1,Mn,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-1,Solv1,text,papers/9/9.pdf,"p.2, left col., lines 0006-0008"
+P09-MAIN-1,Solv1,text,papers/9/9.pdf,"p.1, abstract"
+P09-MAIN-1,Solv1,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-1,InitConc,text,papers/9/9.pdf,"p.2, left col., lines 0006-0008"
+P09-MAIN-1,InitConc,table,papers/9/9.pdf,"p.2, Tab.1, row 0084"
+P09-MAIN-1,Depo,text,papers/9/9.pdf,"p.2, left col., lines 0015-0017"
+P09-MAIN-1,Depo,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-2,RTMob,table,papers/9/9.pdf,"physical page 2, Tab.1, row ""1"""
+P09-MAIN-2,RTMob,table,papers/9/9.pdf,"input/P09-MAIN/9.md lines 51-57, Tab.1"
+P09-MAIN-2,RTMob,line plot,papers/9/9.pdf,"p.2, Fig.3 (marker crop _page_1_Figure_8.jpeg)"
+P09-MAIN-2,Mn,text,papers/9/9.pdf,"p.2, left col., experimental paragraph, lines 0005-0006"
+P09-MAIN-2,Mn,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-2,Solv1,text,papers/9/9.pdf,"p.2, left col., lines 0006-0008"
+P09-MAIN-2,Solv1,text,papers/9/9.pdf,"p.1, abstract"
+P09-MAIN-2,Solv1,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-2,InitConc,text,papers/9/9.pdf,"p.2, left col., lines 0006-0008"
+P09-MAIN-2,InitConc,table,papers/9/9.pdf,"p.2, Tab.1, row 0085"
+P09-MAIN-2,Depo,text,papers/9/9.pdf,"p.2, left col., lines 0015-0017"
+P09-MAIN-2,Depo,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-3,RTMob,table,papers/9/9.pdf,"physical page 2, Tab.1, row ""2"""
+P09-MAIN-3,RTMob,table,papers/9/9.pdf,"input/P09-MAIN/9.md lines 51-57, Tab.1"
+P09-MAIN-3,RTMob,line plot,papers/9/9.pdf,"p.2, Fig.3 (marker crop _page_1_Figure_8.jpeg)"
+P09-MAIN-3,Mn,text,papers/9/9.pdf,"p.2, left col., experimental paragraph, lines 0005-0006"
+P09-MAIN-3,Mn,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-3,Solv1,text,papers/9/9.pdf,"p.2, left col., lines 0006-0008"
+P09-MAIN-3,Solv1,text,papers/9/9.pdf,"p.1, abstract"
+P09-MAIN-3,Solv1,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-3,InitConc,text,papers/9/9.pdf,"p.2, left col., lines 0006-0008"
+P09-MAIN-3,InitConc,table,papers/9/9.pdf,"p.2, Tab.1, row 0086"
+P09-MAIN-3,Depo,text,papers/9/9.pdf,"p.2, left col., lines 0015-0017"
+P09-MAIN-3,Depo,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-4,RTMob,table,papers/9/9.pdf,"physical page 2, Tab.1, row ""4"""
+P09-MAIN-4,RTMob,table,papers/9/9.pdf,"input/P09-MAIN/9.md lines 51-57, Tab.1"
+P09-MAIN-4,RTMob,line plot,papers/9/9.pdf,"p.2, Fig.3 (marker crop _page_1_Figure_8.jpeg)"
+P09-MAIN-4,Mn,text,papers/9/9.pdf,"p.2, left col., experimental paragraph, lines 0005-0006"
+P09-MAIN-4,Mn,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-4,Solv1,text,papers/9/9.pdf,"p.2, left col., lines 0006-0008"
+P09-MAIN-4,Solv1,text,papers/9/9.pdf,"p.1, abstract"
+P09-MAIN-4,Solv1,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-4,InitConc,text,papers/9/9.pdf,"p.2, left col., lines 0006-0008"
+P09-MAIN-4,InitConc,table,papers/9/9.pdf,"p.2, Tab.1, row 0087"
+P09-MAIN-4,Depo,text,papers/9/9.pdf,"p.2, left col., lines 0015-0017"
+P09-MAIN-4,Depo,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-5,RTMob,table,papers/9/9.pdf,"physical page 2, Tab.1, row ""8"""
+P09-MAIN-5,RTMob,table,papers/9/9.pdf,"input/P09-MAIN/9.md lines 51-57, Tab.1"
+P09-MAIN-5,RTMob,line plot,papers/9/9.pdf,"p.2, Fig.3 (marker crop _page_1_Figure_8.jpeg)"
+P09-MAIN-5,Mn,text,papers/9/9.pdf,"p.2, left col., experimental paragraph, lines 0005-0006"
+P09-MAIN-5,Mn,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-5,Solv1,text,papers/9/9.pdf,"p.2, left col., lines 0006-0008"
+P09-MAIN-5,Solv1,text,papers/9/9.pdf,"p.1, abstract"
+P09-MAIN-5,Solv1,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P09-MAIN-5,InitConc,text,papers/9/9.pdf,"p.2, left col., lines 0006-0008"
+P09-MAIN-5,InitConc,table,papers/9/9.pdf,"p.2, Tab.1, row 0088"
+P09-MAIN-5,Depo,text,papers/9/9.pdf,"p.2, left col., lines 0015-0017"
+P09-MAIN-5,Depo,text,papers/9/9.pdf,input/P09-MAIN/9.md line 27
+P10-MAIN-1,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,"marker/_page_1_Figure_2.jpeg panel b (Fig. 1b), marker centroid at pixel (195.5, 792.5) in the 552x925 crop"
+P10-MAIN-1,RTMob,text,input/P10-MAIN/10.md,line 9
+P10-MAIN-1,RTMob,text,input/P10-MAIN/10.md,line 54
+P10-MAIN-1,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b legend
+P10-MAIN-1,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-1,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-1,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-1,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-1,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-1,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-1,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-1,Depo,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-2,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,"marker/_page_1_Figure_2.jpeg panel b (Fig. 1b), marker centroid at pixel (314.0, 642.5) in the 552x925 crop"
+P10-MAIN-2,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b legend
+P10-MAIN-2,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-2,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-2,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-2,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-2,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-2,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-2,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-2,Depo,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-3,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,"marker/_page_1_Figure_2.jpeg panel b (Fig. 1b), marker centroid at pixel (351.5, 616.5) in the 552x925 crop"
+P10-MAIN-3,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b legend
+P10-MAIN-3,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-3,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-3,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-3,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-3,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-3,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-3,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-3,Depo,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-4,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,"marker/_page_1_Figure_2.jpeg panel b (Fig. 1b), marker centroid at pixel (507.0, 529.0) in the 552x925 crop"
+P10-MAIN-4,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b legend
+P10-MAIN-4,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-4,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-4,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-4,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-4,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-4,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-4,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-4,Depo,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-5,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b (Fig. 1b) marker-region analysis
+P10-MAIN-5,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-5,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-5,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-5,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-5,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-5,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-5,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-5,Depo,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-6,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,"marker/_page_1_Figure_2.jpeg panel b (Fig. 1b), marker centroid at pixel (372.5, 626.0) in the 552x925 crop"
+P10-MAIN-6,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b legend
+P10-MAIN-6,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-6,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-6,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-6,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-6,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-6,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-6,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-6,Depo,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-7,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,"marker/_page_1_Figure_2.jpeg panel b (Fig. 1b), marker centroid at pixel (489.5, 553.0) in the 552x925 crop"
+P10-MAIN-7,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b legend
+P10-MAIN-7,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-7,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-7,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-7,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-7,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-7,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-7,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-7,Depo,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-8,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b (Fig. 1b) marker-region analysis
+P10-MAIN-8,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-8,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-8,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-8,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-8,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-8,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-8,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-8,Depo,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-9,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,"marker/_page_1_Figure_2.jpeg panel b (Fig. 1b), marker centroid at pixel (162.0, 832.5) in the 552x925 crop"
+P10-MAIN-9,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b legend
+P10-MAIN-9,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-9,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-9,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-9,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-9,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-9,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-9,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-9,Depo,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-10,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,"marker/_page_1_Figure_2.jpeg panel b (Fig. 1b), marker centroid at pixel (400.0, 529.5) in the 552x925 crop"
+P10-MAIN-10,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b legend
+P10-MAIN-10,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-10,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-10,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-10,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-10,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-10,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-10,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-10,Depo,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-11,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,"marker/_page_1_Figure_2.jpeg panel b (Fig. 1b), marker centroid at pixel (507.0, 529.0) in the 552x925 crop"
+P10-MAIN-11,RTMob,scatter plot,marker/_page_1_Figure_2.jpeg,marker/_page_1_Figure_2.jpeg panel b legend
+P10-MAIN-11,RTMob,text,input/P10-MAIN/10.md,line 44
+P10-MAIN-11,RTMob,text,input/P10-MAIN/10.md,"lines 48, 54"
+P10-MAIN-11,RTMob,text,input/P10-MAIN/10.md,"lines 36, 46, 48-54"
+P10-MAIN-11,Mn,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-11,RR,table,input/P10-MAIN/10.md,"Table 1, page 1 (10.md lines 19-34; verified in physical/page-001-view-01.jpg)"
+P10-MAIN-11,Solv1,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-11,InitConc,text,input/P10-MAIN/10.md,line 46
+P10-MAIN-11,Depo,text,input/P10-MAIN/10.md,line 46
+P11-MAIN-F1-SC-CHCl3-LMW,RTMob,scatter plot,papers/11/11.pdf,Figure 1 (marker/_page_1_Figure_4.jpeg crop read natively; page-002-view-01.jpg upper-left panel)
+P11-MAIN-F1-SC-CHCl3-LMW,RTMob,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37; physical page 2 lines 0010-0013
+P11-MAIN-F1-SC-CHCl3-LMW,RR,text,papers/11/11.pdf,input/P11-MAIN/11.md line 21; physical page 1 lines 0083-0084
+P11-MAIN-F1-SC-CHCl3-LMW,Solv1,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-LMW,InitConc,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-LMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-LMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 35
+P11-MAIN-F1-SC-CHCl3-AN-LMW,RTMob,scatter plot,papers/11/11.pdf,Figure 1 (marker/_page_1_Figure_4.jpeg crop read natively; page-002-view-01.jpg upper-left panel)
+P11-MAIN-F1-SC-CHCl3-AN-LMW,RTMob,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37; physical page 2 lines 0010-0013
+P11-MAIN-F1-SC-CHCl3-AN-LMW,RR,text,papers/11/11.pdf,input/P11-MAIN/11.md line 21; physical page 1 lines 0083-0084
+P11-MAIN-F1-SC-CHCl3-AN-LMW,Solv1,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-AN-LMW,InitConc,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-AN-LMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-AN-LMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 35
+P11-MAIN-F1-SC-Xylene-LMW,RTMob,scatter plot,papers/11/11.pdf,Figure 1 (marker/_page_1_Figure_4.jpeg crop read natively; page-002-view-01.jpg upper-left panel)
+P11-MAIN-F1-SC-Xylene-LMW,RTMob,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37; physical page 2 lines 0010-0013
+P11-MAIN-F1-SC-Xylene-LMW,RR,text,papers/11/11.pdf,input/P11-MAIN/11.md line 21; physical page 1 lines 0083-0084
+P11-MAIN-F1-SC-Xylene-LMW,Solv1,text,papers/11/11.pdf,"input/P11-MAIN/11.md lines 21, 45 and 47; physical page 1 line 0076; physical page 2 lines 0038-0039 and 0053-0054"
+P11-MAIN-F1-SC-Xylene-LMW,InitConc,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-Xylene-LMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-Xylene-LMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 35
+P11-MAIN-F1-DC-CHCl3-LMW,RTMob,scatter plot,papers/11/11.pdf,Figure 1 (marker/_page_1_Figure_4.jpeg crop read natively; page-002-view-01.jpg upper-left panel)
+P11-MAIN-F1-DC-CHCl3-LMW,RTMob,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37; physical page 2 lines 0010-0013
+P11-MAIN-F1-DC-CHCl3-LMW,RR,text,papers/11/11.pdf,input/P11-MAIN/11.md line 21; physical page 1 lines 0083-0084
+P11-MAIN-F1-DC-CHCl3-LMW,Solv1,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-DC-CHCl3-LMW,InitConc,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37 (sentence 5); physical page 2 lines 0007-0008
+P11-MAIN-F1-DC-CHCl3-LMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-DC-CHCl3-LMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 35
+P11-MAIN-F1-SC-CHCl3-HMW,RTMob,scatter plot,papers/11/11.pdf,Figure 1 (marker/_page_1_Figure_4.jpeg crop read natively; page-002-view-01.jpg upper-left panel)
+P11-MAIN-F1-SC-CHCl3-HMW,RTMob,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37; physical page 2 lines 0010-0013
+P11-MAIN-F1-SC-CHCl3-HMW,RR,text,papers/11/11.pdf,input/P11-MAIN/11.md line 21; physical page 1 lines 0083-0084
+P11-MAIN-F1-SC-CHCl3-HMW,Solv1,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-HMW,InitConc,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-HMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-HMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 35
+P11-MAIN-F1-SC-CHCl3-AN-HMW,RTMob,scatter plot,papers/11/11.pdf,Figure 1 (marker/_page_1_Figure_4.jpeg crop read natively; page-002-view-01.jpg upper-left panel)
+P11-MAIN-F1-SC-CHCl3-AN-HMW,RTMob,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37; physical page 2 lines 0010-0013
+P11-MAIN-F1-SC-CHCl3-AN-HMW,RR,text,papers/11/11.pdf,input/P11-MAIN/11.md line 21; physical page 1 lines 0083-0084
+P11-MAIN-F1-SC-CHCl3-AN-HMW,Solv1,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-AN-HMW,InitConc,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-AN-HMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-CHCl3-AN-HMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 35
+P11-MAIN-F1-SC-Xylene-HMW,RTMob,scatter plot,papers/11/11.pdf,Figure 1 (marker/_page_1_Figure_4.jpeg crop read natively; page-002-view-01.jpg upper-left panel)
+P11-MAIN-F1-SC-Xylene-HMW,RTMob,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37; physical page 2 lines 0010-0013
+P11-MAIN-F1-SC-Xylene-HMW,RR,text,papers/11/11.pdf,input/P11-MAIN/11.md line 21; physical page 1 lines 0083-0084
+P11-MAIN-F1-SC-Xylene-HMW,Solv1,text,papers/11/11.pdf,"input/P11-MAIN/11.md lines 21, 45 and 47; physical page 1 line 0076; physical page 2 lines 0038-0039 and 0053-0054"
+P11-MAIN-F1-SC-Xylene-HMW,InitConc,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-Xylene-HMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 37
+P11-MAIN-F1-SC-Xylene-HMW,Depo,text,papers/11/11.pdf,input/P11-MAIN/11.md line 35
+P12-MAIN-1,RTMob,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1, hole mobility row, p-xylene column"
+P12-MAIN-1,RTMob,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1 footnote"
+P12-MAIN-1,RTMob,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.5 Electrical Characterization"
+P12-MAIN-1,RTMob,line plot,papers/12/12.pdf,"p. 3807 (physical page 7), Figure 8c and marker/_page_6_Figure_5.jpeg"
+P12-MAIN-1,Mn,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.1 Materials"
+P12-MAIN-1,RR,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.1 Materials"
+P12-MAIN-1,Solv1,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1 column header; p. 3802 Sec. 2.1/2.5"
+P12-MAIN-1,InitConc,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.2 Sample Preparation"
+P12-MAIN-1,Depo,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.5 Electrical Characterization"
+P12-MAIN-2,RTMob,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1, hole mobility row, toluene column"
+P12-MAIN-2,RTMob,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1 footnote"
+P12-MAIN-2,RTMob,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.5 Electrical Characterization"
+P12-MAIN-2,RTMob,line plot,papers/12/12.pdf,"p. 3807 (physical page 7), Figure 8c and marker/_page_6_Figure_5.jpeg"
+P12-MAIN-2,Mn,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.1 Materials"
+P12-MAIN-2,RR,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.1 Materials"
+P12-MAIN-2,Solv1,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1 column header; p. 3802 Sec. 2.1/2.5"
+P12-MAIN-2,InitConc,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.2 Sample Preparation"
+P12-MAIN-2,Depo,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.5 Electrical Characterization"
+P12-MAIN-3,RTMob,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1, hole mobility row, styrene column"
+P12-MAIN-3,RTMob,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1 footnote"
+P12-MAIN-3,RTMob,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.5 Electrical Characterization"
+P12-MAIN-3,RTMob,line plot,papers/12/12.pdf,"p. 3807 (physical page 7), Figure 8c and marker/_page_6_Figure_5.jpeg"
+P12-MAIN-3,Mn,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.1 Materials"
+P12-MAIN-3,RR,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.1 Materials"
+P12-MAIN-3,Solv1,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1 column header; p. 3802 Sec. 2.1/2.5"
+P12-MAIN-3,InitConc,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.2 Sample Preparation"
+P12-MAIN-3,Depo,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.5 Electrical Characterization"
+P12-MAIN-4,RTMob,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1, hole mobility row, benzene column"
+P12-MAIN-4,RTMob,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1 footnote"
+P12-MAIN-4,RTMob,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.5 Electrical Characterization"
+P12-MAIN-4,RTMob,line plot,papers/12/12.pdf,"p. 3807 (physical page 7), Figure 8c and marker/_page_6_Figure_5.jpeg"
+P12-MAIN-4,Mn,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.1 Materials"
+P12-MAIN-4,RR,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.1 Materials"
+P12-MAIN-4,Solv1,table,papers/12/12.pdf,"p. 3805 (physical page 5), Table 1 column header; p. 3802 Sec. 2.1/2.5"
+P12-MAIN-4,InitConc,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.2 Sample Preparation"
+P12-MAIN-4,Depo,text,papers/12/12.pdf,"p. 3802 (physical page 2), Sec. 2.5 Electrical Characterization"
+P13-MAIN-1,RTMob,text,papers/13/13.pdf,13.md line 51; page-native-lines.md Physical page 3 lines 0014-0016 (rendered: physical/page-003-view-01.jpg)
+P13-MAIN-1,RTMob,scatter plot,papers/13/13.pdf,"Figure 4(a) crop marker/_page_2_Figure_10.jpeg and physical/page-003-view-01.jpg, top-left panel; scatter plot"
+P13-MAIN-1,RTMob,text,papers/13/13.pdf,13.md line 51 (cross-reference)
+P13-MAIN-1,RR,text,papers/13/13.pdf,13.md line 23; page-native-lines.md Physical page 2 lines 0004-0006 (rendered: physical/page-002-view-01.jpg)
+P13-MAIN-1,Solv1,text,papers/13/13.pdf,13.md line 23; page-native-lines.md Physical page 2 lines 0010-0012 (rendered: physical/page-002-view-01.jpg)
+P13-MAIN-1,InitConc,text,papers/13/13.pdf,13.md line 23; page-native-lines.md Physical page 2 lines 0010-0012 (rendered: physical/page-002-view-01.jpg)
+P13-MAIN-1,Depo,text,papers/13/13.pdf,13.md lines 23 and 49; page-native-lines.md Physical page 2 lines 0010-0011 and Physical page 3 lines 0008-0009
+P13-MAIN-2,RTMob,text,papers/13/13.pdf,13.md line 51; page-native-lines.md Physical page 3 lines 0021-0025 (rendered: physical/page-003-view-01.jpg)
+P13-MAIN-2,RTMob,scatter plot,papers/13/13.pdf,"Figure 4(a) crop marker/_page_2_Figure_10.jpeg and physical/page-003-view-01.jpg, top-left panel; scatter plot"
+P13-MAIN-2,RTMob,text,papers/13/13.pdf,13.md line 51 (cross-reference)
+P13-MAIN-2,RR,text,papers/13/13.pdf,13.md line 23; page-native-lines.md Physical page 2 lines 0004-0006 (rendered: physical/page-002-view-01.jpg)
+P13-MAIN-2,Solv1,text,papers/13/13.pdf,13.md line 23; page-native-lines.md Physical page 2 lines 0010-0012 (rendered: physical/page-002-view-01.jpg)
+P13-MAIN-2,InitConc,text,papers/13/13.pdf,13.md line 23; page-native-lines.md Physical page 2 lines 0010-0012 (rendered: physical/page-002-view-01.jpg)
+P13-MAIN-2,Depo,text,papers/13/13.pdf,13.md lines 23 and 49; page-native-lines.md Physical page 2 lines 0010-0011 and Physical page 3 lines 0008-0009
+P14-MAIN-1,RTMob,text,papers/14/14.pdf,"p.1748 (physical page 3), lines 0008-0010; Figure 1b"
+P14-MAIN-1,RTMob,line plot,papers/14/14.pdf,"Figure 1b, marker/_page_1_Figure_3.jpeg (972x755 px); also page-002-view-01.jpg"
+P14-MAIN-1,RTMob,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0078-0080; Figure 1 caption"
+P14-MAIN-1,Mn,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-1,Mn,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-1,RR,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-1,RR,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-1,Solv1,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-1,InitConc,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-1,InitConc,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-1,Depo,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-2,RTMob,text,papers/14/14.pdf,"p.1748 (physical page 3), lines 0008-0010; Figure 1b"
+P14-MAIN-2,RTMob,line plot,papers/14/14.pdf,"Figure 1b, marker/_page_1_Figure_3.jpeg (972x755 px); also page-002-view-01.jpg"
+P14-MAIN-2,RTMob,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0078-0080; Figure 1 caption"
+P14-MAIN-2,Mn,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-2,Mn,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-2,RR,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-2,RR,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-2,Solv1,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-2,Solv1,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0046-0054; Experimental Section"
+P14-MAIN-2,InitConc,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0046-0054; Experimental Section"
+P14-MAIN-2,Depo,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0046-0054; Experimental Section"
+P14-MAIN-3,RTMob,text,papers/14/14.pdf,"p.1748 (physical page 3), lines 0043-0049; Figure 2b"
+P14-MAIN-3,RTMob,line plot,papers/14/14.pdf,"Figure 2b, marker/_page_2_Figure_9.jpeg (632x908 px); also page-003-view-01.jpg"
+P14-MAIN-3,RTMob,text,papers/14/14.pdf,"p.1748 (physical page 3), lines 0050-0051"
+P14-MAIN-3,Mn,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-3,Mn,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-3,RR,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-3,RR,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-3,Solv1,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-3,Solv1,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-3,InitConc,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-3,InitConc,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-3,Depo,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-4,RTMob,text,papers/14/14.pdf,"p.1748 (physical page 3), lines 0046-0049; Figure 2a"
+P14-MAIN-4,RTMob,line plot,papers/14/14.pdf,"Figure 2a, marker/_page_2_Figure_9.jpeg (632x908 px); also page-003-view-01.jpg"
+P14-MAIN-4,RTMob,text,papers/14/14.pdf,"p.1748 (physical page 3), lines 0050-0051"
+P14-MAIN-4,Mn,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-4,Mn,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-4,RR,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-4,RR,text,papers/14/14.pdf,14.md line 43
+P14-MAIN-4,Solv1,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0036-0045; Experimental Section"
+P14-MAIN-4,Solv1,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0046-0054; Experimental Section"
+P14-MAIN-4,InitConc,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0046-0054; Experimental Section"
+P14-MAIN-4,Depo,text,papers/14/14.pdf,"p.1747 (physical page 2), lines 0046-0054; Experimental Section"
+P15-MAIN-1,RTMob,text,input/P15-MAIN/15.md,"line 64, EXPERIMENTAL"
+P15-MAIN-1,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, series ""defined"" and ""extracted"""
+P15-MAIN-1,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, defined series, point at Mn≈5 kDa, pixel (192,280)"
+P15-MAIN-1,Mn,table,input/P15-MAIN/15.md,"15.md line 34, Table 1 row ""5 kDa"", column Mn [Da] (GPC)"
+P15-MAIN-1,Mn,text,input/P15-MAIN/15.md,"15.md line 44, EXPERIMENTAL"
+P15-MAIN-1,Mn,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, defined series first point, pixel x~192"
+P15-MAIN-1,RR,text,input/P15-MAIN/15.md,"15.md lines 21, 72"
+P15-MAIN-1,Solv1,text,input/P15-MAIN/15.md,"15.md lines 172, 176"
+P15-MAIN-1,InitConc,text,input/P15-MAIN/15.md,"15.md line 64, EXPERIMENTAL"
+P15-MAIN-1,Depo,text,input/P15-MAIN/15.md,"15.md line 176, RESULTS"
+P15-MAIN-1,Depo,text,input/P15-MAIN/15.md,"15.md line 172, FIGURE 7 caption"
+P15-MAIN-2,RTMob,text,input/P15-MAIN/15.md,"line 64, EXPERIMENTAL"
+P15-MAIN-2,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, series ""defined"" and ""extracted"""
+P15-MAIN-2,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, extracted series, point at Mn≈5-6 kDa, pixel (192,299)"
+P15-MAIN-2,Mn,table,input/P15-MAIN/15.md,"15.md line 54, Table 2 row ""Hexane"", column Mn [Da]"
+P15-MAIN-2,Mn,text,input/P15-MAIN/15.md,"15.md line 46, EXPERIMENTAL"
+P15-MAIN-2,RR,text,input/P15-MAIN/15.md,"15.md line 188, DISCUSSION"
+P15-MAIN-2,RR,text,input/P15-MAIN/15.md,15.md lines 72-74
+P15-MAIN-2,Solv1,text,input/P15-MAIN/15.md,"15.md lines 172, 176"
+P15-MAIN-2,InitConc,text,input/P15-MAIN/15.md,"15.md line 64, EXPERIMENTAL"
+P15-MAIN-2,Depo,text,input/P15-MAIN/15.md,"15.md line 176, RESULTS"
+P15-MAIN-2,Depo,text,input/P15-MAIN/15.md,"15.md line 172, FIGURE 7 caption"
+P15-MAIN-3,RTMob,text,input/P15-MAIN/15.md,"line 64, EXPERIMENTAL"
+P15-MAIN-3,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, series ""defined"" and ""extracted"""
+P15-MAIN-3,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, extracted series, point at Mn≈13.8 kDa, pixel (419,218)"
+P15-MAIN-3,Mn,table,input/P15-MAIN/15.md,"15.md line 55, Table 2 row ""Dichloromethane"", column Mn [Da]"
+P15-MAIN-3,Mn,text,input/P15-MAIN/15.md,"15.md line 46, EXPERIMENTAL"
+P15-MAIN-3,RR,text,input/P15-MAIN/15.md,"15.md line 188, DISCUSSION"
+P15-MAIN-3,RR,text,input/P15-MAIN/15.md,15.md lines 72-74
+P15-MAIN-3,Solv1,text,input/P15-MAIN/15.md,"15.md lines 172, 176"
+P15-MAIN-3,InitConc,text,input/P15-MAIN/15.md,"15.md line 64, EXPERIMENTAL"
+P15-MAIN-3,Depo,text,input/P15-MAIN/15.md,"15.md line 176, RESULTS"
+P15-MAIN-3,Depo,text,input/P15-MAIN/15.md,"15.md line 172, FIGURE 7 caption"
+P15-MAIN-4,RTMob,text,input/P15-MAIN/15.md,"line 64, EXPERIMENTAL"
+P15-MAIN-4,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, series ""defined"" and ""extracted"""
+P15-MAIN-4,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, defined series, point at Mn≈11.3 kDa, pixel (354,129)"
+P15-MAIN-4,Mn,table,input/P15-MAIN/15.md,"15.md line 35, Table 1 row ""11 kDa"", column Mn [Da] (GPC)"
+P15-MAIN-4,Mn,text,input/P15-MAIN/15.md,"15.md line 44, EXPERIMENTAL"
+P15-MAIN-4,RR,text,input/P15-MAIN/15.md,"15.md lines 21, 72"
+P15-MAIN-4,Solv1,text,input/P15-MAIN/15.md,"15.md lines 172, 176"
+P15-MAIN-4,InitConc,text,input/P15-MAIN/15.md,"15.md line 64, EXPERIMENTAL"
+P15-MAIN-4,Depo,text,input/P15-MAIN/15.md,"15.md line 176, RESULTS"
+P15-MAIN-4,Depo,text,input/P15-MAIN/15.md,"15.md line 172, FIGURE 7 caption"
+P15-MAIN-5,RTMob,text,input/P15-MAIN/15.md,"line 64, EXPERIMENTAL"
+P15-MAIN-5,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, series ""defined"" and ""extracted"""
+P15-MAIN-5,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, defined series, point at Mn≈18.6 kDa, pixel (544,132)"
+P15-MAIN-5,Mn,table,input/P15-MAIN/15.md,"15.md line 36, Table 1 row ""19 kDa"", column Mn [Da] (GPC)"
+P15-MAIN-5,Mn,table,input/P15-MAIN/physical/page-002-view-01.jpg,"Table 1, row 19 kDa"
+P15-MAIN-5,RR,text,input/P15-MAIN/15.md,"15.md lines 21, 72"
+P15-MAIN-5,Solv1,text,input/P15-MAIN/15.md,"15.md lines 172, 176"
+P15-MAIN-5,InitConc,text,input/P15-MAIN/15.md,"15.md line 64, EXPERIMENTAL"
+P15-MAIN-5,Depo,text,input/P15-MAIN/15.md,"15.md line 176, RESULTS"
+P15-MAIN-5,Depo,text,input/P15-MAIN/15.md,"15.md line 172, FIGURE 7 caption"
+P15-MAIN-6,RTMob,text,input/P15-MAIN/15.md,"line 64, EXPERIMENTAL"
+P15-MAIN-6,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, series ""defined"" and ""extracted"""
+P15-MAIN-6,RTMob,line plot,input/P15-MAIN/marker/_page_7_Figure_13.jpeg,"Figure 7, extracted series, point at Mn≈19 kDa, pixel (566,94)"
+P15-MAIN-6,Mn,table,input/P15-MAIN/15.md,"15.md line 56, Table 2 row ""Chloroform"", column Mn [Da]"
+P15-MAIN-6,Mn,text,input/P15-MAIN/15.md,"15.md line 46, EXPERIMENTAL"
+P15-MAIN-6,RR,text,input/P15-MAIN/15.md,"15.md lines 72-74, 188"
+P15-MAIN-6,Solv1,text,input/P15-MAIN/15.md,"15.md lines 172, 176"
+P15-MAIN-6,InitConc,text,input/P15-MAIN/15.md,"15.md line 64, EXPERIMENTAL"
+P15-MAIN-6,Depo,text,input/P15-MAIN/15.md,"15.md line 176, RESULTS"
+P15-MAIN-6,Depo,text,input/P15-MAIN/15.md,"15.md line 172, FIGURE 7 caption"
+P16-MAIN-1,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L115; native lines 317-326"
+P16-MAIN-1,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-1,Solv1,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II/III; markdown L78, L88; TABLE I row labels markdown L115-L118"
+P16-MAIN-1,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-1,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-2,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L116; native lines 327-336"
+P16-MAIN-2,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-2,Solv1,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II/III; markdown L78, L88; TABLE I row labels markdown L115-L118"
+P16-MAIN-2,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-2,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-3,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L117; native lines 337-346"
+P16-MAIN-3,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-3,Solv1,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II/III; markdown L78, L88; TABLE I row labels markdown L115-L118"
+P16-MAIN-3,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-3,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-4,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L118; native lines 347-357"
+P16-MAIN-4,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-4,Solv1,mixed,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I row label; markdown L118; Sec. III L88"
+P16-MAIN-4,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-4,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-4,Depo,text,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I column header; markdown L112, L118"
+P16-MAIN-5,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L115; native lines 317-326"
+P16-MAIN-5,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-5,Solv1,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II/III; markdown L78, L88; TABLE I row labels markdown L115-L118"
+P16-MAIN-5,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-5,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-6,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L116; native lines 327-336"
+P16-MAIN-6,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-6,Solv1,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II/III; markdown L78, L88; TABLE I row labels markdown L115-L118"
+P16-MAIN-6,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-6,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-7,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L117; native lines 337-346"
+P16-MAIN-7,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-7,Solv1,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II/III; markdown L78, L88; TABLE I row labels markdown L115-L118"
+P16-MAIN-7,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-7,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-8,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L118; native lines 347-357"
+P16-MAIN-8,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-8,Solv1,mixed,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I row label; markdown L118; Sec. III L88"
+P16-MAIN-8,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-8,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-8,Depo,text,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I column header; markdown L112, L118"
+P16-MAIN-9,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L115; native lines 317-326"
+P16-MAIN-9,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-9,Solv1,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II/III; markdown L78, L88; TABLE I row labels markdown L115-L118"
+P16-MAIN-9,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-9,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-10,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L116; native lines 327-336"
+P16-MAIN-10,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-10,Solv1,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II/III; markdown L78, L88; TABLE I row labels markdown L115-L118"
+P16-MAIN-10,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-10,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-11,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L117; native lines 337-346"
+P16-MAIN-11,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-11,Solv1,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II/III; markdown L78, L88; TABLE I row labels markdown L115-L118"
+P16-MAIN-11,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-11,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-12,RTMob,table,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I; markdown L118; native lines 347-357"
+P16-MAIN-12,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-12,Solv1,mixed,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I row label; markdown L118; Sec. III L88"
+P16-MAIN-12,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-12,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-12,Depo,text,input/P16-MAIN/physical/page-004-view-02.jpg,"p. 033712-3 (physical page 4), TABLE I column header; markdown L112, L118"
+P16-MAIN-13,RTMob,mixed,input/P16-MAIN/physical/page-006-view-01.jpg,"p. 033712-5/6 (physical pages 6-7), Sec. III; markdown L159-L161; native lines 575-585"
+P16-MAIN-13,RR,mixed,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L76"
+P16-MAIN-13,Solv1,text,input/P16-MAIN/physical/page-006-view-01.jpg,"p. 033712-6 (physical page 6), Sec. III; markdown L159"
+P16-MAIN-13,InitConc,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II; markdown L78"
+P16-MAIN-13,InitConc,mixed,input/P16-MAIN/physical/page-006-view-01.jpg,"p. 033712-6 (physical page 6), Sec. III; markdown L159"
+P16-MAIN-13,Depo,text,input/P16-MAIN/physical/page-003-view-01.jpg,"p. 033712-2 (physical page 3), Sec. II deposition procedures; markdown L78"
+P16-MAIN-13,Depo,text,input/P16-MAIN/physical/page-006-view-01.jpg,"p. 033712-6 (physical page 6), Sec. III; markdown L159"
+P17-MAIN-1,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0010-0012 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-1,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0019-0020 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-1,RTMob,mixed,papers/17/17.pdf,"physical page 1, line 0012-0013 (abstract) and Fig. 6 axis label (page 6)"
+P17-MAIN-1,RTMob,scatter plot,papers/17/17.pdf,"physical page 6 (raster page-006.png), Fig. 6 ""Saturation mobility vs. corrected molecular weight"" (marker crop _page_5_Figure_9.jpeg also read natively)"
+P17-MAIN-1,Mn,table,papers/17/17.pdf,"physical page 3 (raster page-003-view-02.jpg), Table 1 ""Acetone"" row, SEC corrected Mn column"
+P17-MAIN-1,Mn,text,papers/17/17.pdf,"physical page 3, page-native lines 0052-0054 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-1,RR,text,papers/17/17.pdf,"physical page 1, page-native lines 0013-0014 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-1,Solv1,text,papers/17/17.pdf,"physical page 2, page-native lines 0046-0047 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-1,InitConc,text,papers/17/17.pdf,"physical page 2, page-native lines 0046-0047 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-1,Depo,text,papers/17/17.pdf,"physical page 2, page-native lines 0041-0044 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-2,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0010-0012 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-2,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0019-0020 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-2,RTMob,mixed,papers/17/17.pdf,"physical page 1, line 0012-0013 (abstract) and Fig. 6 axis label (page 6)"
+P17-MAIN-2,RTMob,scatter plot,papers/17/17.pdf,"physical page 6 (raster page-006.png), Fig. 6 ""Saturation mobility vs. corrected molecular weight"" (marker crop _page_5_Figure_9.jpeg also read natively)"
+P17-MAIN-2,RTMob,text,papers/17/17.pdf,"physical page 8, page-native lines 0016-0024 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-2,Mn,table,papers/17/17.pdf,"physical page 3 (raster page-003-view-02.jpg), Table 1 ""Hexane"" row, SEC corrected Mn column"
+P17-MAIN-2,Mn,text,papers/17/17.pdf,"physical page 3, page-native lines 0052-0054 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-2,RR,text,papers/17/17.pdf,"physical page 1, page-native lines 0013-0014 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-2,Solv1,text,papers/17/17.pdf,"physical page 2, page-native lines 0046-0047 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-2,InitConc,text,papers/17/17.pdf,"physical page 2, page-native lines 0046-0047 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-2,Depo,text,papers/17/17.pdf,"physical page 2, page-native lines 0041-0044 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-3,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0010-0012 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-3,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0019-0020 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-3,RTMob,mixed,papers/17/17.pdf,"physical page 1, line 0012-0013 (abstract) and Fig. 6 axis label (page 6)"
+P17-MAIN-3,RTMob,scatter plot,papers/17/17.pdf,"physical page 6 (raster page-006.png), Fig. 6 ""Saturation mobility vs. corrected molecular weight"" (marker crop _page_5_Figure_9.jpeg also read natively)"
+P17-MAIN-3,RTMob,line plot,papers/17/17.pdf,"physical page 6, Fig. 5 ""Typical output (a) and transfer (b) FET characteristic (methylene chloride fraction)"" (marker crop _page_5_Figure_2.jpeg read natively)"
+P17-MAIN-3,Mn,table,papers/17/17.pdf,"physical page 3 (raster page-003-view-02.jpg), Table 1 ""Methylene chloride"" row, SEC corrected Mn column"
+P17-MAIN-3,Mn,text,papers/17/17.pdf,"physical page 3, page-native lines 0052-0054 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-3,RR,text,papers/17/17.pdf,"physical page 1, page-native lines 0013-0014 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-3,Solv1,text,papers/17/17.pdf,"physical page 2, page-native lines 0050-0052 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-3,InitConc,text,papers/17/17.pdf,"physical page 2, page-native lines 0050-0052 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-3,Depo,text,papers/17/17.pdf,"physical page 2, page-native lines 0041-0044 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-4,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0010-0012 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-4,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0019-0020 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-4,RTMob,mixed,papers/17/17.pdf,"physical page 1, line 0012-0013 (abstract) and Fig. 6 axis label (page 6)"
+P17-MAIN-4,RTMob,scatter plot,papers/17/17.pdf,"physical page 6 (raster page-006.png), Fig. 6 ""Saturation mobility vs. corrected molecular weight"" (marker crop _page_5_Figure_9.jpeg also read natively)"
+P17-MAIN-4,RTMob,text,papers/17/17.pdf,"physical page 6, page-native lines 0034-0040 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-4,Mn,table,papers/17/17.pdf,"physical page 3 (raster page-003-view-02.jpg), Table 1 ""THF"" row, SEC corrected Mn column"
+P17-MAIN-4,Mn,text,papers/17/17.pdf,"physical page 3, page-native lines 0052-0054 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-4,RR,text,papers/17/17.pdf,"physical page 1, page-native lines 0013-0014 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-4,Solv1,text,papers/17/17.pdf,"physical page 2, page-native lines 0050-0052 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-4,InitConc,text,papers/17/17.pdf,"physical page 2, page-native lines 0050-0052 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-4,Depo,text,papers/17/17.pdf,"physical page 2, page-native lines 0041-0044 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-5,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0010-0012 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-5,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0019-0020 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-5,RTMob,mixed,papers/17/17.pdf,"physical page 1, line 0012-0013 (abstract) and Fig. 6 axis label (page 6)"
+P17-MAIN-5,RTMob,scatter plot,papers/17/17.pdf,"physical page 6 (raster page-006.png), Fig. 6 ""Saturation mobility vs. corrected molecular weight"" (marker crop _page_5_Figure_9.jpeg also read natively)"
+P17-MAIN-5,RTMob,text,papers/17/17.pdf,"physical page 1, page-native lines 0017-0019 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-5,RTMob,scatter plot,papers/17/17.pdf,"physical page 8 (raster page-008.png viewed via physical/page-008-view-01.jpg), Fig. 9 ""Dependence of the saturation field-effect mobility of bottom gate–bottom contact transistors against corrected molecular weight including all data reported to date in the literature [10–12]"""
+P17-MAIN-5,Mn,table,papers/17/17.pdf,"physical page 3 (raster page-003-view-02.jpg), Table 1 ""Merck high MW"" row, SEC corrected Mn column"
+P17-MAIN-5,Mn,text,papers/17/17.pdf,"physical page 3, page-native lines 0052-0054 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-5,RR,text,papers/17/17.pdf,"physical page 1, page-native lines 0013-0014 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-5,Solv1,text,papers/17/17.pdf,"physical page 2, page-native lines 0046-0047 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-5,InitConc,text,papers/17/17.pdf,"physical page 2, page-native lines 0046-0047 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-5,Depo,text,papers/17/17.pdf,"physical page 2, page-native lines 0041-0044 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-6,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0010-0012 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-6,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0019-0020 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-6,RTMob,mixed,papers/17/17.pdf,"physical page 1, line 0012-0013 (abstract) and Fig. 6 axis label (page 6)"
+P17-MAIN-6,RTMob,scatter plot,papers/17/17.pdf,"physical page 6 (raster page-006.png), Fig. 6 ""Saturation mobility vs. corrected molecular weight"" (marker crop _page_5_Figure_9.jpeg also read natively)"
+P17-MAIN-6,Mn,table,papers/17/17.pdf,"physical page 3 (raster page-003-view-02.jpg), Table 1 ""Merck high MW"" row, SEC corrected Mn column"
+P17-MAIN-6,Mn,text,papers/17/17.pdf,"physical page 3, page-native lines 0052-0054 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-6,RR,text,papers/17/17.pdf,"physical page 1, page-native lines 0013-0014 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-6,Solv1,text,papers/17/17.pdf,"physical page 2, page-native lines 0047-0050 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-6,InitConc,text,papers/17/17.pdf,"physical page 2, page-native lines 0047-0050 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-6,Depo,text,papers/17/17.pdf,"physical page 2, page-native lines 0041-0044 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-7,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0010-0012 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-7,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0019-0020 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-7,RTMob,mixed,papers/17/17.pdf,"physical page 1, line 0012-0013 (abstract) and Fig. 6 axis label (page 6)"
+P17-MAIN-7,RTMob,scatter plot,papers/17/17.pdf,"physical page 6 (raster page-006.png), Fig. 6 ""Saturation mobility vs. corrected molecular weight"" (marker crop _page_5_Figure_9.jpeg also read natively)"
+P17-MAIN-7,RTMob,text,papers/17/17.pdf,"physical page 1, page-native lines 0017-0019 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-7,Mn,table,papers/17/17.pdf,"physical page 3 (raster page-003-view-02.jpg), Table 1 ""Acetone"" row, SEC corrected Mn column"
+P17-MAIN-7,Mn,text,papers/17/17.pdf,"physical page 3, page-native lines 0052-0054 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-7,RR,text,papers/17/17.pdf,"physical page 1, page-native lines 0013-0014 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-7,Solv1,text,papers/17/17.pdf,"physical page 2, page-native lines 0047-0050 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-7,InitConc,text,papers/17/17.pdf,"physical page 2, page-native lines 0047-0050 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-7,Depo,text,papers/17/17.pdf,"physical page 2, page-native lines 0041-0044 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-8,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0010-0012 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-8,RTMob,text,papers/17/17.pdf,"physical page 3, page-native lines 0019-0020 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-8,RTMob,mixed,papers/17/17.pdf,"physical page 1, line 0012-0013 (abstract) and Fig. 6 axis label (page 6)"
+P17-MAIN-8,RTMob,scatter plot,papers/17/17.pdf,"physical page 6 (raster page-006.png), Fig. 6 ""Saturation mobility vs. corrected molecular weight"" (marker crop _page_5_Figure_9.jpeg also read natively)"
+P17-MAIN-8,RTMob,text,papers/17/17.pdf,"physical page 8, page-native lines 0016-0024 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-8,Mn,table,papers/17/17.pdf,"physical page 3 (raster page-003-view-02.jpg), Table 1 ""Hexane"" row, SEC corrected Mn column"
+P17-MAIN-8,Mn,text,papers/17/17.pdf,"physical page 3, page-native lines 0052-0054 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-8,RR,text,papers/17/17.pdf,"physical page 1, page-native lines 0013-0014 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-8,Solv1,text,papers/17/17.pdf,"physical page 2, page-native lines 0050-0052 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-8,InitConc,text,papers/17/17.pdf,"physical page 2, page-native lines 0050-0052 (input/P17-MAIN/physical/page-native-lines.md)"
+P17-MAIN-8,Depo,text,papers/17/17.pdf,"physical page 2, page-native lines 0041-0044 (input/P17-MAIN/physical/page-native-lines.md)"
+P18-MAIN-1,RTMob,table,papers/18/18.pdf,"Table 2, journal p.762 (PDF page-006), row ""Fractionated with chloroform – as prepared"", column ""Mobility [cm^2 V^-1 s^-1]"""
+P18-MAIN-1,RTMob,text,papers/18/18.pdf,"Sect. 2.3, journal p.761-762 (PDF page-005/page-006), Eq. (1) discussion"
+P18-MAIN-1,RTMob,text,papers/18/18.pdf,"Fig. 8 caption, journal p.761 (PDF page-005); Sect. 2.3 body, journal p.761"
+P18-MAIN-1,Mn,table,papers/18/18.pdf,"Table 1, journal p.758 (PDF page-002), rows ""Fractionated with X"""
+P18-MAIN-1,Mn,text,papers/18/18.pdf,"Sect. 2, journal p.757-758 (PDF page-001/page-002), paragraph before Table 1"
+P18-MAIN-1,RR,text,papers/18/18.pdf,"Sect. 2, journal p.757 (markdown 18.md line 43) and Sect. 4 Experimental, journal p.764 (PDF page-008)"
+P18-MAIN-1,Solv1,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008), right column"
+P18-MAIN-1,Depo,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008); also Fig. 7 caption, journal p.761 (PDF page-005)"
+P18-MAIN-2,RTMob,table,papers/18/18.pdf,"Table 2, journal p.762 (PDF page-006), row ""Fractionated with chloroform – annealed"", column ""Mobility [cm^2 V^-1 s^-1]"""
+P18-MAIN-2,RTMob,text,papers/18/18.pdf,"Sect. 2.3, journal p.761-762 (PDF page-005/page-006), Eq. (1) discussion"
+P18-MAIN-2,RTMob,text,papers/18/18.pdf,"Fig. 8 caption, journal p.761 (PDF page-005); Sect. 2.3 body, journal p.761"
+P18-MAIN-2,Mn,table,papers/18/18.pdf,"Table 1, journal p.758 (PDF page-002), rows ""Fractionated with X"""
+P18-MAIN-2,Mn,text,papers/18/18.pdf,"Sect. 2, journal p.757-758 (PDF page-001/page-002), paragraph before Table 1"
+P18-MAIN-2,RR,text,papers/18/18.pdf,"Sect. 2, journal p.757 (markdown 18.md line 43) and Sect. 4 Experimental, journal p.764 (PDF page-008)"
+P18-MAIN-2,Solv1,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008), right column"
+P18-MAIN-2,Depo,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008); also Fig. 7 caption, journal p.761 (PDF page-005)"
+P18-MAIN-3,RTMob,table,papers/18/18.pdf,"Table 2, journal p.762 (PDF page-006), row ""Fractionated with dichloromethane – as prepared"", column ""Mobility [cm^2 V^-1 s^-1]"""
+P18-MAIN-3,RTMob,text,papers/18/18.pdf,"Sect. 2.3, journal p.761-762 (PDF page-005/page-006), Eq. (1) discussion"
+P18-MAIN-3,RTMob,text,papers/18/18.pdf,"Fig. 8 caption, journal p.761 (PDF page-005); Sect. 2.3 body, journal p.761"
+P18-MAIN-3,Mn,table,papers/18/18.pdf,"Table 1, journal p.758 (PDF page-002), rows ""Fractionated with X"""
+P18-MAIN-3,Mn,text,papers/18/18.pdf,"Sect. 2, journal p.757-758 (PDF page-001/page-002), paragraph before Table 1"
+P18-MAIN-3,RR,text,papers/18/18.pdf,"Sect. 2, journal p.757 (markdown 18.md line 43) and Sect. 4 Experimental, journal p.764 (PDF page-008)"
+P18-MAIN-3,Solv1,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008), right column"
+P18-MAIN-3,Depo,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008); also Fig. 7 caption, journal p.761 (PDF page-005)"
+P18-MAIN-4,RTMob,table,papers/18/18.pdf,"Table 2, journal p.762 (PDF page-006), row ""Fractionated with dichloromethane – annealed"", column ""Mobility [cm^2 V^-1 s^-1]"""
+P18-MAIN-4,RTMob,text,papers/18/18.pdf,"Sect. 2.3, journal p.761-762 (PDF page-005/page-006), Eq. (1) discussion"
+P18-MAIN-4,RTMob,text,papers/18/18.pdf,"Fig. 8 caption, journal p.761 (PDF page-005); Sect. 2.3 body, journal p.761"
+P18-MAIN-4,Mn,table,papers/18/18.pdf,"Table 1, journal p.758 (PDF page-002), rows ""Fractionated with X"""
+P18-MAIN-4,Mn,text,papers/18/18.pdf,"Sect. 2, journal p.757-758 (PDF page-001/page-002), paragraph before Table 1"
+P18-MAIN-4,RR,text,papers/18/18.pdf,"Sect. 2, journal p.757 (markdown 18.md line 43) and Sect. 4 Experimental, journal p.764 (PDF page-008)"
+P18-MAIN-4,Solv1,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008), right column"
+P18-MAIN-4,Depo,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008); also Fig. 7 caption, journal p.761 (PDF page-005)"
+P18-MAIN-5,RTMob,table,papers/18/18.pdf,"Table 2, journal p.762 (PDF page-006), row ""Fractionated with hexane – as prepared"", column ""Mobility [cm^2 V^-1 s^-1]"""
+P18-MAIN-5,RTMob,text,papers/18/18.pdf,"Sect. 2.3, journal p.761-762 (PDF page-005/page-006), Eq. (1) discussion"
+P18-MAIN-5,RTMob,text,papers/18/18.pdf,"Fig. 8 caption, journal p.761 (PDF page-005); Sect. 2.3 body, journal p.761"
+P18-MAIN-5,Mn,table,papers/18/18.pdf,"Table 1, journal p.758 (PDF page-002), rows ""Fractionated with X"""
+P18-MAIN-5,Mn,text,papers/18/18.pdf,"Sect. 2, journal p.757-758 (PDF page-001/page-002), paragraph before Table 1"
+P18-MAIN-5,RR,text,papers/18/18.pdf,"Sect. 2, journal p.757 (markdown 18.md line 43) and Sect. 4 Experimental, journal p.764 (PDF page-008)"
+P18-MAIN-5,Solv1,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008), right column"
+P18-MAIN-5,Depo,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008); also Fig. 7 caption, journal p.761 (PDF page-005)"
+P18-MAIN-6,RTMob,table,papers/18/18.pdf,"Table 2, journal p.762 (PDF page-006), row ""Fractionated with hexane – annealed"", column ""Mobility [cm^2 V^-1 s^-1]"""
+P18-MAIN-6,RTMob,text,papers/18/18.pdf,"Sect. 2.3, journal p.761-762 (PDF page-005/page-006), Eq. (1) discussion"
+P18-MAIN-6,RTMob,text,papers/18/18.pdf,"Fig. 8 caption, journal p.761 (PDF page-005); Sect. 2.3 body, journal p.761"
+P18-MAIN-6,Mn,table,papers/18/18.pdf,"Table 1, journal p.758 (PDF page-002), rows ""Fractionated with X"""
+P18-MAIN-6,Mn,text,papers/18/18.pdf,"Sect. 2, journal p.757-758 (PDF page-001/page-002), paragraph before Table 1"
+P18-MAIN-6,RR,text,papers/18/18.pdf,"Sect. 2, journal p.757 (markdown 18.md line 43) and Sect. 4 Experimental, journal p.764 (PDF page-008)"
+P18-MAIN-6,Solv1,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008), right column"
+P18-MAIN-6,Depo,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008); also Fig. 7 caption, journal p.761 (PDF page-005)"
+P18-MAIN-7,RTMob,table,papers/18/18.pdf,"Table 2, journal p.762 (PDF page-006), row ""Fractionated with ethyl acetate – as prepared"", column ""Mobility [cm^2 V^-1 s^-1]"""
+P18-MAIN-7,RTMob,text,papers/18/18.pdf,"Sect. 2.3, journal p.761-762 (PDF page-005/page-006), Eq. (1) discussion"
+P18-MAIN-7,RTMob,text,papers/18/18.pdf,"Fig. 8 caption, journal p.761 (PDF page-005); Sect. 2.3 body, journal p.761"
+P18-MAIN-7,Mn,table,papers/18/18.pdf,"Table 1, journal p.758 (PDF page-002), rows ""Fractionated with X"""
+P18-MAIN-7,Mn,text,papers/18/18.pdf,"Sect. 2, journal p.757-758 (PDF page-001/page-002), paragraph before Table 1"
+P18-MAIN-7,RR,text,papers/18/18.pdf,"Sect. 2, journal p.757 (markdown 18.md line 43) and Sect. 4 Experimental, journal p.764 (PDF page-008)"
+P18-MAIN-7,Solv1,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008), right column"
+P18-MAIN-7,Depo,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008); also Fig. 7 caption, journal p.761 (PDF page-005)"
+P18-MAIN-8,RTMob,table,papers/18/18.pdf,"Table 2, journal p.762 (PDF page-006), row ""Fractionated with ethyl acetate – annealed"", column ""Mobility [cm^2 V^-1 s^-1]"""
+P18-MAIN-8,RTMob,text,papers/18/18.pdf,"Sect. 2.3, journal p.761-762 (PDF page-005/page-006), Eq. (1) discussion"
+P18-MAIN-8,RTMob,text,papers/18/18.pdf,"Fig. 8 caption, journal p.761 (PDF page-005); Sect. 2.3 body, journal p.761"
+P18-MAIN-8,Mn,table,papers/18/18.pdf,"Table 1, journal p.758 (PDF page-002), rows ""Fractionated with X"""
+P18-MAIN-8,Mn,text,papers/18/18.pdf,"Sect. 2, journal p.757-758 (PDF page-001/page-002), paragraph before Table 1"
+P18-MAIN-8,RR,text,papers/18/18.pdf,"Sect. 2, journal p.757 (markdown 18.md line 43) and Sect. 4 Experimental, journal p.764 (PDF page-008)"
+P18-MAIN-8,Solv1,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008), right column"
+P18-MAIN-8,Depo,text,papers/18/18.pdf,"Sect. 4 Experimental, journal p.764 (PDF page-008); also Fig. 7 caption, journal p.761 (PDF page-005)"
+P19-MAIN-01,RTMob,text,papers/19/19.pdf,"Section 2.8, physical page 9; markdown line 159"
+P19-MAIN-01,RTMob,scatter plot,papers/19/19.pdf,"Figure 8a panel, marker/_page_8_Figure_5.jpeg, blue filled squares, ""High-Mw"" legend entry series, point x=0 min"
+P19-MAIN-01,RTMob,text,papers/19/19.pdf,"Figure 8 caption, physical page 9; markdown line 157"
+P19-MAIN-01,RR,text,papers/19/19.pdf,"Experimental Section, Materials, physical page 11 (journal p. 6034), native line 0010; markdown line 185"
+P19-MAIN-01,Solv1,text,papers/19/19.pdf,"Experimental Section, Materials and Solution Preparation, physical page 11, native lines 0011 and 0015; markdown lines 185 and 187"
+P19-MAIN-01,Solv1,text,papers/19/19.pdf,"Introduction, physical page 2; markdown line 43"
+P19-MAIN-01,InitConc,text,papers/19/19.pdf,"Experimental Section, Solution Preparation, physical page 11, native line 0015; markdown line 187"
+P19-MAIN-01,InitConc,text,papers/19/19.pdf,"Figure 2 caption, physical page 3 (journal p. 6026); markdown line 61"
+P19-MAIN-01,Depo,text,papers/19/19.pdf,"Experimental Section, Device Fabrication and Characterization, physical page 11, native lines 0034-0035; markdown line 189"
+P19-MAIN-01,Depo,text,papers/19/19.pdf,"Section 2.8, physical page 8; markdown lines 149-150"
+P19-MAIN-02,RTMob,scatter plot,papers/19/19.pdf,"Figure 8a panel, marker/_page_8_Figure_5.jpeg, blue filled squares, ""High-Mw"" legend entry series, point x=2 min"
+P19-MAIN-02,RTMob,text,papers/19/19.pdf,"Figure 8 caption, physical page 9; markdown line 157"
+P19-MAIN-02,RR,text,papers/19/19.pdf,"Experimental Section, Materials, physical page 11 (journal p. 6034), native line 0010; markdown line 185"
+P19-MAIN-02,Solv1,text,papers/19/19.pdf,"Experimental Section, Materials and Solution Preparation, physical page 11, native lines 0011 and 0015; markdown lines 185 and 187"
+P19-MAIN-02,Solv1,text,papers/19/19.pdf,"Introduction, physical page 2; markdown line 43"
+P19-MAIN-02,InitConc,text,papers/19/19.pdf,"Experimental Section, Solution Preparation, physical page 11, native line 0015; markdown line 187"
+P19-MAIN-02,InitConc,text,papers/19/19.pdf,"Figure 2 caption, physical page 3 (journal p. 6026); markdown line 61"
+P19-MAIN-02,Depo,text,papers/19/19.pdf,"Experimental Section, Device Fabrication and Characterization, physical page 11, native lines 0034-0035; markdown line 189"
+P19-MAIN-02,Depo,text,papers/19/19.pdf,"Section 2.8, physical page 8; markdown lines 149-150"
+P19-MAIN-03,RTMob,text,papers/19/19.pdf,"Section 2.8, physical page 9; markdown line 159"
+P19-MAIN-03,RTMob,scatter plot,papers/19/19.pdf,"Figure 8a panel, marker/_page_8_Figure_5.jpeg, blue filled squares, ""High-Mw"" legend entry series, point x=4 min"
+P19-MAIN-03,RTMob,text,papers/19/19.pdf,"Figure 8 caption, physical page 9; markdown line 157"
+P19-MAIN-03,RR,text,papers/19/19.pdf,"Experimental Section, Materials, physical page 11 (journal p. 6034), native line 0010; markdown line 185"
+P19-MAIN-03,Solv1,text,papers/19/19.pdf,"Experimental Section, Materials and Solution Preparation, physical page 11, native lines 0011 and 0015; markdown lines 185 and 187"
+P19-MAIN-03,Solv1,text,papers/19/19.pdf,"Introduction, physical page 2; markdown line 43"
+P19-MAIN-03,InitConc,text,papers/19/19.pdf,"Experimental Section, Solution Preparation, physical page 11, native line 0015; markdown line 187"
+P19-MAIN-03,InitConc,text,papers/19/19.pdf,"Figure 2 caption, physical page 3 (journal p. 6026); markdown line 61"
+P19-MAIN-03,Depo,text,papers/19/19.pdf,"Experimental Section, Device Fabrication and Characterization, physical page 11, native lines 0034-0035; markdown line 189"
+P19-MAIN-03,Depo,text,papers/19/19.pdf,"Section 2.8, physical page 8; markdown lines 149-150"
+P19-MAIN-04,RTMob,scatter plot,papers/19/19.pdf,"Figure 8a panel, marker/_page_8_Figure_5.jpeg, blue filled squares, ""High-Mw"" legend entry series, point x=6 min"
+P19-MAIN-04,RTMob,text,papers/19/19.pdf,"Figure 8 caption, physical page 9; markdown line 157"
+P19-MAIN-04,RR,text,papers/19/19.pdf,"Experimental Section, Materials, physical page 11 (journal p. 6034), native line 0010; markdown line 185"
+P19-MAIN-04,Solv1,text,papers/19/19.pdf,"Experimental Section, Materials and Solution Preparation, physical page 11, native lines 0011 and 0015; markdown lines 185 and 187"
+P19-MAIN-04,Solv1,text,papers/19/19.pdf,"Introduction, physical page 2; markdown line 43"
+P19-MAIN-04,InitConc,text,papers/19/19.pdf,"Experimental Section, Solution Preparation, physical page 11, native line 0015; markdown line 187"
+P19-MAIN-04,InitConc,text,papers/19/19.pdf,"Figure 2 caption, physical page 3 (journal p. 6026); markdown line 61"
+P19-MAIN-04,Depo,text,papers/19/19.pdf,"Experimental Section, Device Fabrication and Characterization, physical page 11, native lines 0034-0035; markdown line 189"
+P19-MAIN-04,Depo,text,papers/19/19.pdf,"Section 2.8, physical page 8; markdown lines 149-150"
+P19-MAIN-05,RTMob,scatter plot,papers/19/19.pdf,"Figure 8a panel, marker/_page_8_Figure_5.jpeg, blue filled squares, ""High-Mw"" legend entry series, point x=8 min"
+P19-MAIN-05,RTMob,text,papers/19/19.pdf,"Figure 8 caption, physical page 9; markdown line 157"
+P19-MAIN-05,RR,text,papers/19/19.pdf,"Experimental Section, Materials, physical page 11 (journal p. 6034), native line 0010; markdown line 185"
+P19-MAIN-05,Solv1,text,papers/19/19.pdf,"Experimental Section, Materials and Solution Preparation, physical page 11, native lines 0011 and 0015; markdown lines 185 and 187"
+P19-MAIN-05,Solv1,text,papers/19/19.pdf,"Introduction, physical page 2; markdown line 43"
+P19-MAIN-05,InitConc,text,papers/19/19.pdf,"Experimental Section, Solution Preparation, physical page 11, native line 0015; markdown line 187"
+P19-MAIN-05,InitConc,text,papers/19/19.pdf,"Figure 2 caption, physical page 3 (journal p. 6026); markdown line 61"
+P19-MAIN-05,Depo,text,papers/19/19.pdf,"Experimental Section, Device Fabrication and Characterization, physical page 11, native lines 0034-0035; markdown line 189"
+P19-MAIN-05,Depo,text,papers/19/19.pdf,"Section 2.8, physical page 8; markdown lines 149-150"
+P19-MAIN-06,RTMob,text,papers/19/19.pdf,"Section 2.8, physical page 9; markdown line 159"
+P19-MAIN-06,RTMob,scatter plot,papers/19/19.pdf,"Figure 8a panel, marker/_page_8_Figure_5.jpeg, dark-red filled downward triangles, ""Low-Mw"" legend entry series, point x=0 min"
+P19-MAIN-06,RTMob,text,papers/19/19.pdf,"Figure 8 caption, physical page 9; markdown line 157"
+P19-MAIN-06,RR,text,papers/19/19.pdf,"Experimental Section, Materials, physical page 11 (journal p. 6034), native line 0010; markdown line 185"
+P19-MAIN-06,Solv1,text,papers/19/19.pdf,"Experimental Section, Materials and Solution Preparation, physical page 11, native lines 0011 and 0015; markdown lines 185 and 187"
+P19-MAIN-06,Solv1,text,papers/19/19.pdf,"Introduction, physical page 2; markdown line 43"
+P19-MAIN-06,InitConc,text,papers/19/19.pdf,"Experimental Section, Solution Preparation, physical page 11, native line 0015; markdown line 187"
+P19-MAIN-06,InitConc,text,papers/19/19.pdf,"Figure 2 caption, physical page 3 (journal p. 6026); markdown line 61"
+P19-MAIN-06,Depo,text,papers/19/19.pdf,"Experimental Section, Device Fabrication and Characterization, physical page 11, native lines 0034-0035; markdown line 189"
+P19-MAIN-06,Depo,text,papers/19/19.pdf,"Section 2.8, physical page 8; markdown lines 149-150"
+P19-MAIN-07,RTMob,scatter plot,papers/19/19.pdf,"Figure 8a panel, marker/_page_8_Figure_5.jpeg, dark-red filled downward triangles, ""Low-Mw"" legend entry series, point x=2 min"
+P19-MAIN-07,RTMob,text,papers/19/19.pdf,"Figure 8 caption, physical page 9; markdown line 157"
+P19-MAIN-07,RR,text,papers/19/19.pdf,"Experimental Section, Materials, physical page 11 (journal p. 6034), native line 0010; markdown line 185"
+P19-MAIN-07,Solv1,text,papers/19/19.pdf,"Experimental Section, Materials and Solution Preparation, physical page 11, native lines 0011 and 0015; markdown lines 185 and 187"
+P19-MAIN-07,Solv1,text,papers/19/19.pdf,"Introduction, physical page 2; markdown line 43"
+P19-MAIN-07,InitConc,text,papers/19/19.pdf,"Experimental Section, Solution Preparation, physical page 11, native line 0015; markdown line 187"
+P19-MAIN-07,InitConc,text,papers/19/19.pdf,"Figure 2 caption, physical page 3 (journal p. 6026); markdown line 61"
+P19-MAIN-07,Depo,text,papers/19/19.pdf,"Experimental Section, Device Fabrication and Characterization, physical page 11, native lines 0034-0035; markdown line 189"
+P19-MAIN-07,Depo,text,papers/19/19.pdf,"Section 2.8, physical page 8; markdown lines 149-150"
+P19-MAIN-08,RTMob,scatter plot,papers/19/19.pdf,"Figure 8a panel, marker/_page_8_Figure_5.jpeg, dark-red filled downward triangles, ""Low-Mw"" legend entry series, point x=4 min"
+P19-MAIN-08,RTMob,text,papers/19/19.pdf,"Figure 8 caption, physical page 9; markdown line 157"
+P19-MAIN-08,RR,text,papers/19/19.pdf,"Experimental Section, Materials, physical page 11 (journal p. 6034), native line 0010; markdown line 185"
+P19-MAIN-08,Solv1,text,papers/19/19.pdf,"Experimental Section, Materials and Solution Preparation, physical page 11, native lines 0011 and 0015; markdown lines 185 and 187"
+P19-MAIN-08,Solv1,text,papers/19/19.pdf,"Introduction, physical page 2; markdown line 43"
+P19-MAIN-08,InitConc,text,papers/19/19.pdf,"Experimental Section, Solution Preparation, physical page 11, native line 0015; markdown line 187"
+P19-MAIN-08,InitConc,text,papers/19/19.pdf,"Figure 2 caption, physical page 3 (journal p. 6026); markdown line 61"
+P19-MAIN-08,Depo,text,papers/19/19.pdf,"Experimental Section, Device Fabrication and Characterization, physical page 11, native lines 0034-0035; markdown line 189"
+P19-MAIN-08,Depo,text,papers/19/19.pdf,"Section 2.8, physical page 8; markdown lines 149-150"
+P19-MAIN-09,RTMob,scatter plot,papers/19/19.pdf,"Figure 8a panel, marker/_page_8_Figure_5.jpeg, dark-red filled downward triangles, ""Low-Mw"" legend entry series, point x=6 min"
+P19-MAIN-09,RTMob,text,papers/19/19.pdf,"Figure 8 caption, physical page 9; markdown line 157"
+P19-MAIN-09,RR,text,papers/19/19.pdf,"Experimental Section, Materials, physical page 11 (journal p. 6034), native line 0010; markdown line 185"
+P19-MAIN-09,Solv1,text,papers/19/19.pdf,"Experimental Section, Materials and Solution Preparation, physical page 11, native lines 0011 and 0015; markdown lines 185 and 187"
+P19-MAIN-09,Solv1,text,papers/19/19.pdf,"Introduction, physical page 2; markdown line 43"
+P19-MAIN-09,InitConc,text,papers/19/19.pdf,"Experimental Section, Solution Preparation, physical page 11, native line 0015; markdown line 187"
+P19-MAIN-09,InitConc,text,papers/19/19.pdf,"Figure 2 caption, physical page 3 (journal p. 6026); markdown line 61"
+P19-MAIN-09,Depo,text,papers/19/19.pdf,"Experimental Section, Device Fabrication and Characterization, physical page 11, native lines 0034-0035; markdown line 189"
+P19-MAIN-09,Depo,text,papers/19/19.pdf,"Section 2.8, physical page 8; markdown lines 149-150"
+P19-MAIN-10,RTMob,scatter plot,papers/19/19.pdf,"Figure 8a panel, marker/_page_8_Figure_5.jpeg, dark-red filled downward triangles, ""Low-Mw"" legend entry series, point x=8 min"
+P19-MAIN-10,RTMob,text,papers/19/19.pdf,"Figure 8 caption, physical page 9; markdown line 157"
+P19-MAIN-10,RR,text,papers/19/19.pdf,"Experimental Section, Materials, physical page 11 (journal p. 6034), native line 0010; markdown line 185"
+P19-MAIN-10,Solv1,text,papers/19/19.pdf,"Experimental Section, Materials and Solution Preparation, physical page 11, native lines 0011 and 0015; markdown lines 185 and 187"
+P19-MAIN-10,Solv1,text,papers/19/19.pdf,"Introduction, physical page 2; markdown line 43"
+P19-MAIN-10,InitConc,text,papers/19/19.pdf,"Experimental Section, Solution Preparation, physical page 11, native line 0015; markdown line 187"
+P19-MAIN-10,InitConc,text,papers/19/19.pdf,"Figure 2 caption, physical page 3 (journal p. 6026); markdown line 61"
+P19-MAIN-10,Depo,text,papers/19/19.pdf,"Experimental Section, Device Fabrication and Characterization, physical page 11, native lines 0034-0035; markdown line 189"
+P19-MAIN-10,Depo,text,papers/19/19.pdf,"Section 2.8, physical page 8; markdown lines 149-150"
+P19-SI01-01,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"physical page 9, Figure S8 caption; markdown line 62"
+P19-SI01-01,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"physical page 9, Figure S8 caption; markdown line 62"
+P19-SI01-02,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"physical page 9, Figure S8 caption; markdown line 62"
+P19-SI01-02,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"physical page 9, Figure S8 caption; markdown line 62"
+P19-SI01-03,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"physical page 9, Figure S8 caption; markdown line 62"
+P19-SI01-03,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"physical page 9, Figure S8 caption; markdown line 62"
+P19-SI01-04,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"physical page 9, Figure S8 caption; markdown line 62"
+P19-SI01-04,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"physical page 9, Figure S8 caption; markdown line 62"
+P19-SI01-05,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"physical page 9, Figure S8 caption; markdown line 62"
+P19-SI01-05,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"physical page 9, Figure S8 caption; markdown line 62"

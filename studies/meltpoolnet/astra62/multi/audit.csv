@@ -1,0 +1,91 @@
+kind,row_id,field,verdict,citation_supported,fabricated
+row,19/supp19/23,sample and processing condition,supported,NA,NA
+row,39/file39/63,sample and processing condition,supported,NA,NA
+row,23/file23/46,sample and processing condition,supported,NA,NA
+row,10/file10/9,sample and processing condition,supported,NA,NA
+row,9/file9/10,sample and processing condition,supported,NA,NA
+row,19/file19/72,sample and processing condition,supported,NA,NA
+row,36/file36/1,sample and processing condition,supported,NA,NA
+row,20/file20/11,sample and processing condition,supported,NA,NA
+row,37/file37/3,sample and processing condition,supported,NA,NA
+row,20/file20/10,sample and processing condition,supported,NA,NA
+row,10/file10/3,sample and processing condition,supported,NA,NA
+row,23/file23/27,sample and processing condition,supported,NA,NA
+row,34/file34/29,sample and processing condition,supported,NA,NA
+row,37/file37/26,sample and processing condition,supported,NA,NA
+row,11/file11/5,sample and processing condition,supported,NA,NA
+row,24/file24/6,sample and processing condition,supported,NA,NA
+row,5/file5/45,sample and processing condition,supported,NA,NA
+row,19/file19/110,sample and processing condition,supported,NA,NA
+row,19/file19/119,sample and processing condition,supported,NA,NA
+row,16/file16/3,sample and processing condition,supported,NA,NA
+row,37/file37/34,sample and processing condition,supported,NA,NA
+row,12/supp12/14,sample and processing condition,supported,NA,NA
+row,6/file6/62,sample and processing condition,supported,NA,NA
+row,24/file24/7,sample and processing condition,supported,NA,NA
+row,23/file23/45,sample and processing condition,supported,NA,NA
+row,6/file6/18,sample and processing condition,supported,NA,NA
+row,6/file6/37,sample and processing condition,supported,NA,NA
+row,25/file25/63,sample and processing condition,supported,NA,NA
+row,34/file34/78,sample and processing condition,supported,NA,NA
+row,27/file27/0,sample and processing condition,indeterminate,NA,NA
+cell,19/file19/96,Mn (wt.%),supported,yes,no
+cell,25/file25/34,k,supported,yes,no
+cell,36/file36/70,density,supported,yes,no
+cell,25/file25/141,d/w,supported,yes,no
+cell,2/file2/14,width of melt pool,supported,yes,no
+cell,25/file25/20,Cu (wt%),supported,yes,no
+cell,18/file18/0,beam D,supported,yes,no
+cell,23/file23/53,beam D,supported,yes,no
+cell,27/file27/12,D10,supported,yes,no
+cell,36/file36/66,k,supported,yes,no
+cell,36/file36/23,Cp,supported,yes,no
+cell,28/file28/19,depth of meltpool,supported,yes,no
+cell,6/file6/30,density,supported,yes,no
+cell,19/file19/15,Mo (wt.%),supported,yes,no
+cell,23/file23/20,E (J/mm),supported,yes,no
+cell,25/file25/61,Ni (wt.%),supported,yes,no
+cell,19/file19/50,melting T,supported,yes,no
+cell,21/file21/18,Power,supported,yes,no
+cell,19/file19/74,melting T,supported,yes,no
+cell,19/supp19/100,width of melt pool,supported,yes,no
+cell,5/file5/20,Ti (wt%),supported,yes,no
+cell,25/file25/58,density,supported,yes,no
+cell,25/file25/61,beam D,supported,yes,no
+cell,19/file19/76,l/w,supported,yes,no
+cell,25/file25/22,layer thickness,supported,yes,no
+cell,20/file20/37,density,supported,yes,no
+cell,19/file19/92,l/w,indeterminate,indeterminate,no
+cell,12/supp12/6,E (J/mm),supported,yes,no
+cell,16/file16/11,layer thickness,supported,yes,no
+cell,6/file6/43,density,supported,yes,no
+cell,37/file37/48,density,supported,yes,no
+cell,19/supp19/91,Velocity,supported,yes,no
+cell,19/supp19/61,Power,supported,yes,no
+cell,25/file25/23,Cp,supported,yes,no
+cell,21/file21/26,E (J/mm),supported,yes,no
+cell,23/file23/49,E (J/mm),supported,yes,no
+cell,33/file33/7,layer thickness,supported,yes,no
+cell,5/file5/30,width of melt pool,supported,yes,no
+cell,25/file25/50,Cu (wt%),supported,yes,no
+cell,19/supp19/97,d/w,supported,yes,no
+cell,5/file5/12,d/w,supported,yes,no
+cell,19/supp19/37,E (J/mm),supported,yes,no
+cell,25/file25/44,beam D,supported,yes,no
+cell,19/file19/30,k,supported,yes,no
+cell,19/supp19/81,Power,supported,yes,no
+cell,25/file25/56,layer thickness,supported,yes,no
+cell,5/file5/20,d/w,supported,yes,no
+cell,1/file1/0,Power,supported,yes,no
+cell,24/file24/7,Fe (wt.%),supported,yes,no
+cell,19/file19/70,beam D,supported,yes,no
+cell,25/file25/55,d/w,supported,yes,no
+cell,20/file20/12,width of melt pool,supported,yes,no
+cell,19/file19/59,E (J/mm),supported,yes,no
+cell,36/file36/79,Cu (wt%),supported,yes,no
+cell,23/file23/21,Power,supported,yes,no
+cell,27/file27/0,D90,supported,yes,no
+cell,37/file37/15,density,supported,yes,no
+cell,8/file8/2,D10,supported,yes,no
+cell,5/file5/24,Al (wt%),supported,yes,no
+cell,39/file39/25,Velocity,supported,yes,no

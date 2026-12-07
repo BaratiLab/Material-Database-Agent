@@ -1,0 +1,1209 @@
+reference_line,row_id,field,reference,extracted,modality,outcome
+3,1/file1/1,Power,280.0,280.0,table,TP
+3,1/file1/1,Velocity,400.0,400.0,table,TP
+3,1/file1/1,powder flowrate,0.0,,unknown,FN
+3,1/file1/1,layer thickness,30.0,30.0,text,TP
+3,1/file1/1,beam D,100.0,100.0,text,TP
+3,1/file1/1,Hatch spacing,140.0,140.0,table,TP
+3,1/file1/1,depth of meltpool,144.0,144.0,derived,TP
+3,1/file1/1,width of melt pool,,288.0,derived,FP
+3,1/file1/1,d/w,,0.5,derived,FP
+3,1/file1/1,l/w,,0.104167,derived,FP
+3,1/file1/1,E (J/mm),0.7,0.7,derived,TP
+3,1/file1/1,E (J/mm3),167.0,167.0,table,TP
+3,1/file1/1,density,4470.5,4430.0,text,FP
+3,1/file1/1,Cp,561.5,526.0,text,FP
+3,1/file1/1,k,7.2,,unknown,FN
+3,1/file1/1,melting T,1922.0,,unknown,FN
+3,1/file1/1,minimum absorptivity,0.26,,unknown,FN
+3,1/file1/1,Y (wt%),0.0,,unknown,FN
+3,1/file1/1,Zn (wt%),0.0,,unknown,FN
+3,1/file1/1,Mg (wt%),0.0,,unknown,FN
+3,1/file1/1,Si (wt%),0.0,,unknown,FN
+3,1/file1/1,Al (wt%),5.5,,unknown,FN
+3,1/file1/1,Sn (wt%),0.0,,unknown,FN
+3,1/file1/1,Zr (wt%),0.0,,unknown,FN
+3,1/file1/1,W (wt%),0.0,,unknown,FN
+3,1/file1/1,Ti (wt%),90.0,,unknown,FN
+3,1/file1/1,V (wt%),4.2,,unknown,FN
+3,1/file1/1,Co (wt%),0.0,,unknown,FN
+3,1/file1/1,Cu (wt%),0.0,,unknown,FN
+3,1/file1/1,Ta (wt%),0.0,,unknown,FN
+3,1/file1/1,Nb (wt%),0.0,,unknown,FN
+3,1/file1/1,Ni (wt.%),0.0,,unknown,FN
+3,1/file1/1,Cr (wt.%),0.0,,unknown,FN
+3,1/file1/1,Fe (wt.%),0.0,,unknown,FN
+3,1/file1/1,Mo (wt.%),0.0,,unknown,FN
+4,1/file1/2,Power,280.0,280.0,table,TP
+4,1/file1/2,Velocity,800.0,800.0,table,TP
+4,1/file1/2,powder flowrate,0.0,,unknown,FN
+4,1/file1/2,layer thickness,30.0,30.0,text,TP
+4,1/file1/2,beam D,100.0,100.0,text,TP
+4,1/file1/2,Hatch spacing,140.0,140.0,table,TP
+4,1/file1/2,depth of meltpool,102.0,102.0,derived,TP
+4,1/file1/2,width of melt pool,,204.0,derived,FP
+4,1/file1/2,d/w,,0.5,derived,FP
+4,1/file1/2,l/w,,0.147059,derived,FP
+4,1/file1/2,E (J/mm),0.35,0.35,derived,TP
+4,1/file1/2,E (J/mm3),83.0,83.0,table,TP
+4,1/file1/2,density,4470.5,4430.0,text,FP
+4,1/file1/2,Cp,561.5,526.0,text,FP
+4,1/file1/2,k,7.2,,unknown,FN
+4,1/file1/2,melting T,1922.0,,unknown,FN
+4,1/file1/2,minimum absorptivity,0.26,,unknown,FN
+4,1/file1/2,Y (wt%),0.0,,unknown,FN
+4,1/file1/2,Zn (wt%),0.0,,unknown,FN
+4,1/file1/2,Mg (wt%),0.0,,unknown,FN
+4,1/file1/2,Si (wt%),0.0,,unknown,FN
+4,1/file1/2,Al (wt%),5.5,,unknown,FN
+4,1/file1/2,Sn (wt%),0.0,,unknown,FN
+4,1/file1/2,Zr (wt%),0.0,,unknown,FN
+4,1/file1/2,W (wt%),0.0,,unknown,FN
+4,1/file1/2,Ti (wt%),90.0,,unknown,FN
+4,1/file1/2,V (wt%),4.2,,unknown,FN
+4,1/file1/2,Co (wt%),0.0,,unknown,FN
+4,1/file1/2,Cu (wt%),0.0,,unknown,FN
+4,1/file1/2,Ta (wt%),0.0,,unknown,FN
+4,1/file1/2,Nb (wt%),0.0,,unknown,FN
+4,1/file1/2,Ni (wt.%),0.0,,unknown,FN
+4,1/file1/2,Cr (wt.%),0.0,,unknown,FN
+4,1/file1/2,Fe (wt.%),0.0,,unknown,FN
+4,1/file1/2,Mo (wt.%),0.0,,unknown,FN
+5,1/file1/3,Power,280.0,280.0,table,TP
+5,1/file1/3,Velocity,1000.0,1000.0,table,TP
+5,1/file1/3,powder flowrate,0.0,,unknown,FN
+5,1/file1/3,layer thickness,30.0,30.0,text,TP
+5,1/file1/3,beam D,100.0,100.0,text,TP
+5,1/file1/3,Hatch spacing,140.0,140.0,table,TP
+5,1/file1/3,depth of meltpool,92.0,92.0,derived,TP
+5,1/file1/3,width of melt pool,,184.0,derived,FP
+5,1/file1/3,d/w,,0.5,derived,FP
+5,1/file1/3,l/w,,0.163043,derived,FP
+5,1/file1/3,E (J/mm),0.28,0.28,derived,TP
+5,1/file1/3,E (J/mm3),67.0,67.0,table,TP
+5,1/file1/3,density,4470.5,4430.0,text,FP
+5,1/file1/3,Cp,561.5,526.0,text,FP
+5,1/file1/3,k,7.2,,unknown,FN
+5,1/file1/3,melting T,1922.0,,unknown,FN
+5,1/file1/3,minimum absorptivity,0.26,,unknown,FN
+5,1/file1/3,Y (wt%),0.0,,unknown,FN
+5,1/file1/3,Zn (wt%),0.0,,unknown,FN
+5,1/file1/3,Mg (wt%),0.0,,unknown,FN
+5,1/file1/3,Si (wt%),0.0,,unknown,FN
+5,1/file1/3,Al (wt%),5.5,,unknown,FN
+5,1/file1/3,Sn (wt%),0.0,,unknown,FN
+5,1/file1/3,Zr (wt%),0.0,,unknown,FN
+5,1/file1/3,W (wt%),0.0,,unknown,FN
+5,1/file1/3,Ti (wt%),90.0,,unknown,FN
+5,1/file1/3,V (wt%),4.2,,unknown,FN
+5,1/file1/3,Co (wt%),0.0,,unknown,FN
+5,1/file1/3,Cu (wt%),0.0,,unknown,FN
+5,1/file1/3,Ta (wt%),0.0,,unknown,FN
+5,1/file1/3,Nb (wt%),0.0,,unknown,FN
+5,1/file1/3,Ni (wt.%),0.0,,unknown,FN
+5,1/file1/3,Cr (wt.%),0.0,,unknown,FN
+5,1/file1/3,Fe (wt.%),0.0,,unknown,FN
+5,1/file1/3,Mo (wt.%),0.0,,unknown,FN
+6,1/file1/4,Power,280.0,280.0,table,TP
+6,1/file1/4,Velocity,1500.0,1500.0,table,TP
+6,1/file1/4,powder flowrate,0.0,,unknown,FN
+6,1/file1/4,layer thickness,30.0,30.0,text,TP
+6,1/file1/4,beam D,100.0,100.0,text,TP
+6,1/file1/4,Hatch spacing,80.0,80.0,table,TP
+6,1/file1/4,depth of meltpool,75.0,75.0,derived,TP
+6,1/file1/4,width of melt pool,,150.0,derived,FP
+6,1/file1/4,d/w,,0.5,derived,FP
+6,1/file1/4,l/w,,0.2,derived,FP
+6,1/file1/4,E (J/mm),0.186666667,0.186667,derived,TP
+6,1/file1/4,E (J/mm3),44.0,44.0,table,TP
+6,1/file1/4,density,4470.5,4430.0,text,FP
+6,1/file1/4,Cp,561.5,526.0,text,FP
+6,1/file1/4,k,7.2,,unknown,FN
+6,1/file1/4,melting T,1922.0,,unknown,FN
+6,1/file1/4,minimum absorptivity,0.26,,unknown,FN
+6,1/file1/4,Y (wt%),0.0,,unknown,FN
+6,1/file1/4,Zn (wt%),0.0,,unknown,FN
+6,1/file1/4,Mg (wt%),0.0,,unknown,FN
+6,1/file1/4,Si (wt%),0.0,,unknown,FN
+6,1/file1/4,Al (wt%),5.5,,unknown,FN
+6,1/file1/4,Sn (wt%),0.0,,unknown,FN
+6,1/file1/4,Zr (wt%),0.0,,unknown,FN
+6,1/file1/4,W (wt%),0.0,,unknown,FN
+6,1/file1/4,Ti (wt%),90.0,,unknown,FN
+6,1/file1/4,V (wt%),4.2,,unknown,FN
+6,1/file1/4,Co (wt%),0.0,,unknown,FN
+6,1/file1/4,Cu (wt%),0.0,,unknown,FN
+6,1/file1/4,Ta (wt%),0.0,,unknown,FN
+6,1/file1/4,Nb (wt%),0.0,,unknown,FN
+6,1/file1/4,Ni (wt.%),0.0,,unknown,FN
+6,1/file1/4,Cr (wt.%),0.0,,unknown,FN
+6,1/file1/4,Fe (wt.%),0.0,,unknown,FN
+6,1/file1/4,Mo (wt.%),0.0,,unknown,FN
+7,1/file1/5,Power,370.0,370.0,table,TP
+7,1/file1/5,Velocity,1200.0,1200.0,table,TP
+7,1/file1/5,powder flowrate,0.0,,unknown,FN
+7,1/file1/5,layer thickness,30.0,30.0,text,TP
+7,1/file1/5,beam D,100.0,100.0,text,TP
+7,1/file1/5,Hatch spacing,140.0,140.0,table,TP
+7,1/file1/5,depth of meltpool,96.0,96.0,derived,TP
+7,1/file1/5,width of melt pool,,192.0,derived,FP
+7,1/file1/5,d/w,,0.5,derived,FP
+7,1/file1/5,l/w,,0.15625,derived,FP
+7,1/file1/5,E (J/mm),0.308333333,0.308333,derived,TP
+7,1/file1/5,E (J/mm3),73.0,73.0,table,TP
+7,1/file1/5,density,4470.5,4430.0,text,FP
+7,1/file1/5,Cp,561.5,526.0,text,FP
+7,1/file1/5,k,7.2,,unknown,FN
+7,1/file1/5,melting T,1922.0,,unknown,FN
+7,1/file1/5,minimum absorptivity,0.26,,unknown,FN
+7,1/file1/5,Y (wt%),0.0,,unknown,FN
+7,1/file1/5,Zn (wt%),0.0,,unknown,FN
+7,1/file1/5,Mg (wt%),0.0,,unknown,FN
+7,1/file1/5,Si (wt%),0.0,,unknown,FN
+7,1/file1/5,Al (wt%),5.5,,unknown,FN
+7,1/file1/5,Sn (wt%),0.0,,unknown,FN
+7,1/file1/5,Zr (wt%),0.0,,unknown,FN
+7,1/file1/5,W (wt%),0.0,,unknown,FN
+7,1/file1/5,Ti (wt%),90.0,,unknown,FN
+7,1/file1/5,V (wt%),4.2,,unknown,FN
+7,1/file1/5,Co (wt%),0.0,,unknown,FN
+7,1/file1/5,Cu (wt%),0.0,,unknown,FN
+7,1/file1/5,Ta (wt%),0.0,,unknown,FN
+7,1/file1/5,Nb (wt%),0.0,,unknown,FN
+7,1/file1/5,Ni (wt.%),0.0,,unknown,FN
+7,1/file1/5,Cr (wt.%),0.0,,unknown,FN
+7,1/file1/5,Fe (wt.%),0.0,,unknown,FN
+7,1/file1/5,Mo (wt.%),0.0,,unknown,FN
+8,1/file1/6,Power,325.0,325.0,table,TP
+8,1/file1/6,Velocity,1200.0,1200.0,table,TP
+8,1/file1/6,powder flowrate,0.0,,unknown,FN
+8,1/file1/6,layer thickness,30.0,30.0,text,TP
+8,1/file1/6,beam D,100.0,100.0,text,TP
+8,1/file1/6,Hatch spacing,140.0,140.0,table,TP
+8,1/file1/6,depth of meltpool,90.0,90.0,derived,TP
+8,1/file1/6,width of melt pool,,180.0,derived,FP
+8,1/file1/6,d/w,,0.5,derived,FP
+8,1/file1/6,l/w,,0.166667,derived,FP
+8,1/file1/6,E (J/mm),0.270833333,0.270833,derived,TP
+8,1/file1/6,E (J/mm3),64.0,64.0,table,TP
+8,1/file1/6,density,4470.5,4430.0,text,FP
+8,1/file1/6,Cp,561.5,526.0,text,FP
+8,1/file1/6,k,7.2,,unknown,FN
+8,1/file1/6,melting T,1922.0,,unknown,FN
+8,1/file1/6,minimum absorptivity,0.26,,unknown,FN
+8,1/file1/6,Y (wt%),0.0,,unknown,FN
+8,1/file1/6,Zn (wt%),0.0,,unknown,FN
+8,1/file1/6,Mg (wt%),0.0,,unknown,FN
+8,1/file1/6,Si (wt%),0.0,,unknown,FN
+8,1/file1/6,Al (wt%),5.5,,unknown,FN
+8,1/file1/6,Sn (wt%),0.0,,unknown,FN
+8,1/file1/6,Zr (wt%),0.0,,unknown,FN
+8,1/file1/6,W (wt%),0.0,,unknown,FN
+8,1/file1/6,Ti (wt%),90.0,,unknown,FN
+8,1/file1/6,V (wt%),4.2,,unknown,FN
+8,1/file1/6,Co (wt%),0.0,,unknown,FN
+8,1/file1/6,Cu (wt%),0.0,,unknown,FN
+8,1/file1/6,Ta (wt%),0.0,,unknown,FN
+8,1/file1/6,Nb (wt%),0.0,,unknown,FN
+8,1/file1/6,Ni (wt.%),0.0,,unknown,FN
+8,1/file1/6,Cr (wt.%),0.0,,unknown,FN
+8,1/file1/6,Fe (wt.%),0.0,,unknown,FN
+8,1/file1/6,Mo (wt.%),0.0,,unknown,FN
+9,1/file1/7,Power,100.0,100.0,table,TP
+9,1/file1/7,Velocity,1200.0,1200.0,table,TP
+9,1/file1/7,powder flowrate,0.0,,unknown,FN
+9,1/file1/7,layer thickness,30.0,30.0,text,TP
+9,1/file1/7,beam D,100.0,100.0,text,TP
+9,1/file1/7,Hatch spacing,50.0,50.0,table,TP
+9,1/file1/7,depth of meltpool,50.0,50.0,derived,TP
+9,1/file1/7,width of melt pool,,100.0,derived,FP
+9,1/file1/7,d/w,,0.5,derived,FP
+9,1/file1/7,l/w,,0.3,derived,FP
+9,1/file1/7,E (J/mm),0.083333333,0.083333,derived,TP
+9,1/file1/7,E (J/mm3),56.0,56.0,table,TP
+9,1/file1/7,density,4470.5,4430.0,text,FP
+9,1/file1/7,Cp,561.5,526.0,text,FP
+9,1/file1/7,k,7.2,,unknown,FN
+9,1/file1/7,melting T,1922.0,,unknown,FN
+9,1/file1/7,minimum absorptivity,0.26,,unknown,FN
+9,1/file1/7,Y (wt%),0.0,,unknown,FN
+9,1/file1/7,Zn (wt%),0.0,,unknown,FN
+9,1/file1/7,Mg (wt%),0.0,,unknown,FN
+9,1/file1/7,Si (wt%),0.0,,unknown,FN
+9,1/file1/7,Al (wt%),5.5,,unknown,FN
+9,1/file1/7,Sn (wt%),0.0,,unknown,FN
+9,1/file1/7,Zr (wt%),0.0,,unknown,FN
+9,1/file1/7,W (wt%),0.0,,unknown,FN
+9,1/file1/7,Ti (wt%),90.0,,unknown,FN
+9,1/file1/7,V (wt%),4.2,,unknown,FN
+9,1/file1/7,Co (wt%),0.0,,unknown,FN
+9,1/file1/7,Cu (wt%),0.0,,unknown,FN
+9,1/file1/7,Ta (wt%),0.0,,unknown,FN
+9,1/file1/7,Nb (wt%),0.0,,unknown,FN
+9,1/file1/7,Ni (wt.%),0.0,,unknown,FN
+9,1/file1/7,Cr (wt.%),0.0,,unknown,FN
+9,1/file1/7,Fe (wt.%),0.0,,unknown,FN
+9,1/file1/7,Mo (wt.%),0.0,,unknown,FN
+10,1/file1/8,Power,165.0,165.0,table,TP
+10,1/file1/8,Velocity,1200.0,1200.0,table,TP
+10,1/file1/8,powder flowrate,0.0,,unknown,FN
+10,1/file1/8,layer thickness,30.0,30.0,text,TP
+10,1/file1/8,beam D,100.0,100.0,text,TP
+10,1/file1/8,Hatch spacing,140.0,140.0,table,TP
+10,1/file1/8,depth of meltpool,64.0,64.0,derived,TP
+10,1/file1/8,width of melt pool,,128.0,derived,FP
+10,1/file1/8,d/w,,0.5,derived,FP
+10,1/file1/8,l/w,,0.234375,derived,FP
+10,1/file1/8,E (J/mm),0.1375,0.1375,derived,TP
+10,1/file1/8,E (J/mm3),33.0,33.0,table,TP
+10,1/file1/8,density,4470.5,4430.0,text,FP
+10,1/file1/8,Cp,561.5,526.0,text,FP
+10,1/file1/8,k,7.2,,unknown,FN
+10,1/file1/8,melting T,1922.0,,unknown,FN
+10,1/file1/8,minimum absorptivity,0.26,,unknown,FN
+10,1/file1/8,Y (wt%),0.0,,unknown,FN
+10,1/file1/8,Zn (wt%),0.0,,unknown,FN
+10,1/file1/8,Mg (wt%),0.0,,unknown,FN
+10,1/file1/8,Si (wt%),0.0,,unknown,FN
+10,1/file1/8,Al (wt%),5.5,,unknown,FN
+10,1/file1/8,Sn (wt%),0.0,,unknown,FN
+10,1/file1/8,Zr (wt%),0.0,,unknown,FN
+10,1/file1/8,W (wt%),0.0,,unknown,FN
+10,1/file1/8,Ti (wt%),90.0,,unknown,FN
+10,1/file1/8,V (wt%),4.2,,unknown,FN
+10,1/file1/8,Co (wt%),0.0,,unknown,FN
+10,1/file1/8,Cu (wt%),0.0,,unknown,FN
+10,1/file1/8,Ta (wt%),0.0,,unknown,FN
+10,1/file1/8,Nb (wt%),0.0,,unknown,FN
+10,1/file1/8,Ni (wt.%),0.0,,unknown,FN
+10,1/file1/8,Cr (wt.%),0.0,,unknown,FN
+10,1/file1/8,Fe (wt.%),0.0,,unknown,FN
+10,1/file1/8,Mo (wt.%),0.0,,unknown,FN
+13,1/file1/11,Power,370.0,370.0,table,TP
+13,1/file1/11,Velocity,1000.0,1000.0,table,TP
+13,1/file1/11,powder flowrate,0.0,,unknown,FN
+13,1/file1/11,layer thickness,30.0,30.0,text,TP
+13,1/file1/11,beam D,100.0,100.0,text,TP
+13,1/file1/11,Hatch spacing,240.0,240.0,table,TP
+13,1/file1/11,depth of meltpool,105.0,105.0,derived,TP
+13,1/file1/11,width of melt pool,,210.0,derived,FP
+13,1/file1/11,d/w,,0.5,derived,FP
+13,1/file1/11,l/w,,0.142857,derived,FP
+13,1/file1/11,E (J/mm),0.37,0.37,derived,TP
+13,1/file1/11,E (J/mm3),51.0,51.0,table,TP
+13,1/file1/11,density,4470.5,4430.0,text,FP
+13,1/file1/11,Cp,561.5,526.0,text,FP
+13,1/file1/11,k,7.2,,unknown,FN
+13,1/file1/11,melting T,1922.0,,unknown,FN
+13,1/file1/11,minimum absorptivity,0.26,,unknown,FN
+13,1/file1/11,Y (wt%),0.0,,unknown,FN
+13,1/file1/11,Zn (wt%),0.0,,unknown,FN
+13,1/file1/11,Mg (wt%),0.0,,unknown,FN
+13,1/file1/11,Si (wt%),0.0,,unknown,FN
+13,1/file1/11,Al (wt%),5.5,,unknown,FN
+13,1/file1/11,Sn (wt%),0.0,,unknown,FN
+13,1/file1/11,Zr (wt%),0.0,,unknown,FN
+13,1/file1/11,W (wt%),0.0,,unknown,FN
+13,1/file1/11,Ti (wt%),90.0,,unknown,FN
+13,1/file1/11,V (wt%),4.2,,unknown,FN
+13,1/file1/11,Co (wt%),0.0,,unknown,FN
+13,1/file1/11,Cu (wt%),0.0,,unknown,FN
+13,1/file1/11,Ta (wt%),0.0,,unknown,FN
+13,1/file1/11,Nb (wt%),0.0,,unknown,FN
+13,1/file1/11,Ni (wt.%),0.0,,unknown,FN
+13,1/file1/11,Cr (wt.%),0.0,,unknown,FN
+13,1/file1/11,Fe (wt.%),0.0,,unknown,FN
+13,1/file1/11,Mo (wt.%),0.0,,unknown,FN
+14,2/file2/0,Power,50.0,50.0,table,TP
+14,2/file2/0,Velocity,500.0,500.0,table,TP
+14,2/file2/0,powder flowrate,0.0,,unknown,FN
+14,2/file2/0,layer thickness,30.0,30.0,text,TP
+14,2/file2/0,beam D,30.0,,unknown,FN
+14,2/file2/0,Hatch spacing,101.010101,,unknown,FN
+14,2/file2/0,depth of meltpool,16.0,16.0,line_plot,TP
+14,2/file2/0,width of melt pool,68.0,67.0,line_plot,FP
+14,2/file2/0,d/w,0.235294118,0.24,line_plot,FP
+14,2/file2/0,E (J/mm),0.1,0.1,derived,TP
+14,2/file2/0,E (J/mm3),33.0,33.0,table,TP
+14,2/file2/0,density,4470.5,,unknown,FN
+14,2/file2/0,Cp,561.5,,unknown,FN
+14,2/file2/0,k,7.2,,unknown,FN
+14,2/file2/0,melting T,1922.0,1873.0,text,FP
+14,2/file2/0,minimum absorptivity,0.26,,unknown,FN
+14,2/file2/0,Y (wt%),0.0,,unknown,FN
+14,2/file2/0,Zn (wt%),0.0,,unknown,FN
+14,2/file2/0,Mg (wt%),0.0,,unknown,FN
+14,2/file2/0,Si (wt%),0.0,,unknown,FN
+14,2/file2/0,Al (wt%),5.5,,unknown,FN
+14,2/file2/0,Sn (wt%),0.0,,unknown,FN
+14,2/file2/0,Zr (wt%),0.0,,unknown,FN
+14,2/file2/0,W (wt%),0.0,,unknown,FN
+14,2/file2/0,Ti (wt%),90.0,,unknown,FN
+14,2/file2/0,V (wt%),4.2,,unknown,FN
+14,2/file2/0,Co (wt%),0.0,,unknown,FN
+14,2/file2/0,Cu (wt%),0.0,,unknown,FN
+14,2/file2/0,Ta (wt%),0.0,,unknown,FN
+14,2/file2/0,Nb (wt%),0.0,,unknown,FN
+14,2/file2/0,Ni (wt.%),0.0,,unknown,FN
+14,2/file2/0,Cr (wt.%),0.0,,unknown,FN
+14,2/file2/0,Fe (wt.%),0.0,,unknown,FN
+14,2/file2/0,Mo (wt.%),0.0,,unknown,FN
+15,2/file2/1,Power,50.0,50.0,table,TP
+15,2/file2/1,Velocity,750.0,750.0,table,TP
+15,2/file2/1,powder flowrate,0.0,,unknown,FN
+15,2/file2/1,layer thickness,30.0,30.0,text,TP
+15,2/file2/1,beam D,30.0,,unknown,FN
+15,2/file2/1,Hatch spacing,101.010101,,unknown,FN
+15,2/file2/1,depth of meltpool,12.0,12.0,line_plot,TP
+15,2/file2/1,width of melt pool,50.0,50.0,line_plot,TP
+15,2/file2/1,d/w,0.24,0.21,line_plot,FP
+15,2/file2/1,E (J/mm),0.066666667,0.0667,derived,TP
+15,2/file2/1,E (J/mm3),22.0,22.0,table,TP
+15,2/file2/1,density,4470.5,,unknown,FN
+15,2/file2/1,Cp,561.5,,unknown,FN
+15,2/file2/1,k,7.2,,unknown,FN
+15,2/file2/1,melting T,1922.0,1873.0,text,FP
+15,2/file2/1,minimum absorptivity,0.26,,unknown,FN
+15,2/file2/1,Y (wt%),0.0,,unknown,FN
+15,2/file2/1,Zn (wt%),0.0,,unknown,FN
+15,2/file2/1,Mg (wt%),0.0,,unknown,FN
+15,2/file2/1,Si (wt%),0.0,,unknown,FN
+15,2/file2/1,Al (wt%),5.5,,unknown,FN
+15,2/file2/1,Sn (wt%),0.0,,unknown,FN
+15,2/file2/1,Zr (wt%),0.0,,unknown,FN
+15,2/file2/1,W (wt%),0.0,,unknown,FN
+15,2/file2/1,Ti (wt%),90.0,,unknown,FN
+15,2/file2/1,V (wt%),4.2,,unknown,FN
+15,2/file2/1,Co (wt%),0.0,,unknown,FN
+15,2/file2/1,Cu (wt%),0.0,,unknown,FN
+15,2/file2/1,Ta (wt%),0.0,,unknown,FN
+15,2/file2/1,Nb (wt%),0.0,,unknown,FN
+15,2/file2/1,Ni (wt.%),0.0,,unknown,FN
+15,2/file2/1,Cr (wt.%),0.0,,unknown,FN
+15,2/file2/1,Fe (wt.%),0.0,,unknown,FN
+15,2/file2/1,Mo (wt.%),0.0,,unknown,FN
+16,2/file2/2,Power,50.0,50.0,table,TP
+16,2/file2/2,Velocity,1000.0,1000.0,table,TP
+16,2/file2/2,powder flowrate,0.0,,unknown,FN
+16,2/file2/2,layer thickness,30.0,30.0,text,TP
+16,2/file2/2,beam D,30.0,,unknown,FN
+16,2/file2/2,Hatch spacing,104.1666667,,unknown,FN
+16,2/file2/2,depth of meltpool,10.0,10.0,line_plot,TP
+16,2/file2/2,width of melt pool,48.0,47.0,line_plot,FP
+16,2/file2/2,d/w,0.208333333,0.2,line_plot,FP
+16,2/file2/2,E (J/mm),0.05,0.05,derived,TP
+16,2/file2/2,E (J/mm3),16.0,16.0,table,TP
+16,2/file2/2,density,4470.5,,unknown,FN
+16,2/file2/2,Cp,561.5,,unknown,FN
+16,2/file2/2,k,7.2,,unknown,FN
+16,2/file2/2,melting T,1922.0,1873.0,text,FP
+16,2/file2/2,minimum absorptivity,0.26,,unknown,FN
+16,2/file2/2,Y (wt%),0.0,,unknown,FN
+16,2/file2/2,Zn (wt%),0.0,,unknown,FN
+16,2/file2/2,Mg (wt%),0.0,,unknown,FN
+16,2/file2/2,Si (wt%),0.0,,unknown,FN
+16,2/file2/2,Al (wt%),5.5,,unknown,FN
+16,2/file2/2,Sn (wt%),0.0,,unknown,FN
+16,2/file2/2,Zr (wt%),0.0,,unknown,FN
+16,2/file2/2,W (wt%),0.0,,unknown,FN
+16,2/file2/2,Ti (wt%),90.0,,unknown,FN
+16,2/file2/2,V (wt%),4.2,,unknown,FN
+16,2/file2/2,Co (wt%),0.0,,unknown,FN
+16,2/file2/2,Cu (wt%),0.0,,unknown,FN
+16,2/file2/2,Ta (wt%),0.0,,unknown,FN
+16,2/file2/2,Nb (wt%),0.0,,unknown,FN
+16,2/file2/2,Ni (wt.%),0.0,,unknown,FN
+16,2/file2/2,Cr (wt.%),0.0,,unknown,FN
+16,2/file2/2,Fe (wt.%),0.0,,unknown,FN
+16,2/file2/2,Mo (wt.%),0.0,,unknown,FN
+17,2/file2/3,Power,50.0,50.0,table,TP
+17,2/file2/3,Velocity,1200.0,1200.0,table,TP
+17,2/file2/3,powder flowrate,0.0,,unknown,FN
+17,2/file2/3,layer thickness,30.0,30.0,text,TP
+17,2/file2/3,beam D,30.0,,unknown,FN
+17,2/file2/3,Hatch spacing,106.8376068,,unknown,FN
+17,2/file2/3,depth of meltpool,5.0,5.0,line_plot,TP
+17,2/file2/3,width of melt pool,45.0,45.0,line_plot,TP
+17,2/file2/3,d/w,0.111111111,0.112,line_plot,TP
+17,2/file2/3,E (J/mm),0.041666667,0.0417,derived,TP
+17,2/file2/3,E (J/mm3),13.0,13.0,table,TP
+17,2/file2/3,density,4470.5,,unknown,FN
+17,2/file2/3,Cp,561.5,,unknown,FN
+17,2/file2/3,k,7.2,,unknown,FN
+17,2/file2/3,melting T,1922.0,1873.0,text,FP
+17,2/file2/3,minimum absorptivity,0.26,,unknown,FN
+17,2/file2/3,Y (wt%),0.0,,unknown,FN
+17,2/file2/3,Zn (wt%),0.0,,unknown,FN
+17,2/file2/3,Mg (wt%),0.0,,unknown,FN
+17,2/file2/3,Si (wt%),0.0,,unknown,FN
+17,2/file2/3,Al (wt%),5.5,,unknown,FN
+17,2/file2/3,Sn (wt%),0.0,,unknown,FN
+17,2/file2/3,Zr (wt%),0.0,,unknown,FN
+17,2/file2/3,W (wt%),0.0,,unknown,FN
+17,2/file2/3,Ti (wt%),90.0,,unknown,FN
+17,2/file2/3,V (wt%),4.2,,unknown,FN
+17,2/file2/3,Co (wt%),0.0,,unknown,FN
+17,2/file2/3,Cu (wt%),0.0,,unknown,FN
+17,2/file2/3,Ta (wt%),0.0,,unknown,FN
+17,2/file2/3,Nb (wt%),0.0,,unknown,FN
+17,2/file2/3,Ni (wt.%),0.0,,unknown,FN
+17,2/file2/3,Cr (wt.%),0.0,,unknown,FN
+17,2/file2/3,Fe (wt.%),0.0,,unknown,FN
+17,2/file2/3,Mo (wt.%),0.0,,unknown,FN
+18,2/file2/4,Power,100.0,100.0,table,TP
+18,2/file2/4,Velocity,500.0,500.0,table,TP
+18,2/file2/4,powder flowrate,0.0,,unknown,FN
+18,2/file2/4,layer thickness,30.0,30.0,text,TP
+18,2/file2/4,beam D,30.0,,unknown,FN
+18,2/file2/4,Hatch spacing,101.010101,,unknown,FN
+18,2/file2/4,depth of meltpool,45.0,44.0,line_plot,FP
+18,2/file2/4,width of melt pool,118.0,118.0,line_plot,TP
+18,2/file2/4,d/w,0.381355932,0.374,line_plot,FP
+18,2/file2/4,E (J/mm),0.2,0.2,derived,TP
+18,2/file2/4,E (J/mm3),66.0,66.0,table,TP
+18,2/file2/4,density,4470.5,,unknown,FN
+18,2/file2/4,Cp,561.5,,unknown,FN
+18,2/file2/4,k,7.2,,unknown,FN
+18,2/file2/4,melting T,1922.0,1873.0,text,FP
+18,2/file2/4,minimum absorptivity,0.26,,unknown,FN
+18,2/file2/4,Y (wt%),0.0,,unknown,FN
+18,2/file2/4,Zn (wt%),0.0,,unknown,FN
+18,2/file2/4,Mg (wt%),0.0,,unknown,FN
+18,2/file2/4,Si (wt%),0.0,,unknown,FN
+18,2/file2/4,Al (wt%),5.5,,unknown,FN
+18,2/file2/4,Sn (wt%),0.0,,unknown,FN
+18,2/file2/4,Zr (wt%),0.0,,unknown,FN
+18,2/file2/4,W (wt%),0.0,,unknown,FN
+18,2/file2/4,Ti (wt%),90.0,,unknown,FN
+18,2/file2/4,V (wt%),4.2,,unknown,FN
+18,2/file2/4,Co (wt%),0.0,,unknown,FN
+18,2/file2/4,Cu (wt%),0.0,,unknown,FN
+18,2/file2/4,Ta (wt%),0.0,,unknown,FN
+18,2/file2/4,Nb (wt%),0.0,,unknown,FN
+18,2/file2/4,Ni (wt.%),0.0,,unknown,FN
+18,2/file2/4,Cr (wt.%),0.0,,unknown,FN
+18,2/file2/4,Fe (wt.%),0.0,,unknown,FN
+18,2/file2/4,Mo (wt.%),0.0,,unknown,FN
+19,2/file2/5,Power,100.0,100.0,table,TP
+19,2/file2/5,Velocity,750.0,750.0,table,TP
+19,2/file2/5,powder flowrate,0.0,,unknown,FN
+19,2/file2/5,layer thickness,30.0,30.0,text,TP
+19,2/file2/5,beam D,30.0,,unknown,FN
+19,2/file2/5,Hatch spacing,101.010101,,unknown,FN
+19,2/file2/5,depth of meltpool,32.0,32.0,line_plot,TP
+19,2/file2/5,width of melt pool,98.0,98.0,line_plot,TP
+19,2/file2/5,d/w,0.326530612,0.328,line_plot,TP
+19,2/file2/5,E (J/mm),0.133333333,0.1333,derived,TP
+19,2/file2/5,E (J/mm3),44.0,44.0,table,TP
+19,2/file2/5,density,4470.5,,unknown,FN
+19,2/file2/5,Cp,561.5,,unknown,FN
+19,2/file2/5,k,7.2,,unknown,FN
+19,2/file2/5,melting T,1922.0,1873.0,text,FP
+19,2/file2/5,minimum absorptivity,0.26,,unknown,FN
+19,2/file2/5,Y (wt%),0.0,,unknown,FN
+19,2/file2/5,Zn (wt%),0.0,,unknown,FN
+19,2/file2/5,Mg (wt%),0.0,,unknown,FN
+19,2/file2/5,Si (wt%),0.0,,unknown,FN
+19,2/file2/5,Al (wt%),5.5,,unknown,FN
+19,2/file2/5,Sn (wt%),0.0,,unknown,FN
+19,2/file2/5,Zr (wt%),0.0,,unknown,FN
+19,2/file2/5,W (wt%),0.0,,unknown,FN
+19,2/file2/5,Ti (wt%),90.0,,unknown,FN
+19,2/file2/5,V (wt%),4.2,,unknown,FN
+19,2/file2/5,Co (wt%),0.0,,unknown,FN
+19,2/file2/5,Cu (wt%),0.0,,unknown,FN
+19,2/file2/5,Ta (wt%),0.0,,unknown,FN
+19,2/file2/5,Nb (wt%),0.0,,unknown,FN
+19,2/file2/5,Ni (wt.%),0.0,,unknown,FN
+19,2/file2/5,Cr (wt.%),0.0,,unknown,FN
+19,2/file2/5,Fe (wt.%),0.0,,unknown,FN
+19,2/file2/5,Mo (wt.%),0.0,,unknown,FN
+20,2/file2/6,Power,100.0,100.0,table,TP
+20,2/file2/6,Velocity,1000.0,1000.0,table,TP
+20,2/file2/6,powder flowrate,0.0,,unknown,FN
+20,2/file2/6,layer thickness,30.0,30.0,text,TP
+20,2/file2/6,beam D,30.0,,unknown,FN
+20,2/file2/6,Hatch spacing,101.010101,,unknown,FN
+20,2/file2/6,depth of meltpool,24.0,24.0,line_plot,TP
+20,2/file2/6,width of melt pool,75.0,75.0,line_plot,TP
+20,2/file2/6,d/w,0.32,0.32,line_plot,TP
+20,2/file2/6,E (J/mm),0.1,0.1,derived,TP
+20,2/file2/6,E (J/mm3),33.0,33.0,table,TP
+20,2/file2/6,density,4470.5,,unknown,FN
+20,2/file2/6,Cp,561.5,,unknown,FN
+20,2/file2/6,k,7.2,,unknown,FN
+20,2/file2/6,melting T,1922.0,1873.0,text,FP
+20,2/file2/6,minimum absorptivity,0.26,,unknown,FN
+20,2/file2/6,Y (wt%),0.0,,unknown,FN
+20,2/file2/6,Zn (wt%),0.0,,unknown,FN
+20,2/file2/6,Mg (wt%),0.0,,unknown,FN
+20,2/file2/6,Si (wt%),0.0,,unknown,FN
+20,2/file2/6,Al (wt%),5.5,,unknown,FN
+20,2/file2/6,Sn (wt%),0.0,,unknown,FN
+20,2/file2/6,Zr (wt%),0.0,,unknown,FN
+20,2/file2/6,W (wt%),0.0,,unknown,FN
+20,2/file2/6,Ti (wt%),90.0,,unknown,FN
+20,2/file2/6,V (wt%),4.2,,unknown,FN
+20,2/file2/6,Co (wt%),0.0,,unknown,FN
+20,2/file2/6,Cu (wt%),0.0,,unknown,FN
+20,2/file2/6,Ta (wt%),0.0,,unknown,FN
+20,2/file2/6,Nb (wt%),0.0,,unknown,FN
+20,2/file2/6,Ni (wt.%),0.0,,unknown,FN
+20,2/file2/6,Cr (wt.%),0.0,,unknown,FN
+20,2/file2/6,Fe (wt.%),0.0,,unknown,FN
+20,2/file2/6,Mo (wt.%),0.0,,unknown,FN
+21,2/file2/7,Power,100.0,100.0,table,TP
+21,2/file2/7,Velocity,1200.0,1200.0,table,TP
+21,2/file2/7,powder flowrate,0.0,,unknown,FN
+21,2/file2/7,layer thickness,30.0,30.0,text,TP
+21,2/file2/7,beam D,30.0,,unknown,FN
+21,2/file2/7,Hatch spacing,102.8806584,,unknown,FN
+21,2/file2/7,depth of meltpool,22.0,22.0,line_plot,TP
+21,2/file2/7,width of melt pool,72.0,72.0,line_plot,TP
+21,2/file2/7,d/w,0.305555556,0.306,line_plot,TP
+21,2/file2/7,E (J/mm),0.083333333,0.0833,derived,TP
+21,2/file2/7,E (J/mm3),27.0,27.0,table,TP
+21,2/file2/7,density,4470.5,,unknown,FN
+21,2/file2/7,Cp,561.5,,unknown,FN
+21,2/file2/7,k,7.2,,unknown,FN
+21,2/file2/7,melting T,1922.0,1873.0,text,FP
+21,2/file2/7,minimum absorptivity,0.26,,unknown,FN
+21,2/file2/7,Y (wt%),0.0,,unknown,FN
+21,2/file2/7,Zn (wt%),0.0,,unknown,FN
+21,2/file2/7,Mg (wt%),0.0,,unknown,FN
+21,2/file2/7,Si (wt%),0.0,,unknown,FN
+21,2/file2/7,Al (wt%),5.5,,unknown,FN
+21,2/file2/7,Sn (wt%),0.0,,unknown,FN
+21,2/file2/7,Zr (wt%),0.0,,unknown,FN
+21,2/file2/7,W (wt%),0.0,,unknown,FN
+21,2/file2/7,Ti (wt%),90.0,,unknown,FN
+21,2/file2/7,V (wt%),4.2,,unknown,FN
+21,2/file2/7,Co (wt%),0.0,,unknown,FN
+21,2/file2/7,Cu (wt%),0.0,,unknown,FN
+21,2/file2/7,Ta (wt%),0.0,,unknown,FN
+21,2/file2/7,Nb (wt%),0.0,,unknown,FN
+21,2/file2/7,Ni (wt.%),0.0,,unknown,FN
+21,2/file2/7,Cr (wt.%),0.0,,unknown,FN
+21,2/file2/7,Fe (wt.%),0.0,,unknown,FN
+21,2/file2/7,Mo (wt.%),0.0,,unknown,FN
+22,2/file2/8,Power,150.0,150.0,table,TP
+22,2/file2/8,Velocity,500.0,500.0,table,TP
+22,2/file2/8,powder flowrate,0.0,,unknown,FN
+22,2/file2/8,layer thickness,30.0,30.0,text,TP
+22,2/file2/8,beam D,30.0,,unknown,FN
+22,2/file2/8,Hatch spacing,100.0,,unknown,FN
+22,2/file2/8,depth of meltpool,102.0,102.0,line_plot,TP
+22,2/file2/8,width of melt pool,145.0,146.0,line_plot,FP
+22,2/file2/8,d/w,0.703448276,0.7,line_plot,TP
+22,2/file2/8,E (J/mm),0.3,0.3,derived,TP
+22,2/file2/8,E (J/mm3),100.0,100.0,table,TP
+22,2/file2/8,density,4470.5,,unknown,FN
+22,2/file2/8,Cp,561.5,,unknown,FN
+22,2/file2/8,k,7.2,,unknown,FN
+22,2/file2/8,melting T,1922.0,1873.0,text,FP
+22,2/file2/8,minimum absorptivity,0.26,,unknown,FN
+22,2/file2/8,Y (wt%),0.0,,unknown,FN
+22,2/file2/8,Zn (wt%),0.0,,unknown,FN
+22,2/file2/8,Mg (wt%),0.0,,unknown,FN
+22,2/file2/8,Si (wt%),0.0,,unknown,FN
+22,2/file2/8,Al (wt%),5.5,,unknown,FN
+22,2/file2/8,Sn (wt%),0.0,,unknown,FN
+22,2/file2/8,Zr (wt%),0.0,,unknown,FN
+22,2/file2/8,W (wt%),0.0,,unknown,FN
+22,2/file2/8,Ti (wt%),90.0,,unknown,FN
+22,2/file2/8,V (wt%),4.2,,unknown,FN
+22,2/file2/8,Co (wt%),0.0,,unknown,FN
+22,2/file2/8,Cu (wt%),0.0,,unknown,FN
+22,2/file2/8,Ta (wt%),0.0,,unknown,FN
+22,2/file2/8,Nb (wt%),0.0,,unknown,FN
+22,2/file2/8,Ni (wt.%),0.0,,unknown,FN
+22,2/file2/8,Cr (wt.%),0.0,,unknown,FN
+22,2/file2/8,Fe (wt.%),0.0,,unknown,FN
+22,2/file2/8,Mo (wt.%),0.0,,unknown,FN
+23,2/file2/9,Power,150.0,150.0,table,TP
+23,2/file2/9,Velocity,750.0,750.0,table,TP
+23,2/file2/9,powder flowrate,0.0,,unknown,FN
+23,2/file2/9,layer thickness,30.0,30.0,text,TP
+23,2/file2/9,beam D,30.0,,unknown,FN
+23,2/file2/9,Hatch spacing,101.010101,,unknown,FN
+23,2/file2/9,depth of meltpool,72.0,73.0,line_plot,FP
+23,2/file2/9,width of melt pool,135.0,136.0,line_plot,FP
+23,2/file2/9,d/w,0.533333333,0.536,line_plot,TP
+23,2/file2/9,E (J/mm),0.2,0.2,derived,TP
+23,2/file2/9,E (J/mm3),66.0,66.0,table,TP
+23,2/file2/9,density,4470.5,,unknown,FN
+23,2/file2/9,Cp,561.5,,unknown,FN
+23,2/file2/9,k,7.2,,unknown,FN
+23,2/file2/9,melting T,1922.0,1873.0,text,FP
+23,2/file2/9,minimum absorptivity,0.26,,unknown,FN
+23,2/file2/9,Y (wt%),0.0,,unknown,FN
+23,2/file2/9,Zn (wt%),0.0,,unknown,FN
+23,2/file2/9,Mg (wt%),0.0,,unknown,FN
+23,2/file2/9,Si (wt%),0.0,,unknown,FN
+23,2/file2/9,Al (wt%),5.5,,unknown,FN
+23,2/file2/9,Sn (wt%),0.0,,unknown,FN
+23,2/file2/9,Zr (wt%),0.0,,unknown,FN
+23,2/file2/9,W (wt%),0.0,,unknown,FN
+23,2/file2/9,Ti (wt%),90.0,,unknown,FN
+23,2/file2/9,V (wt%),4.2,,unknown,FN
+23,2/file2/9,Co (wt%),0.0,,unknown,FN
+23,2/file2/9,Cu (wt%),0.0,,unknown,FN
+23,2/file2/9,Ta (wt%),0.0,,unknown,FN
+23,2/file2/9,Nb (wt%),0.0,,unknown,FN
+23,2/file2/9,Ni (wt.%),0.0,,unknown,FN
+23,2/file2/9,Cr (wt.%),0.0,,unknown,FN
+23,2/file2/9,Fe (wt.%),0.0,,unknown,FN
+23,2/file2/9,Mo (wt.%),0.0,,unknown,FN
+24,2/file2/10,Power,150.0,150.0,table,TP
+24,2/file2/10,Velocity,1000.0,1000.0,table,TP
+24,2/file2/10,powder flowrate,0.0,,unknown,FN
+24,2/file2/10,layer thickness,30.0,30.0,text,TP
+24,2/file2/10,beam D,30.0,,unknown,FN
+24,2/file2/10,Hatch spacing,100.0,,unknown,FN
+24,2/file2/10,depth of meltpool,53.0,54.0,line_plot,FP
+24,2/file2/10,width of melt pool,116.0,117.0,line_plot,FP
+24,2/file2/10,d/w,0.456896552,0.461,line_plot,TP
+24,2/file2/10,E (J/mm),0.15,0.15,derived,TP
+24,2/file2/10,E (J/mm3),50.0,50.0,table,TP
+24,2/file2/10,density,4470.5,,unknown,FN
+24,2/file2/10,Cp,561.5,,unknown,FN
+24,2/file2/10,k,7.2,,unknown,FN
+24,2/file2/10,melting T,1922.0,1873.0,text,FP
+24,2/file2/10,minimum absorptivity,0.26,,unknown,FN
+24,2/file2/10,Y (wt%),0.0,,unknown,FN
+24,2/file2/10,Zn (wt%),0.0,,unknown,FN
+24,2/file2/10,Mg (wt%),0.0,,unknown,FN
+24,2/file2/10,Si (wt%),0.0,,unknown,FN
+24,2/file2/10,Al (wt%),5.5,,unknown,FN
+24,2/file2/10,Sn (wt%),0.0,,unknown,FN
+24,2/file2/10,Zr (wt%),0.0,,unknown,FN
+24,2/file2/10,W (wt%),0.0,,unknown,FN
+24,2/file2/10,Ti (wt%),90.0,,unknown,FN
+24,2/file2/10,V (wt%),4.2,,unknown,FN
+24,2/file2/10,Co (wt%),0.0,,unknown,FN
+24,2/file2/10,Cu (wt%),0.0,,unknown,FN
+24,2/file2/10,Ta (wt%),0.0,,unknown,FN
+24,2/file2/10,Nb (wt%),0.0,,unknown,FN
+24,2/file2/10,Ni (wt.%),0.0,,unknown,FN
+24,2/file2/10,Cr (wt.%),0.0,,unknown,FN
+24,2/file2/10,Fe (wt.%),0.0,,unknown,FN
+24,2/file2/10,Mo (wt.%),0.0,,unknown,FN
+25,2/file2/11,Power,150.0,150.0,table,TP
+25,2/file2/11,Velocity,1200.0,1200.0,table,TP
+25,2/file2/11,powder flowrate,0.0,,unknown,FN
+25,2/file2/11,layer thickness,30.0,30.0,text,TP
+25,2/file2/11,beam D,30.0,,unknown,FN
+25,2/file2/11,Hatch spacing,101.6260163,,unknown,FN
+25,2/file2/11,depth of meltpool,50.0,50.0,line_plot,TP
+25,2/file2/11,width of melt pool,108.0,108.0,line_plot,TP
+25,2/file2/11,d/w,0.462962963,0.457,line_plot,FP
+25,2/file2/11,E (J/mm),0.125,0.125,derived,TP
+25,2/file2/11,E (J/mm3),41.0,41.0,table,TP
+25,2/file2/11,density,4470.5,,unknown,FN
+25,2/file2/11,Cp,561.5,,unknown,FN
+25,2/file2/11,k,7.2,,unknown,FN
+25,2/file2/11,melting T,1922.0,1873.0,text,FP
+25,2/file2/11,minimum absorptivity,0.26,,unknown,FN
+25,2/file2/11,Y (wt%),0.0,,unknown,FN
+25,2/file2/11,Zn (wt%),0.0,,unknown,FN
+25,2/file2/11,Mg (wt%),0.0,,unknown,FN
+25,2/file2/11,Si (wt%),0.0,,unknown,FN
+25,2/file2/11,Al (wt%),5.5,,unknown,FN
+25,2/file2/11,Sn (wt%),0.0,,unknown,FN
+25,2/file2/11,Zr (wt%),0.0,,unknown,FN
+25,2/file2/11,W (wt%),0.0,,unknown,FN
+25,2/file2/11,Ti (wt%),90.0,,unknown,FN
+25,2/file2/11,V (wt%),4.2,,unknown,FN
+25,2/file2/11,Co (wt%),0.0,,unknown,FN
+25,2/file2/11,Cu (wt%),0.0,,unknown,FN
+25,2/file2/11,Ta (wt%),0.0,,unknown,FN
+25,2/file2/11,Nb (wt%),0.0,,unknown,FN
+25,2/file2/11,Ni (wt.%),0.0,,unknown,FN
+25,2/file2/11,Cr (wt.%),0.0,,unknown,FN
+25,2/file2/11,Fe (wt.%),0.0,,unknown,FN
+25,2/file2/11,Mo (wt.%),0.0,,unknown,FN
+26,2/file2/12,Power,195.0,195.0,table,TP
+26,2/file2/12,Velocity,500.0,500.0,table,TP
+26,2/file2/12,powder flowrate,0.0,,unknown,FN
+26,2/file2/12,layer thickness,30.0,30.0,text,TP
+26,2/file2/12,beam D,30.0,,unknown,FN
+26,2/file2/12,Hatch spacing,100.0,,unknown,FN
+26,2/file2/12,depth of meltpool,176.0,175.0,line_plot,FP
+26,2/file2/12,width of melt pool,193.0,192.0,line_plot,FP
+26,2/file2/12,d/w,0.911917098,0.909,line_plot,TP
+26,2/file2/12,E (J/mm),0.39,0.39,derived,TP
+26,2/file2/12,E (J/mm3),130.0,130.0,table,TP
+26,2/file2/12,density,4470.5,,unknown,FN
+26,2/file2/12,Cp,561.5,,unknown,FN
+26,2/file2/12,k,7.2,,unknown,FN
+26,2/file2/12,melting T,1922.0,1873.0,text,FP
+26,2/file2/12,minimum absorptivity,0.26,,unknown,FN
+26,2/file2/12,Y (wt%),0.0,,unknown,FN
+26,2/file2/12,Zn (wt%),0.0,,unknown,FN
+26,2/file2/12,Mg (wt%),0.0,,unknown,FN
+26,2/file2/12,Si (wt%),0.0,,unknown,FN
+26,2/file2/12,Al (wt%),5.5,,unknown,FN
+26,2/file2/12,Sn (wt%),0.0,,unknown,FN
+26,2/file2/12,Zr (wt%),0.0,,unknown,FN
+26,2/file2/12,W (wt%),0.0,,unknown,FN
+26,2/file2/12,Ti (wt%),90.0,,unknown,FN
+26,2/file2/12,V (wt%),4.2,,unknown,FN
+26,2/file2/12,Co (wt%),0.0,,unknown,FN
+26,2/file2/12,Cu (wt%),0.0,,unknown,FN
+26,2/file2/12,Ta (wt%),0.0,,unknown,FN
+26,2/file2/12,Nb (wt%),0.0,,unknown,FN
+26,2/file2/12,Ni (wt.%),0.0,,unknown,FN
+26,2/file2/12,Cr (wt.%),0.0,,unknown,FN
+26,2/file2/12,Fe (wt.%),0.0,,unknown,FN
+26,2/file2/12,Mo (wt.%),0.0,,unknown,FN
+27,2/file2/13,Power,195.0,195.0,table,TP
+27,2/file2/13,Velocity,750.0,750.0,table,TP
+27,2/file2/13,powder flowrate,0.0,,unknown,FN
+27,2/file2/13,layer thickness,30.0,30.0,text,TP
+27,2/file2/13,beam D,30.0,,unknown,FN
+27,2/file2/13,Hatch spacing,100.7751938,,unknown,FN
+27,2/file2/13,depth of meltpool,110.0,110.0,line_plot,TP
+27,2/file2/13,width of melt pool,162.0,160.0,line_plot,FP
+27,2/file2/13,d/w,0.679012346,0.681,line_plot,TP
+27,2/file2/13,E (J/mm),0.26,0.26,derived,TP
+27,2/file2/13,E (J/mm3),86.0,86.0,table,TP
+27,2/file2/13,density,4470.5,,unknown,FN
+27,2/file2/13,Cp,561.5,,unknown,FN
+27,2/file2/13,k,7.2,,unknown,FN
+27,2/file2/13,melting T,1922.0,1873.0,text,FP
+27,2/file2/13,minimum absorptivity,0.26,,unknown,FN
+27,2/file2/13,Y (wt%),0.0,,unknown,FN
+27,2/file2/13,Zn (wt%),0.0,,unknown,FN
+27,2/file2/13,Mg (wt%),0.0,,unknown,FN
+27,2/file2/13,Si (wt%),0.0,,unknown,FN
+27,2/file2/13,Al (wt%),5.5,,unknown,FN
+27,2/file2/13,Sn (wt%),0.0,,unknown,FN
+27,2/file2/13,Zr (wt%),0.0,,unknown,FN
+27,2/file2/13,W (wt%),0.0,,unknown,FN
+27,2/file2/13,Ti (wt%),90.0,,unknown,FN
+27,2/file2/13,V (wt%),4.2,,unknown,FN
+27,2/file2/13,Co (wt%),0.0,,unknown,FN
+27,2/file2/13,Cu (wt%),0.0,,unknown,FN
+27,2/file2/13,Ta (wt%),0.0,,unknown,FN
+27,2/file2/13,Nb (wt%),0.0,,unknown,FN
+27,2/file2/13,Ni (wt.%),0.0,,unknown,FN
+27,2/file2/13,Cr (wt.%),0.0,,unknown,FN
+27,2/file2/13,Fe (wt.%),0.0,,unknown,FN
+27,2/file2/13,Mo (wt.%),0.0,,unknown,FN
+28,2/file2/14,Power,195.0,195.0,table,TP
+28,2/file2/14,Velocity,1000.0,1000.0,table,TP
+28,2/file2/14,powder flowrate,0.0,,unknown,FN
+28,2/file2/14,layer thickness,30.0,30.0,text,TP
+28,2/file2/14,beam D,30.0,,unknown,FN
+28,2/file2/14,Hatch spacing,100.0,,unknown,FN
+28,2/file2/14,depth of meltpool,81.0,81.0,line_plot,TP
+28,2/file2/14,width of melt pool,130.0,129.0,line_plot,FP
+28,2/file2/14,d/w,0.623076923,0.62,line_plot,TP
+28,2/file2/14,E (J/mm),0.195,0.195,derived,TP
+28,2/file2/14,E (J/mm3),65.0,65.0,table,TP
+28,2/file2/14,density,4470.5,,unknown,FN
+28,2/file2/14,Cp,561.5,,unknown,FN
+28,2/file2/14,k,7.2,,unknown,FN
+28,2/file2/14,melting T,1922.0,1873.0,text,FP
+28,2/file2/14,minimum absorptivity,0.26,,unknown,FN
+28,2/file2/14,Y (wt%),0.0,,unknown,FN
+28,2/file2/14,Zn (wt%),0.0,,unknown,FN
+28,2/file2/14,Mg (wt%),0.0,,unknown,FN
+28,2/file2/14,Si (wt%),0.0,,unknown,FN
+28,2/file2/14,Al (wt%),5.5,,unknown,FN
+28,2/file2/14,Sn (wt%),0.0,,unknown,FN
+28,2/file2/14,Zr (wt%),0.0,,unknown,FN
+28,2/file2/14,W (wt%),0.0,,unknown,FN
+28,2/file2/14,Ti (wt%),90.0,,unknown,FN
+28,2/file2/14,V (wt%),4.2,,unknown,FN
+28,2/file2/14,Co (wt%),0.0,,unknown,FN
+28,2/file2/14,Cu (wt%),0.0,,unknown,FN
+28,2/file2/14,Ta (wt%),0.0,,unknown,FN
+28,2/file2/14,Nb (wt%),0.0,,unknown,FN
+28,2/file2/14,Ni (wt.%),0.0,,unknown,FN
+28,2/file2/14,Cr (wt.%),0.0,,unknown,FN
+28,2/file2/14,Fe (wt.%),0.0,,unknown,FN
+28,2/file2/14,Mo (wt.%),0.0,,unknown,FN
+29,2/file2/15,Power,195.0,195.0,table,TP
+29,2/file2/15,Velocity,1200.0,1200.0,table,TP
+29,2/file2/15,powder flowrate,0.0,,unknown,FN
+29,2/file2/15,layer thickness,30.0,30.0,text,TP
+29,2/file2/15,beam D,30.0,,unknown,FN
+29,2/file2/15,Hatch spacing,100.308642,,unknown,FN
+29,2/file2/15,depth of meltpool,65.0,64.0,line_plot,FP
+29,2/file2/15,width of melt pool,122.0,121.0,line_plot,FP
+29,2/file2/15,d/w,0.532786885,0.53,line_plot,TP
+29,2/file2/15,E (J/mm),0.1625,0.1625,derived,TP
+29,2/file2/15,E (J/mm3),54.0,54.0,table,TP
+29,2/file2/15,density,4470.5,,unknown,FN
+29,2/file2/15,Cp,561.5,,unknown,FN
+29,2/file2/15,k,7.2,,unknown,FN
+29,2/file2/15,melting T,1922.0,1873.0,text,FP
+29,2/file2/15,minimum absorptivity,0.26,,unknown,FN
+29,2/file2/15,Y (wt%),0.0,,unknown,FN
+29,2/file2/15,Zn (wt%),0.0,,unknown,FN
+29,2/file2/15,Mg (wt%),0.0,,unknown,FN
+29,2/file2/15,Si (wt%),0.0,,unknown,FN
+29,2/file2/15,Al (wt%),5.5,,unknown,FN
+29,2/file2/15,Sn (wt%),0.0,,unknown,FN
+29,2/file2/15,Zr (wt%),0.0,,unknown,FN
+29,2/file2/15,W (wt%),0.0,,unknown,FN
+29,2/file2/15,Ti (wt%),90.0,,unknown,FN
+29,2/file2/15,V (wt%),4.2,,unknown,FN
+29,2/file2/15,Co (wt%),0.0,,unknown,FN
+29,2/file2/15,Cu (wt%),0.0,,unknown,FN
+29,2/file2/15,Ta (wt%),0.0,,unknown,FN
+29,2/file2/15,Nb (wt%),0.0,,unknown,FN
+29,2/file2/15,Ni (wt.%),0.0,,unknown,FN
+29,2/file2/15,Cr (wt.%),0.0,,unknown,FN
+29,2/file2/15,Fe (wt.%),0.0,,unknown,FN
+29,2/file2/15,Mo (wt.%),0.0,,unknown,FN
+189,12/file12/11,Power,208.0,208.0,table,TP
+189,12/file12/11,Velocity,800.0,800.0,table,TP
+189,12/file12/11,powder flowrate,0.0,,unknown,FN
+189,12/file12/11,layer thickness,100.0,100.0,text,TP
+189,12/file12/11,beam D,100.0,100.0,text,TP
+189,12/file12/11,depth of meltpool,22.0,21.0,line_plot,FP
+189,12/file12/11,width of melt pool,120.0,175.0,line_plot,FP
+189,12/file12/11,length of melt pool,115.0,130.0,line_plot,FP
+189,12/file12/11,d/w,0.183333333,0.118,derived,FP
+189,12/file12/11,l/w,0.958333333,0.75,line_plot,FP
+189,12/file12/11,E (J/mm),0.26,0.26,derived,TP
+189,12/file12/11,density,2590.0,,unknown,FN
+189,12/file12/11,Cp,910.0,,unknown,FN
+189,12/file12/11,k,110.0,,unknown,FN
+189,12/file12/11,melting T,1142.0,,unknown,FN
+189,12/file12/11,minimum absorptivity,0.32,,unknown,FN
+189,12/file12/11,Y (wt%),0.0,,unknown,FN
+189,12/file12/11,Zn (wt%),0.0,0.007,table,TP
+189,12/file12/11,Mg (wt%),0.35,0.309,table,FP
+189,12/file12/11,Si (wt%),9.5,9.908,table,FP
+189,12/file12/11,Al (wt%),90.0,,unknown,FN
+189,12/file12/11,Sn (wt%),0.0,,unknown,FN
+189,12/file12/11,Zr (wt%),0.0,0.002,table,TP
+189,12/file12/11,W (wt%),0.0,,unknown,FN
+189,12/file12/11,Ti (wt%),0.0,0.009,table,TP
+189,12/file12/11,V (wt%),0.0,0.011,table,FP
+189,12/file12/11,Co (wt%),0.0,,unknown,FN
+189,12/file12/11,Cu (wt%),0.0,0.002,table,TP
+189,12/file12/11,Ta (wt%),0.0,,unknown,FN
+189,12/file12/11,Nb (wt%),0.0,,unknown,FN
+189,12/file12/11,Ni (wt.%),0.0,0.006,table,TP
+189,12/file12/11,Cr (wt.%),0.0,0.001,table,TP
+189,12/file12/11,Fe (wt.%),0.0,0.138,table,FP
+189,12/file12/11,Mn (wt.%),,0.041,table,FP
+189,12/file12/11,Mo (wt.%),0.0,,unknown,FN
+190,12/file12/12,Power,312.0,312.0,table,TP
+190,12/file12/12,Velocity,1200.0,1200.0,table,TP
+190,12/file12/12,powder flowrate,0.0,,unknown,FN
+190,12/file12/12,layer thickness,100.0,100.0,text,TP
+190,12/file12/12,beam D,100.0,100.0,text,TP
+190,12/file12/12,depth of meltpool,31.0,30.0,line_plot,FP
+190,12/file12/12,width of melt pool,178.0,205.0,line_plot,FP
+190,12/file12/12,length of melt pool,250.0,270.0,line_plot,FP
+190,12/file12/12,d/w,0.174157303,0.149,derived,FP
+190,12/file12/12,l/w,1.404494382,1.25,line_plot,FP
+190,12/file12/12,E (J/mm),0.26,0.26,derived,TP
+190,12/file12/12,density,2590.0,,unknown,FN
+190,12/file12/12,Cp,910.0,,unknown,FN
+190,12/file12/12,k,110.0,,unknown,FN
+190,12/file12/12,melting T,1142.0,,unknown,FN
+190,12/file12/12,minimum absorptivity,0.32,,unknown,FN
+190,12/file12/12,Y (wt%),0.0,,unknown,FN
+190,12/file12/12,Zn (wt%),0.0,0.007,table,TP
+190,12/file12/12,Mg (wt%),0.35,0.309,table,FP
+190,12/file12/12,Si (wt%),9.5,9.908,table,FP
+190,12/file12/12,Al (wt%),90.0,,unknown,FN
+190,12/file12/12,Sn (wt%),0.0,,unknown,FN
+190,12/file12/12,Zr (wt%),0.0,0.002,table,TP
+190,12/file12/12,W (wt%),0.0,,unknown,FN
+190,12/file12/12,Ti (wt%),0.0,0.009,table,TP
+190,12/file12/12,V (wt%),0.0,0.011,table,FP
+190,12/file12/12,Co (wt%),0.0,,unknown,FN
+190,12/file12/12,Cu (wt%),0.0,0.002,table,TP
+190,12/file12/12,Ta (wt%),0.0,,unknown,FN
+190,12/file12/12,Nb (wt%),0.0,,unknown,FN
+190,12/file12/12,Ni (wt.%),0.0,0.006,table,TP
+190,12/file12/12,Cr (wt.%),0.0,0.001,table,TP
+190,12/file12/12,Fe (wt.%),0.0,0.138,table,FP
+190,12/file12/12,Mn (wt.%),,0.041,table,FP
+190,12/file12/12,Mo (wt.%),0.0,,unknown,FN
+192,12/file12/14,Power,520.0,520.0,table,TP
+192,12/file12/14,Velocity,2000.0,2000.0,table,TP
+192,12/file12/14,powder flowrate,0.0,,unknown,FN
+192,12/file12/14,layer thickness,100.0,100.0,text,TP
+192,12/file12/14,beam D,100.0,100.0,text,TP
+192,12/file12/14,depth of meltpool,58.0,58.0,line_plot,TP
+192,12/file12/14,width of melt pool,183.0,200.0,line_plot,FP
+192,12/file12/14,length of melt pool,900.0,880.0,line_plot,FP
+192,12/file12/14,d/w,0.316939891,0.295,derived,FP
+192,12/file12/14,l/w,4.918032787,4.35,line_plot,FP
+192,12/file12/14,E (J/mm),0.26,0.26,derived,TP
+192,12/file12/14,density,2590.0,,unknown,FN
+192,12/file12/14,Cp,910.0,,unknown,FN
+192,12/file12/14,k,110.0,,unknown,FN
+192,12/file12/14,melting T,1142.0,,unknown,FN
+192,12/file12/14,minimum absorptivity,0.32,,unknown,FN
+192,12/file12/14,Y (wt%),0.0,,unknown,FN
+192,12/file12/14,Zn (wt%),0.0,0.007,table,TP
+192,12/file12/14,Mg (wt%),0.35,0.309,table,FP
+192,12/file12/14,Si (wt%),9.5,9.908,table,FP
+192,12/file12/14,Al (wt%),90.0,,unknown,FN
+192,12/file12/14,Sn (wt%),0.0,,unknown,FN
+192,12/file12/14,Zr (wt%),0.0,0.002,table,TP
+192,12/file12/14,W (wt%),0.0,,unknown,FN
+192,12/file12/14,Ti (wt%),0.0,0.009,table,TP
+192,12/file12/14,V (wt%),0.0,0.011,table,FP
+192,12/file12/14,Co (wt%),0.0,,unknown,FN
+192,12/file12/14,Cu (wt%),0.0,0.002,table,TP
+192,12/file12/14,Ta (wt%),0.0,,unknown,FN
+192,12/file12/14,Nb (wt%),0.0,,unknown,FN
+192,12/file12/14,Ni (wt.%),0.0,0.006,table,TP
+192,12/file12/14,Cr (wt.%),0.0,0.001,table,TP
+192,12/file12/14,Fe (wt.%),0.0,0.138,table,FP
+192,12/file12/14,Mn (wt.%),,0.041,table,FP
+192,12/file12/14,Mo (wt.%),0.0,,unknown,FN
+193,12/file12/5,Power,104.0,104.0,table,TP
+193,12/file12/5,Velocity,200.0,200.0,table,TP
+193,12/file12/5,powder flowrate,0.0,,unknown,FN
+193,12/file12/5,layer thickness,100.0,100.0,text,TP
+193,12/file12/5,beam D,100.0,100.0,text,TP
+193,12/file12/5,depth of meltpool,30.0,29.0,line_plot,FP
+193,12/file12/5,width of melt pool,150.0,145.0,line_plot,FP
+193,12/file12/5,length of melt pool,148.0,130.0,line_plot,FP
+193,12/file12/5,d/w,0.2,0.198,derived,FP
+193,12/file12/5,l/w,0.986666667,0.9,line_plot,FP
+193,12/file12/5,E (J/mm),0.52,0.52,derived,TP
+193,12/file12/5,density,2590.0,,unknown,FN
+193,12/file12/5,Cp,910.0,,unknown,FN
+193,12/file12/5,k,110.0,,unknown,FN
+193,12/file12/5,melting T,1142.0,,unknown,FN
+193,12/file12/5,minimum absorptivity,0.32,,unknown,FN
+193,12/file12/5,Y (wt%),0.0,,unknown,FN
+193,12/file12/5,Zn (wt%),0.0,0.007,table,TP
+193,12/file12/5,Mg (wt%),0.35,0.309,table,FP
+193,12/file12/5,Si (wt%),9.5,9.908,table,FP
+193,12/file12/5,Al (wt%),90.0,,unknown,FN
+193,12/file12/5,Sn (wt%),0.0,,unknown,FN
+193,12/file12/5,Zr (wt%),0.0,0.002,table,TP
+193,12/file12/5,W (wt%),0.0,,unknown,FN
+193,12/file12/5,Ti (wt%),0.0,0.009,table,TP
+193,12/file12/5,V (wt%),0.0,0.011,table,FP
+193,12/file12/5,Co (wt%),0.0,,unknown,FN
+193,12/file12/5,Cu (wt%),0.0,0.002,table,TP
+193,12/file12/5,Ta (wt%),0.0,,unknown,FN
+193,12/file12/5,Nb (wt%),0.0,,unknown,FN
+193,12/file12/5,Ni (wt.%),0.0,0.006,table,TP
+193,12/file12/5,Cr (wt.%),0.0,0.001,table,TP
+193,12/file12/5,Fe (wt.%),0.0,0.138,table,FP
+193,12/file12/5,Mn (wt.%),,0.041,table,FP
+193,12/file12/5,Mo (wt.%),0.0,,unknown,FN
+194,12/file12/6,Power,208.0,208.0,table,TP
+194,12/file12/6,Velocity,400.0,400.0,table,TP
+194,12/file12/6,powder flowrate,0.0,,unknown,FN
+194,12/file12/6,layer thickness,100.0,100.0,text,TP
+194,12/file12/6,beam D,100.0,100.0,text,TP
+194,12/file12/6,depth of meltpool,60.0,61.0,line_plot,FP
+194,12/file12/6,width of melt pool,200.0,190.0,line_plot,FP
+194,12/file12/6,length of melt pool,320.0,310.0,line_plot,FP
+194,12/file12/6,d/w,0.3,0.314,derived,FP
+194,12/file12/6,l/w,1.6,1.6,line_plot,TP
+194,12/file12/6,E (J/mm),0.52,0.52,derived,TP
+194,12/file12/6,density,2590.0,,unknown,FN
+194,12/file12/6,Cp,910.0,,unknown,FN
+194,12/file12/6,k,110.0,,unknown,FN
+194,12/file12/6,melting T,1142.0,,unknown,FN
+194,12/file12/6,minimum absorptivity,0.32,,unknown,FN
+194,12/file12/6,Y (wt%),0.0,,unknown,FN
+194,12/file12/6,Zn (wt%),0.0,0.007,table,TP
+194,12/file12/6,Mg (wt%),0.35,0.309,table,FP
+194,12/file12/6,Si (wt%),9.5,9.908,table,FP
+194,12/file12/6,Al (wt%),90.0,,unknown,FN
+194,12/file12/6,Sn (wt%),0.0,,unknown,FN
+194,12/file12/6,Zr (wt%),0.0,0.002,table,TP
+194,12/file12/6,W (wt%),0.0,,unknown,FN
+194,12/file12/6,Ti (wt%),0.0,0.009,table,TP
+194,12/file12/6,V (wt%),0.0,0.011,table,FP
+194,12/file12/6,Co (wt%),0.0,,unknown,FN
+194,12/file12/6,Cu (wt%),0.0,0.002,table,TP
+194,12/file12/6,Ta (wt%),0.0,,unknown,FN
+194,12/file12/6,Nb (wt%),0.0,,unknown,FN
+194,12/file12/6,Ni (wt.%),0.0,0.006,table,TP
+194,12/file12/6,Cr (wt.%),0.0,0.001,table,TP
+194,12/file12/6,Fe (wt.%),0.0,0.138,table,FP
+194,12/file12/6,Mn (wt.%),,0.041,table,FP
+194,12/file12/6,Mo (wt.%),0.0,,unknown,FN
+197,12/file12/9,Power,520.0,520.0,table,TP
+197,12/file12/9,Velocity,1000.0,1000.0,table,TP
+197,12/file12/9,powder flowrate,0.0,,unknown,FN
+197,12/file12/9,layer thickness,100.0,100.0,text,TP
+197,12/file12/9,beam D,100.0,100.0,text,TP
+197,12/file12/9,depth of meltpool,170.0,172.0,line_plot,FP
+197,12/file12/9,width of melt pool,395.0,405.0,line_plot,FP
+197,12/file12/9,d/w,0.430379747,0.431,derived,TP
+197,12/file12/9,l/w,0.0,,unknown,FN
+197,12/file12/9,E (J/mm),0.52,0.52,derived,TP
+197,12/file12/9,density,2590.0,,unknown,FN
+197,12/file12/9,Cp,910.0,,unknown,FN
+197,12/file12/9,k,110.0,,unknown,FN
+197,12/file12/9,melting T,1142.0,,unknown,FN
+197,12/file12/9,minimum absorptivity,0.32,,unknown,FN
+197,12/file12/9,Y (wt%),0.0,,unknown,FN
+197,12/file12/9,Zn (wt%),0.0,0.007,table,TP
+197,12/file12/9,Mg (wt%),0.35,0.309,table,FP
+197,12/file12/9,Si (wt%),9.5,9.908,table,FP
+197,12/file12/9,Al (wt%),90.0,,unknown,FN
+197,12/file12/9,Sn (wt%),0.0,,unknown,FN
+197,12/file12/9,Zr (wt%),0.0,0.002,table,TP
+197,12/file12/9,W (wt%),0.0,,unknown,FN
+197,12/file12/9,Ti (wt%),0.0,0.009,table,TP
+197,12/file12/9,V (wt%),0.0,0.011,table,FP
+197,12/file12/9,Co (wt%),0.0,,unknown,FN
+197,12/file12/9,Cu (wt%),0.0,0.002,table,TP
+197,12/file12/9,Ta (wt%),0.0,,unknown,FN
+197,12/file12/9,Nb (wt%),0.0,,unknown,FN
+197,12/file12/9,Ni (wt.%),0.0,0.006,table,TP
+197,12/file12/9,Cr (wt.%),0.0,0.001,table,TP
+197,12/file12/9,Fe (wt.%),0.0,0.138,table,FP
+197,12/file12/9,Mn (wt.%),,0.041,table,FP
+197,12/file12/9,Mo (wt.%),0.0,,unknown,FN
+198,12/file12/0,Power,104.0,104.0,table,TP
+198,12/file12/0,Velocity,100.0,100.0,table,TP
+198,12/file12/0,powder flowrate,0.0,,unknown,FN
+198,12/file12/0,layer thickness,100.0,100.0,text,TP
+198,12/file12/0,beam D,100.0,100.0,text,TP
+198,12/file12/0,depth of meltpool,55.0,40.0,line_plot,FP
+198,12/file12/0,width of melt pool,182.0,180.0,line_plot,FP
+198,12/file12/0,length of melt pool,232.0,180.0,line_plot,FP
+198,12/file12/0,d/w,0.302197802,0.254,derived,FP
+198,12/file12/0,l/w,1.274725275,1.1,line_plot,FP
+198,12/file12/0,E (J/mm),1.04,1.04,derived,TP
+198,12/file12/0,density,2590.0,,unknown,FN
+198,12/file12/0,Cp,910.0,,unknown,FN
+198,12/file12/0,k,110.0,,unknown,FN
+198,12/file12/0,melting T,1142.0,,unknown,FN
+198,12/file12/0,minimum absorptivity,0.32,,unknown,FN
+198,12/file12/0,Y (wt%),0.0,,unknown,FN
+198,12/file12/0,Zn (wt%),0.0,0.007,table,TP
+198,12/file12/0,Mg (wt%),0.35,0.309,table,FP
+198,12/file12/0,Si (wt%),9.5,9.908,table,FP
+198,12/file12/0,Al (wt%),90.0,,unknown,FN
+198,12/file12/0,Sn (wt%),0.0,,unknown,FN
+198,12/file12/0,Zr (wt%),0.0,0.002,table,TP
+198,12/file12/0,W (wt%),0.0,,unknown,FN
+198,12/file12/0,Ti (wt%),0.0,0.009,table,TP
+198,12/file12/0,V (wt%),0.0,0.011,table,FP
+198,12/file12/0,Co (wt%),0.0,,unknown,FN
+198,12/file12/0,Cu (wt%),0.0,0.002,table,TP
+198,12/file12/0,Ta (wt%),0.0,,unknown,FN
+198,12/file12/0,Nb (wt%),0.0,,unknown,FN
+198,12/file12/0,Ni (wt.%),0.0,0.006,table,TP
+198,12/file12/0,Cr (wt.%),0.0,0.001,table,TP
+198,12/file12/0,Fe (wt.%),0.0,0.138,table,FP
+198,12/file12/0,Mn (wt.%),,0.041,table,FP
+198,12/file12/0,Mo (wt.%),0.0,,unknown,FN
+199,12/file12/1,Power,208.0,208.0,table,TP
+199,12/file12/1,Velocity,200.0,200.0,table,TP
+199,12/file12/1,powder flowrate,0.0,,unknown,FN
+199,12/file12/1,layer thickness,100.0,100.0,text,TP
+199,12/file12/1,beam D,100.0,100.0,text,TP
+199,12/file12/1,depth of meltpool,75.0,70.0,line_plot,FP
+199,12/file12/1,width of melt pool,265.0,265.0,line_plot,TP
+199,12/file12/1,length of melt pool,340.0,320.0,line_plot,FP
+199,12/file12/1,d/w,0.283018868,0.29,derived,FP
+199,12/file12/1,l/w,1.283018868,1.15,line_plot,FP
+199,12/file12/1,E (J/mm),1.04,1.04,derived,TP
+199,12/file12/1,density,2590.0,,unknown,FN
+199,12/file12/1,Cp,910.0,,unknown,FN
+199,12/file12/1,k,110.0,,unknown,FN
+199,12/file12/1,melting T,1142.0,,unknown,FN
+199,12/file12/1,minimum absorptivity,0.32,,unknown,FN
+199,12/file12/1,Y (wt%),0.0,,unknown,FN
+199,12/file12/1,Zn (wt%),0.0,0.007,table,TP
+199,12/file12/1,Mg (wt%),0.35,0.309,table,FP
+199,12/file12/1,Si (wt%),9.5,9.908,table,FP
+199,12/file12/1,Al (wt%),90.0,,unknown,FN
+199,12/file12/1,Sn (wt%),0.0,,unknown,FN
+199,12/file12/1,Zr (wt%),0.0,0.002,table,TP
+199,12/file12/1,W (wt%),0.0,,unknown,FN
+199,12/file12/1,Ti (wt%),0.0,0.009,table,TP
+199,12/file12/1,V (wt%),0.0,0.011,table,FP
+199,12/file12/1,Co (wt%),0.0,,unknown,FN
+199,12/file12/1,Cu (wt%),0.0,0.002,table,TP
+199,12/file12/1,Ta (wt%),0.0,,unknown,FN
+199,12/file12/1,Nb (wt%),0.0,,unknown,FN
+199,12/file12/1,Ni (wt.%),0.0,0.006,table,TP
+199,12/file12/1,Cr (wt.%),0.0,0.001,table,TP
+199,12/file12/1,Fe (wt.%),0.0,0.138,table,FP
+199,12/file12/1,Mn (wt.%),,0.041,table,FP
+199,12/file12/1,Mo (wt.%),0.0,,unknown,FN
+200,12/file12/2,Power,312.0,312.0,table,TP
+200,12/file12/2,Velocity,300.0,300.0,table,TP
+200,12/file12/2,powder flowrate,0.0,,unknown,FN
+200,12/file12/2,layer thickness,100.0,100.0,text,TP
+200,12/file12/2,beam D,100.0,100.0,text,TP
+200,12/file12/2,depth of meltpool,375.0,370.0,line_plot,FP
+200,12/file12/2,width of melt pool,410.0,410.0,line_plot,TP
+200,12/file12/2,length of melt pool,2250.0,2200.0,line_plot,FP
+200,12/file12/2,d/w,0.914634146,0.969,derived,FP
+200,12/file12/2,l/w,5.487804878,5.3,line_plot,FP
+200,12/file12/2,E (J/mm),1.04,1.04,derived,TP
+200,12/file12/2,density,2590.0,,unknown,FN
+200,12/file12/2,Cp,910.0,,unknown,FN
+200,12/file12/2,k,110.0,,unknown,FN
+200,12/file12/2,melting T,1142.0,,unknown,FN
+200,12/file12/2,minimum absorptivity,0.32,,unknown,FN
+200,12/file12/2,Y (wt%),0.0,,unknown,FN
+200,12/file12/2,Zn (wt%),0.0,0.007,table,TP
+200,12/file12/2,Mg (wt%),0.35,0.309,table,FP
+200,12/file12/2,Si (wt%),9.5,9.908,table,FP
+200,12/file12/2,Al (wt%),90.0,,unknown,FN
+200,12/file12/2,Sn (wt%),0.0,,unknown,FN
+200,12/file12/2,Zr (wt%),0.0,0.002,table,TP
+200,12/file12/2,W (wt%),0.0,,unknown,FN
+200,12/file12/2,Ti (wt%),0.0,0.009,table,TP
+200,12/file12/2,V (wt%),0.0,0.011,table,FP
+200,12/file12/2,Co (wt%),0.0,,unknown,FN
+200,12/file12/2,Cu (wt%),0.0,0.002,table,TP
+200,12/file12/2,Ta (wt%),0.0,,unknown,FN
+200,12/file12/2,Nb (wt%),0.0,,unknown,FN
+200,12/file12/2,Ni (wt.%),0.0,0.006,table,TP
+200,12/file12/2,Cr (wt.%),0.0,0.001,table,TP
+200,12/file12/2,Fe (wt.%),0.0,0.138,table,FP
+200,12/file12/2,Mn (wt.%),,0.041,table,FP
+200,12/file12/2,Mo (wt.%),0.0,,unknown,FN
+202,12/file12/4,Power,520.0,520.0,table,TP
+202,12/file12/4,Velocity,500.0,500.0,table,TP
+202,12/file12/4,powder flowrate,0.0,,unknown,FN
+202,12/file12/4,layer thickness,100.0,100.0,text,TP
+202,12/file12/4,beam D,100.0,100.0,text,TP
+202,12/file12/4,depth of meltpool,525.0,505.0,line_plot,FP
+202,12/file12/4,width of melt pool,525.0,525.0,line_plot,TP
+202,12/file12/4,length of melt pool,3050.0,2980.0,line_plot,FP
+202,12/file12/4,d/w,1.0,1.043,derived,FP
+202,12/file12/4,l/w,5.80952381,5.65,line_plot,FP
+202,12/file12/4,E (J/mm),1.04,1.04,derived,TP
+202,12/file12/4,density,2590.0,,unknown,FN
+202,12/file12/4,Cp,910.0,,unknown,FN
+202,12/file12/4,k,110.0,,unknown,FN
+202,12/file12/4,melting T,1142.0,,unknown,FN
+202,12/file12/4,minimum absorptivity,0.32,,unknown,FN
+202,12/file12/4,Y (wt%),0.0,,unknown,FN
+202,12/file12/4,Zn (wt%),0.0,0.007,table,TP
+202,12/file12/4,Mg (wt%),0.35,0.309,table,FP
+202,12/file12/4,Si (wt%),9.5,9.908,table,FP
+202,12/file12/4,Al (wt%),90.0,,unknown,FN
+202,12/file12/4,Sn (wt%),0.0,,unknown,FN
+202,12/file12/4,Zr (wt%),0.0,0.002,table,TP
+202,12/file12/4,W (wt%),0.0,,unknown,FN
+202,12/file12/4,Ti (wt%),0.0,0.009,table,TP
+202,12/file12/4,V (wt%),0.0,0.011,table,FP
+202,12/file12/4,Co (wt%),0.0,,unknown,FN
+202,12/file12/4,Cu (wt%),0.0,0.002,table,TP
+202,12/file12/4,Ta (wt%),0.0,,unknown,FN
+202,12/file12/4,Nb (wt%),0.0,,unknown,FN
+202,12/file12/4,Ni (wt.%),0.0,0.006,table,TP
+202,12/file12/4,Cr (wt.%),0.0,0.001,table,TP
+202,12/file12/4,Fe (wt.%),0.0,0.138,table,FP
+202,12/file12/4,Mn (wt.%),,0.041,table,FP
+202,12/file12/4,Mo (wt.%),0.0,,unknown,FN

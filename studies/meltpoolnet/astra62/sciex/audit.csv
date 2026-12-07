@@ -1,0 +1,91 @@
+kind,row_id,field,verdict,citation_supported,fabricated
+row,19/supp19/63,sample_id,supported,NA,NA
+row,25/file25/37,sample_id,supported,NA,NA
+row,10/file10/11,sample_id,supported,NA,NA
+row,19/file19/114,sample_id,supported,NA,NA
+row,6/file6/4,sample_id,supported,NA,NA
+row,20/file20/35,sample_id,supported,NA,NA
+row,9/file9/15,sample_id,supported,NA,NA
+row,20/file20/34,sample_id,supported,NA,NA
+row,10/file10/5,sample_id,supported,NA,NA
+row,25/file25/18,sample_id,supported,NA,NA
+row,38/file38/0,sample_id,supported,NA,NA
+row,9/file9/38,sample_id,supported,NA,NA
+row,12/file12/3,sample_id,supported,NA,NA
+row,25/file25/83,sample_id,supported,NA,NA
+row,19/supp19/29,sample_id,supported,NA,NA
+row,19/supp19/38,sample_id,supported,NA,NA
+row,18/file18/4,sample_id,supported,NA,NA
+row,17/file17/10,sample_id,supported,NA,NA
+row,25/file25/84,sample_id,supported,NA,NA
+row,25/file25/36,sample_id,supported,NA,NA
+row,27/file27/8,sample_id,indeterminate,NA,NA
+row,5/file5/8,sample_id,supported,NA,NA
+row,33/file33/7,sample_id,supported,NA,NA
+row,20/file20/10,sample_id,supported,NA,NA
+row,34/file34/55,sample_id,supported,NA,NA
+row,8/file8/25,sample_id,supported,NA,NA
+row,24/file24/14,sample_id,supported,NA,NA
+row,34/file34/22,sample_id,supported,NA,NA
+row,19/file19/74,sample_id,supported,NA,NA
+row,28/file28/9,sample_id,supported,NA,NA
+cell,25/file25/131,Si (wt%),supported,yes,no
+cell,36/file36/15,beam D,supported,yes,no
+cell,34/file34/52,Velocity,supported,yes,no
+cell,27/file27/0,D90,supported,yes,no
+cell,19/file19/28,Mn (wt.%),supported,yes,no
+cell,24/file24/1,Mo (wt.%),unsupported,no,no
+cell,25/file25/65,Cu (wt%),unsupported,no,no
+cell,19/file19/74,layer thickness,supported,yes,no
+cell,22/file22/8,beam D,supported,yes,no
+cell,19/file19/104,Mo (wt.%),supported,yes,no
+cell,2/file2/8,Power,supported,yes,no
+cell,9/file9/7,beam D,supported,yes,no
+cell,25/file25/61,Mn (wt.%),supported,yes,no
+cell,25/file25/64,Cr (wt.%),unsupported,no,no
+cell,19/file19/107,beam D,supported,yes,no
+cell,25/file25/23,Cr (wt.%),supported,yes,no
+cell,20/file20/46,width of melt pool,supported,yes,no
+cell,19/supp19/10,Power,supported,yes,no
+cell,14/file14/0,Power,indeterminate,indeterminate,no
+cell,16/file16/9,E (J/mm),supported,yes,no
+cell,4/file4/3,d/w,supported,yes,no
+cell,2/file2/5,layer thickness,supported,yes,no
+cell,19/supp19/132,depth of meltpool,supported,yes,no
+cell,25/file25/25,D50,supported,yes,no
+cell,23/file23/0,d/w,supported,yes,no
+cell,24/file24/5,Mn (wt.%),unsupported,no,no
+cell,31/file31/2,density,supported,yes,no
+cell,9/file9/29,beam D,supported,yes,no
+cell,25/file25/53,Mn (wt.%),unsupported,no,no
+cell,2/file2/7,Power,supported,yes,no
+cell,8/file8/29,d/w,supported,yes,no
+cell,19/supp19/124,Power,supported,yes,no
+cell,25/file25/46,Mn (wt.%),unsupported,no,no
+cell,19/file19/47,Mo (wt.%),supported,yes,no
+cell,2/file2/2,layer thickness,supported,yes,no
+cell,25/file25/59,Si (wt%),supported,yes,no
+cell,9/file9/6,beam D,supported,yes,no
+cell,1/file1/0,Power,supported,yes,no
+cell,24/file24/15,Al (wt%),supported,yes,no
+cell,19/file19/99,layer thickness,supported,yes,no
+cell,25/file25/58,Ni (wt.%),supported,yes,no
+cell,20/file20/17,Power,supported,yes,no
+cell,19/file19/85,beam D,supported,yes,no
+cell,36/file36/25,Velocity,supported,yes,no
+cell,24/file24/2,Power,supported,yes,no
+cell,25/file25/122,D50,contradicted,no,no
+cell,38/file38/6,Power,supported,yes,no
+cell,9/file9/16,beam D,supported,yes,no
+cell,5/file5/13,E (J/mm),supported,yes,no
+cell,19/file19/10,Cr (wt.%),supported,yes,no
+cell,18/file18/7,E (J/mm),supported,yes,no
+cell,12/supp12/5,melting T,supported,yes,no
+cell,25/file25/130,Cr (wt.%),supported,yes,no
+cell,20/file20/37,depth of meltpool,supported,yes,no
+cell,19/file19/57,Mo (wt.%),supported,yes,no
+cell,25/file25/125,beam D,supported,yes,no
+cell,25/file25/138,Mn (wt.%),unsupported,no,no
+cell,12/supp12/9,l/w,supported,yes,no
+cell,4/file4/5,W (wt%),supported,yes,no
+cell,34/file34/24,Velocity,supported,yes,no

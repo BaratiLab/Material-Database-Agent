@@ -1,0 +1,1559 @@
+row_id,field,modality,file,locator
+4-001,HV,line plot,_page_5_Figure_7.jpeg,CoFeNi
+4-001,sy,line plot,_page_5_Figure_6.jpeg,CoFeNi
+4-001,eps,line plot,_page_5_Figure_4.jpeg,CoFeNi
+4-002,HV,line plot,_page_5_Figure_7.jpeg,Al0.25CoFeNi
+4-002,sy,text,1-s2.0-S0304885314006349-main.md,line 141; sample Al0.25CoFeNi; sy
+4-002,eps,line plot,_page_5_Figure_4.jpeg,Al0.25CoFeNi
+4-003,HV,line plot,_page_5_Figure_7.jpeg,Al0.5CoFeNi
+4-003,sy,line plot,_page_5_Figure_6.jpeg,Al0.5CoFeNi
+4-003,eps,line plot,_page_5_Figure_4.jpeg,Al0.5CoFeNi
+4-004,HV,line plot,_page_5_Figure_7.jpeg,Al0.75CoFeNi
+4-004,sy,line plot,_page_5_Figure_6.jpeg,Al0.75CoFeNi
+4-004,smax,text,1-s2.0-S0304885314006349-main.md,line 141; sample Al0.75CoFeNi; smax
+4-004,eps,text,1-s2.0-S0304885314006349-main.md,line 141; sample Al0.75CoFeNi; eps
+4-005,HV,text,1-s2.0-S0304885314006349-main.md,line 141; sample AlCoFeNi; HV
+4-005,sy,text,1-s2.0-S0304885314006349-main.md,line 141; sample AlCoFeNi; sy
+4-005,smax,line plot,_page_5_Figure_4.jpeg,AlCoFeNi
+4-005,eps,text,1-s2.0-S0304885314006349-main.md,line 141; sample AlCoFeNi; eps
+4-006,HV,line plot,_page_5_Figure_7.jpeg,CoFeNiSi0.25
+4-006,sy,text,1-s2.0-S0304885314006349-main.md,line 141; sample CoFeNiSi0.25; sy
+4-006,eps,line plot,_page_5_Figure_4.jpeg,CoFeNiSi0.25
+4-007,HV,line plot,_page_5_Figure_7.jpeg,CoFeNiSi0.5
+4-007,sy,line plot,_page_5_Figure_6.jpeg,CoFeNiSi0.5
+4-007,smax,line plot,_page_5_Figure_4.jpeg,CoFeNiSi0.5
+4-007,eps,line plot,_page_5_Figure_4.jpeg,CoFeNiSi0.5
+4-008,HV,text,1-s2.0-S0304885314006349-main.md,line 141; sample CoFeNiSi0.75; HV
+4-008,sy,text,1-s2.0-S0304885314006349-main.md,line 141; sample CoFeNiSi0.75; sy
+4-008,smax,line plot,_page_5_Figure_4.jpeg,CoFeNiSi0.75
+4-008,eps,line plot,_page_5_Figure_4.jpeg,CoFeNiSi0.75
+5-003,sy,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3a, FeNiCoCr, 293 K, mean of three"
+5-003,smax,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3b, FeNiCoCr, 293 K, mean of three"
+5-003,eps,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3c, FeNiCoCr, 293 K, mean of three"
+5-008,sy,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3a, FeNiCoMn, 293 K, mean of three"
+5-008,smax,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3b, FeNiCoMn, 293 K, mean of three"
+5-008,eps,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3c, FeNiCoMn, 293 K, mean of three"
+5-013,sy,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3a, NiCoCrMn, 293 K, mean of three"
+5-013,smax,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3b, NiCoCrMn, 293 K, mean of three"
+5-013,eps,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3c, NiCoCrMn, 293 K, mean of three"
+5-018,sy,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3a, FeNiCo, 293 K, mean of three"
+5-018,smax,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3b, FeNiCo, 293 K, mean of three"
+5-018,eps,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3c, FeNiCo, 293 K, mean of three"
+5-023,sy,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3a, NiCoCr, 293 K, mean of three"
+5-023,smax,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3b, NiCoCr, 293 K, mean of three"
+5-023,eps,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3c, NiCoCr, 293 K, mean of three"
+5-028,sy,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3a, FeNiMn, 293 K, mean of three"
+5-028,smax,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3b, FeNiMn, 293 K, mean of three"
+5-028,eps,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3c, FeNiMn, 293 K, mean of three"
+5-033,sy,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3a, NiCoMn, 293 K, mean of three"
+5-033,smax,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3b, NiCoMn, 293 K, mean of three"
+5-033,eps,scatter plot,_page_5_Figure_2.jpeg,"Fig. 3c, NiCoMn, 293 K, mean of three"
+5-038,sy,scatter plot,_page_7_Figure_9.jpeg,FeNiCoCr 293 K; d⁻¹ᐟ²=0.13
+5-043,sy,scatter plot,_page_7_Figure_9.jpeg,FeNiCoCr 293 K; d⁻¹ᐟ²=0.63
+6-001,sy,table,1-s2.0-S0966979515000072-main.md,line 144; sample CoCrFeNi; sy
+6-001,smax,table,1-s2.0-S0966979515000072-main.md,line 144; sample CoCrFeNi; smax
+6-001,eps,table,1-s2.0-S0966979515000072-main.md,line 144; sample CoCrFeNi; eps
+6-002,sy,table,1-s2.0-S0966979515000072-main.md,line 145; sample CoCrFeNiNb0.103; sy
+6-002,smax,table,1-s2.0-S0966979515000072-main.md,line 145; sample CoCrFeNiNb0.103; smax
+6-002,eps,table,1-s2.0-S0966979515000072-main.md,line 145; sample CoCrFeNiNb0.103; eps
+6-003,sy,table,1-s2.0-S0966979515000072-main.md,line 146; sample CoCrFeNiNb0.155; sy
+6-003,smax,table,1-s2.0-S0966979515000072-main.md,line 146; sample CoCrFeNiNb0.155; smax
+6-003,eps,table,1-s2.0-S0966979515000072-main.md,line 146; sample CoCrFeNiNb0.155; eps
+6-004,sy,table,1-s2.0-S0966979515000072-main.md,line 147; sample CoCrFeNiNb0.206; sy
+6-004,smax,table,1-s2.0-S0966979515000072-main.md,line 147; sample CoCrFeNiNb0.206; smax
+6-004,eps,table,1-s2.0-S0966979515000072-main.md,line 147; sample CoCrFeNiNb0.206; eps
+6-005,sy,table,1-s2.0-S0966979515000072-main.md,line 148; sample CoCrFeNiNb0.309; sy
+6-005,smax,table,1-s2.0-S0966979515000072-main.md,line 148; sample CoCrFeNiNb0.309; smax
+6-005,eps,table,1-s2.0-S0966979515000072-main.md,line 148; sample CoCrFeNiNb0.309; eps
+6-006,sy,table,1-s2.0-S0966979515000072-main.md,line 149; sample CoCrFeNiNb0.412; sy
+6-006,smax,table,1-s2.0-S0966979515000072-main.md,line 149; sample CoCrFeNiNb0.412; smax
+6-006,eps,table,1-s2.0-S0966979515000072-main.md,line 149; sample CoCrFeNiNb0.412; eps
+7-001,HV,table,1-s2.0-S0925838809016570-main.md,line 97; sample C-0; HV
+7-001,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample C-0; HV
+7-002,HV,table,1-s2.0-S0925838809016570-main.md,line 98; sample C-0.25; HV
+7-002,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample C-0.25; HV
+7-003,HV,table,1-s2.0-S0925838809016570-main.md,line 99; sample C-0.375; HV
+7-003,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample C-0.375; HV
+7-004,HV,table,1-s2.0-S0925838809016570-main.md,line 100; sample C-0.50a; HV
+7-004,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample C-0.50a; HV
+7-005,HV,table,1-s2.0-S0925838809016570-main.md,line 101; sample C-0.75a; HV
+7-005,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample C-0.75a; HV
+7-006,HV,table,1-s2.0-S0925838809016570-main.md,line 102; sample C-0.875; HV
+7-006,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample C-0.875; HV
+7-007,HV,table,1-s2.0-S0925838809016570-main.md,line 103; sample C-1.00; HV
+7-007,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample C-1.00; HV
+7-008,HV,table,1-s2.0-S0925838809016570-main.md,line 104; sample C-1.25; HV
+7-008,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample C-1.25; HV
+7-009,HV,table,1-s2.0-S0925838809016570-main.md,line 105; sample C-1.50; HV
+7-009,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample C-1.50; HV
+7-010,HV,table,1-s2.0-S0925838809016570-main.md,line 106; sample C-2.00; HV
+7-010,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample C-2.00; HV
+7-011,HV,table,1-s2.0-S0925838809016570-main.md,line 212; sample H-0; HV
+7-011,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample H-0; HV
+7-012,HV,table,1-s2.0-S0925838809016570-main.md,line 213; sample H-0.25; HV
+7-012,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample H-0.25; HV
+7-013,HV,table,1-s2.0-S0925838809016570-main.md,line 214; sample H-0.375b; HV
+7-013,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample H-0.375b; HV
+7-014,HV,table,1-s2.0-S0925838809016570-main.md,line 215; sample H-0.50 b; HV
+7-014,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample H-0.50 b; HV
+7-015,HV,table,1-s2.0-S0925838809016570-main.md,line 216; sample H-0.75 b; HV
+7-015,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample H-0.75 b; HV
+7-016,HV,table,1-s2.0-S0925838809016570-main.md,line 217; sample H-0.875 b; HV
+7-016,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample H-0.875 b; HV
+7-017,HV,table,1-s2.0-S0925838809016570-main.md,line 218; sample H-1.00 b; HV
+7-017,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample H-1.00 b; HV
+7-018,HV,table,1-s2.0-S0925838809016570-main.md,line 219; sample H-1.25; HV
+7-018,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample H-1.25; HV
+7-019,HV,table,1-s2.0-S0925838809016570-main.md,line 220; sample H-1.50; HV
+7-019,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample H-1.50; HV
+7-020,HV,table,1-s2.0-S0925838809016570-main.md,line 221; sample H-2.00; HV
+7-020,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample H-2.00; HV
+7-021,HV,table,1-s2.0-S0925838809016570-main.md,line 244; sample D-0; HV
+7-021,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample D-0; HV
+7-022,HV,table,1-s2.0-S0925838809016570-main.md,line 245; sample D-0.25; HV
+7-022,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample D-0.25; HV
+7-023,HV,table,1-s2.0-S0925838809016570-main.md,line 246; sample D-0.375 b; HV
+7-023,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample D-0.375 b; HV
+7-024,HV,table,1-s2.0-S0925838809016570-main.md,line 247; sample D-0.50 b; HV
+7-024,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample D-0.50 b; HV
+7-025,HV,table,1-s2.0-S0925838809016570-main.md,line 248; sample D-0.75 b; HV
+7-025,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample D-0.75 b; HV
+7-026,HV,table,1-s2.0-S0925838809016570-main.md,line 249; sample D-0.875 b; HV
+7-026,HV,text,1-s2.0-S0925838809016570-main.md,line 46; sample D-0.875 b; HV
+8-001,HV,text,s11837-013-0753-6.md,line 99; sample CoCrFeMo0.5Ni; HV
+8-010,HV,text,s11837-013-0753-6.md,line 99; sample Al0.5CoCrFeMo0.5Ni; HV
+8-019,HV,text,s11837-013-0753-6.md,line 99; sample Al1.0CoCrFeMo0.5Ni; HV
+8-028,HV,text,s11837-013-0753-6.md,line 99; sample Al1.5CoCrFeMo0.5Ni; HV
+8-037,HV,text,s11837-013-0753-6.md,line 99; sample Al2.0CoCrFeMo0.5Ni; HV
+8-046,HV,line plot,_page_4_Figure_7.jpeg,CoCrFeMo0.5Ni room temperature
+8-055,HV,text,s11837-013-0753-6.md,line 99; sample Al1.0CoCrFeMo0.5Ni; HV
+8-056,HV,text,s11837-013-0753-6.md,line 99; sample Al1.0CoCrFeMo0.5Ni; HV
+8-057,HV,line plot,_page_4_Figure_7.jpeg,CoCrFeMo0.5Ni hot-hardness instrument at room temperature
+8-058,HV,line plot,_page_4_Figure_7.jpeg,Al0.5CoCrFeMo0.5Ni hot-hardness instrument at room temperature
+8-059,HV,line plot,_page_4_Figure_7.jpeg,Al1.0CoCrFeMo0.5Ni hot-hardness instrument at room temperature
+8-060,HV,line plot,_page_4_Figure_7.jpeg,Al1.5CoCrFeMo0.5Ni hot-hardness instrument at room temperature
+8-061,HV,line plot,_page_4_Figure_7.jpeg,Al2.0CoCrFeMo0.5Ni hot-hardness instrument at room temperature
+9-001,smax,table,1-s2.0-S0921509309000021-main.md,line 119; sample CoCrFeNiTi; smax
+9-001,eps,table,1-s2.0-S0921509309000021-main.md,line 119; sample CoCrFeNiTi; eps
+9-001,E,table,1-s2.0-S0921509309000021-main.md,line 119; sample CoCrFeNiTi; E
+9-002,smax,table,1-s2.0-S0921509309000021-main.md,line 120; sample CoCrFeNiTiAl0.5; smax
+9-002,eps,table,1-s2.0-S0921509309000021-main.md,line 120; sample CoCrFeNiTiAl0.5; eps
+9-002,E,table,1-s2.0-S0921509309000021-main.md,line 120; sample CoCrFeNiTiAl0.5; E
+9-003,smax,table,1-s2.0-S0921509309000021-main.md,line 121; sample CoCrFeNiTiAl1.0; smax
+9-003,eps,table,1-s2.0-S0921509309000021-main.md,line 121; sample CoCrFeNiTiAl1.0; eps
+9-003,E,table,1-s2.0-S0921509309000021-main.md,line 121; sample CoCrFeNiTiAl1.0; E
+9-004,smax,table,1-s2.0-S0921509309000021-main.md,line 122; sample CoCrFeNiTiAl1.5; smax
+9-004,eps,table,1-s2.0-S0921509309000021-main.md,line 122; sample CoCrFeNiTiAl1.5; eps
+9-004,E,table,1-s2.0-S0921509309000021-main.md,line 122; sample CoCrFeNiTiAl1.5; E
+9-005,smax,table,1-s2.0-S0921509309000021-main.md,line 123; sample CoCrFeNiTiAl2.0; smax
+9-005,eps,table,1-s2.0-S0921509309000021-main.md,line 123; sample CoCrFeNiTiAl2.0; eps
+9-005,E,table,1-s2.0-S0921509309000021-main.md,line 123; sample CoCrFeNiTiAl2.0; E
+10-001,HV,table,1-s2.0-S1359645411004551-main.md,line 134; sample Co1.5CrFeNi1.5Ti0.5; HV
+10-001,HV,text,1-s2.0-S1359645411004551-main.md,line 49; sample Co1.5CrFeNi1.5Ti0.5; HV
+10-002,HV,table,1-s2.0-S1359645411004551-main.md,line 134; sample Al0.2Co1.5CrFeNi1.5Ti0.5; HV
+10-002,HV,text,1-s2.0-S1359645411004551-main.md,line 49; sample Al0.2Co1.5CrFeNi1.5Ti0.5; HV
+10-003,HV,table,1-s2.0-S1359645411004551-main.md,line 134; sample Co1.5CrFeNi1.5Ti; HV
+10-003,HV,text,1-s2.0-S1359645411004551-main.md,line 49; sample Co1.5CrFeNi1.5Ti; HV
+10-011,HV,table,1-s2.0-S1359645411004551-main.md,line 134; sample Al0.2Co1.5CrFeNi1.5Ti; HV
+10-011,HV,text,1-s2.0-S1359645411004551-main.md,line 49; sample Al0.2Co1.5CrFeNi1.5Ti; HV
+10-019,HV,table,1-s2.0-S1359645411004551-main.md,line 134; sample Co1.5CrFeNi1.5Ti; HV
+10-020,HV,table,1-s2.0-S1359645411004551-main.md,line 134; sample Co1.5CrFeNi1.5Ti; HV
+10-021,HV,table,1-s2.0-S1359645411004551-main.md,line 134; sample Al0.2Co1.5CrFeNi1.5Ti; HV
+10-022,HV,table,1-s2.0-S1359645411004551-main.md,line 134; sample Al0.2Co1.5CrFeNi1.5Ti; HV
+10-023,HV,table,1-s2.0-S1359645411004551-main.md,line 134; sample Al0.2Co1.5CrFeNi1.5Ti; HV
+10-024,HV,line plot,_page_7_Figure_4.jpeg,Co1.5CrFeNi1.5Ti
+10-025,HV,line plot,_page_7_Figure_4.jpeg,Al0.2Co1.5CrFeNi1.5Ti
+11-001,HV,table,1-s2.0-S0261306913003841-main.md,line 153; sample FeNiCrCo0.3Al0.7; HV
+11-001,HV,text,1-s2.0-S0261306913003841-main.md,line 43; sample FeNiCrCo0.3Al0.7; HV
+11-001,sy,table,1-s2.0-S0261306913003841-main.md,line 153; sample FeNiCrCo0.3Al0.7; sy
+11-001,smax,table,1-s2.0-S0261306913003841-main.md,line 153; sample FeNiCrCo0.3Al0.7; smax
+11-001,eps,table,1-s2.0-S0261306913003841-main.md,line 153; sample FeNiCrCo0.3Al0.7; eps
+13-001,HV,table,1-s2.0-S0925838808012826-main.md,line 108; sample FeNiCrCuCo; HV
+13-002,HV,table,1-s2.0-S0925838808012826-main.md,line 109; sample FeNiCrCuMo; HV
+13-003,HV,table,1-s2.0-S0925838808012826-main.md,line 110; sample FeNiCrCuAl; HV
+13-004,HV,table,1-s2.0-S0925838808012826-main.md,line 111; sample FeNiCrCuMn; HV
+13-005,HV,table,1-s2.0-S0925838808012826-main.md,line 112; sample FeNiCrCoAl; HV
+13-006,HV,table,1-s2.0-S0925838808012826-main.md,line 113; sample FeNiCrCoAl1.5; HV
+13-007,HV,table,1-s2.0-S0925838808012826-main.md,line 114; sample FeNiCrCoAl2; HV
+13-008,HV,table,1-s2.0-S0925838808012826-main.md,line 115; sample FeNiCrCoAl2.5; HV
+13-009,HV,table,1-s2.0-S0925838808012826-main.md,line 116; sample FeNiCrCoAl3; HV
+13-010,HV,table,1-s2.0-S0925838808012826-main.md,line 117; sample FeNiCrCuZr; HV
+14-001,sy,table,1-s2.0-S0921509308001123-main.md,line 126; sample AlCrFeCoNi; sy
+14-001,smax,table,1-s2.0-S0921509308001123-main.md,line 126; sample AlCrFeCoNi; smax
+14-001,eps,table,1-s2.0-S0921509308001123-main.md,line 126; sample AlCrFeCoNi; eps
+15-001,sy,table,1-s2.0-S0921509310007665-main.md,line 97; sample AlCoCrFeNi; sy
+15-001,eps,line plot,_page_3_Figure_4.jpeg,AlCoCrFeNi
+15-002,sy,table,1-s2.0-S0921509310007665-main.md,line 98; sample AlCoCrFeNiMo0.1; sy
+15-002,smax,table,1-s2.0-S0921509310007665-main.md,line 98; sample AlCoCrFeNiMo0.1; smax
+15-002,eps,table,1-s2.0-S0921509310007665-main.md,line 98; sample AlCoCrFeNiMo0.1; eps
+15-003,sy,table,1-s2.0-S0921509310007665-main.md,line 99; sample AlCoCrFeNiMo0.2; sy
+15-003,smax,table,1-s2.0-S0921509310007665-main.md,line 99; sample AlCoCrFeNiMo0.2; smax
+15-003,eps,table,1-s2.0-S0921509310007665-main.md,line 99; sample AlCoCrFeNiMo0.2; eps
+15-004,sy,table,1-s2.0-S0921509310007665-main.md,line 100; sample AlCoCrFeNiMo0.3; sy
+15-004,smax,table,1-s2.0-S0921509310007665-main.md,line 100; sample AlCoCrFeNiMo0.3; smax
+15-004,eps,table,1-s2.0-S0921509310007665-main.md,line 100; sample AlCoCrFeNiMo0.3; eps
+15-005,sy,table,1-s2.0-S0921509310007665-main.md,line 101; sample AlCoCrFeNiMo0.4; sy
+15-005,smax,table,1-s2.0-S0921509310007665-main.md,line 101; sample AlCoCrFeNiMo0.4; smax
+15-005,eps,table,1-s2.0-S0921509310007665-main.md,line 101; sample AlCoCrFeNiMo0.4; eps
+15-006,sy,table,1-s2.0-S0921509310007665-main.md,line 102; sample AlCoCrFeNiMo0.5; sy
+15-006,smax,table,1-s2.0-S0921509310007665-main.md,line 102; sample AlCoCrFeNiMo0.5; smax
+15-006,eps,table,1-s2.0-S0921509310007665-main.md,line 102; sample AlCoCrFeNiMo0.5; eps
+16-001,sy,table,1-s2.0-S0921509310007872-main.md,line 100; sample AlCoCrFeNi; sy
+16-001,eps,line plot,_page_4_Figure_2.jpeg,AlCoCrFeNi
+16-002,sy,table,1-s2.0-S0921509310007872-main.md,line 101; sample AlCoCrFeNiSi0.2; sy
+16-002,smax,table,1-s2.0-S0921509310007872-main.md,line 101; sample AlCoCrFeNiSi0.2; smax
+16-002,eps,table,1-s2.0-S0921509310007872-main.md,line 101; sample AlCoCrFeNiSi0.2; eps
+16-003,sy,table,1-s2.0-S0921509310007872-main.md,line 102; sample AlCoCrFeNiSi0.4; sy
+16-003,smax,table,1-s2.0-S0921509310007872-main.md,line 102; sample AlCoCrFeNiSi0.4; smax
+16-003,eps,table,1-s2.0-S0921509310007872-main.md,line 102; sample AlCoCrFeNiSi0.4; eps
+16-004,sy,table,1-s2.0-S0921509310007872-main.md,line 103; sample AlCoCrFeNiSi0.6; sy
+16-004,smax,table,1-s2.0-S0921509310007872-main.md,line 103; sample AlCoCrFeNiSi0.6; smax
+16-004,eps,table,1-s2.0-S0921509310007872-main.md,line 103; sample AlCoCrFeNiSi0.6; eps
+16-005,sy,table,1-s2.0-S0921509310007872-main.md,line 104; sample AlCoCrFeNiSi0.8; sy
+16-005,smax,table,1-s2.0-S0921509310007872-main.md,line 104; sample AlCoCrFeNiSi0.8; smax
+16-005,eps,table,1-s2.0-S0921509310007872-main.md,line 104; sample AlCoCrFeNiSi0.8; eps
+16-006,sy,table,1-s2.0-S0921509310007872-main.md,line 105; sample AlCoCrFeNiSi1.0; sy
+16-006,smax,table,1-s2.0-S0921509310007872-main.md,line 105; sample AlCoCrFeNiSi1.0; smax
+16-006,eps,table,1-s2.0-S0921509310007872-main.md,line 105; sample AlCoCrFeNiSi1.0; eps
+17-001,sy,table,1-s2.0-S0925838810025569-main.md,line 100; sample AlCoCrFeNi; sy
+17-001,eps,line plot,_page_3_Figure_5.jpeg,AlCoCrFeNi
+17-001,E,table,1-s2.0-S0925838810025569-main.md,line 100; sample AlCoCrFeNi; E
+17-002,sy,table,1-s2.0-S0925838810025569-main.md,line 101; sample AlCoCrFeNiC0.1; sy
+17-002,smax,table,1-s2.0-S0925838810025569-main.md,line 101; sample AlCoCrFeNiC0.1; smax
+17-002,eps,table,1-s2.0-S0925838810025569-main.md,line 101; sample AlCoCrFeNiC0.1; eps
+17-002,E,table,1-s2.0-S0925838810025569-main.md,line 101; sample AlCoCrFeNiC0.1; E
+17-003,sy,table,1-s2.0-S0925838810025569-main.md,line 102; sample AlCoCrFeNiC0.2; sy
+17-003,smax,table,1-s2.0-S0925838810025569-main.md,line 102; sample AlCoCrFeNiC0.2; smax
+17-003,eps,table,1-s2.0-S0925838810025569-main.md,line 102; sample AlCoCrFeNiC0.2; eps
+17-003,E,table,1-s2.0-S0925838810025569-main.md,line 102; sample AlCoCrFeNiC0.2; E
+17-004,sy,table,1-s2.0-S0925838810025569-main.md,line 103; sample AlCoCrFeNiC0.3; sy
+17-004,smax,table,1-s2.0-S0925838810025569-main.md,line 103; sample AlCoCrFeNiC0.3; smax
+17-004,eps,table,1-s2.0-S0925838810025569-main.md,line 103; sample AlCoCrFeNiC0.3; eps
+17-004,E,table,1-s2.0-S0925838810025569-main.md,line 103; sample AlCoCrFeNiC0.3; E
+17-005,sy,table,1-s2.0-S0925838810025569-main.md,line 104; sample AlCoCrFeNiC0.4; sy
+17-005,smax,table,1-s2.0-S0925838810025569-main.md,line 104; sample AlCoCrFeNiC0.4; smax
+17-005,eps,table,1-s2.0-S0925838810025569-main.md,line 104; sample AlCoCrFeNiC0.4; eps
+17-005,E,table,1-s2.0-S0925838810025569-main.md,line 104; sample AlCoCrFeNiC0.4; E
+17-006,sy,table,1-s2.0-S0925838810025569-main.md,line 105; sample AlCoCrFeNiC0.5; sy
+17-006,smax,table,1-s2.0-S0925838810025569-main.md,line 105; sample AlCoCrFeNiC0.5; smax
+17-006,eps,table,1-s2.0-S0925838810025569-main.md,line 105; sample AlCoCrFeNiC0.5; eps
+17-006,E,table,1-s2.0-S0925838810025569-main.md,line 105; sample AlCoCrFeNiC0.5; E
+17-007,sy,table,1-s2.0-S0925838810025569-main.md,line 106; sample AlCoCrFeNiC1.0; sy
+17-007,smax,table,1-s2.0-S0925838810025569-main.md,line 106; sample AlCoCrFeNiC1.0; smax
+17-007,eps,table,1-s2.0-S0925838810025569-main.md,line 106; sample AlCoCrFeNiC1.0; eps
+17-007,E,table,1-s2.0-S0925838810025569-main.md,line 106; sample AlCoCrFeNiC1.0; E
+17-008,sy,table,1-s2.0-S0925838810025569-main.md,line 107; sample AlCoCrFeNiC1.5; sy
+17-008,smax,table,1-s2.0-S0925838810025569-main.md,line 107; sample AlCoCrFeNiC1.5; smax
+17-008,eps,table,1-s2.0-S0925838810025569-main.md,line 107; sample AlCoCrFeNiC1.5; eps
+17-008,E,table,1-s2.0-S0925838810025569-main.md,line 107; sample AlCoCrFeNiC1.5; E
+19-001,sy,table,1-s2.0-S0921509310007665-main.md,line 97; sample AlCoCrFeNi; sy
+19-001,eps,line plot,_page_3_Figure_4.jpeg,AlCoCrFeNi
+19-002,sy,table,1-s2.0-S0921509310007665-main.md,line 98; sample AlCoCrFeNiMo0.1; sy
+19-002,smax,table,1-s2.0-S0921509310007665-main.md,line 98; sample AlCoCrFeNiMo0.1; smax
+19-002,eps,table,1-s2.0-S0921509310007665-main.md,line 98; sample AlCoCrFeNiMo0.1; eps
+19-003,sy,table,1-s2.0-S0921509310007665-main.md,line 99; sample AlCoCrFeNiMo0.2; sy
+19-003,smax,table,1-s2.0-S0921509310007665-main.md,line 99; sample AlCoCrFeNiMo0.2; smax
+19-003,eps,table,1-s2.0-S0921509310007665-main.md,line 99; sample AlCoCrFeNiMo0.2; eps
+19-004,sy,table,1-s2.0-S0921509310007665-main.md,line 100; sample AlCoCrFeNiMo0.3; sy
+19-004,smax,table,1-s2.0-S0921509310007665-main.md,line 100; sample AlCoCrFeNiMo0.3; smax
+19-004,eps,table,1-s2.0-S0921509310007665-main.md,line 100; sample AlCoCrFeNiMo0.3; eps
+19-005,sy,table,1-s2.0-S0921509310007665-main.md,line 101; sample AlCoCrFeNiMo0.4; sy
+19-005,smax,table,1-s2.0-S0921509310007665-main.md,line 101; sample AlCoCrFeNiMo0.4; smax
+19-005,eps,table,1-s2.0-S0921509310007665-main.md,line 101; sample AlCoCrFeNiMo0.4; eps
+19-006,sy,table,1-s2.0-S0921509310007665-main.md,line 102; sample AlCoCrFeNiMo0.5; sy
+19-006,smax,table,1-s2.0-S0921509310007665-main.md,line 102; sample AlCoCrFeNiMo0.5; smax
+19-006,eps,table,1-s2.0-S0921509310007665-main.md,line 102; sample AlCoCrFeNiMo0.5; eps
+20-001,HV,table,1-s2.0-S0921509311012275-main.md,line 96; sample AlCoCrFeNi; HV
+20-001,sy,table,1-s2.0-S0921509311012275-main.md,line 96; sample AlCoCrFeNi; sy
+20-001,smax,table,1-s2.0-S0921509311012275-main.md,line 96; sample AlCoCrFeNi; smax
+20-001,eps,table,1-s2.0-S0921509311012275-main.md,line 96; sample AlCoCrFeNi; eps
+20-002,HV,table,1-s2.0-S0921509311012275-main.md,line 97; sample AlCoCrFeNb0.1Ni; HV
+20-002,sy,table,1-s2.0-S0921509311012275-main.md,line 97; sample AlCoCrFeNb0.1Ni; sy
+20-002,smax,table,1-s2.0-S0921509311012275-main.md,line 97; sample AlCoCrFeNb0.1Ni; smax
+20-002,eps,table,1-s2.0-S0921509311012275-main.md,line 97; sample AlCoCrFeNb0.1Ni; eps
+20-003,HV,table,1-s2.0-S0921509311012275-main.md,line 98; sample AlCoCrFeNb0.25Ni; HV
+20-003,sy,table,1-s2.0-S0921509311012275-main.md,line 98; sample AlCoCrFeNb0.25Ni; sy
+20-003,smax,table,1-s2.0-S0921509311012275-main.md,line 98; sample AlCoCrFeNb0.25Ni; smax
+20-003,eps,table,1-s2.0-S0921509311012275-main.md,line 98; sample AlCoCrFeNb0.25Ni; eps
+20-004,HV,table,1-s2.0-S0921509311012275-main.md,line 99; sample AlCoCrFeNb0.5Ni; HV
+20-004,sy,table,1-s2.0-S0921509311012275-main.md,line 99; sample AlCoCrFeNb0.5Ni; sy
+20-004,smax,table,1-s2.0-S0921509311012275-main.md,line 99; sample AlCoCrFeNb0.5Ni; smax
+20-004,eps,table,1-s2.0-S0921509311012275-main.md,line 99; sample AlCoCrFeNb0.5Ni; eps
+21-001,HV,text,file21.md,line 114; sample AlCo0.5CrFeMo0.5Ni; HV
+21-001,HV,text,file21.md,line 28; sample AlCo0.5CrFeMo0.5Ni; HV
+21-002,HV,line plot,_page_4_Figure_3.jpeg,AlCo0.5CrFeMo0.5Ni room temperature
+21-002,HV,text,file21.md,line 28; sample AlCo0.5CrFeMo0.5Ni; HV
+21-011,HV,text,file21.md,line 114; sample AlCo1.0CrFeMo0.5Ni; HV
+21-011,HV,text,file21.md,line 28; sample AlCo1.0CrFeMo0.5Ni; HV
+21-012,HV,line plot,_page_4_Figure_3.jpeg,AlCo1.0CrFeMo0.5Ni room temperature
+21-012,HV,text,file21.md,line 28; sample AlCo1.0CrFeMo0.5Ni; HV
+21-021,HV,text,file21.md,line 104; sample AlCo1.5CrFeMo0.5Ni; HV
+21-021,HV,text,file21.md,line 28; sample AlCo1.5CrFeMo0.5Ni; HV
+21-022,HV,line plot,_page_4_Figure_3.jpeg,AlCo1.5CrFeMo0.5Ni room temperature
+21-022,HV,text,file21.md,line 28; sample AlCo1.5CrFeMo0.5Ni; HV
+21-031,HV,text,file21.md,line 104; sample AlCo2.0CrFeMo0.5Ni; HV
+21-031,HV,text,file21.md,line 28; sample AlCo2.0CrFeMo0.5Ni; HV
+21-032,HV,line plot,_page_4_Figure_3.jpeg,AlCo2.0CrFeMo0.5Ni room temperature
+21-032,HV,text,file21.md,line 28; sample AlCo2.0CrFeMo0.5Ni; HV
+21-041,HV,text,file21.md,line 104; sample AlCo1.0CrFeMo0.5Ni; HV
+21-042,HV,text,file21.md,line 104; sample AlCo1.0CrFeMo0.5Ni; HV
+22-001,HV,line plot,_page_3_Figure_2.jpeg,AlCoCrFe0.6Mo0.5Ni
+22-001,HV,text,1-s2.0-S0043164809005754-main.md,line 47; sample AlCoCrFe0.6Mo0.5Ni; HV
+22-002,HV,text,1-s2.0-S0043164809005754-main.md,line 102; sample AlCoCrFe1.0Mo0.5Ni; HV
+22-002,HV,text,1-s2.0-S0043164809005754-main.md,line 47; sample AlCoCrFe1.0Mo0.5Ni; HV
+22-003,HV,line plot,_page_3_Figure_2.jpeg,AlCoCrFe1.5Mo0.5Ni
+22-003,HV,text,1-s2.0-S0043164809005754-main.md,line 47; sample AlCoCrFe1.5Mo0.5Ni; HV
+22-004,HV,line plot,_page_3_Figure_2.jpeg,AlCoCrFe2.0Mo0.5Ni
+22-004,HV,text,1-s2.0-S0043164809005754-main.md,line 47; sample AlCoCrFe2.0Mo0.5Ni; HV
+22-005,HV,text,1-s2.0-S0043164809005754-main.md,line 104; sample AlCoCrFe0.6Mo0.5Ni; HV
+22-006,HV,text,1-s2.0-S0043164809005754-main.md,line 104; sample AlCoCrFe0.6Mo0.5Ni; HV
+23-001,HV,text,1-s2.0-S0966979512003469-main.md,line 151; sample AlCoCrFeMo0.5Ni0; HV
+23-001,HV,text,1-s2.0-S0966979512003469-main.md,line 54; sample AlCoCrFeMo0.5Ni0; HV
+23-002,HV,line plot,_page_5_Figure_2.jpeg,AlCoCrFeMo0.5Ni0 room temperature
+23-002,HV,text,1-s2.0-S0966979512003469-main.md,line 54; sample AlCoCrFeMo0.5Ni0; HV
+23-011,HV,text,1-s2.0-S0966979512003469-main.md,line 170; sample AlCoCrFeMo0.5Ni0.5; HV
+23-011,HV,text,1-s2.0-S0966979512003469-main.md,line 54; sample AlCoCrFeMo0.5Ni0.5; HV
+23-012,HV,line plot,_page_5_Figure_2.jpeg,AlCoCrFeMo0.5Ni0.5 room temperature
+23-012,HV,text,1-s2.0-S0966979512003469-main.md,line 54; sample AlCoCrFeMo0.5Ni0.5; HV
+23-021,HV,text,1-s2.0-S0966979512003469-main.md,line 214; sample AlCoCrFeMo0.5Ni1.0; HV
+23-021,HV,text,1-s2.0-S0966979512003469-main.md,line 54; sample AlCoCrFeMo0.5Ni1.0; HV
+23-022,HV,line plot,_page_5_Figure_2.jpeg,AlCoCrFeMo0.5Ni1.0 room temperature
+23-022,HV,text,1-s2.0-S0966979512003469-main.md,line 54; sample AlCoCrFeMo0.5Ni1.0; HV
+23-031,HV,text,1-s2.0-S0966979512003469-main.md,line 168; sample AlCoCrFeMo0.5Ni1.5; HV
+23-031,HV,text,1-s2.0-S0966979512003469-main.md,line 54; sample AlCoCrFeMo0.5Ni1.5; HV
+23-032,HV,line plot,_page_5_Figure_2.jpeg,AlCoCrFeMo0.5Ni1.5 room temperature
+23-032,HV,text,1-s2.0-S0966979512003469-main.md,line 54; sample AlCoCrFeMo0.5Ni1.5; HV
+23-041,HV,text,1-s2.0-S0966979512003469-main.md,line 168; sample AlCoCrFeMo0.5Ni2.0; HV
+23-041,HV,text,1-s2.0-S0966979512003469-main.md,line 54; sample AlCoCrFeMo0.5Ni2.0; HV
+23-042,HV,line plot,_page_5_Figure_2.jpeg,AlCoCrFeMo0.5Ni2.0 room temperature
+23-042,HV,text,1-s2.0-S0966979512003469-main.md,line 54; sample AlCoCrFeMo0.5Ni2.0; HV
+23-051,HV,text,1-s2.0-S0966979512003469-main.md,line 168; sample AlCoCrFeMo0.5Ni1.0; HV
+23-052,HV,text,1-s2.0-S0966979512003469-main.md,line 168; sample AlCoCrFeMo0.5Ni1.0; HV
+24-001,sy,table,1-s2.0-S0921509310007872-main.md,line 100; sample AlCoCrFeNi; sy
+24-001,eps,line plot,_page_4_Figure_2.jpeg,AlCoCrFeNi
+24-002,sy,table,1-s2.0-S0921509310007872-main.md,line 101; sample AlCoCrFeNiSi0.2; sy
+24-002,smax,table,1-s2.0-S0921509310007872-main.md,line 101; sample AlCoCrFeNiSi0.2; smax
+24-002,eps,table,1-s2.0-S0921509310007872-main.md,line 101; sample AlCoCrFeNiSi0.2; eps
+24-003,sy,table,1-s2.0-S0921509310007872-main.md,line 102; sample AlCoCrFeNiSi0.4; sy
+24-003,smax,table,1-s2.0-S0921509310007872-main.md,line 102; sample AlCoCrFeNiSi0.4; smax
+24-003,eps,table,1-s2.0-S0921509310007872-main.md,line 102; sample AlCoCrFeNiSi0.4; eps
+24-004,sy,table,1-s2.0-S0921509310007872-main.md,line 103; sample AlCoCrFeNiSi0.6; sy
+24-004,smax,table,1-s2.0-S0921509310007872-main.md,line 103; sample AlCoCrFeNiSi0.6; smax
+24-004,eps,table,1-s2.0-S0921509310007872-main.md,line 103; sample AlCoCrFeNiSi0.6; eps
+24-005,sy,table,1-s2.0-S0921509310007872-main.md,line 104; sample AlCoCrFeNiSi0.8; sy
+24-005,smax,table,1-s2.0-S0921509310007872-main.md,line 104; sample AlCoCrFeNiSi0.8; smax
+24-005,eps,table,1-s2.0-S0921509310007872-main.md,line 104; sample AlCoCrFeNiSi0.8; eps
+24-006,sy,table,1-s2.0-S0921509310007872-main.md,line 105; sample AlCoCrFeNiSi1.0; sy
+24-006,smax,table,1-s2.0-S0921509310007872-main.md,line 105; sample AlCoCrFeNiSi1.0; smax
+24-006,eps,table,1-s2.0-S0921509310007872-main.md,line 105; sample AlCoCrFeNiSi1.0; eps
+25-001,sy,table,1-s2.0-S0925838808020203-main.md,line 75; sample Ti0.5CrFeCoNiCu; sy
+25-001,smax,table,1-s2.0-S0925838808020203-main.md,line 75; sample Ti0.5CrFeCoNiCu; smax
+25-001,eps,table,1-s2.0-S0925838808020203-main.md,line 75; sample Ti0.5CrFeCoNiCu; eps
+25-001,E,table,1-s2.0-S0925838808020203-main.md,line 75; sample Ti0.5CrFeCoNiCu; E
+25-002,sy,table,1-s2.0-S0925838808020203-main.md,line 76; sample Ti0.5CrFeCoNiAl0.25Cu0.75; sy
+25-002,smax,table,1-s2.0-S0925838808020203-main.md,line 76; sample Ti0.5CrFeCoNiAl0.25Cu0.75; smax
+25-002,eps,table,1-s2.0-S0925838808020203-main.md,line 76; sample Ti0.5CrFeCoNiAl0.25Cu0.75; eps
+25-002,E,table,1-s2.0-S0925838808020203-main.md,line 76; sample Ti0.5CrFeCoNiAl0.25Cu0.75; E
+25-003,sy,table,1-s2.0-S0925838808020203-main.md,line 77; sample Ti0.5CrFeCoNiAl0.5Cu0.5; sy
+25-003,smax,table,1-s2.0-S0925838808020203-main.md,line 77; sample Ti0.5CrFeCoNiAl0.5Cu0.5; smax
+25-003,eps,table,1-s2.0-S0925838808020203-main.md,line 77; sample Ti0.5CrFeCoNiAl0.5Cu0.5; eps
+25-003,E,table,1-s2.0-S0925838808020203-main.md,line 77; sample Ti0.5CrFeCoNiAl0.5Cu0.5; E
+25-004,sy,table,1-s2.0-S0925838808020203-main.md,line 78; sample Ti0.5CrFeCoNiAl0.75Cu0.25; sy
+25-004,smax,table,1-s2.0-S0925838808020203-main.md,line 78; sample Ti0.5CrFeCoNiAl0.75Cu0.25; smax
+25-004,eps,table,1-s2.0-S0925838808020203-main.md,line 78; sample Ti0.5CrFeCoNiAl0.75Cu0.25; eps
+25-004,E,table,1-s2.0-S0925838808020203-main.md,line 78; sample Ti0.5CrFeCoNiAl0.75Cu0.25; E
+26-001,sy,table,181904_1_online.md,line 85; sample AlCoCrFeNi; sy
+26-001,smax,table,181904_1_online.md,line 85; sample AlCoCrFeNi; smax
+26-001,eps,table,181904_1_online.md,line 85; sample AlCoCrFeNi; eps
+26-001,E,table,181904_1_online.md,line 85; sample AlCoCrFeNi; E
+26-002,sy,table,181904_1_online.md,line 86; sample AlCoCrFeNiTi0.5; sy
+26-002,smax,table,181904_1_online.md,line 86; sample AlCoCrFeNiTi0.5; smax
+26-002,eps,table,181904_1_online.md,line 86; sample AlCoCrFeNiTi0.5; eps
+26-002,E,table,181904_1_online.md,line 86; sample AlCoCrFeNiTi0.5; E
+26-003,sy,table,181904_1_online.md,line 87; sample AlCoCrFeNiTi1; sy
+26-003,smax,table,181904_1_online.md,line 87; sample AlCoCrFeNiTi1; smax
+26-003,eps,table,181904_1_online.md,line 87; sample AlCoCrFeNiTi1; eps
+26-003,E,table,181904_1_online.md,line 87; sample AlCoCrFeNiTi1; E
+26-004,sy,table,181904_1_online.md,line 88; sample AlCoCrFeNiTi1.5; sy
+26-004,smax,table,181904_1_online.md,line 88; sample AlCoCrFeNiTi1.5; smax
+26-004,eps,table,181904_1_online.md,line 88; sample AlCoCrFeNiTi1.5; eps
+26-004,E,table,181904_1_online.md,line 88; sample AlCoCrFeNiTi1.5; E
+27-001,HV,table,file27.md,line 100; sample CuTiVFeNiZr; HV
+27-001,HV,text,file27.md,line 160; sample CuTiVFeNiZr; HV
+27-002,HV,table,file27.md,line 100; sample CuTiVFeNiZr; HV
+27-002,HV,text,file27.md,line 160; sample CuTiVFeNiZr; HV
+27-003,HV,table,file27.md,line 101; sample AlTiVFeNiZr; HV
+27-003,HV,text,file27.md,line 160; sample AlTiVFeNiZr; HV
+27-004,HV,table,file27.md,line 101; sample AlTiVFeNiZr; HV
+27-004,HV,text,file27.md,line 160; sample AlTiVFeNiZr; HV
+27-005,HV,table,file27.md,line 102; sample MoTiVFeNiZr; HV
+27-005,HV,text,file27.md,line 160; sample MoTiVFeNiZr; HV
+27-006,HV,table,file27.md,line 102; sample MoTiVFeNiZr; HV
+27-006,HV,text,file27.md,line 160; sample MoTiVFeNiZr; HV
+27-007,HV,table,file27.md,line 103; sample CuTiVFeNiZrCo; HV
+27-007,HV,text,file27.md,line 160; sample CuTiVFeNiZrCo; HV
+27-008,HV,table,file27.md,line 103; sample CuTiVFeNiZrCo; HV
+27-008,HV,text,file27.md,line 160; sample CuTiVFeNiZrCo; HV
+27-009,HV,table,file27.md,line 104; sample AlTiVFeNiZrCo; HV
+27-009,HV,text,file27.md,line 160; sample AlTiVFeNiZrCo; HV
+27-010,HV,table,file27.md,line 104; sample AlTiVFeNiZrCo; HV
+27-010,HV,text,file27.md,line 160; sample AlTiVFeNiZrCo; HV
+27-011,HV,table,file27.md,line 105; sample MoTiVFeNiZrCo; HV
+27-011,HV,text,file27.md,line 160; sample MoTiVFeNiZrCo; HV
+27-012,HV,table,file27.md,line 105; sample MoTiVFeNiZrCo; HV
+27-012,HV,text,file27.md,line 160; sample MoTiVFeNiZrCo; HV
+27-013,HV,table,file27.md,line 106; sample CuTiVFeNiZrCoCr; HV
+27-013,HV,text,file27.md,line 160; sample CuTiVFeNiZrCoCr; HV
+27-014,HV,table,file27.md,line 106; sample CuTiVFeNiZrCoCr; HV
+27-014,HV,text,file27.md,line 160; sample CuTiVFeNiZrCoCr; HV
+27-015,HV,table,file27.md,line 107; sample AlTiVFeNiZrCoCr; HV
+27-015,HV,text,file27.md,line 160; sample AlTiVFeNiZrCoCr; HV
+27-016,HV,table,file27.md,line 107; sample AlTiVFeNiZrCoCr; HV
+27-016,HV,text,file27.md,line 160; sample AlTiVFeNiZrCoCr; HV
+27-017,HV,table,file27.md,line 108; sample MoTiVFeNiZrCoCr; HV
+27-017,HV,text,file27.md,line 160; sample MoTiVFeNiZrCoCr; HV
+27-018,HV,table,file27.md,line 108; sample MoTiVFeNiZrCoCr; HV
+27-018,HV,text,file27.md,line 160; sample MoTiVFeNiZrCoCr; HV
+27-019,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrFe
+27-019,HV,text,file27.md,line 160; sample CuCoNiCrFe; HV
+27-020,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl0.3Fe
+27-020,HV,text,file27.md,line 160; sample CuCoNiCrAl0.3Fe; HV
+27-021,E,text,file27.md,line 122; sample CuCoNiCrAl0.5Fe; E
+27-022,sy,line plot,_page_2_Figure_14.jpeg,CuCoNiCrAl0.5Fe 25
+27-029,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl0.8Fe
+27-029,HV,text,file27.md,line 160; sample CuCoNiCrAl0.8Fe; HV
+27-030,E,text,file27.md,line 122; sample CuCoNiCrAl0.8Fe; E
+27-031,E,text,file27.md,line 122; sample CuCoNiCrAl1Fe; E
+27-032,sy,line plot,_page_2_Figure_14.jpeg,CuCoNiCrAl1Fe 25
+27-040,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl1.3Fe
+27-040,HV,text,file27.md,line 160; sample CuCoNiCrAl1.3Fe; HV
+27-041,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl1.5Fe
+27-041,HV,text,file27.md,line 160; sample CuCoNiCrAl1.5Fe; HV
+27-042,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl1.8Fe
+27-042,HV,text,file27.md,line 160; sample CuCoNiCrAl1.8Fe; HV
+27-043,sy,line plot,_page_2_Figure_14.jpeg,CuCoNiCrAl2Fe 25
+27-054,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl2.3Fe
+27-054,HV,text,file27.md,line 160; sample CuCoNiCrAl2.3Fe; HV
+27-055,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl2.5Fe
+27-055,HV,text,file27.md,line 160; sample CuCoNiCrAl2.5Fe; HV
+27-056,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl2.8Fe
+27-056,HV,text,file27.md,line 160; sample CuCoNiCrAl2.8Fe; HV
+27-057,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl3Fe
+27-057,HV,text,file27.md,line 160; sample CuCoNiCrAl3Fe; HV
+27-058,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl0.5Fe
+27-059,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl1Fe
+27-060,HV,line plot,_page_2_Figure_10.jpeg,CuCoNiCrAl2Fe
+28-001,HV,text,1-s2.0-S1359645413007222-main.md,line 115; sample (FeCoNiCrMn)100Al0; HV
+28-001,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)100Al0; HV
+28-001,sy,text,1-s2.0-S1359645413007222-main.md,line 115; sample (FeCoNiCrMn)100Al0; sy
+28-001,smax,text,1-s2.0-S1359645413007222-main.md,line 115; sample (FeCoNiCrMn)100Al0; smax
+28-001,eps,text,1-s2.0-S1359645413007222-main.md,line 237; sample (FeCoNiCrMn)100Al0; eps
+28-002,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)98Al2
+28-002,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)98Al2; HV
+28-004,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)96Al4
+28-004,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)96Al4; HV
+28-004,sy,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)96Al4
+28-004,smax,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)96Al4
+28-004,eps,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)96Al4
+28-005,HV,text,1-s2.0-S1359645413007222-main.md,line 115; sample (FeCoNiCrMn)93Al7; HV
+28-005,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)93Al7; HV
+28-005,sy,text,1-s2.0-S1359645413007222-main.md,line 115; sample (FeCoNiCrMn)93Al7; sy
+28-005,smax,text,1-s2.0-S1359645413007222-main.md,line 115; sample (FeCoNiCrMn)93Al7; smax
+28-005,eps,text,1-s2.0-S1359645413007222-main.md,line 237; sample (FeCoNiCrMn)93Al7; eps
+28-006,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)92Al8
+28-006,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)92Al8; HV
+28-006,sy,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)92Al8
+28-006,smax,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)92Al8
+28-006,eps,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)92Al8
+28-007,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)91Al9
+28-007,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)91Al9; HV
+28-007,sy,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)91Al9
+28-007,smax,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)91Al9
+28-007,eps,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)91Al9
+28-008,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)90Al10
+28-008,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)90Al10; HV
+28-008,sy,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)90Al10
+28-008,smax,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)90Al10
+28-008,eps,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)90Al10
+28-009,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)89Al11
+28-009,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)89Al11; HV
+28-009,sy,text,1-s2.0-S1359645413007222-main.md,line 123; sample (FeCoNiCrMn)89Al11; sy
+28-009,smax,text,1-s2.0-S1359645413007222-main.md,line 123; sample (FeCoNiCrMn)89Al11; smax
+28-009,eps,text,1-s2.0-S1359645413007222-main.md,line 226; sample (FeCoNiCrMn)89Al11; eps
+28-010,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)88Al12
+28-010,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)88Al12; HV
+28-011,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)87Al13
+28-011,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)87Al13; HV
+28-012,HV,text,1-s2.0-S1359645413007222-main.md,line 123; sample (FeCoNiCrMn)86Al14; HV
+28-012,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)86Al14; HV
+28-013,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)85Al15
+28-013,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)85Al15; HV
+28-014,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)84Al16
+28-014,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)84Al16; HV
+28-015,HV,line plot,_page_4_Figure_2.jpeg,(FeCoNiCrMn)80Al20
+28-015,HV,text,1-s2.0-S1359645413007222-main.md,line 53; sample (FeCoNiCrMn)80Al20; HV
+29-001,HV,table,1-s2.0-S0925838814030850-main.md,line 310; sample CoCrFeMnNi; HV
+29-001,HV,text,1-s2.0-S0925838814030850-main.md,line 96; sample CoCrFeMnNi; HV
+29-001,HV,text,1-s2.0-S0925838814030850-main.md,line 316; sample CoCrFeMnNi; HV
+29-002,HV,table,1-s2.0-S0925838814030850-main.md,line 310; sample CoCrFeMnNi; HV
+29-002,HV,text,1-s2.0-S0925838814030850-main.md,line 96; sample CoCrFeMnNi; HV
+29-002,HV,text,1-s2.0-S0925838814030850-main.md,line 316; sample CoCrFeMnNi; HV
+29-002,sy,table,1-s2.0-S0925838814030850-main.md,line 328; sample CoCrFeMnNi; sy
+29-002,eps,table,1-s2.0-S0925838814030850-main.md,line 328; sample CoCrFeMnNi; eps
+29-003,HV,table,1-s2.0-S0925838814030850-main.md,line 311; sample CoCrFeMnNiV0.25; HV
+29-003,HV,text,1-s2.0-S0925838814030850-main.md,line 96; sample CoCrFeMnNiV0.25; HV
+29-003,HV,text,1-s2.0-S0925838814030850-main.md,line 316; sample CoCrFeMnNiV0.25; HV
+29-004,HV,table,1-s2.0-S0925838814030850-main.md,line 311; sample CoCrFeMnNiV0.25; HV
+29-004,HV,text,1-s2.0-S0925838814030850-main.md,line 96; sample CoCrFeMnNiV0.25; HV
+29-004,HV,text,1-s2.0-S0925838814030850-main.md,line 316; sample CoCrFeMnNiV0.25; HV
+29-004,sy,table,1-s2.0-S0925838814030850-main.md,line 329; sample CoCrFeMnNiV0.25; sy
+29-004,eps,table,1-s2.0-S0925838814030850-main.md,line 329; sample CoCrFeMnNiV0.25; eps
+29-005,HV,table,1-s2.0-S0925838814030850-main.md,line 312; sample CoCrFeMnNiV0.5; HV
+29-005,HV,text,1-s2.0-S0925838814030850-main.md,line 96; sample CoCrFeMnNiV0.5; HV
+29-005,HV,text,1-s2.0-S0925838814030850-main.md,line 316; sample CoCrFeMnNiV0.5; HV
+29-006,HV,table,1-s2.0-S0925838814030850-main.md,line 312; sample CoCrFeMnNiV0.5; HV
+29-006,HV,text,1-s2.0-S0925838814030850-main.md,line 96; sample CoCrFeMnNiV0.5; HV
+29-006,HV,text,1-s2.0-S0925838814030850-main.md,line 316; sample CoCrFeMnNiV0.5; HV
+29-006,sy,table,1-s2.0-S0925838814030850-main.md,line 330; sample CoCrFeMnNiV0.5; sy
+29-006,eps,table,1-s2.0-S0925838814030850-main.md,line 330; sample CoCrFeMnNiV0.5; eps
+29-007,HV,table,1-s2.0-S0925838814030850-main.md,line 313; sample CoCrFeMnNiV0.75; HV
+29-007,HV,text,1-s2.0-S0925838814030850-main.md,line 96; sample CoCrFeMnNiV0.75; HV
+29-007,HV,text,1-s2.0-S0925838814030850-main.md,line 316; sample CoCrFeMnNiV0.75; HV
+29-008,HV,table,1-s2.0-S0925838814030850-main.md,line 313; sample CoCrFeMnNiV0.75; HV
+29-008,HV,text,1-s2.0-S0925838814030850-main.md,line 96; sample CoCrFeMnNiV0.75; HV
+29-008,HV,text,1-s2.0-S0925838814030850-main.md,line 316; sample CoCrFeMnNiV0.75; HV
+29-008,sy,table,1-s2.0-S0925838814030850-main.md,line 331; sample CoCrFeMnNiV0.75; sy
+29-008,smax,table,1-s2.0-S0925838814030850-main.md,line 331; sample CoCrFeMnNiV0.75; smax
+29-008,eps,table,1-s2.0-S0925838814030850-main.md,line 331; sample CoCrFeMnNiV0.75; eps
+29-009,HV,table,1-s2.0-S0925838814030850-main.md,line 314; sample CoCrFeMnNiV; HV
+29-009,HV,text,1-s2.0-S0925838814030850-main.md,line 96; sample CoCrFeMnNiV; HV
+29-009,HV,text,1-s2.0-S0925838814030850-main.md,line 316; sample CoCrFeMnNiV; HV
+29-010,HV,table,1-s2.0-S0925838814030850-main.md,line 314; sample CoCrFeMnNiV; HV
+29-010,HV,text,1-s2.0-S0925838814030850-main.md,line 96; sample CoCrFeMnNiV; HV
+29-010,HV,text,1-s2.0-S0925838814030850-main.md,line 316; sample CoCrFeMnNiV; HV
+29-010,sy,table,1-s2.0-S0925838814030850-main.md,line 332; sample CoCrFeMnNiV; sy
+29-010,smax,table,1-s2.0-S0925838814030850-main.md,line 332; sample CoCrFeMnNiV; smax
+29-010,eps,table,1-s2.0-S0925838814030850-main.md,line 332; sample CoCrFeMnNiV; eps
+29-011,HV,table,1-s2.0-S0925838814030850-main.md,line 310; sample CoCrFeMnNi; HV
+29-012,HV,table,1-s2.0-S0925838814030850-main.md,line 310; sample CoCrFeMnNi; HV
+29-013,HV,table,1-s2.0-S0925838814030850-main.md,line 311; sample CoCrFeMnNiV0.25; HV
+29-014,HV,table,1-s2.0-S0925838814030850-main.md,line 311; sample CoCrFeMnNiV0.25; HV
+29-015,HV,table,1-s2.0-S0925838814030850-main.md,line 312; sample CoCrFeMnNiV0.5; HV
+29-016,HV,table,1-s2.0-S0925838814030850-main.md,line 312; sample CoCrFeMnNiV0.5; HV
+29-017,HV,table,1-s2.0-S0925838814030850-main.md,line 313; sample CoCrFeMnNiV0.75; HV
+29-018,HV,table,1-s2.0-S0925838814030850-main.md,line 313; sample CoCrFeMnNiV0.75; HV
+29-019,HV,table,1-s2.0-S0925838814030850-main.md,line 314; sample CoCrFeMnNiV; HV
+29-020,HV,table,1-s2.0-S0925838814030850-main.md,line 314; sample CoCrFeMnNiV; HV
+30-001,HV,table,1-s2.0-S0921509310005769-main.md,line 89; sample Al0.3CrFe1.5MnNi0.5; HV
+30-001,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-002,HV,table,1-s2.0-S0921509310005769-main.md,line 89; sample Al0.3CrFe1.5MnNi0.5; HV
+30-002,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-003,HV,table,1-s2.0-S0921509310005769-main.md,line 89; sample Al0.3CrFe1.5MnNi0.5; HV
+30-003,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-004,HV,table,1-s2.0-S0921509310005769-main.md,line 89; sample Al0.3CrFe1.5MnNi0.5; HV
+30-004,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-005,HV,table,1-s2.0-S0921509310005769-main.md,line 89; sample Al0.3CrFe1.5MnNi0.5; HV
+30-005,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-006,HV,table,1-s2.0-S0921509310005769-main.md,line 89; sample Al0.3CrFe1.5MnNi0.5; HV
+30-006,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-007,HV,table,1-s2.0-S0921509310005769-main.md,line 89; sample Al0.3CrFe1.5MnNi0.5; HV
+30-007,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-008,HV,text,1-s2.0-S0921509310005769-main.md,line 98; sample Al0.3CrFe1.5MnNi0.5; HV
+30-008,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-009,HV,table,1-s2.0-S0921509310005769-main.md,line 90; sample Al0.5CrFe1.5MnNi0.5; HV
+30-009,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-010,HV,table,1-s2.0-S0921509310005769-main.md,line 90; sample Al0.5CrFe1.5MnNi0.5; HV
+30-010,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-011,HV,table,1-s2.0-S0921509310005769-main.md,line 90; sample Al0.5CrFe1.5MnNi0.5; HV
+30-011,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-012,HV,table,1-s2.0-S0921509310005769-main.md,line 90; sample Al0.5CrFe1.5MnNi0.5; HV
+30-012,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-013,HV,table,1-s2.0-S0921509310005769-main.md,line 90; sample Al0.5CrFe1.5MnNi0.5; HV
+30-013,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-014,HV,table,1-s2.0-S0921509310005769-main.md,line 90; sample Al0.5CrFe1.5MnNi0.5; HV
+30-014,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-015,HV,table,1-s2.0-S0921509310005769-main.md,line 90; sample Al0.5CrFe1.5MnNi0.5; HV
+30-015,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-016,HV,text,1-s2.0-S0921509310005769-main.md,line 98; sample Al0.5CrFe1.5MnNi0.5; HV
+30-016,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-017,HV,text,1-s2.0-S0921509310005769-main.md,line 98; sample Al0.5CrFe1.5MnNi0.5; HV
+30-017,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-018,HV,text,1-s2.0-S0921509310005769-main.md,line 98; sample Al0.5CrFe1.5MnNi0.5; HV
+30-018,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-019,HV,text,1-s2.0-S0921509310005769-main.md,line 167; sample Al0.5CrFe1.5MnNi0.5; HV
+30-022,HV,text,1-s2.0-S0921509310005769-main.md,line 98; sample Cr5Fe6Mn8; HV
+30-022,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Cr5Fe6Mn8; HV
+30-023,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 600 °C/2 h"
+30-023,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-024,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 600 °C/5 h"
+30-024,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-025,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 600 °C/10 h"
+30-025,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-026,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 600 °C/20 h"
+30-026,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-027,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 600 °C/50 h"
+30-027,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-028,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 700 °C/2 h"
+30-028,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-029,HV,text,1-s2.0-S0921509310005769-main.md,line 98; sample Al0.3CrFe1.5MnNi0.5; HV
+30-030,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 700 °C/10 h"
+30-030,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-031,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 700 °C/20 h"
+30-031,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-032,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 700 °C/50 h"
+30-032,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-033,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 700 °C/100 h"
+30-033,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-034,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 800 °C/2 h"
+30-034,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-035,HV,text,1-s2.0-S0921509310005769-main.md,line 98; sample Al0.3CrFe1.5MnNi0.5; HV
+30-036,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 800 °C/10 h"
+30-036,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-037,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 800 °C/20 h"
+30-037,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-038,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 800 °C/50 h"
+30-038,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-039,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 800 °C/100 h"
+30-039,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-040,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 900 °C/2 h"
+30-040,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-041,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 900 °C/5 h"
+30-041,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-042,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 900 °C/10 h"
+30-042,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-043,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 900 °C/20 h"
+30-043,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-044,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 900 °C/50 h"
+30-044,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-045,HV,line plot,_page_2_Figure_8.jpeg,"Al0.3CrFe1.5MnNi0.5 as-cast, aged 900 °C/100 h"
+30-045,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-046,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/2 h
+30-046,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-047,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/5 h
+30-047,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-048,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/10 h
+30-048,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-049,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/20 h
+30-049,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-050,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/50 h
+30-050,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-051,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/100 h
+30-051,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-052,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/2 h
+30-052,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-053,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/5 h
+30-053,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-054,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/10 h
+30-054,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-055,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/20 h
+30-055,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-056,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/50 h
+30-056,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-057,HV,line plot,_page_3_Figure_2.jpeg,Al0.3CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/100 h
+30-057,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.3CrFe1.5MnNi0.5; HV
+30-058,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 600 °C/2 h"
+30-058,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-059,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 600 °C/5 h"
+30-059,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-060,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 600 °C/10 h"
+30-060,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-061,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 600 °C/20 h"
+30-061,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-062,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 600 °C/50 h"
+30-062,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-063,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 700 °C/2 h"
+30-063,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-064,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 700 °C/5 h"
+30-064,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-065,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 700 °C/10 h"
+30-065,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-066,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 700 °C/20 h"
+30-066,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-067,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 700 °C/100 h"
+30-067,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-068,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 800 °C/2 h"
+30-068,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-069,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 800 °C/5 h"
+30-069,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-070,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 800 °C/10 h"
+30-070,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-071,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 800 °C/20 h"
+30-071,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-072,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 800 °C/100 h"
+30-072,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-073,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 900 °C/2 h"
+30-073,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-074,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 900 °C/5 h"
+30-074,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-075,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 900 °C/10 h"
+30-075,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-076,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 900 °C/20 h"
+30-076,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-077,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 900 °C/50 h"
+30-077,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-078,HV,line plot,_page_2_Figure_9.jpeg,"Al0.5CrFe1.5MnNi0.5 as-cast, aged 900 °C/100 h"
+30-078,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-079,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/2 h
+30-079,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-080,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/5 h
+30-080,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-081,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/10 h
+30-081,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-082,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/20 h
+30-082,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-083,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/50 h
+30-083,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-084,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 50% at 300 °C; aged 700 °C/100 h
+30-084,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-085,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/2 h
+30-085,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-086,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/5 h
+30-086,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-087,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/10 h
+30-087,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-088,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/20 h
+30-088,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-089,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/50 h
+30-089,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+30-090,HV,line plot,_page_3_Figure_3.jpeg,Al0.5CrFe1.5MnNi0.5 warm rolled 80% at 300 °C; aged 700 °C/100 h
+30-090,HV,text,1-s2.0-S0921509310005769-main.md,line 75; sample Al0.5CrFe1.5MnNi0.5; HV
+31-001,HV,table,1-s2.0-S0925838813008104-main.md,line 150; sample AlCrFeNi; HV
+31-001,HV,text,1-s2.0-S0925838813008104-main.md,line 39; sample AlCrFeNi; HV
+31-001,sy,table,1-s2.0-S0925838813008104-main.md,line 150; sample AlCrFeNi; sy
+31-001,smax,table,1-s2.0-S0925838813008104-main.md,line 150; sample AlCrFeNi; smax
+31-001,eps,table,1-s2.0-S0925838813008104-main.md,line 150; sample AlCrFeNi; eps
+31-002,HV,table,1-s2.0-S0925838813008104-main.md,line 151; sample AlCrFeNiMo0.2; HV
+31-002,HV,text,1-s2.0-S0925838813008104-main.md,line 39; sample AlCrFeNiMo0.2; HV
+31-002,sy,table,1-s2.0-S0925838813008104-main.md,line 151; sample AlCrFeNiMo0.2; sy
+31-002,smax,table,1-s2.0-S0925838813008104-main.md,line 151; sample AlCrFeNiMo0.2; smax
+31-002,eps,table,1-s2.0-S0925838813008104-main.md,line 151; sample AlCrFeNiMo0.2; eps
+31-003,HV,table,1-s2.0-S0925838813008104-main.md,line 152; sample AlCrFeNiMo0.5; HV
+31-003,HV,text,1-s2.0-S0925838813008104-main.md,line 39; sample AlCrFeNiMo0.5; HV
+31-003,sy,table,1-s2.0-S0925838813008104-main.md,line 152; sample AlCrFeNiMo0.5; sy
+31-003,smax,table,1-s2.0-S0925838813008104-main.md,line 152; sample AlCrFeNiMo0.5; smax
+31-003,eps,table,1-s2.0-S0925838813008104-main.md,line 152; sample AlCrFeNiMo0.5; eps
+31-004,HV,table,1-s2.0-S0925838813008104-main.md,line 153; sample AlCrFeNiMo0.8; HV
+31-004,HV,text,1-s2.0-S0925838813008104-main.md,line 39; sample AlCrFeNiMo0.8; HV
+31-004,sy,table,1-s2.0-S0925838813008104-main.md,line 153; sample AlCrFeNiMo0.8; sy
+31-004,smax,table,1-s2.0-S0925838813008104-main.md,line 153; sample AlCrFeNiMo0.8; smax
+31-004,eps,table,1-s2.0-S0925838813008104-main.md,line 153; sample AlCrFeNiMo0.8; eps
+31-005,HV,text,1-s2.0-S0925838813008104-main.md,line 122; sample AlCrFeNiMo1.0; HV
+31-005,HV,text,1-s2.0-S0925838813008104-main.md,line 39; sample AlCrFeNiMo1.0; HV
+33-001,HV,text,1-s2.0-S096697951000172X-main.md,line 102; sample Cu0.5CoCrFeNi; HV
+33-002,HV,line plot,_page_4_Figure_2.jpeg,"1050 °C/1 h, aged 350 °C/24 h"
+33-003,HV,line plot,_page_4_Figure_2.jpeg,"1050 °C/1 h, aged 500 °C/24 h"
+33-004,HV,line plot,_page_4_Figure_2.jpeg,"1050 °C/1 h, aged 650 °C/24 h"
+33-005,HV,line plot,_page_4_Figure_2.jpeg,"1050 °C/1 h, aged 800 °C/24 h"
+33-006,HV,line plot,_page_4_Figure_2.jpeg,"1050 °C/1 h, aged 950 °C/24 h"
+33-007,HV,line plot,_page_4_Figure_2.jpeg,"1050 °C/1 h, aged 1100 °C/24 h"
+33-008,HV,line plot,_page_4_Figure_2.jpeg,"1050 °C/1 h, aged 1250 °C/24 h"
+33-009,HV,line plot,_page_4_Figure_2.jpeg,"1050 °C/1 h, aged 1350 °C/24 h"
+35-001,sy,table,1-s2.0-S0966979506002457-main.md,line 73; sample CoCrCuFeNi; sy
+35-001,smax,table,1-s2.0-S0966979506002457-main.md,line 73; sample CoCrCuFeNi; smax
+35-001,eps,table,1-s2.0-S0966979506002457-main.md,line 73; sample CoCrCuFeNi; eps
+35-001,E,table,1-s2.0-S0966979506002457-main.md,line 73; sample CoCrCuFeNi; E
+35-002,sy,table,1-s2.0-S0966979506002457-main.md,line 74; sample CoCrCuFeNiTi0.5; sy
+35-002,smax,table,1-s2.0-S0966979506002457-main.md,line 74; sample CoCrCuFeNiTi0.5; smax
+35-002,eps,table,1-s2.0-S0966979506002457-main.md,line 74; sample CoCrCuFeNiTi0.5; eps
+35-002,E,table,1-s2.0-S0966979506002457-main.md,line 74; sample CoCrCuFeNiTi0.5; E
+35-003,sy,table,1-s2.0-S0966979506002457-main.md,line 75; sample CoCrCuFeNiTi0.8; sy
+35-003,smax,table,1-s2.0-S0966979506002457-main.md,line 75; sample CoCrCuFeNiTi0.8; smax
+35-003,eps,table,1-s2.0-S0966979506002457-main.md,line 75; sample CoCrCuFeNiTi0.8; eps
+35-003,E,table,1-s2.0-S0966979506002457-main.md,line 75; sample CoCrCuFeNiTi0.8; E
+35-004,sy,table,1-s2.0-S0966979506002457-main.md,line 76; sample CoCrCuFeNiTi; sy
+35-004,smax,table,1-s2.0-S0966979506002457-main.md,line 76; sample CoCrCuFeNiTi; smax
+35-004,eps,table,1-s2.0-S0966979506002457-main.md,line 76; sample CoCrCuFeNiTi; eps
+35-004,E,table,1-s2.0-S0966979506002457-main.md,line 76; sample CoCrCuFeNiTi; E
+37-001,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNi
+37-002,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNiTi0.2
+37-003,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNiTi0.4
+37-004,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNiTi0.6
+37-005,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNiTi0.8
+37-006,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNiTi1.0
+37-007,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNiTi1.2
+37-008,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNiTi1.4
+37-009,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNiTi1.6
+37-010,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNiTi1.8
+37-011,HV,line plot,_page_4_Figure_2.jpeg,Al0.5CoCrCuFeNiTi2.0
+38-001,HV,line plot,_page_5_Figure_4.jpeg,Al0.5CoCrCuFeNi
+38-002,HV,line plot,_page_5_Figure_4.jpeg,Al0.5CoCrCuFeNiV0.2
+38-003,HV,line plot,_page_5_Figure_4.jpeg,Al0.5CoCrCuFeNiV0.4
+38-004,HV,line plot,_page_5_Figure_4.jpeg,Al0.5CoCrCuFeNiV0.6
+38-005,HV,line plot,_page_5_Figure_4.jpeg,Al0.5CoCrCuFeNiV0.8
+38-006,HV,text,s11661-006-0081-3.md,line 125; sample Al0.5CoCrCuFeNiV1.0; HV
+38-007,HV,text,s11661-006-0081-3.md,line 125; sample Al0.5CoCrCuFeNiV1.2; HV
+38-008,HV,line plot,_page_5_Figure_4.jpeg,Al0.5CoCrCuFeNiV1.4
+38-009,HV,line plot,_page_5_Figure_4.jpeg,Al0.5CoCrCuFeNiV1.6
+38-010,HV,line plot,_page_5_Figure_4.jpeg,Al0.5CoCrCuFeNiV1.8
+38-011,HV,line plot,_page_5_Figure_4.jpeg,Al0.5CoCrCuFeNiV2.0
+38-012,HV,text,s11661-006-0081-3.md,line 125; sample Al0.5CoCrCuFeNiV0.2; HV
+38-013,HV,text,s11661-006-0081-3.md,line 125; sample Al0.5CoCrCuFeNiV1.0; HV
+38-014,HV,text,s11661-006-0081-3.md,line 125; sample Al0.5CoCrCuFeNiV2.0; HV
+39-001,HV,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAl; HV
+39-001,HV,text,1-s2.0-S092150931200963X-main.md,line 39; sample FeCoNiCuAl; HV
+39-001,smax,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAl; smax
+39-001,eps,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAl; eps
+39-002,HV,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlSi; HV
+39-002,HV,text,1-s2.0-S092150931200963X-main.md,line 39; sample FeCoNiCuAlSi; HV
+39-002,smax,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlSi; smax
+39-002,eps,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlSi; eps
+39-003,HV,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlTi; HV
+39-003,HV,text,1-s2.0-S092150931200963X-main.md,line 39; sample FeCoNiCuAlTi; HV
+39-003,smax,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlTi; smax
+39-003,eps,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlTi; eps
+39-004,HV,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlCr; HV
+39-004,HV,text,1-s2.0-S092150931200963X-main.md,line 39; sample FeCoNiCuAlCr; HV
+39-004,smax,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlCr; smax
+39-004,eps,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlCr; eps
+39-005,HV,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlZr; HV
+39-005,HV,text,1-s2.0-S092150931200963X-main.md,line 39; sample FeCoNiCuAlZr; HV
+39-005,smax,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlZr; smax
+39-005,eps,line plot,_page_3_Figure_6.jpeg,FeCoNiCuAlZr
+39-006,HV,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlNd; HV
+39-006,HV,text,1-s2.0-S092150931200963X-main.md,line 39; sample FeCoNiCuAlNd; HV
+39-006,smax,text,1-s2.0-S092150931200963X-main.md,line 92; sample FeCoNiCuAlNd; smax
+39-006,eps,line plot,_page_3_Figure_6.jpeg,FeCoNiCuAlNd
+40-001,sy,table,1-s2.0-S0921509308010198-main.md,line 132; sample AlCrFeCoNiCu; sy
+40-001,smax,table,1-s2.0-S0921509308010198-main.md,line 132; sample AlCrFeCoNiCu; smax
+40-001,eps,table,1-s2.0-S0921509308010198-main.md,line 132; sample AlCrFeCoNiCu; eps
+40-002,sy,table,1-s2.0-S0921509308010198-main.md,line 133; sample AlCrFeCoNiCuMn; sy
+40-002,smax,table,1-s2.0-S0921509308010198-main.md,line 133; sample AlCrFeCoNiCuMn; smax
+40-002,eps,table,1-s2.0-S0921509308010198-main.md,line 133; sample AlCrFeCoNiCuMn; eps
+40-003,sy,table,1-s2.0-S0921509308010198-main.md,line 134; sample AlCrFeCoNiCuTi; sy
+40-003,smax,table,1-s2.0-S0921509308010198-main.md,line 134; sample AlCrFeCoNiCuTi; smax
+40-003,eps,table,1-s2.0-S0921509308010198-main.md,line 134; sample AlCrFeCoNiCuTi; eps
+40-004,sy,table,1-s2.0-S0921509308010198-main.md,line 135; sample AlCrFeCoNiCuV; sy
+40-004,smax,table,1-s2.0-S0921509308010198-main.md,line 135; sample AlCrFeCoNiCuV; smax
+40-004,eps,table,1-s2.0-S0921509308010198-main.md,line 135; sample AlCrFeCoNiCuV; eps
+42-001,smax,table,1-s2.0-S0261306909005019-main.md,line 118; sample AlCoCrCuNiTi; smax
+42-001,eps,table,1-s2.0-S0261306909005019-main.md,line 118; sample AlCoCrCuNiTi; eps
+42-001,E,table,1-s2.0-S0261306909005019-main.md,line 118; sample AlCoCrCuNiTi; E
+42-001,E,text,1-s2.0-S0261306909005019-main.md,line 102; sample AlCoCrCuNiTi; E
+42-002,smax,table,1-s2.0-S0261306909005019-main.md,line 119; sample AlCoCrCuNiTiY0.5; smax
+42-002,eps,table,1-s2.0-S0261306909005019-main.md,line 119; sample AlCoCrCuNiTiY0.5; eps
+42-002,E,table,1-s2.0-S0261306909005019-main.md,line 119; sample AlCoCrCuNiTiY0.5; E
+42-002,E,text,1-s2.0-S0261306909005019-main.md,line 102; sample AlCoCrCuNiTiY0.5; E
+42-003,smax,table,1-s2.0-S0261306909005019-main.md,line 120; sample AlCoCrCuNiTiY0.8; smax
+42-003,eps,table,1-s2.0-S0261306909005019-main.md,line 120; sample AlCoCrCuNiTiY0.8; eps
+42-003,E,table,1-s2.0-S0261306909005019-main.md,line 120; sample AlCoCrCuNiTiY0.8; E
+42-003,E,text,1-s2.0-S0261306909005019-main.md,line 102; sample AlCoCrCuNiTiY0.8; E
+42-004,smax,table,1-s2.0-S0261306909005019-main.md,line 121; sample AlCoCrCuNiTiY; smax
+42-004,eps,table,1-s2.0-S0261306909005019-main.md,line 121; sample AlCoCrCuNiTiY; eps
+42-004,E,table,1-s2.0-S0261306909005019-main.md,line 121; sample AlCoCrCuNiTiY; E
+42-004,E,text,1-s2.0-S0261306909005019-main.md,line 102; sample AlCoCrCuNiTiY; E
+43-001,smax,scatter plot,_page_3_Figure_8.jpeg,FeCoCuNi
+43-001,eps,scatter plot,_page_3_Figure_8.jpeg,FeCoCuNi
+43-002,smax,scatter plot,_page_3_Figure_8.jpeg,FeCoCuNiSn0.02
+43-002,eps,scatter plot,_page_3_Figure_8.jpeg,FeCoCuNiSn0.02
+43-003,smax,scatter plot,_page_3_Figure_8.jpeg,FeCoCuNiSn0.04
+43-003,eps,scatter plot,_page_3_Figure_8.jpeg,FeCoCuNiSn0.04
+43-004,smax,scatter plot,_page_3_Figure_8.jpeg,FeCoCuNiSn0.05
+43-004,eps,text,1-s2.0-S0921509312004509-main.md,line 104; sample FeCoCuNiSn0.05; eps
+43-005,smax,text,1-s2.0-S0921509312004509-main.md,line 104; sample FeCoCuNiSn0.07; smax
+43-005,eps,scatter plot,_page_3_Figure_8.jpeg,FeCoCuNiSn0.07
+43-007,smax,scatter plot,_page_3_Figure_8.jpeg,FeCoCuNiSn0.1
+43-007,eps,scatter plot,_page_3_Figure_8.jpeg,FeCoCuNiSn0.1
+43-008,smax,text,1-s2.0-S0921509312004509-main.md,line 104; sample FeCoCuNiSn0.2; smax
+43-008,eps,text,1-s2.0-S0921509312004509-main.md,line 104; sample FeCoCuNiSn0.2; eps
+44-001,HV,line plot,_page_3_Figure_2.jpeg,FeMnNiCuCo
+44-001,HV,text,1-s2.0-S0261306912005584-main.md,line 54; sample FeMnNiCuCo; HV
+44-001,smax,line plot,_page_2_Figure_7.jpeg,FeMnNiCuCo
+44-001,eps,line plot,_page_3_Figure_2.jpeg,FeMnNiCuCo
+44-002,HV,text,1-s2.0-S0261306912005584-main.md,line 119; sample FeMnNiCuCoSn0.03; HV
+44-002,HV,text,1-s2.0-S0261306912005584-main.md,line 54; sample FeMnNiCuCoSn0.03; HV
+44-002,smax,line plot,_page_2_Figure_7.jpeg,FeMnNiCuCoSn0.03
+44-002,eps,text,1-s2.0-S0261306912005584-main.md,line 117; sample FeMnNiCuCoSn0.03; eps
+44-003,HV,line plot,_page_3_Figure_2.jpeg,FeMnNiCuCoSn0.05
+44-003,HV,text,1-s2.0-S0261306912005584-main.md,line 54; sample FeMnNiCuCoSn0.05; HV
+44-003,smax,text,1-s2.0-S0261306912005584-main.md,line 117; sample FeMnNiCuCoSn0.05; smax
+44-003,eps,line plot,_page_3_Figure_2.jpeg,FeMnNiCuCoSn0.05
+44-004,HV,line plot,_page_3_Figure_2.jpeg,FeMnNiCuCoSn0.08
+44-004,HV,text,1-s2.0-S0261306912005584-main.md,line 54; sample FeMnNiCuCoSn0.08; HV
+44-004,smax,line plot,_page_2_Figure_7.jpeg,FeMnNiCuCoSn0.08
+44-004,eps,line plot,_page_3_Figure_2.jpeg,FeMnNiCuCoSn0.08
+44-005,HV,line plot,_page_3_Figure_2.jpeg,FeMnNiCuCoSn0.1
+44-005,HV,text,1-s2.0-S0261306912005584-main.md,line 54; sample FeMnNiCuCoSn0.1; HV
+44-005,smax,line plot,_page_2_Figure_7.jpeg,FeMnNiCuCoSn0.1
+44-005,eps,line plot,_page_3_Figure_2.jpeg,FeMnNiCuCoSn0.1
+44-006,HV,line plot,_page_3_Figure_2.jpeg,FeMnNiCuCoSn0.2
+44-006,HV,text,1-s2.0-S0261306912005584-main.md,line 54; sample FeMnNiCuCoSn0.2; HV
+44-006,smax,text,1-s2.0-S0261306912005584-main.md,line 117; sample FeMnNiCuCoSn0.2; smax
+44-006,eps,text,1-s2.0-S0261306912005584-main.md,line 117; sample FeMnNiCuCoSn0.2; eps
+45-001,HV,line plot,_page_2_Figure_4.jpeg,AlCrFeCuNi0.6
+45-001,HV,text,1-s2.0-S0921509311013025-main.md,line 37; sample AlCrFeCuNi0.6; HV
+45-001,smax,line plot,_page_3_Figure_7.jpeg,AlCrFeCuNi0.6
+45-001,eps,line plot,_page_3_Figure_7.jpeg,AlCrFeCuNi0.6
+45-003,HV,line plot,_page_2_Figure_4.jpeg,AlCrFeCuNi0.8
+45-003,HV,text,1-s2.0-S0921509311013025-main.md,line 37; sample AlCrFeCuNi0.8; HV
+45-003,smax,line plot,_page_3_Figure_7.jpeg,AlCrFeCuNi0.8
+45-003,eps,line plot,_page_3_Figure_7.jpeg,AlCrFeCuNi0.8
+45-005,HV,line plot,_page_2_Figure_4.jpeg,AlCrFeCuNi1.0
+45-005,HV,text,1-s2.0-S0921509311013025-main.md,line 37; sample AlCrFeCuNi1.0; HV
+45-005,smax,line plot,_page_3_Figure_7.jpeg,AlCrFeCuNi1.0
+45-005,eps,line plot,_page_3_Figure_7.jpeg,AlCrFeCuNi1.0
+45-007,HV,line plot,_page_2_Figure_4.jpeg,AlCrFeCuNi1.2
+45-007,HV,text,1-s2.0-S0921509311013025-main.md,line 37; sample AlCrFeCuNi1.2; HV
+45-007,smax,line plot,_page_3_Figure_7.jpeg,AlCrFeCuNi1.2
+45-007,eps,line plot,_page_3_Figure_7.jpeg,AlCrFeCuNi1.2
+45-009,HV,line plot,_page_2_Figure_4.jpeg,AlCrFeCuNi1.4
+45-009,HV,text,1-s2.0-S0921509311013025-main.md,line 37; sample AlCrFeCuNi1.4; HV
+45-009,smax,line plot,_page_3_Figure_7.jpeg,AlCrFeCuNi1.4
+45-009,eps,line plot,_page_3_Figure_7.jpeg,AlCrFeCuNi1.4
+47-001,smax,text,1-s2.0-S0925838811004555-main.md,line 174; sample AlTiCrFeNiCu; smax
+47-001,eps,line plot,_page_3_Figure_4.jpeg,as-cast compression
+47-002,HV,line plot,_page_2_Figure_4.jpeg,500 °C treatment
+47-003,HV,line plot,_page_2_Figure_4.jpeg,720 °C treatment
+47-004,HV,line plot,_page_2_Figure_4.jpeg,800 °C treatment
+47-005,HV,line plot,_page_2_Figure_4.jpeg,950 °C treatment
+47-006,HV,line plot,_page_2_Figure_4.jpeg,1030 °C treatment
+47-007,HV,line plot,_page_2_Figure_4.jpeg,1070 °C treatment
+48-001,HV,table,1-s2.0-S0169433215017845-mainext.md,line 182; sample Al25Ti25Ni25Cu25; HV
+48-001,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al25Ti25Ni25Cu25; HV
+48-001,sy,table,1-s2.0-S0169433215017845-mainext.md,line 182; sample Al25Ti25Ni25Cu25; sy
+48-001,smax,table,1-s2.0-S0169433215017845-mainext.md,line 182; sample Al25Ti25Ni25Cu25; smax
+48-001,eps,table,1-s2.0-S0169433215017845-mainext.md,line 182; sample Al25Ti25Ni25Cu25; eps
+48-001,E,table,1-s2.0-S0169433215017845-mainext.md,line 182; sample Al25Ti25Ni25Cu25; E
+48-002,HV,table,1-s2.0-S0169433215017845-mainext.md,line 183; sample Al25Ti25Ni25Cu25; HV
+48-002,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al25Ti25Ni25Cu25; HV
+48-002,sy,table,1-s2.0-S0169433215017845-mainext.md,line 183; sample Al25Ti25Ni25Cu25; sy
+48-002,smax,table,1-s2.0-S0169433215017845-mainext.md,line 183; sample Al25Ti25Ni25Cu25; smax
+48-002,eps,table,1-s2.0-S0169433215017845-mainext.md,line 183; sample Al25Ti25Ni25Cu25; eps
+48-003,HV,table,1-s2.0-S0169433215017845-mainext.md,line 184; sample Al25Ti25Ni25Cu25; HV
+48-003,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al25Ti25Ni25Cu25; HV
+48-003,sy,table,1-s2.0-S0169433215017845-mainext.md,line 184; sample Al25Ti25Ni25Cu25; sy
+48-003,smax,table,1-s2.0-S0169433215017845-mainext.md,line 184; sample Al25Ti25Ni25Cu25; smax
+48-003,eps,table,1-s2.0-S0169433215017845-mainext.md,line 184; sample Al25Ti25Ni25Cu25; eps
+48-004,HV,table,1-s2.0-S0169433215017845-mainext.md,line 185; sample Al25Ti25Ni25Cu25; HV
+48-004,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al25Ti25Ni25Cu25; HV
+48-004,sy,table,1-s2.0-S0169433215017845-mainext.md,line 185; sample Al25Ti25Ni25Cu25; sy
+48-004,smax,table,1-s2.0-S0169433215017845-mainext.md,line 185; sample Al25Ti25Ni25Cu25; smax
+48-004,eps,table,1-s2.0-S0169433215017845-mainext.md,line 185; sample Al25Ti25Ni25Cu25; eps
+48-005,HV,table,1-s2.0-S0169433215017845-mainext.md,line 186; sample Al22.5Ti22.5Ni20Cu20Fe15; HV
+48-005,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al22.5Ti22.5Ni20Cu20Fe15; HV
+48-005,sy,table,1-s2.0-S0169433215017845-mainext.md,line 186; sample Al22.5Ti22.5Ni20Cu20Fe15; sy
+48-005,smax,table,1-s2.0-S0169433215017845-mainext.md,line 186; sample Al22.5Ti22.5Ni20Cu20Fe15; smax
+48-005,eps,table,1-s2.0-S0169433215017845-mainext.md,line 186; sample Al22.5Ti22.5Ni20Cu20Fe15; eps
+48-005,E,table,1-s2.0-S0169433215017845-mainext.md,line 186; sample Al22.5Ti22.5Ni20Cu20Fe15; E
+48-006,HV,table,1-s2.0-S0169433215017845-mainext.md,line 187; sample Al22.5Ti22.5Ni20Cu20Fe15; HV
+48-006,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al22.5Ti22.5Ni20Cu20Fe15; HV
+48-006,sy,table,1-s2.0-S0169433215017845-mainext.md,line 187; sample Al22.5Ti22.5Ni20Cu20Fe15; sy
+48-006,smax,table,1-s2.0-S0169433215017845-mainext.md,line 187; sample Al22.5Ti22.5Ni20Cu20Fe15; smax
+48-006,eps,table,1-s2.0-S0169433215017845-mainext.md,line 187; sample Al22.5Ti22.5Ni20Cu20Fe15; eps
+48-007,HV,table,1-s2.0-S0169433215017845-mainext.md,line 188; sample Al22.5Ti22.5Ni20Cu20Fe15; HV
+48-007,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al22.5Ti22.5Ni20Cu20Fe15; HV
+48-007,sy,table,1-s2.0-S0169433215017845-mainext.md,line 188; sample Al22.5Ti22.5Ni20Cu20Fe15; sy
+48-007,smax,table,1-s2.0-S0169433215017845-mainext.md,line 188; sample Al22.5Ti22.5Ni20Cu20Fe15; smax
+48-007,eps,table,1-s2.0-S0169433215017845-mainext.md,line 188; sample Al22.5Ti22.5Ni20Cu20Fe15; eps
+48-008,HV,table,1-s2.0-S0169433215017845-mainext.md,line 189; sample Al22.5Ti22.5Ni20Cu20Fe15; HV
+48-008,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al22.5Ti22.5Ni20Cu20Fe15; HV
+48-008,sy,table,1-s2.0-S0169433215017845-mainext.md,line 189; sample Al22.5Ti22.5Ni20Cu20Fe15; sy
+48-008,smax,table,1-s2.0-S0169433215017845-mainext.md,line 189; sample Al22.5Ti22.5Ni20Cu20Fe15; smax
+48-008,eps,table,1-s2.0-S0169433215017845-mainext.md,line 189; sample Al22.5Ti22.5Ni20Cu20Fe15; eps
+48-009,HV,table,1-s2.0-S0169433215017845-mainext.md,line 190; sample Al20Ti20Ni20Cu20Fe20; HV
+48-009,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al20Ti20Ni20Cu20Fe20; HV
+48-009,sy,table,1-s2.0-S0169433215017845-mainext.md,line 190; sample Al20Ti20Ni20Cu20Fe20; sy
+48-009,smax,table,1-s2.0-S0169433215017845-mainext.md,line 190; sample Al20Ti20Ni20Cu20Fe20; smax
+48-009,eps,table,1-s2.0-S0169433215017845-mainext.md,line 190; sample Al20Ti20Ni20Cu20Fe20; eps
+48-009,E,table,1-s2.0-S0169433215017845-mainext.md,line 190; sample Al20Ti20Ni20Cu20Fe20; E
+48-010,HV,table,1-s2.0-S0169433215017845-mainext.md,line 191; sample Al20Ti20Ni20Cu20Fe20; HV
+48-010,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al20Ti20Ni20Cu20Fe20; HV
+48-010,sy,table,1-s2.0-S0169433215017845-mainext.md,line 191; sample Al20Ti20Ni20Cu20Fe20; sy
+48-010,smax,table,1-s2.0-S0169433215017845-mainext.md,line 191; sample Al20Ti20Ni20Cu20Fe20; smax
+48-010,eps,table,1-s2.0-S0169433215017845-mainext.md,line 191; sample Al20Ti20Ni20Cu20Fe20; eps
+48-011,HV,table,1-s2.0-S0169433215017845-mainext.md,line 192; sample Al20Ti20Ni20Cu20Fe20; HV
+48-011,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al20Ti20Ni20Cu20Fe20; HV
+48-011,sy,table,1-s2.0-S0169433215017845-mainext.md,line 192; sample Al20Ti20Ni20Cu20Fe20; sy
+48-011,smax,table,1-s2.0-S0169433215017845-mainext.md,line 192; sample Al20Ti20Ni20Cu20Fe20; smax
+48-011,eps,table,1-s2.0-S0169433215017845-mainext.md,line 192; sample Al20Ti20Ni20Cu20Fe20; eps
+48-012,HV,table,1-s2.0-S0169433215017845-mainext.md,line 193; sample Al20Ti20Ni20Cu20Fe20; HV
+48-012,HV,text,1-s2.0-S0169433215017845-mainext.md,line 178; sample Al20Ti20Ni20Cu20Fe20; HV
+48-012,sy,table,1-s2.0-S0169433215017845-mainext.md,line 193; sample Al20Ti20Ni20Cu20Fe20; sy
+48-012,smax,table,1-s2.0-S0169433215017845-mainext.md,line 193; sample Al20Ti20Ni20Cu20Fe20; smax
+48-012,eps,table,1-s2.0-S0169433215017845-mainext.md,line 193; sample Al20Ti20Ni20Cu20Fe20; eps
+49-001,rho,table,s11837-014-1059-z.md,line 59; sample AlLiMgZnSn; rho
+49-001,sy,table,s11837-014-1059-z.md,line 109; sample AlLiMgZnSn; sy
+49-001,smax,table,s11837-014-1059-z.md,line 109; sample AlLiMgZnSn; smax
+49-001,eps,table,s11837-014-1059-z.md,line 109; sample AlLiMgZnSn; eps
+49-002,rho,table,s11837-014-1059-z.md,line 63; sample AlLi0.5MgZn0.5Sn0.2; rho
+49-002,smax,table,s11837-014-1059-z.md,line 110; sample AlLi0.5MgZn0.5Sn0.2; smax
+49-003,rho,table,s11837-014-1059-z.md,line 66; sample AlLi0.5MgZn0.5Cu0.2; rho
+49-004,rho,table,s11837-014-1059-z.md,line 69; sample AlLi0.5MgCu0.5Sn0.2; rho
+49-005,rho,table,s11837-014-1059-z.md,line 72; sample Al80Li5Mg5Zn5Sn5; rho
+49-005,sy,table,s11837-014-1059-z.md,line 112; sample Al80Li5Mg5Zn5Sn5; sy
+49-005,smax,table,s11837-014-1059-z.md,line 112; sample Al80Li5Mg5Zn5Sn5; smax
+49-005,eps,table,s11837-014-1059-z.md,line 112; sample Al80Li5Mg5Zn5Sn5; eps
+49-006,rho,table,s11837-014-1059-z.md,line 74; sample Al80Li5Mg5Zn5Cu5; rho
+49-006,sy,table,s11837-014-1059-z.md,line 111; sample Al80Li5Mg5Zn5Cu5; sy
+49-006,smax,table,s11837-014-1059-z.md,line 111; sample Al80Li5Mg5Zn5Cu5; smax
+49-006,eps,table,s11837-014-1059-z.md,line 111; sample Al80Li5Mg5Zn5Cu5; eps
+50-001,rho,text,file50.md,line 136; sample Al20Li20Mg10Sc20Ti30; rho
+50-001,HV,table,file50.md,line 116; sample Al20Li20Mg10Sc20Ti30; HV
+50-002,HV,table,file50.md,line 117; sample Al20Li20Mg10Sc20Ti30; HV
+50-003,HV,table,file50.md,line 118; sample Al20Li20Mg10Sc20Ti30; HV
+50-004,HV,table,file50.md,line 119; sample Al20Li20Mg10Sc20Ti30; HV
+50-005,HV,table,file50.md,line 120; sample Al20Li20Mg10Sc20Ti30; HV
+51-001,rho,table,1-s2.0-S0925838815309208-main.md,line 87; sample AlNbTiV; rho
+51-001,sy,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlNbTiV; sy
+51-001,smax,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlNbTiV; smax
+51-001,eps,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlNbTiV; eps
+51-005,rho,table,1-s2.0-S0925838815309208-main.md,line 88; sample AlCr0.5NbTiV; rho
+51-005,sy,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlCr0.5NbTiV; sy
+51-005,smax,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlCr0.5NbTiV; smax
+51-005,eps,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlCr0.5NbTiV; eps
+51-009,rho,table,1-s2.0-S0925838815309208-main.md,line 89; sample AlCrNbTiV; rho
+51-009,sy,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlCrNbTiV; sy
+51-009,smax,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlCrNbTiV; smax
+51-009,eps,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlCrNbTiV; eps
+51-013,rho,table,1-s2.0-S0925838815309208-main.md,line 90; sample AlCr1.5NbTiV; rho
+51-013,sy,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlCr1.5NbTiV; sy
+51-013,smax,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlCr1.5NbTiV; smax
+51-013,eps,table,1-s2.0-S0925838815309208-main.md,line 97; sample AlCr1.5NbTiV; eps
+52-001,rho,table,s11837-014-1066-0.md,line 58; sample AlMo0.5NbTa0.5TiZr; rho
+52-001,HV,table,s11837-014-1066-0.md,line 58; sample AlMo0.5NbTa0.5TiZr; HV
+52-001,sy,table,s11837-014-1066-0.md,line 177; sample AlMo0.5NbTa0.5TiZr; sy
+52-001,smax,table,s11837-014-1066-0.md,line 178; sample AlMo0.5NbTa0.5TiZr; smax
+52-001,eps,table,s11837-014-1066-0.md,line 179; sample AlMo0.5NbTa0.5TiZr; eps
+52-004,rho,table,s11837-014-1066-0.md,line 59; sample AlNb1.5Ta0.5Ti1.5Zr0.5; rho
+52-004,HV,table,s11837-014-1066-0.md,line 59; sample AlNb1.5Ta0.5Ti1.5Zr0.5; HV
+52-004,sy,table,s11837-014-1066-0.md,line 177; sample AlNb1.5Ta0.5Ti1.5Zr0.5; sy
+52-004,smax,table,s11837-014-1066-0.md,line 178; sample AlNb1.5Ta0.5Ti1.5Zr0.5; smax
+52-004,eps,table,s11837-014-1066-0.md,line 179; sample AlNb1.5Ta0.5Ti1.5Zr0.5; eps
+52-007,rho,table,s11837-014-1066-0.md,line 60; sample Al0.4Hf0.6NbTaTiZr; rho
+52-007,HV,table,s11837-014-1066-0.md,line 60; sample Al0.4Hf0.6NbTaTiZr; HV
+52-007,sy,table,s11837-014-1066-0.md,line 177; sample Al0.4Hf0.6NbTaTiZr; sy
+52-007,smax,table,s11837-014-1066-0.md,line 178; sample Al0.4Hf0.6NbTaTiZr; smax
+52-007,eps,table,s11837-014-1066-0.md,line 179; sample Al0.4Hf0.6NbTaTiZr; eps
+52-010,rho,table,s11837-014-1066-0.md,line 61; sample Al0.3NbTaTi1.4Zr1.3; rho
+52-010,HV,table,s11837-014-1066-0.md,line 61; sample Al0.3NbTaTi1.4Zr1.3; HV
+52-010,sy,table,s11837-014-1066-0.md,line 177; sample Al0.3NbTaTi1.4Zr1.3; sy
+52-010,smax,table,s11837-014-1066-0.md,line 178; sample Al0.3NbTaTi1.4Zr1.3; smax
+52-010,eps,table,s11837-014-1066-0.md,line 179; sample Al0.3NbTaTi1.4Zr1.3; eps
+52-013,rho,table,s11837-014-1066-0.md,line 62; sample Al0.3NbTa0.8Ti1.4V0.2Zr1.3; rho
+52-013,HV,table,s11837-014-1066-0.md,line 62; sample Al0.3NbTa0.8Ti1.4V0.2Zr1.3; HV
+52-013,sy,table,s11837-014-1066-0.md,line 177; sample Al0.3NbTa0.8Ti1.4V0.2Zr1.3; sy
+52-013,smax,table,s11837-014-1066-0.md,line 178; sample Al0.3NbTa0.8Ti1.4V0.2Zr1.3; smax
+52-013,eps,table,s11837-014-1066-0.md,line 179; sample Al0.3NbTa0.8Ti1.4V0.2Zr1.3; eps
+52-016,rho,table,s11837-014-1066-0.md,line 63; sample Al0.5NbTa0.8Ti1.5V0.2Zr; rho
+52-016,HV,table,s11837-014-1066-0.md,line 63; sample Al0.5NbTa0.8Ti1.5V0.2Zr; HV
+52-016,sy,table,s11837-014-1066-0.md,line 177; sample Al0.5NbTa0.8Ti1.5V0.2Zr; sy
+52-016,smax,table,s11837-014-1066-0.md,line 178; sample Al0.5NbTa0.8Ti1.5V0.2Zr; smax
+52-016,eps,table,s11837-014-1066-0.md,line 179; sample Al0.5NbTa0.8Ti1.5V0.2Zr; eps
+53-001,rho,table,1-s2.0-S0925838814027078-main.md,line 80; sample HfNbTaTiZr; rho
+53-001,HV,table,1-s2.0-S0925838814027078-main.md,line 80; sample HfNbTaTiZr; HV
+53-001,sy,table,1-s2.0-S0925838814027078-main.md,line 182; sample HfNbTaTiZr; sy
+53-001,eps,table,1-s2.0-S0925838814027078-main.md,line 182; sample HfNbTaTiZr; eps
+53-001,E,table,1-s2.0-S0925838814027078-main.md,line 182; sample HfNbTaTiZr; E
+53-002,rho,table,1-s2.0-S0925838814027078-main.md,line 81; sample Al0.3HfNbTaTiZr; rho
+53-002,HV,table,1-s2.0-S0925838814027078-main.md,line 81; sample Al0.3HfNbTaTiZr; HV
+53-002,sy,table,1-s2.0-S0925838814027078-main.md,line 183; sample Al0.3HfNbTaTiZr; sy
+53-002,eps,table,1-s2.0-S0925838814027078-main.md,line 183; sample Al0.3HfNbTaTiZr; eps
+53-002,E,table,1-s2.0-S0925838814027078-main.md,line 183; sample Al0.3HfNbTaTiZr; E
+53-003,rho,table,1-s2.0-S0925838814027078-main.md,line 82; sample Al0.5HfNbTaTiZr; rho
+53-003,HV,table,1-s2.0-S0925838814027078-main.md,line 82; sample Al0.5HfNbTaTiZr; HV
+53-003,sy,table,1-s2.0-S0925838814027078-main.md,line 184; sample Al0.5HfNbTaTiZr; sy
+53-003,eps,table,1-s2.0-S0925838814027078-main.md,line 184; sample Al0.5HfNbTaTiZr; eps
+53-003,E,table,1-s2.0-S0925838814027078-main.md,line 184; sample Al0.5HfNbTaTiZr; E
+53-004,rho,table,1-s2.0-S0925838814027078-main.md,line 83; sample Al0.75HfNbTaTiZr; rho
+53-004,HV,table,1-s2.0-S0925838814027078-main.md,line 83; sample Al0.75HfNbTaTiZr; HV
+53-004,sy,table,1-s2.0-S0925838814027078-main.md,line 185; sample Al0.75HfNbTaTiZr; sy
+53-004,smax,line plot,_page_4_Figure_9.jpeg,Al0.75HfNbTaTiZr
+53-004,eps,table,1-s2.0-S0925838814027078-main.md,line 185; sample Al0.75HfNbTaTiZr; eps
+53-004,E,table,1-s2.0-S0925838814027078-main.md,line 185; sample Al0.75HfNbTaTiZr; E
+53-005,rho,table,1-s2.0-S0925838814027078-main.md,line 84; sample Al1.0HfNbTaTiZr; rho
+53-005,HV,table,1-s2.0-S0925838814027078-main.md,line 84; sample Al1.0HfNbTaTiZr; HV
+53-005,sy,table,1-s2.0-S0925838814027078-main.md,line 186; sample Al1.0HfNbTaTiZr; sy
+53-005,smax,line plot,_page_4_Figure_9.jpeg,Al1.0HfNbTaTiZr
+53-005,eps,table,1-s2.0-S0925838814027078-main.md,line 186; sample Al1.0HfNbTaTiZr; eps
+53-005,E,table,1-s2.0-S0925838814027078-main.md,line 186; sample Al1.0HfNbTaTiZr; E
+54-001,HV,table,entropy-16-00870.md,line 113; sample NbTiMoV; HV
+54-001,sy,table,entropy-16-00870.md,line 111; sample NbTiMoV; sy
+54-001,smax,line plot,_page_6_Figure_5.jpeg,NbTiMoV
+54-001,eps,table,entropy-16-00870.md,line 112; sample NbTiMoV; eps
+54-002,HV,table,entropy-16-00870.md,line 113; sample Al0.25NbTiMoV; HV
+54-002,sy,table,entropy-16-00870.md,line 111; sample Al0.25NbTiMoV; sy
+54-002,smax,line plot,_page_6_Figure_5.jpeg,Al0.25NbTiMoV
+54-002,eps,table,entropy-16-00870.md,line 112; sample Al0.25NbTiMoV; eps
+54-003,HV,table,entropy-16-00870.md,line 113; sample Al0.5NbTiMoV; HV
+54-003,sy,table,entropy-16-00870.md,line 111; sample Al0.5NbTiMoV; sy
+54-003,smax,line plot,_page_6_Figure_5.jpeg,Al0.5NbTiMoV
+54-003,eps,table,entropy-16-00870.md,line 112; sample Al0.5NbTiMoV; eps
+54-004,HV,table,entropy-16-00870.md,line 113; sample Al0.75NbTiMoV; HV
+54-004,sy,table,entropy-16-00870.md,line 111; sample Al0.75NbTiMoV; sy
+54-004,smax,line plot,_page_6_Figure_5.jpeg,Al0.75NbTiMoV
+54-004,eps,table,entropy-16-00870.md,line 112; sample Al0.75NbTiMoV; eps
+54-005,HV,table,entropy-16-00870.md,line 113; sample Al1NbTiMoV; HV
+54-005,sy,table,entropy-16-00870.md,line 111; sample Al1NbTiMoV; sy
+54-005,smax,line plot,_page_6_Figure_5.jpeg,Al1NbTiMoV
+54-005,eps,table,entropy-16-00870.md,line 112; sample Al1NbTiMoV; eps
+54-006,HV,table,entropy-16-00870.md,line 113; sample Al1.5NbTiMoV; HV
+54-006,sy,table,entropy-16-00870.md,line 111; sample Al1.5NbTiMoV; sy
+54-006,smax,line plot,_page_6_Figure_5.jpeg,Al1.5NbTiMoV
+54-006,eps,table,entropy-16-00870.md,line 112; sample Al1.5NbTiMoV; eps
+54-007,smax,line plot,_page_7_Figure_3.jpeg,NbTiMoV -2
+54-007,eps,line plot,_page_7_Figure_3.jpeg,NbTiMoV -2
+54-008,smax,line plot,_page_7_Figure_3.jpeg,NbTiMoV -3
+54-008,eps,line plot,_page_7_Figure_3.jpeg,NbTiMoV -3
+54-009,smax,line plot,_page_7_Figure_3.jpeg,NbTiMoV -5
+54-009,eps,line plot,_page_7_Figure_3.jpeg,NbTiMoV -5
+55-001,sy,text,1-s2.0-S1877705812015706-main.md,line 98; sample NbTiVTa; sy
+55-001,eps,text,1-s2.0-S1877705812015706-main.md,line 115; sample NbTiVTa; eps
+55-001,E,line plot,_page_4_Figure_4.jpeg,NbTiVTa
+55-002,sy,text,1-s2.0-S1877705812015706-main.md,line 98; sample NbTiVTaAl0.25; sy
+55-002,eps,text,1-s2.0-S1877705812015706-main.md,line 115; sample NbTiVTaAl0.25; eps
+55-002,E,line plot,_page_4_Figure_4.jpeg,NbTiVTaAl0.25
+55-003,sy,text,1-s2.0-S1877705812015706-main.md,line 98; sample NbTiVTaAl0.5; sy
+55-003,eps,text,1-s2.0-S1877705812015706-main.md,line 115; sample NbTiVTaAl0.5; eps
+55-003,E,line plot,_page_4_Figure_4.jpeg,NbTiVTaAl0.5
+55-004,sy,text,1-s2.0-S1877705812015706-main.md,line 98; sample NbTiVTaAl1.0; sy
+55-004,eps,text,1-s2.0-S1877705812015706-main.md,line 115; sample NbTiVTaAl1.0; eps
+55-004,E,line plot,_page_4_Figure_4.jpeg,NbTiVTaAl1.0
+56-001,HV,text,1-s2.0-S0167577X1402165X-main.md,line 67; sample AlNbTiV; HV
+56-002,rho,text,1-s2.0-S0167577X1402165X-main.md,line 67; sample AlNbTiV; rho
+56-002,HV,text,1-s2.0-S0167577X1402165X-main.md,line 67; sample AlNbTiV; HV
+56-002,sy,table,1-s2.0-S0167577X1402165X-main.md,line 81; sample AlNbTiV; sy
+56-002,smax,table,1-s2.0-S0167577X1402165X-main.md,line 81; sample AlNbTiV; smax
+56-002,eps,table,1-s2.0-S0167577X1402165X-main.md,line 81; sample AlNbTiV; eps
+57-001,HV,table,1-s2.0-S0263436814001516-main.md,line 146; sample Ti20Zr20Hf20Nb20V20; HV
+57-001,sy,table,1-s2.0-S0263436814001516-main.md,line 146; sample Ti20Zr20Hf20Nb20V20; sy
+57-001,smax,table,1-s2.0-S0263436814001516-main.md,line 146; sample Ti20Zr20Hf20Nb20V20; smax
+57-001,eps,table,1-s2.0-S0263436814001516-main.md,line 146; sample Ti20Zr20Hf20Nb20V20; eps
+57-001,E,table,1-s2.0-S0263436814001516-main.md,line 146; sample Ti20Zr20Hf20Nb20V20; E
+57-002,HV,table,1-s2.0-S0263436814001516-main.md,line 147; sample Ti20Zr20Hf20Nb20V20; HV
+57-002,sy,table,1-s2.0-S0263436814001516-main.md,line 147; sample Ti20Zr20Hf20Nb20V20; sy
+57-002,smax,table,1-s2.0-S0263436814001516-main.md,line 147; sample Ti20Zr20Hf20Nb20V20; smax
+57-002,eps,table,1-s2.0-S0263436814001516-main.md,line 147; sample Ti20Zr20Hf20Nb20V20; eps
+57-003,HV,table,1-s2.0-S0263436814001516-main.md,line 148; sample Ti20Zr20Hf20Nb20V20; HV
+57-003,sy,table,1-s2.0-S0263436814001516-main.md,line 148; sample Ti20Zr20Hf20Nb20V20; sy
+57-003,smax,table,1-s2.0-S0263436814001516-main.md,line 148; sample Ti20Zr20Hf20Nb20V20; smax
+57-003,eps,table,1-s2.0-S0263436814001516-main.md,line 148; sample Ti20Zr20Hf20Nb20V20; eps
+57-004,HV,table,1-s2.0-S0263436814001516-main.md,line 149; sample Ti20Zr20Hf20Nb20V20; HV
+57-004,sy,table,1-s2.0-S0263436814001516-main.md,line 149; sample Ti20Zr20Hf20Nb20V20; sy
+57-004,smax,table,1-s2.0-S0263436814001516-main.md,line 149; sample Ti20Zr20Hf20Nb20V20; smax
+57-004,eps,table,1-s2.0-S0263436814001516-main.md,line 149; sample Ti20Zr20Hf20Nb20V20; eps
+57-005,HV,table,1-s2.0-S0263436814001516-main.md,line 150; sample Ti20Zr20Hf20Nb20V20; HV
+57-005,sy,table,1-s2.0-S0263436814001516-main.md,line 150; sample Ti20Zr20Hf20Nb20V20; sy
+57-005,smax,table,1-s2.0-S0263436814001516-main.md,line 150; sample Ti20Zr20Hf20Nb20V20; smax
+57-005,eps,table,1-s2.0-S0263436814001516-main.md,line 150; sample Ti20Zr20Hf20Nb20V20; eps
+57-006,HV,table,1-s2.0-S0263436814001516-main.md,line 151; sample Ti20Zr20Hf20Nb20Cr20; HV
+57-006,sy,table,1-s2.0-S0263436814001516-main.md,line 151; sample Ti20Zr20Hf20Nb20Cr20; sy
+57-006,smax,table,1-s2.0-S0263436814001516-main.md,line 151; sample Ti20Zr20Hf20Nb20Cr20; smax
+57-006,eps,table,1-s2.0-S0263436814001516-main.md,line 151; sample Ti20Zr20Hf20Nb20Cr20; eps
+57-006,E,table,1-s2.0-S0263436814001516-main.md,line 151; sample Ti20Zr20Hf20Nb20Cr20; E
+57-007,HV,table,1-s2.0-S0263436814001516-main.md,line 152; sample Ti20Zr20Hf20Nb20Cr20; HV
+57-007,sy,table,1-s2.0-S0263436814001516-main.md,line 152; sample Ti20Zr20Hf20Nb20Cr20; sy
+57-007,smax,table,1-s2.0-S0263436814001516-main.md,line 152; sample Ti20Zr20Hf20Nb20Cr20; smax
+57-007,eps,table,1-s2.0-S0263436814001516-main.md,line 152; sample Ti20Zr20Hf20Nb20Cr20; eps
+57-008,HV,table,1-s2.0-S0263436814001516-main.md,line 153; sample Ti20Zr20Hf20Nb20Cr20; HV
+57-008,sy,table,1-s2.0-S0263436814001516-main.md,line 153; sample Ti20Zr20Hf20Nb20Cr20; sy
+57-008,smax,table,1-s2.0-S0263436814001516-main.md,line 153; sample Ti20Zr20Hf20Nb20Cr20; smax
+57-008,eps,table,1-s2.0-S0263436814001516-main.md,line 153; sample Ti20Zr20Hf20Nb20Cr20; eps
+57-009,HV,table,1-s2.0-S0263436814001516-main.md,line 154; sample Ti20Zr20Hf20Nb20Cr20; HV
+57-009,sy,table,1-s2.0-S0263436814001516-main.md,line 154; sample Ti20Zr20Hf20Nb20Cr20; sy
+57-009,smax,table,1-s2.0-S0263436814001516-main.md,line 154; sample Ti20Zr20Hf20Nb20Cr20; smax
+57-009,eps,table,1-s2.0-S0263436814001516-main.md,line 154; sample Ti20Zr20Hf20Nb20Cr20; eps
+57-010,HV,table,1-s2.0-S0263436814001516-main.md,line 155; sample Ti20Zr20Hf20Nb20Cr20; HV
+57-010,sy,table,1-s2.0-S0263436814001516-main.md,line 155; sample Ti20Zr20Hf20Nb20Cr20; sy
+57-010,smax,table,1-s2.0-S0263436814001516-main.md,line 155; sample Ti20Zr20Hf20Nb20Cr20; smax
+57-010,eps,table,1-s2.0-S0263436814001516-main.md,line 155; sample Ti20Zr20Hf20Nb20Cr20; eps
+58-001,rho,text,1-s2.0-S0921509311009932-main.md,line 147; sample NbCrMo0.5Ta0.5TiZr; rho
+58-002,rho,text,1-s2.0-S0921509311009932-main.md,line 35; sample NbCrMo0.5Ta0.5TiZr; rho
+58-002,HV,text,1-s2.0-S0921509311009932-main.md,line 162; sample NbCrMo0.5Ta0.5TiZr; HV
+58-002,HV,text,1-s2.0-S0921509311009932-main.md,line 70; sample NbCrMo0.5Ta0.5TiZr; HV
+58-002,sy,table,1-s2.0-S0921509311009932-main.md,line 158; sample NbCrMo0.5Ta0.5TiZr; sy
+58-002,smax,table,1-s2.0-S0921509311009932-main.md,line 158; sample NbCrMo0.5Ta0.5TiZr; smax
+58-002,eps,table,1-s2.0-S0921509311009932-main.md,line 158; sample NbCrMo0.5Ta0.5TiZr; eps
+59-001,rho,table,1-s2.0-S0921509312016966-main.md,line 56; sample NbTiVZr; rho
+59-001,HV,table,1-s2.0-S0921509312016966-main.md,line 108; sample NbTiVZr; HV
+59-001,sy,table,1-s2.0-S0921509312016966-main.md,line 79; sample NbTiVZr; sy
+59-001,eps,table,1-s2.0-S0921509312016966-main.md,line 82; sample NbTiVZr; eps
+59-001,E,text,1-s2.0-S0921509312016966-main.md,line 96; sample NbTiVZr; E
+59-005,HV,table,1-s2.0-S0921509312016966-main.md,line 109; sample NbTiVZr; HV
+59-006,rho,table,1-s2.0-S0921509312016966-main.md,line 57; sample NbTiV2Zr; rho
+59-006,HV,table,1-s2.0-S0921509312016966-main.md,line 108; sample NbTiV2Zr; HV
+59-006,sy,table,1-s2.0-S0921509312016966-main.md,line 79; sample NbTiV2Zr; sy
+59-006,eps,table,1-s2.0-S0921509312016966-main.md,line 82; sample NbTiV2Zr; eps
+59-006,E,text,1-s2.0-S0921509312016966-main.md,line 96; sample NbTiV2Zr; E
+59-010,HV,table,1-s2.0-S0921509312016966-main.md,line 109; sample NbTiV2Zr; HV
+59-011,rho,table,1-s2.0-S0921509312016966-main.md,line 58; sample CrNbTiZr; rho
+59-011,HV,table,1-s2.0-S0921509312016966-main.md,line 108; sample CrNbTiZr; HV
+59-011,sy,table,1-s2.0-S0921509312016966-main.md,line 79; sample CrNbTiZr; sy
+59-011,smax,text,1-s2.0-S0921509312016966-main.md,line 96; sample CrNbTiZr; smax
+59-011,eps,table,1-s2.0-S0921509312016966-main.md,line 82; sample CrNbTiZr; eps
+59-011,E,text,1-s2.0-S0921509312016966-main.md,line 96; sample CrNbTiZr; E
+59-015,HV,table,1-s2.0-S0921509312016966-main.md,line 109; sample CrNbTiZr; HV
+59-016,rho,table,1-s2.0-S0921509312016966-main.md,line 59; sample CrNbTiVZr; rho
+59-016,HV,table,1-s2.0-S0921509312016966-main.md,line 108; sample CrNbTiVZr; HV
+59-016,sy,table,1-s2.0-S0921509312016966-main.md,line 79; sample CrNbTiVZr; sy
+59-016,smax,text,1-s2.0-S0921509312016966-main.md,line 96; sample CrNbTiVZr; smax
+59-016,eps,table,1-s2.0-S0921509312016966-main.md,line 82; sample CrNbTiVZr; eps
+59-016,E,text,1-s2.0-S0921509312016966-main.md,line 96; sample CrNbTiVZr; E
+59-020,HV,table,1-s2.0-S0921509312016966-main.md,line 109; sample CrNbTiVZr; HV
+60-001,HV,table,1-s2.0-S0263436814001516-main.md,line 146; sample Ti20Zr20Hf20Nb20V20; HV
+60-001,sy,table,1-s2.0-S0263436814001516-main.md,line 146; sample Ti20Zr20Hf20Nb20V20; sy
+60-001,smax,table,1-s2.0-S0263436814001516-main.md,line 146; sample Ti20Zr20Hf20Nb20V20; smax
+60-001,eps,table,1-s2.0-S0263436814001516-main.md,line 146; sample Ti20Zr20Hf20Nb20V20; eps
+60-001,E,table,1-s2.0-S0263436814001516-main.md,line 146; sample Ti20Zr20Hf20Nb20V20; E
+60-002,HV,table,1-s2.0-S0263436814001516-main.md,line 147; sample Ti20Zr20Hf20Nb20V20; HV
+60-002,sy,table,1-s2.0-S0263436814001516-main.md,line 147; sample Ti20Zr20Hf20Nb20V20; sy
+60-002,smax,table,1-s2.0-S0263436814001516-main.md,line 147; sample Ti20Zr20Hf20Nb20V20; smax
+60-002,eps,table,1-s2.0-S0263436814001516-main.md,line 147; sample Ti20Zr20Hf20Nb20V20; eps
+60-003,HV,table,1-s2.0-S0263436814001516-main.md,line 148; sample Ti20Zr20Hf20Nb20V20; HV
+60-003,sy,table,1-s2.0-S0263436814001516-main.md,line 148; sample Ti20Zr20Hf20Nb20V20; sy
+60-003,smax,table,1-s2.0-S0263436814001516-main.md,line 148; sample Ti20Zr20Hf20Nb20V20; smax
+60-003,eps,table,1-s2.0-S0263436814001516-main.md,line 148; sample Ti20Zr20Hf20Nb20V20; eps
+60-004,HV,table,1-s2.0-S0263436814001516-main.md,line 149; sample Ti20Zr20Hf20Nb20V20; HV
+60-004,sy,table,1-s2.0-S0263436814001516-main.md,line 149; sample Ti20Zr20Hf20Nb20V20; sy
+60-004,smax,table,1-s2.0-S0263436814001516-main.md,line 149; sample Ti20Zr20Hf20Nb20V20; smax
+60-004,eps,table,1-s2.0-S0263436814001516-main.md,line 149; sample Ti20Zr20Hf20Nb20V20; eps
+60-005,HV,table,1-s2.0-S0263436814001516-main.md,line 150; sample Ti20Zr20Hf20Nb20V20; HV
+60-005,sy,table,1-s2.0-S0263436814001516-main.md,line 150; sample Ti20Zr20Hf20Nb20V20; sy
+60-005,smax,table,1-s2.0-S0263436814001516-main.md,line 150; sample Ti20Zr20Hf20Nb20V20; smax
+60-005,eps,table,1-s2.0-S0263436814001516-main.md,line 150; sample Ti20Zr20Hf20Nb20V20; eps
+60-006,HV,table,1-s2.0-S0263436814001516-main.md,line 151; sample Ti20Zr20Hf20Nb20Cr20; HV
+60-006,sy,table,1-s2.0-S0263436814001516-main.md,line 151; sample Ti20Zr20Hf20Nb20Cr20; sy
+60-006,smax,table,1-s2.0-S0263436814001516-main.md,line 151; sample Ti20Zr20Hf20Nb20Cr20; smax
+60-006,eps,table,1-s2.0-S0263436814001516-main.md,line 151; sample Ti20Zr20Hf20Nb20Cr20; eps
+60-006,E,table,1-s2.0-S0263436814001516-main.md,line 151; sample Ti20Zr20Hf20Nb20Cr20; E
+60-007,HV,table,1-s2.0-S0263436814001516-main.md,line 152; sample Ti20Zr20Hf20Nb20Cr20; HV
+60-007,sy,table,1-s2.0-S0263436814001516-main.md,line 152; sample Ti20Zr20Hf20Nb20Cr20; sy
+60-007,smax,table,1-s2.0-S0263436814001516-main.md,line 152; sample Ti20Zr20Hf20Nb20Cr20; smax
+60-007,eps,table,1-s2.0-S0263436814001516-main.md,line 152; sample Ti20Zr20Hf20Nb20Cr20; eps
+60-008,HV,table,1-s2.0-S0263436814001516-main.md,line 153; sample Ti20Zr20Hf20Nb20Cr20; HV
+60-008,sy,table,1-s2.0-S0263436814001516-main.md,line 153; sample Ti20Zr20Hf20Nb20Cr20; sy
+60-008,smax,table,1-s2.0-S0263436814001516-main.md,line 153; sample Ti20Zr20Hf20Nb20Cr20; smax
+60-008,eps,table,1-s2.0-S0263436814001516-main.md,line 153; sample Ti20Zr20Hf20Nb20Cr20; eps
+60-009,HV,table,1-s2.0-S0263436814001516-main.md,line 154; sample Ti20Zr20Hf20Nb20Cr20; HV
+60-009,sy,table,1-s2.0-S0263436814001516-main.md,line 154; sample Ti20Zr20Hf20Nb20Cr20; sy
+60-009,smax,table,1-s2.0-S0263436814001516-main.md,line 154; sample Ti20Zr20Hf20Nb20Cr20; smax
+60-009,eps,table,1-s2.0-S0263436814001516-main.md,line 154; sample Ti20Zr20Hf20Nb20Cr20; eps
+60-010,HV,table,1-s2.0-S0263436814001516-main.md,line 155; sample Ti20Zr20Hf20Nb20Cr20; HV
+60-010,sy,table,1-s2.0-S0263436814001516-main.md,line 155; sample Ti20Zr20Hf20Nb20Cr20; sy
+60-010,smax,table,1-s2.0-S0263436814001516-main.md,line 155; sample Ti20Zr20Hf20Nb20Cr20; smax
+60-010,eps,table,1-s2.0-S0263436814001516-main.md,line 155; sample Ti20Zr20Hf20Nb20Cr20; eps
+61-002,sy,text,1-s2.0-S0966979515300728-main.md,line 80; sample Mo0.5NbHf0.5ZrTiC0.1; sy
+61-002,smax,text,1-s2.0-S0966979515300728-main.md,line 80; sample Mo0.5NbHf0.5ZrTiC0.1; smax
+61-002,eps,text,1-s2.0-S0966979515300728-main.md,line 90; sample Mo0.5NbHf0.5ZrTiC0.1; eps
+61-003,sy,text,1-s2.0-S0966979515300728-main.md,line 90; sample Mo0.5NbHf0.5ZrTiC0.3; sy
+61-003,smax,text,1-s2.0-S0966979515300728-main.md,line 90; sample Mo0.5NbHf0.5ZrTiC0.3; smax
+61-003,eps,text,1-s2.0-S0966979515300728-main.md,line 90; sample Mo0.5NbHf0.5ZrTiC0.3; eps
+62-001,rho,table,1-s2.0-S0167577X16304669-main.md,line 86; sample HfNbTaTiZr; rho
+62-001,HV,table,1-s2.0-S0167577X16304669-main.md,line 87; sample HfNbTaTiZr; HV
+62-001,sy,table,1-s2.0-S0167577X16304669-main.md,line 121; sample HfNbTaTiZr; sy
+62-001,eps,table,1-s2.0-S0167577X16304669-main.md,line 122; sample HfNbTaTiZr; eps
+62-001,eps,text,1-s2.0-S0167577X16304669-main.md,line 60; sample HfNbTaTiZr; eps
+62-001,E,table,1-s2.0-S0167577X16304669-main.md,line 123; sample HfNbTaTiZr; E
+62-002,rho,table,1-s2.0-S0167577X16304669-main.md,line 86; sample HfMo0.25NbTaTiZr; rho
+62-002,HV,table,1-s2.0-S0167577X16304669-main.md,line 87; sample HfMo0.25NbTaTiZr; HV
+62-002,sy,table,1-s2.0-S0167577X16304669-main.md,line 121; sample HfMo0.25NbTaTiZr; sy
+62-002,eps,table,1-s2.0-S0167577X16304669-main.md,line 122; sample HfMo0.25NbTaTiZr; eps
+62-002,eps,text,1-s2.0-S0167577X16304669-main.md,line 60; sample HfMo0.25NbTaTiZr; eps
+62-002,E,table,1-s2.0-S0167577X16304669-main.md,line 123; sample HfMo0.25NbTaTiZr; E
+62-003,rho,table,1-s2.0-S0167577X16304669-main.md,line 86; sample HfMo0.5NbTaTiZr; rho
+62-003,HV,table,1-s2.0-S0167577X16304669-main.md,line 87; sample HfMo0.5NbTaTiZr; HV
+62-003,sy,table,1-s2.0-S0167577X16304669-main.md,line 121; sample HfMo0.5NbTaTiZr; sy
+62-003,eps,table,1-s2.0-S0167577X16304669-main.md,line 122; sample HfMo0.5NbTaTiZr; eps
+62-003,eps,text,1-s2.0-S0167577X16304669-main.md,line 60; sample HfMo0.5NbTaTiZr; eps
+62-003,E,table,1-s2.0-S0167577X16304669-main.md,line 123; sample HfMo0.5NbTaTiZr; E
+62-004,rho,table,1-s2.0-S0167577X16304669-main.md,line 86; sample HfMo0.75NbTaTiZr; rho
+62-004,HV,table,1-s2.0-S0167577X16304669-main.md,line 87; sample HfMo0.75NbTaTiZr; HV
+62-004,sy,table,1-s2.0-S0167577X16304669-main.md,line 121; sample HfMo0.75NbTaTiZr; sy
+62-004,eps,table,1-s2.0-S0167577X16304669-main.md,line 122; sample HfMo0.75NbTaTiZr; eps
+62-004,eps,text,1-s2.0-S0167577X16304669-main.md,line 60; sample HfMo0.75NbTaTiZr; eps
+62-004,E,table,1-s2.0-S0167577X16304669-main.md,line 123; sample HfMo0.75NbTaTiZr; E
+62-005,rho,table,1-s2.0-S0167577X16304669-main.md,line 86; sample HfMo1NbTaTiZr; rho
+62-005,HV,table,1-s2.0-S0167577X16304669-main.md,line 87; sample HfMo1NbTaTiZr; HV
+62-005,sy,table,1-s2.0-S0167577X16304669-main.md,line 121; sample HfMo1NbTaTiZr; sy
+62-005,smax,line plot,_page_3_Figure_2.jpeg,HfMo1NbTaTiZr
+62-005,eps,table,1-s2.0-S0167577X16304669-main.md,line 122; sample HfMo1NbTaTiZr; eps
+62-005,eps,text,1-s2.0-S0167577X16304669-main.md,line 60; sample HfMo1NbTaTiZr; eps
+62-005,E,table,1-s2.0-S0167577X16304669-main.md,line 123; sample HfMo1NbTaTiZr; E
+63-001,rho,table,1-s2.0-S0966979515000643-main.md,line 88; sample HfMoTaTiZr; rho
+63-001,HV,table,1-s2.0-S0966979515000643-main.md,line 90; sample HfMoTaTiZr; HV
+63-001,sy,table,1-s2.0-S0966979515000643-main.md,line 128; sample HfMoTaTiZr; sy
+63-001,smax,line plot,_page_3_Figure_2.jpeg,HfMoTaTiZr 25
+63-001,eps,table,1-s2.0-S0966979515000643-main.md,line 128; sample HfMoTaTiZr; eps
+63-005,rho,table,1-s2.0-S0966979515000643-main.md,line 88; sample HfMoNbTaTiZr; rho
+63-005,HV,table,1-s2.0-S0966979515000643-main.md,line 90; sample HfMoNbTaTiZr; HV
+63-005,sy,table,1-s2.0-S0966979515000643-main.md,line 128; sample HfMoNbTaTiZr; sy
+63-005,smax,line plot,_page_3_Figure_2.jpeg,HfMoNbTaTiZr 25
+63-005,eps,table,1-s2.0-S0966979515000643-main.md,line 128; sample HfMoNbTaTiZr; eps
+64-001,sy,table,1-s2.0-S0261306915002575-main.md,line 107; sample MoNbHfZrTi; sy
+64-001,smax,table,1-s2.0-S0261306915002575-main.md,line 106; sample MoNbHfZrTi; smax
+64-001,eps,table,1-s2.0-S0261306915002575-main.md,line 108; sample MoNbHfZrTi; eps
+64-002,sy,table,1-s2.0-S0261306915002575-main.md,line 107; sample MoNbHfZrTi; sy
+64-002,smax,table,1-s2.0-S0261306915002575-main.md,line 106; sample MoNbHfZrTi; smax
+64-002,eps,table,1-s2.0-S0261306915002575-main.md,line 108; sample MoNbHfZrTi; eps
+65-001,rho,text,1-s2.0-S0167577X16304141-main.md,line 87; sample HfNbTiVSi0.5; rho
+65-001,HV,text,1-s2.0-S0167577X16304141-main.md,line 87; sample HfNbTiVSi0.5; HV
+65-001,sy,text,1-s2.0-S0167577X16304141-main.md,line 89; sample HfNbTiVSi0.5; sy
+65-001,smax,text,1-s2.0-S0167577X16304141-main.md,line 89; sample HfNbTiVSi0.5; smax
+65-001,eps,text,1-s2.0-S0167577X16304141-main.md,line 89; sample HfNbTiVSi0.5; eps
+65-004,HV,text,1-s2.0-S0167577X16304141-main.md,line 87; sample HfNbTiVSi0.5; HV
+65-005,HV,text,1-s2.0-S0167577X16304141-main.md,line 87; sample HfNbTiVSi0.5; HV
+66-001,rho,text,MSF.849.76.md,line 98; sample HfNbSi0.5TiVZr; rho
+66-001,HV,table,MSF.849.76.md,line 96; sample HfNbSi0.5TiVZr; HV
+66-001,sy,table,MSF.849.76.md,line 115; sample HfNbSi0.5TiVZr; sy
+66-001,smax,table,MSF.849.76.md,line 115; sample HfNbSi0.5TiVZr; smax
+66-001,eps,table,MSF.849.76.md,line 115; sample HfNbSi0.5TiVZr; eps
+66-004,HV,table,MSF.849.76.md,line 96; sample HfNbSi0.5TiVZr; HV
+66-004,sy,table,MSF.849.76.md,line 118; sample HfNbSi0.5TiVZr; sy
+66-004,smax,table,MSF.849.76.md,line 118; sample HfNbSi0.5TiVZr; smax
+66-004,eps,table,MSF.849.76.md,line 118; sample HfNbSi0.5TiVZr; eps
+67-001,HV,text,1-s2.0-S1359645416300179-main.md,line 185; sample TaNbHfZr; HV
+67-001,sy,text,1-s2.0-S1359645416300179-main.md,line 185; sample TaNbHfZr; sy
+67-001,smax,line plot,_page_8_Figure_2.jpeg,as-cast
+67-001,eps,text,1-s2.0-S1359645416300179-main.md,line 185; sample TaNbHfZr; eps
+67-002,HV,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/0.25 d
+67-002,sy,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/0.25 d
+67-002,smax,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/0.25 d
+67-002,eps,text,1-s2.0-S1359645416300179-main.md,line 187; sample TaNbHfZr; eps
+67-003,HV,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/0.5 d
+67-004,HV,text,1-s2.0-S1359645416300179-main.md,line 185; sample TaNbHfZr; HV
+67-004,sy,text,1-s2.0-S1359645416300179-main.md,line 185; sample TaNbHfZr; sy
+67-004,smax,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/1 d
+67-004,eps,text,1-s2.0-S1359645416300179-main.md,line 185; sample TaNbHfZr; eps
+67-005,HV,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/2 d
+67-006,HV,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/4 d
+67-006,sy,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/4 d
+67-006,smax,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/4 d
+67-006,eps,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/4 d
+67-007,HV,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/8 d
+67-007,sy,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/8 d
+67-007,smax,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/8 d
+67-007,eps,line plot,_page_8_Figure_2.jpeg,annealed 1800 °C/8 d
+68-001,rho,text,164902_1_online.md,line 109; sample Hf0.5Nb0.5Ta0.5Ti1.5Zr; rho
+68-001,HV,text,164902_1_online.md,line 75; sample Hf0.5Nb0.5Ta0.5Ti1.5Zr; HV
+68-001,sy,text,164902_1_online.md,line 95; sample Hf0.5Nb0.5Ta0.5Ti1.5Zr; sy
+68-001,smax,text,164902_1_online.md,line 95; sample Hf0.5Nb0.5Ta0.5Ti1.5Zr; smax
+68-001,eps,text,164902_1_online.md,line 95; sample Hf0.5Nb0.5Ta0.5Ti1.5Zr; eps
+69-001,sy,table,s10853-012-6260-2.md,line 60; sample Ta20Nb20Hf20Zr20Ti20; sy
+69-001,eps,text,s10853-012-6260-2.md,line 7; sample Ta20Nb20Hf20Zr20Ti20; eps
+70-001,rho,text,1-s2.0-S0925838811005536-main.md,line 63; sample Ta20Nb20Hf20Zr20Ti20; rho
+70-001,HV,text,1-s2.0-S0925838811005536-main.md,line 63; sample Ta20Nb20Hf20Zr20Ti20; HV
+70-001,HV,text,1-s2.0-S0925838811005536-main.md,line 57; sample Ta20Nb20Hf20Zr20Ti20; HV
+70-001,sy,text,1-s2.0-S0925838811005536-main.md,line 65; sample Ta20Nb20Hf20Zr20Ti20; sy
+70-001,eps,text,1-s2.0-S0925838811005536-main.md,line 23; sample Ta20Nb20Hf20Zr20Ti20; eps
+72-001,HV,table,entropy-18-00189-v2.md,line 70; sample MoNbTaV; HV
+72-001,HV,text,entropy-18-00189-v2.md,line 43; sample MoNbTaV; HV
+72-001,sy,table,entropy-18-00189-v2.md,line 71; sample MoNbTaV; sy
+72-001,smax,text,entropy-18-00189-v2.md,line 133; sample MoNbTaV; smax
+72-001,eps,text,entropy-18-00189-v2.md,line 272; sample MoNbTaV; eps
+73-001,sy,table,1-s2.0-S0966979511000185-main.md,line 73; sample Nb25Mo25Ta25W25; sy
+73-001,smax,table,1-s2.0-S0966979511000185-main.md,line 73; sample Nb25Mo25Ta25W25; smax
+73-001,eps,text,1-s2.0-S0966979511000185-main.md,line 65; sample Nb25Mo25Ta25W25; eps
+73-001,E,text,1-s2.0-S0966979511000185-main.md,line 65; sample Nb25Mo25Ta25W25; E
+73-009,sy,table,1-s2.0-S0966979511000185-main.md,line 95; sample V20Nb20Mo20Ta20W20; sy
+73-009,smax,table,1-s2.0-S0966979511000185-main.md,line 95; sample V20Nb20Mo20Ta20W20; smax
+73-009,eps,table,1-s2.0-S0966979511000185-main.md,line 95; sample V20Nb20Mo20Ta20W20; eps
+73-009,E,text,1-s2.0-S0966979511000185-main.md,line 85; sample V20Nb20Mo20Ta20W20; E
+74-001,rho,table,74.md,line 191; sample TiZrNbV; rho
+74-001,sy,table,74.md,line 191; sample TiZrNbV; sy
+74-001,eps,table,74.md,line 191; sample TiZrNbV; eps
+74-002,rho,table,74.md,line 192; sample TiZrNbVMo0.3; rho
+74-002,sy,table,74.md,line 192; sample TiZrNbVMo0.3; sy
+74-002,smax,line plot,_page_6_Figure_9.jpeg,TiZrNbVMo0.3
+74-002,eps,table,74.md,line 192; sample TiZrNbVMo0.3; eps
+74-003,rho,table,74.md,line 193; sample TiZrNbVMo0.5; rho
+74-003,sy,table,74.md,line 193; sample TiZrNbVMo0.5; sy
+74-003,smax,line plot,_page_6_Figure_9.jpeg,TiZrNbVMo0.5
+74-003,eps,table,74.md,line 193; sample TiZrNbVMo0.5; eps
+74-004,rho,table,74.md,line 194; sample TiZrNbVMo0.7; rho
+74-004,sy,table,74.md,line 194; sample TiZrNbVMo0.7; sy
+74-004,eps,table,74.md,line 194; sample TiZrNbVMo0.7; eps
+74-005,rho,table,74.md,line 195; sample TiZrNbVMo1.0; rho
+74-005,sy,table,74.md,line 195; sample TiZrNbVMo1.0; sy
+74-005,smax,line plot,_page_6_Figure_9.jpeg,TiZrNbVMo1.0
+74-005,eps,table,74.md,line 195; sample TiZrNbVMo1.0; eps
+74-006,rho,table,74.md,line 196; sample TiZrNbVMo1.3; rho
+74-006,sy,table,74.md,line 196; sample TiZrNbVMo1.3; sy
+74-006,smax,line plot,_page_6_Figure_9.jpeg,TiZrNbVMo1.3
+74-006,eps,table,74.md,line 196; sample TiZrNbVMo1.3; eps
+74-007,rho,table,74.md,line 197; sample TiZrNbVMo1.5; rho
+74-007,sy,table,74.md,line 197; sample TiZrNbVMo1.5; sy
+74-007,eps,table,74.md,line 197; sample TiZrNbVMo1.5; eps
+74-008,rho,table,74.md,line 198; sample TiZrNbVMo1.7; rho
+74-008,sy,table,74.md,line 198; sample TiZrNbVMo1.7; sy
+74-008,eps,table,74.md,line 198; sample TiZrNbVMo1.7; eps
+74-009,rho,table,74.md,line 199; sample TiZrNbVMo2.0; rho
+74-009,sy,table,74.md,line 199; sample TiZrNbVMo2.0; sy
+74-009,eps,table,74.md,line 199; sample TiZrNbVMo2.0; eps
+74-010,rho,table,74.md,line 200; sample TiZrNbV0.3; rho
+74-010,sy,table,74.md,line 200; sample TiZrNbV0.3; sy
+74-010,eps,table,74.md,line 200; sample TiZrNbV0.3; eps
+74-011,rho,table,74.md,line 201; sample TiZrNbV0.3Mo0.1; rho
+74-011,sy,table,74.md,line 201; sample TiZrNbV0.3Mo0.1; sy
+74-011,eps,table,74.md,line 201; sample TiZrNbV0.3Mo0.1; eps
+74-012,rho,table,74.md,line 202; sample TiZrNbV0.3Mo0.3; rho
+74-012,sy,table,74.md,line 202; sample TiZrNbV0.3Mo0.3; sy
+74-012,eps,text,74.md,line 25; sample TiZrNbV0.3Mo0.3; eps
+74-013,rho,table,74.md,line 203; sample TiZrNbV0.3Mo0.5; rho
+74-013,sy,table,74.md,line 203; sample TiZrNbV0.3Mo0.5; sy
+74-013,eps,table,74.md,line 203; sample TiZrNbV0.3Mo0.5; eps
+74-014,rho,table,74.md,line 204; sample TiZrNbV0.3Mo0.7; rho
+74-014,sy,table,74.md,line 204; sample TiZrNbV0.3Mo0.7; sy
+74-014,eps,table,74.md,line 204; sample TiZrNbV0.3Mo0.7; eps
+74-015,rho,table,74.md,line 205; sample TiZrNbV0.3Mo1.0; rho
+74-015,sy,table,74.md,line 205; sample TiZrNbV0.3Mo1.0; sy
+74-015,eps,table,74.md,line 205; sample TiZrNbV0.3Mo1.0; eps
+74-016,rho,table,74.md,line 206; sample TiZrNbV0.3Mo1.3; rho
+74-016,sy,table,74.md,line 206; sample TiZrNbV0.3Mo1.3; sy
+74-016,eps,table,74.md,line 206; sample TiZrNbV0.3Mo1.3; eps
+74-017,rho,table,74.md,line 207; sample TiZrNbV0.3Mo1.5; rho
+74-017,sy,table,74.md,line 207; sample TiZrNbV0.3Mo1.5; sy
+74-017,eps,table,74.md,line 207; sample TiZrNbV0.3Mo1.5; eps
+74-018,eps,line plot,_page_7_Figure_7.jpeg,TiZrNbMo0.3V0.3
+74-019,smax,line plot,_page_7_Figure_7.jpeg,TiZrNbMo0.7V0.3
+74-019,eps,line plot,_page_7_Figure_7.jpeg,TiZrNbMo0.7V0.3
+75-001,sy,line plot,_page_4_Figure_2.jpeg,TiZrNbMo
+75-001,smax,line plot,_page_4_Figure_2.jpeg,TiZrNbMo
+75-001,eps,line plot,_page_4_Figure_2.jpeg,TiZrNbMo
+75-002,sy,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV0.25
+75-002,smax,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV0.25
+75-002,eps,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV0.25
+75-003,sy,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV0.5
+75-003,smax,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV0.5
+75-003,eps,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV0.5
+75-004,sy,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV0.75
+75-004,smax,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV0.75
+75-004,eps,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV0.75
+75-005,sy,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV1
+75-005,smax,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV1
+75-005,eps,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV1
+75-006,sy,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV1.5
+75-006,smax,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV1.5
+75-006,eps,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV1.5
+75-007,sy,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV2
+75-007,smax,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV2
+75-007,eps,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV2
+75-008,sy,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV3
+75-008,smax,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV3
+75-008,eps,line plot,_page_4_Figure_2.jpeg,TiZrNbMoV3
+75-013,smax,line plot,_page_6_Figure_9.jpeg,as-cast
+75-013,eps,line plot,_page_6_Figure_9.jpeg,as-cast
+75-014,smax,line plot,_page_6_Figure_9.jpeg,Bridgman solidification at 200 μm/s
+75-014,eps,line plot,_page_6_Figure_9.jpeg,Bridgman solidification at 200 μm/s
+75-015,smax,line plot,_page_6_Figure_9.jpeg,Bridgman solidification at 600 μm/s
+75-015,eps,line plot,_page_6_Figure_9.jpeg,Bridgman solidification at 600 μm/s
+75-016,smax,line plot,_page_6_Figure_9.jpeg,Bridgman solidification at 1000 μm/s
+75-016,eps,line plot,_page_6_Figure_9.jpeg,Bridgman solidification at 1000 μm/s
+75-017,smax,line plot,_page_6_Figure_9.jpeg,Bridgman solidification at 1800 μm/s
+75-017,eps,text,s11837-012-0366-5.md,line 112; sample CoCrFeNiAl; eps
+76-001,HV,table,1-s2.0-S0921509316308772-main.md,line 128; sample NbTaTiV; HV
+76-001,HV,text,1-s2.0-S0921509316308772-main.md,line 53; sample NbTaTiV; HV
+76-001,sy,table,1-s2.0-S0921509316308772-main.md,line 129; sample NbTaTiV; sy
+76-001,eps,text,1-s2.0-S0921509316308772-main.md,line 108; sample NbTaTiV; eps
+76-002,HV,table,1-s2.0-S0921509316308772-main.md,line 128; sample NbTaVW; HV
+76-002,HV,text,1-s2.0-S0921509316308772-main.md,line 53; sample NbTaVW; HV
+76-002,sy,table,1-s2.0-S0921509316308772-main.md,line 129; sample NbTaVW; sy
+76-002,smax,line plot,_page_5_Figure_7.jpeg,NbTaVW
+76-002,eps,text,1-s2.0-S0921509316308772-main.md,line 108; sample NbTaVW; eps
+76-003,HV,table,1-s2.0-S0921509316308772-main.md,line 128; sample NbTaTiVW; HV
+76-003,HV,text,1-s2.0-S0921509316308772-main.md,line 53; sample NbTaTiVW; HV
+76-003,sy,table,1-s2.0-S0921509316308772-main.md,line 129; sample NbTaTiVW; sy
+76-003,smax,line plot,_page_5_Figure_7.jpeg,NbTaTiVW
+76-003,eps,text,1-s2.0-S0921509316308772-main.md,line 108; sample NbTaTiVW; eps
+77-001,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 1, CoFeNiV"
+77-001,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNiV; HV
+77-001,sy,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNiV; sy
+77-001,eps,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNiV; eps
+77-002,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 2, CoFeNiVMo0.2"
+77-002,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNiVMo0.2; HV
+77-002,sy,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNiVMo0.2; sy
+77-002,eps,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNiVMo0.2; eps
+77-003,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 3, CoFeNiVMo0.4"
+77-003,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNiVMo0.4; HV
+77-003,smax,line plot,_page_4_Figure_9.jpeg,CoFeNiVMo0.4
+77-003,eps,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNiVMo0.4; eps
+77-004,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 4, CoFeNiVMo0.6"
+77-004,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNiVMo0.6; HV
+77-004,smax,line plot,_page_4_Figure_9.jpeg,CoFeNiVMo0.6
+77-004,eps,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNiVMo0.6; eps
+77-005,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 5, CoFeNiVMo0.8"
+77-005,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNiVMo0.8; HV
+77-005,smax,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNiVMo0.8; smax
+77-005,eps,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNiVMo0.8; eps
+77-006,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 6, CoFeNiVMo"
+77-006,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNiVMo; HV
+77-006,smax,line plot,_page_4_Figure_9.jpeg,CoFeNiVMo
+77-006,eps,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNiVMo; eps
+77-007,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 7, CoFeNi1.2VMo"
+77-007,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNi1.2VMo; HV
+77-007,smax,line plot,_page_4_Figure_10.jpeg,CoFeNi1.2VMo
+77-007,eps,line plot,_page_4_Figure_10.jpeg,CoFeNi1.2VMo
+77-008,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 8, CoFeNi1.4VMo"
+77-008,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNi1.4VMo; HV
+77-008,smax,line plot,_page_4_Figure_10.jpeg,CoFeNi1.4VMo
+77-008,eps,line plot,_page_4_Figure_10.jpeg,CoFeNi1.4VMo
+77-009,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 9, CoFeNi1.6VMo"
+77-009,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNi1.6VMo; HV
+77-009,smax,line plot,_page_4_Figure_10.jpeg,CoFeNi1.6VMo
+77-009,eps,line plot,_page_4_Figure_10.jpeg,CoFeNi1.6VMo
+77-010,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 10, CoFeNi1.8VMo"
+77-010,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNi1.8VMo; HV
+77-010,smax,line plot,_page_4_Figure_10.jpeg,CoFeNi1.8VMo
+77-010,eps,line plot,_page_4_Figure_10.jpeg,CoFeNi1.8VMo
+77-011,HV,table,_page_4_Figure_4.jpeg,"Fig. 5 inset, row 11, CoFeNi2VMo"
+77-011,HV,text,1-s2.0-S092583881530582X-main.md,line 58; sample CoFeNi2VMo; HV
+77-011,sy,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNi2VMo; sy
+77-011,smax,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNi2VMo; smax
+77-011,eps,text,1-s2.0-S092583881530582X-main.md,line 106; sample CoFeNi2VMo; eps
+79-001,sy,text,1-s2.0-S0925838815306836-main.md,line 171; sample CuMnNi; sy
+79-001,eps,text,1-s2.0-S0925838815306836-main.md,line 171; sample CuMnNi; eps
+79-002,HV,table,1-s2.0-S0925838815306836-main.md,line 97; sample [CuMnNi]95Al5; HV
+79-003,HV,table,1-s2.0-S0925838815306836-main.md,line 97; sample [CuMnNi]95Al5; HV
+79-003,sy,table,1-s2.0-S0925838815306836-main.md,line 97; sample [CuMnNi]95Al5; sy
+79-003,eps,table,1-s2.0-S0925838815306836-main.md,line 97; sample [CuMnNi]95Al5; eps
+79-004,HV,table,1-s2.0-S0925838815306836-main.md,line 98; sample [CuMnNi]90Al10; HV
+79-005,HV,table,1-s2.0-S0925838815306836-main.md,line 98; sample [CuMnNi]90Al10; HV
+79-005,sy,table,1-s2.0-S0925838815306836-main.md,line 98; sample [CuMnNi]90Al10; sy
+79-005,smax,line plot,_page_6_Figure_9.jpeg,[CuMnNi]90Al10
+79-005,eps,table,1-s2.0-S0925838815306836-main.md,line 98; sample [CuMnNi]90Al10; eps
+79-006,HV,table,1-s2.0-S0925838815306836-main.md,line 99; sample [CuMnNi]80Al20; HV
+79-007,HV,table,1-s2.0-S0925838815306836-main.md,line 99; sample [CuMnNi]80Al20; HV
+79-008,HV,table,1-s2.0-S0925838815306836-main.md,line 100; sample [CuMnNi]75Al25; HV
+79-009,HV,table,1-s2.0-S0925838815306836-main.md,line 100; sample [CuMnNi]75Al25; HV
+79-010,HV,table,1-s2.0-S0925838815306836-main.md,line 101; sample [CuMnNi]70Al30; HV
+79-011,HV,table,1-s2.0-S0925838815306836-main.md,line 101; sample [CuMnNi]70Al30; HV
+79-012,HV,table,1-s2.0-S0925838815306836-main.md,line 102; sample [CuMnNi]60Al40; HV
+79-013,HV,table,1-s2.0-S0925838815306836-main.md,line 102; sample [CuMnNi]60Al40; HV
+79-014,HV,table,1-s2.0-S0925838815306836-main.md,line 111; sample [CuMnNi]95Sn5; HV
+79-015,HV,table,1-s2.0-S0925838815306836-main.md,line 111; sample [CuMnNi]95Sn5; HV
+79-015,sy,table,1-s2.0-S0925838815306836-main.md,line 111; sample [CuMnNi]95Sn5; sy
+79-015,eps,table,1-s2.0-S0925838815306836-main.md,line 111; sample [CuMnNi]95Sn5; eps
+79-016,HV,table,1-s2.0-S0925838815306836-main.md,line 112; sample [CuMnNi]90Sn10; HV
+79-017,HV,table,1-s2.0-S0925838815306836-main.md,line 112; sample [CuMnNi]90Sn10; HV
+79-017,sy,table,1-s2.0-S0925838815306836-main.md,line 112; sample [CuMnNi]90Sn10; sy
+79-017,smax,line plot,_page_8_Figure_2.jpeg,[CuMnNi]90Sn10
+79-017,eps,table,1-s2.0-S0925838815306836-main.md,line 112; sample [CuMnNi]90Sn10; eps
+79-018,HV,table,1-s2.0-S0925838815306836-main.md,line 112; sample [CuMnNi]80Sn20; HV
+79-019,HV,table,1-s2.0-S0925838815306836-main.md,line 112; sample [CuMnNi]80Sn20; HV
+79-020,HV,table,1-s2.0-S0925838815306836-main.md,line 113; sample [CuMnNi]75Sn25; HV
+79-021,HV,table,1-s2.0-S0925838815306836-main.md,line 113; sample [CuMnNi]75Sn25; HV
+79-022,HV,table,1-s2.0-S0925838815306836-main.md,line 120; sample [CuMnNi]80Zn20; HV
+79-023,HV,table,1-s2.0-S0925838815306836-main.md,line 120; sample [CuMnNi]80Zn20; HV
+79-023,sy,table,1-s2.0-S0925838815306836-main.md,line 120; sample [CuMnNi]80Zn20; sy
+79-023,eps,table,1-s2.0-S0925838815306836-main.md,line 120; sample [CuMnNi]80Zn20; eps
+79-024,HV,table,1-s2.0-S0925838815306836-main.md,line 121; sample [CuMnNi]75Zn25; HV
+79-025,HV,table,1-s2.0-S0925838815306836-main.md,line 121; sample [CuMnNi]75Zn25; HV
+79-025,sy,table,1-s2.0-S0925838815306836-main.md,line 121; sample [CuMnNi]75Zn25; sy
+79-025,eps,table,1-s2.0-S0925838815306836-main.md,line 121; sample [CuMnNi]75Zn25; eps
+79-026,HV,table,1-s2.0-S0925838815306836-main.md,line 122; sample [CuMnNi]65Zn35; HV
+79-027,HV,table,1-s2.0-S0925838815306836-main.md,line 122; sample [CuMnNi]65Zn35; HV
+79-028,HV,table,1-s2.0-S0925838815306836-main.md,line 123; sample [CuMnNi]60Zn40; HV
+79-029,HV,table,1-s2.0-S0925838815306836-main.md,line 123; sample [CuMnNi]60Zn40; HV
+79-030,HV,table,1-s2.0-S0925838815306836-main.md,line 134; sample [CuMnNi]90Al5Sn5; HV
+79-031,HV,table,1-s2.0-S0925838815306836-main.md,line 134; sample [CuMnNi]90Al5Sn5; HV
+79-032,HV,table,1-s2.0-S0925838815306836-main.md,line 135; sample [CuMnNi]75Al5Zn20; HV
+79-033,HV,table,1-s2.0-S0925838815306836-main.md,line 135; sample [CuMnNi]75Al5Zn20; HV
+79-034,HV,table,1-s2.0-S0925838815306836-main.md,line 136; sample [CuMnNi]60Al5Zn35; HV
+79-035,HV,table,1-s2.0-S0925838815306836-main.md,line 136; sample [CuMnNi]60Al5Zn35; HV
+79-036,HV,table,1-s2.0-S0925838815306836-main.md,line 137; sample [CuMnNi]80Al10Zn10; HV
+79-037,HV,table,1-s2.0-S0925838815306836-main.md,line 137; sample [CuMnNi]80Al10Zn10; HV
+79-038,HV,table,1-s2.0-S0925838815306836-main.md,line 138; sample [CuMnNi]70Al10Zn20; HV
+79-039,HV,table,1-s2.0-S0925838815306836-main.md,line 138; sample [CuMnNi]70Al10Zn20; HV
+79-040,HV,table,1-s2.0-S0925838815306836-main.md,line 139; sample [CuMnNi]75Sn5Zn20; HV
+79-041,HV,table,1-s2.0-S0925838815306836-main.md,line 139; sample [CuMnNi]75Sn5Zn20; HV
+79-042,HV,table,1-s2.0-S0925838815306836-main.md,line 140; sample [CuMnNi]60Sn5Zn35; HV
+79-043,HV,table,1-s2.0-S0925838815306836-main.md,line 140; sample [CuMnNi]60Sn5Zn35; HV
+79-044,HV,table,1-s2.0-S0925838815306836-main.md,line 141; sample [CuMnNi]70Sn10Zn20; HV
+79-045,HV,table,1-s2.0-S0925838815306836-main.md,line 141; sample [CuMnNi]70Sn10Zn20; HV

@@ -1,0 +1,122 @@
+[
+  {
+    "cohort": "frozen",
+    "reference_rows": 89,
+    "field": "sy",
+    "n": 36,
+    "MAE": 0.6944444444444444,
+    "measured_n": 36,
+    "measured_MAE": 0.6944444444444444,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "frozen",
+    "reference_rows": 89,
+    "field": "smax",
+    "n": 18,
+    "MAE": 0.8333333333333334,
+    "measured_n": 18,
+    "measured_MAE": 0.8333333333333334,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "frozen",
+    "reference_rows": 89,
+    "field": "eps",
+    "n": 35,
+    "MAE": 0.14485714285714277,
+    "measured_n": 27,
+    "measured_MAE": 0.1822222222222221,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "frozen",
+    "reference_rows": 89,
+    "field": "E",
+    "n": 12,
+    "MAE": 3.1666666666666665,
+    "measured_n": 11,
+    "measured_MAE": 0.0,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "sample",
+    "reference_rows": 100,
+    "field": "sy",
+    "n": 43,
+    "MAE": 89.4986046511628,
+    "measured_n": 42,
+    "measured_MAE": 91.6295238095238,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "sample",
+    "reference_rows": 100,
+    "field": "smax",
+    "n": 23,
+    "MAE": 3.962173913043478,
+    "measured_n": 22,
+    "measured_MAE": 2.0513636363636363,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "sample",
+    "reference_rows": 100,
+    "field": "eps",
+    "n": 47,
+    "MAE": 0.5912765957446808,
+    "measured_n": 39,
+    "measured_MAE": 0.568974358974359,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "sample",
+    "reference_rows": 100,
+    "field": "E",
+    "n": 9,
+    "MAE": 4.322777777777779,
+    "measured_n": 8,
+    "measured_MAE": 0.11312500000000192,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "all_unique",
+    "reference_rows": 263,
+    "field": "sy",
+    "n": 121,
+    "MAE": 76.0490909090909,
+    "measured_n": 119,
+    "measured_MAE": 77.32722689075631,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "all_unique",
+    "reference_rows": 263,
+    "field": "smax",
+    "n": 84,
+    "MAE": 4.326547619047619,
+    "measured_n": 83,
+    "measured_MAE": 3.8244578313253013,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "all_unique",
+    "reference_rows": 263,
+    "field": "eps",
+    "n": 133,
+    "MAE": 0.48691729323308286,
+    "measured_n": 114,
+    "measured_MAE": 0.502719298245614,
+    "verified_with": "hea_lib.evaluate"
+  },
+  {
+    "cohort": "all_unique",
+    "reference_rows": 263,
+    "field": "E",
+    "n": 30,
+    "MAE": 1.4738333333333342,
+    "measured_n": 29,
+    "measured_MAE": 0.21431034482758707,
+    "verified_with": "hea_lib.evaluate"
+  }
+]

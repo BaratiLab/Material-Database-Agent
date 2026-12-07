@@ -1,0 +1,91 @@
+kind,row_id,field,verdict,citation_supported,fabricated
+row,13/file13/20,row_existence,supported,NA,NA
+row,28/file28/12,row_existence,supported,NA,NA
+row,17/file17/9,row_existence,supported,NA,NA
+row,1/file1/5,row_existence,supported,NA,NA
+row,13/file13/2,row_existence,supported,NA,NA
+row,22/file22/1,row_existence,supported,NA,NA
+row,13/file13/56,row_existence,supported,NA,NA
+row,24/file24/0,row_existence,supported,NA,NA
+row,13/file13/55,row_existence,supported,NA,NA
+row,1/file1/4,row_existence,supported,NA,NA
+row,17/file17/4,row_existence,supported,NA,NA
+row,21/file21/2,row_existence,supported,NA,NA
+row,25/file25/1,row_existence,supported,NA,NA
+row,10/file10/6,row_existence,supported,NA,NA
+row,18/file18/1,row_existence,supported,NA,NA
+row,31/file31/4,row_existence,supported,NA,NA
+row,13/file13/12,row_existence,supported,NA,NA
+row,13/file13/14,row_existence,supported,NA,NA
+row,12/file12/3,row_existence,supported,NA,NA
+row,26/file26/0,row_existence,supported,NA,NA
+row,11/file11/4,row_existence,supported,NA,NA
+row,4/file4/2,row_existence,supported,NA,NA
+row,17/file17/8,row_existence,supported,NA,NA
+row,33/file33/3,row_existence,supported,NA,NA
+row,33/file33/8,row_existence,supported,NA,NA
+row,2/file2/14,row_existence,supported,NA,NA
+row,21/file21/15,row_existence,supported,NA,NA
+row,20/file20/19,row_existence,supported,NA,NA
+row,13/file13/49,row_existence,supported,NA,NA
+row,20/file20/34,row_existence,supported,NA,NA
+cell,21/file21/7,D10,supported,yes,no
+cell,20/file20/18,minimum absorptivity,supported,yes,no
+cell,13/file13/14,minimum absorptivity,supported,yes,no
+cell,2/file2/6,E (J/mm),supported,yes,no
+cell,12/file12/1,Si (wt%),supported,yes,no
+cell,17/file17/15,Power,supported,yes,no
+cell,20/file20/22,k,supported,yes,no
+cell,21/file21/6,beam D,supported,yes,no
+cell,20/file20/45,Power,supported,yes,no
+cell,20/file20/27,minimum absorptivity,supported,yes,no
+cell,31/file31/3,beam D,supported,yes,no
+cell,12/file12/4,Cr (wt.%),supported,yes,no
+cell,17/file17/11,Power,supported,yes,no
+cell,20/file20/5,k,supported,yes,no
+cell,12/file12/10,Mg (wt%),supported,yes,no
+cell,14/file14/7,depth of meltpool,supported,yes,no
+cell,12/file12/14,E (J/mm),supported,yes,no
+cell,13/file13/3,layer thickness,supported,yes,no
+cell,26/file26/11,Velocity,supported,yes,no
+cell,20/file20/4,Cp,supported,yes,no
+cell,20/file20/5,density,supported,yes,no
+cell,12/file12/14,Ti (wt%),supported,yes,no
+cell,2/file2/7,layer thickness,supported,yes,no
+cell,13/file13/55,layer thickness,supported,yes,no
+cell,12/supp12/3,width of melt pool,supported,yes,no
+cell,10/file10/12,beam D,supported,yes,no
+cell,11/file11/3,E (J/mm),supported,yes,no
+cell,33/file33/6,layer thickness,supported,yes,no
+cell,22/file22/2,beam D,supported,yes,no
+cell,13/file13/1,layer thickness,supported,yes,no
+cell,12/supp12/13,width of melt pool,supported,yes,no
+cell,2/file2/8,Power,supported,yes,no
+cell,15/file15/0,width of melt pool,supported,yes,no
+cell,17/file17/14,beam D,supported,yes,no
+cell,20/file20/35,melting T,supported,yes,no
+cell,28/file28/7,k,supported,yes,no
+cell,20/file20/2,E (J/mm),supported,yes,no
+cell,13/file13/2,minimum absorptivity,supported,yes,no
+cell,26/file26/1,beam D,supported,yes,no
+cell,12/supp12/12,Velocity,supported,yes,no
+cell,20/file20/0,minimum absorptivity,supported,yes,no
+cell,12/file12/7,layer thickness,supported,yes,no
+cell,12/supp12/14,l/w,supported,yes,no
+cell,20/file20/3,minimum absorptivity,supported,yes,no
+cell,26/file26/11,Power,supported,yes,no
+cell,1/file1/0,Power,supported,yes,no
+cell,18/file18/1,beam D,supported,yes,no
+cell,12/file12/13,Ti (wt%),supported,yes,no
+cell,20/file20/3,k,supported,yes,no
+cell,13/file13/33,layer thickness,supported,yes,no
+cell,12/file12/11,Cr (wt.%),supported,yes,no
+cell,21/file21/10,layer thickness,supported,yes,no
+cell,17/file17/11,Velocity,supported,yes,no
+cell,20/file20/20,Power,supported,yes,no
+cell,21/file21/13,D10,supported,yes,no
+cell,6/file6/1,Cp,supported,yes,no
+cell,28/file28/2,Velocity,supported,yes,no
+cell,22/file22/10,beam D,supported,yes,no
+cell,12/file12/2,Si (wt%),supported,yes,no
+cell,12/file12/1,layer thickness,supported,yes,no

@@ -1,0 +1,1758 @@
+row_id,field,modality,file,locator
+P01-MAIN-Experiment-1-0-min,RTMob,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-0-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-1-0-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-0-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-0-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-1-0-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-0-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-0.5-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-1-0.5-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-0.5-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-0.5-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-1-0.5-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-0.5-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-1.5-min,RTMob,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-1.5-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-1-1.5-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-1.5-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-1.5-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-1-1.5-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-1.5-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-2.5-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-1-2.5-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-2.5-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-2.5-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-1-2.5-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-2.5-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-3.5-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-1-3.5-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-3.5-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-3.5-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-1-3.5-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-3.5-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-5-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-1-5-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-5-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-5-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-1-5-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-5-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-8-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-1-8-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-8-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-8-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-1-8-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-8-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-average-saturated-mobility,RTMob,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-average-saturated-mobility,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-average-saturated-mobility,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-1-average-saturated-mobility,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-1-average-saturated-mobility,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-1-average-saturated-mobility,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-0-min,RTMob,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-0-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-2-0-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-0-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-0-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-2-0-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-0-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-0.5-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-2-0.5-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-0.5-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-0.5-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-2-0.5-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-0.5-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-1-min,RTMob,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-1-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-2-1-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-1-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-1-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-2-1-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-1-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-3-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-2-3-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-3-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-3-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-2-3-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-3-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-5-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-2-5-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-5-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-5-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-2-5-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-5-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-10-min,RTMob,scatter plot,papers/1/1.pdf,p. 2 Fig. 1
+P01-MAIN-Experiment-2-10-min,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-10-min,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-10-min,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-2-10-min,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-10-min,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-average-saturated-mobility,RTMob,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-average-saturated-mobility,Mn,text,papers/1/1.pdf,"PDF p. 6, Materials; pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-average-saturated-mobility,RR,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 133"
+P01-MAIN-Experiment-2-average-saturated-mobility,Solv1,text,papers/1/1.pdf,"PDF p. 6, pdfs_markdown/1/1/1.md line 135"
+P01-MAIN-Experiment-2-average-saturated-mobility,InitConc,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P01-MAIN-Experiment-2-average-saturated-mobility,Depo,text,papers/1/1.pdf,"PDF p. 2, pdfs_markdown/1/1/1.md line 39"
+P02-MAIN-HT94-pristine-SC,RTMob,table,papers/2/2.pdf,"p. 3 Table II, pristine SC, HT94; Fig. 1a"
+P02-MAIN-HT94-pristine-SC,RTMob,scatter plot,papers/2/2.pdf,p. 3 Fig. 1a HT94 pristine SC
+P02-MAIN-HT94-pristine-SC,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-pristine-SC,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-pristine-SC,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-pristine-SC,RR,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-pristine-SC,Solv1,text,papers/2/2.pdf,"PDF p. 3, pdfs_markdown/2/2/2.md line 75"
+P02-MAIN-HT94-pristine-SC,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT94-pristine-SC,Depo,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT98-pristine-SC,RTMob,table,papers/2/2.pdf,"p. 3 Table II, pristine SC, HT98; Fig. 1a"
+P02-MAIN-HT98-pristine-SC,RTMob,scatter plot,papers/2/2.pdf,p. 3 Fig. 1a HT98 pristine SC
+P02-MAIN-HT98-pristine-SC,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT98"
+P02-MAIN-HT98-pristine-SC,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT98-pristine-SC,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT98"
+P02-MAIN-HT98-pristine-SC,Solv1,text,papers/2/2.pdf,"PDF p. 3, pdfs_markdown/2/2/2.md line 75"
+P02-MAIN-HT98-pristine-SC,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT98-pristine-SC,Depo,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT94-pristine-DC,RTMob,table,papers/2/2.pdf,"p. 3 Table II, pristine DC, HT94; Fig. 1a"
+P02-MAIN-HT94-pristine-DC,RTMob,scatter plot,papers/2/2.pdf,p. 3 Fig. 1a HT94 pristine DC
+P02-MAIN-HT94-pristine-DC,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-pristine-DC,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-pristine-DC,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-pristine-DC,RR,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-pristine-DC,Solv1,text,papers/2/2.pdf,"PDF p. 3, pdfs_markdown/2/2/2.md line 75"
+P02-MAIN-HT94-pristine-DC,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT94-pristine-DC,Depo,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT98-pristine-DC,RTMob,table,papers/2/2.pdf,"p. 3 Table II, pristine DC, HT98; Fig. 1a"
+P02-MAIN-HT98-pristine-DC,RTMob,scatter plot,papers/2/2.pdf,p. 3 Fig. 1a HT98 pristine DC
+P02-MAIN-HT98-pristine-DC,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT98"
+P02-MAIN-HT98-pristine-DC,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT98-pristine-DC,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT98"
+P02-MAIN-HT98-pristine-DC,Solv1,text,papers/2/2.pdf,"PDF p. 3, pdfs_markdown/2/2/2.md line 75"
+P02-MAIN-HT98-pristine-DC,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT98-pristine-DC,Depo,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT94-ultrasonicated-SC,RTMob,table,papers/2/2.pdf,"p. 3 Table II, ultrasonicated SC, HT94; Fig. 1a"
+P02-MAIN-HT94-ultrasonicated-SC,RTMob,scatter plot,papers/2/2.pdf,p. 3 Fig. 1a HT94 ultrasonicated SC
+P02-MAIN-HT94-ultrasonicated-SC,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-ultrasonicated-SC,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-ultrasonicated-SC,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-ultrasonicated-SC,RR,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-ultrasonicated-SC,Solv1,text,papers/2/2.pdf,"PDF p. 3, pdfs_markdown/2/2/2.md line 75"
+P02-MAIN-HT94-ultrasonicated-SC,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT94-ultrasonicated-SC,Depo,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT98-ultrasonicated-SC,RTMob,table,papers/2/2.pdf,"p. 3 Table II, ultrasonicated SC, HT98; Fig. 1a"
+P02-MAIN-HT98-ultrasonicated-SC,RTMob,scatter plot,papers/2/2.pdf,p. 3 Fig. 1a HT98 ultrasonicated SC
+P02-MAIN-HT98-ultrasonicated-SC,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT98"
+P02-MAIN-HT98-ultrasonicated-SC,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT98-ultrasonicated-SC,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT98"
+P02-MAIN-HT98-ultrasonicated-SC,Solv1,text,papers/2/2.pdf,"PDF p. 3, pdfs_markdown/2/2/2.md line 75"
+P02-MAIN-HT98-ultrasonicated-SC,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT98-ultrasonicated-SC,Depo,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT94-ultrasonicated-DC,RTMob,table,papers/2/2.pdf,"p. 3 Table II, ultrasonicated DC, HT94; Fig. 1a"
+P02-MAIN-HT94-ultrasonicated-DC,RTMob,scatter plot,papers/2/2.pdf,p. 3 Fig. 1a HT94 ultrasonicated DC
+P02-MAIN-HT94-ultrasonicated-DC,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-ultrasonicated-DC,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-ultrasonicated-DC,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-ultrasonicated-DC,RR,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-ultrasonicated-DC,Solv1,text,papers/2/2.pdf,"PDF p. 3, pdfs_markdown/2/2/2.md line 75"
+P02-MAIN-HT94-ultrasonicated-DC,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT94-ultrasonicated-DC,Depo,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT98-ultrasonicated-DC,RTMob,table,papers/2/2.pdf,"p. 3 Table II, ultrasonicated DC, HT98; Fig. 1a"
+P02-MAIN-HT98-ultrasonicated-DC,RTMob,scatter plot,papers/2/2.pdf,p. 3 Fig. 1a HT98 ultrasonicated DC
+P02-MAIN-HT98-ultrasonicated-DC,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT98"
+P02-MAIN-HT98-ultrasonicated-DC,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT98-ultrasonicated-DC,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT98"
+P02-MAIN-HT98-ultrasonicated-DC,Solv1,text,papers/2/2.pdf,"PDF p. 3, pdfs_markdown/2/2/2.md line 75"
+P02-MAIN-HT98-ultrasonicated-DC,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT98-ultrasonicated-DC,Depo,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT94-marginal-solvent-comparison-toluene,RTMob,text,papers/2/2.pdf,"PDF p. 9, pdfs_markdown/2/2/2.md line 174"
+P02-MAIN-HT94-marginal-solvent-comparison-toluene,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-marginal-solvent-comparison-toluene,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-marginal-solvent-comparison-toluene,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-marginal-solvent-comparison-toluene,RR,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-marginal-solvent-comparison-toluene,Solv1,text,papers/2/2.pdf,"PDF p. 9, pdfs_markdown/2/2/2.md line 174"
+P02-MAIN-HT94-marginal-solvent-comparison-toluene,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT94-marginal-solvent-comparison-toluene,Depo,text,papers/2/2.pdf,"PDF p. 9, pdfs_markdown/2/2/2.md line 174"
+P02-MAIN-HT94-marginal-solvent-comparison-chloroform,RTMob,text,papers/2/2.pdf,"PDF p. 9, pdfs_markdown/2/2/2.md line 174"
+P02-MAIN-HT94-marginal-solvent-comparison-chloroform,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-marginal-solvent-comparison-chloroform,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-marginal-solvent-comparison-chloroform,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-HT94-marginal-solvent-comparison-chloroform,RR,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT94-marginal-solvent-comparison-chloroform,Solv1,text,papers/2/2.pdf,"PDF p. 9, pdfs_markdown/2/2/2.md line 174"
+P02-MAIN-HT94-marginal-solvent-comparison-chloroform,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-HT94-marginal-solvent-comparison-chloroform,Depo,text,papers/2/2.pdf,"PDF p. 9, pdfs_markdown/2/2/2.md line 174"
+P02-MAIN-HT98-irradiated-filtered-SC,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT98"
+P02-MAIN-HT98-irradiated-filtered-SC,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-HT98-irradiated-filtered-SC,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT98"
+P02-MAIN-HT98-irradiated-filtered-SC,Solv1,text,papers/2/2.pdf,"PDF p. 7, pdfs_markdown/2/2/2.md line 150"
+P02-MAIN-HT98-irradiated-filtered-SC,Depo,text,papers/2/2.pdf,"PDF p. 7, pdfs_markdown/2/2/2.md line 150"
+P02-MAIN-Fig1b-HT94-pristine-representative,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-Fig1b-HT94-pristine-representative,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-Fig1b-HT94-pristine-representative,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-Fig1b-HT94-pristine-representative,RR,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-Fig1b-HT94-pristine-representative,Solv1,text,papers/2/2.pdf,"PDF p. 3, pdfs_markdown/2/2/2.md line 75"
+P02-MAIN-Fig1b-HT94-pristine-representative,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-Fig1b-HT94-pristine-representative,Depo,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-Fig1b-HT94-ultrasonicated-representative,Mn,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-Fig1b-HT94-ultrasonicated-representative,Mn,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-Fig1b-HT94-ultrasonicated-representative,RR,table,papers/2/2.pdf,"p. 2 Table 1, HT94"
+P02-MAIN-Fig1b-HT94-ultrasonicated-representative,RR,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 55"
+P02-MAIN-Fig1b-HT94-ultrasonicated-representative,Solv1,text,papers/2/2.pdf,"PDF p. 3, pdfs_markdown/2/2/2.md line 75"
+P02-MAIN-Fig1b-HT94-ultrasonicated-representative,InitConc,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-MAIN-Fig1b-HT94-ultrasonicated-representative,Depo,text,papers/2/2.pdf,"PDF p. 2, pdfs_markdown/2/2/2.md line 59"
+P02-SI01-S6a-HT94-0-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6a, right panel"
+P02-SI01-S6a-HT94-0-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6a, caption and Methanol Aggregation Experiments"
+P02-SI01-S6a-HT94-5-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6a, right panel"
+P02-SI01-S6a-HT94-5-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6a, caption and Methanol Aggregation Experiments"
+P02-SI01-S6a-HT94-10-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6a, right panel"
+P02-SI01-S6a-HT94-10-vol-percent,RTMob,text,papers/2/am3027822_si_001.pdf,"PDF p. 7, pdfs_markdown/2/am3027822_si_001/am3027822_si_001.md line 61"
+P02-SI01-S6a-HT94-10-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6a, caption and Methanol Aggregation Experiments"
+P02-SI01-S6a-HT94-12-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6a, right panel"
+P02-SI01-S6a-HT94-12-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6a, caption and Methanol Aggregation Experiments"
+P02-SI01-S6a-HT94-15-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6a, right panel"
+P02-SI01-S6a-HT94-15-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6a, caption and Methanol Aggregation Experiments"
+P02-SI01-S6b-HT94-0-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6b, right panel"
+P02-SI01-S6b-HT94-0-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6b, caption and Methanol Aggregation Experiments"
+P02-SI01-S6b-HT94-1-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6b, right panel"
+P02-SI01-S6b-HT94-1-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6b, caption and Methanol Aggregation Experiments"
+P02-SI01-S6b-HT94-5-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6b, right panel"
+P02-SI01-S6b-HT94-5-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6b, caption and Methanol Aggregation Experiments"
+P02-SI01-S6b-HT94-10-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6b, right panel"
+P02-SI01-S6b-HT94-10-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6b, caption and Methanol Aggregation Experiments"
+P02-SI01-S6b-HT94-15-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6b, right panel"
+P02-SI01-S6b-HT94-15-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 8 Fig. S6b, caption and Methanol Aggregation Experiments"
+P02-SI01-S6c-HT94-0-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S6c, right panel"
+P02-SI01-S6c-HT94-0-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S6c, caption and Methanol Aggregation Experiments"
+P02-SI01-S6c-HT94-5-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S6c, right panel"
+P02-SI01-S6c-HT94-5-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S6c, caption and Methanol Aggregation Experiments"
+P02-SI01-S6c-HT94-10-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S6c, right panel"
+P02-SI01-S6c-HT94-10-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S6c, caption and Methanol Aggregation Experiments"
+P02-SI01-S6c-HT94-12-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S6c, right panel"
+P02-SI01-S6c-HT94-12-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S6c, caption and Methanol Aggregation Experiments"
+P02-SI01-S6c-HT94-15-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S6c, right panel"
+P02-SI01-S6c-HT94-15-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S6c, caption and Methanol Aggregation Experiments"
+P02-SI01-S7-HT98-0-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S7, right panel"
+P02-SI01-S7-HT98-0-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S7, caption and Methanol Aggregation Experiments"
+P02-SI01-S7-HT98-5-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S7, right panel"
+P02-SI01-S7-HT98-5-vol-percent,RTMob,text,papers/2/am3027822_si_001.pdf,"PDF p. 7, pdfs_markdown/2/am3027822_si_001/am3027822_si_001.md line 61"
+P02-SI01-S7-HT98-5-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S7, caption and Methanol Aggregation Experiments"
+P02-SI01-S7-HT98-10-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S7, right panel"
+P02-SI01-S7-HT98-10-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S7, caption and Methanol Aggregation Experiments"
+P02-SI01-S7-HT98-15-vol-percent,RTMob,scatter plot,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S7, right panel"
+P02-SI01-S7-HT98-15-vol-percent,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 9 Fig. S7, caption and Methanol Aggregation Experiments"
+P02-SI01-HT94-pristine-air,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-pristine-air,Depo,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-pristine-nitrogen-glovebox,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-pristine-nitrogen-glovebox,Depo,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-pristine-vacuum-10-Torr,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-pristine-vacuum-10-Torr,Depo,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-ultrasonicated-air,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-ultrasonicated-air,Depo,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-ultrasonicated-nitrogen-glovebox,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-ultrasonicated-nitrogen-glovebox,Depo,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-ultrasonicated-vacuum-10-Torr,Solv1,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT94-ultrasonicated-vacuum-10-Torr,Depo,text,papers/2/am3027822_si_001.pdf,"p. 3 Fig. S3a,b, i–iii"
+P02-SI01-HT98-bare-SiO2,Solv1,text,papers/2/am3027822_si_001.pdf,p. 11 Fig. S9 and preceding paragraph
+P02-SI01-HT98-bare-SiO2,Depo,text,papers/2/am3027822_si_001.pdf,p. 11 Fig. S9 and preceding paragraph
+P02-SI01-HT98-HMDS,RTMob,text,papers/2/am3027822_si_001.pdf,p. 11 Fig. S9 and preceding paragraph
+P02-SI01-HT98-HMDS,Solv1,text,papers/2/am3027822_si_001.pdf,p. 11 Fig. S9 and preceding paragraph
+P02-SI01-HT98-HMDS,Depo,text,papers/2/am3027822_si_001.pdf,p. 11 Fig. S9 and preceding paragraph
+P02-SI01-HT98-OTS,RTMob,text,papers/2/am3027822_si_001.pdf,p. 11 Fig. S9 and preceding paragraph
+P02-SI01-HT98-OTS,Solv1,text,papers/2/am3027822_si_001.pdf,p. 11 Fig. S9 and preceding paragraph
+P02-SI01-HT98-OTS,Depo,text,papers/2/am3027822_si_001.pdf,p. 11 Fig. S9 and preceding paragraph
+P03-MAIN-spin-fresh-mean,RTMob,table,papers/3/3.pdf,"Table 2, spin coating, fresh solution, mean; Fig. 6"
+P03-MAIN-spin-fresh-mean,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-mean,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-mean,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-mean,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-maximum,RTMob,table,papers/3/3.pdf,"Table 2, spin coating, fresh solution, maximum; Fig. 6"
+P03-MAIN-spin-fresh-maximum,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-maximum,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-maximum,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-maximum,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-mean,RTMob,table,papers/3/3.pdf,"Table 2, spin coating, aged solution, mean; Fig. 6"
+P03-MAIN-spin-aged-mean,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-mean,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-mean,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-mean,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-maximum,RTMob,table,papers/3/3.pdf,"Table 2, spin coating, aged solution, maximum; Fig. 6"
+P03-MAIN-spin-aged-maximum,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-maximum,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-maximum,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-maximum,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-perpendicular-arrow-1,RTMob,bar chart,papers/3/3.pdf,"p. 7 Fig. 6, aged spin group, perpendicular"
+P03-MAIN-perpendicular-arrow-1,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-perpendicular-arrow-1,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-perpendicular-arrow-1,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-perpendicular-arrow-1,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-perpendicular-arrow-2,RTMob,bar chart,papers/3/3.pdf,"p. 7 Fig. 6, aged spin group, perpendicular"
+P03-MAIN-perpendicular-arrow-2,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-perpendicular-arrow-2,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-perpendicular-arrow-2,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-perpendicular-arrow-2,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-parallel-arrow-3,RTMob,bar chart,papers/3/3.pdf,"p. 7 Fig. 6, aged spin group, parallel"
+P03-MAIN-parallel-arrow-3,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-parallel-arrow-3,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-parallel-arrow-3,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-parallel-arrow-3,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-parallel-arrow-4,RTMob,bar chart,papers/3/3.pdf,"p. 7 Fig. 6, aged spin group, parallel"
+P03-MAIN-parallel-arrow-4,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-parallel-arrow-4,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-parallel-arrow-4,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-parallel-arrow-4,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-mean,RTMob,table,papers/3/3.pdf,"Table 2, spray coating, fresh solution, mean; Fig. 6"
+P03-MAIN-spray-fresh-mean,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-mean,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-mean,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-mean,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-maximum,RTMob,table,papers/3/3.pdf,"Table 2, spray coating, fresh solution, maximum; Fig. 6"
+P03-MAIN-spray-fresh-maximum,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-maximum,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-maximum,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-maximum,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-mean,RTMob,table,papers/3/3.pdf,"Table 2, spray coating, aged solution, mean; Fig. 6"
+P03-MAIN-spray-aged-mean,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-mean,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-mean,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-mean,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-maximum,RTMob,table,papers/3/3.pdf,"Table 2, spray coating, aged solution, maximum; Fig. 6"
+P03-MAIN-spray-aged-maximum,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-maximum,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-maximum,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-maximum,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-Fig5,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-Fig5,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-Fig5,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-fresh-Fig5,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-Fig5,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-Fig5,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-Fig5,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spin-aged-Fig5,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-Fig5,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-Fig5,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-Fig5,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-fresh-Fig5,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-Fig5,RR,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-Fig5,Solv1,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-Fig5,InitConc,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P03-MAIN-spray-aged-Fig5,Depo,text,papers/3/3.pdf,"PDF p. 2, pdfs_markdown/3/3/3.md line 49"
+P04-MAIN-chloroform-HMDS,RTMob,table,papers/4/4.pdf,"p. 3 Table 1, chloroform, HMDS mobility; Fig. 1"
+P04-MAIN-chloroform-HMDS,RR,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-chloroform-HMDS,Solv1,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-chloroform-HMDS,InitConc,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-chloroform-HMDS,Depo,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-chloroform-FDTS,RTMob,table,papers/4/4.pdf,"p. 3 Table 1, chloroform, FDTS mobility; Fig. 1"
+P04-MAIN-chloroform-FDTS,RR,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-chloroform-FDTS,Solv1,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-chloroform-FDTS,InitConc,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-chloroform-FDTS,Depo,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-thiophene-FDTS,RTMob,table,papers/4/4.pdf,"p. 3 Table 1, thiophene, FDTS mobility; Fig. 1"
+P04-MAIN-thiophene-FDTS,RR,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-thiophene-FDTS,Solv1,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-thiophene-FDTS,InitConc,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-thiophene-FDTS,Depo,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-xylene-HMDS,RTMob,table,papers/4/4.pdf,"p. 3 Table 1, xylene, HMDS mobility; Fig. 1"
+P04-MAIN-xylene-HMDS,RR,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-xylene-HMDS,Solv1,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-xylene-HMDS,InitConc,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-xylene-HMDS,Depo,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-xylene-FDTS,RTMob,table,papers/4/4.pdf,"p. 3 Table 1, xylene, FDTS mobility; Fig. 1"
+P04-MAIN-xylene-FDTS,RR,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-xylene-FDTS,Solv1,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-xylene-FDTS,InitConc,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-xylene-FDTS,Depo,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-cyclohexylbenzene-HMDS,RTMob,table,papers/4/4.pdf,"p. 3 Table 1, cyclohexylbenzene, HMDS mobility; Fig. 1"
+P04-MAIN-cyclohexylbenzene-HMDS,RR,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-cyclohexylbenzene-HMDS,Solv1,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-cyclohexylbenzene-HMDS,InitConc,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-cyclohexylbenzene-HMDS,Depo,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-cyclohexylbenzene-FDTS,RTMob,table,papers/4/4.pdf,"p. 3 Table 1, cyclohexylbenzene, FDTS mobility; Fig. 1"
+P04-MAIN-cyclohexylbenzene-FDTS,RR,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-cyclohexylbenzene-FDTS,Solv1,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-cyclohexylbenzene-FDTS,InitConc,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-cyclohexylbenzene-FDTS,Depo,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-1-2-4-trichlorobenzene-HMDS,RTMob,table,papers/4/4.pdf,"p. 3 Table 1, 1,2,4-trichlorobenzene, HMDS mobility; Fig. 1"
+P04-MAIN-1-2-4-trichlorobenzene-HMDS,RR,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-1-2-4-trichlorobenzene-HMDS,Solv1,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-1-2-4-trichlorobenzene-HMDS,InitConc,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-1-2-4-trichlorobenzene-HMDS,Depo,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-1-2-4-trichlorobenzene-FDTS,RTMob,table,papers/4/4.pdf,"p. 3 Table 1, 1,2,4-trichlorobenzene, FDTS mobility; Fig. 1"
+P04-MAIN-1-2-4-trichlorobenzene-FDTS,RR,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-1-2-4-trichlorobenzene-FDTS,Solv1,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-1-2-4-trichlorobenzene-FDTS,InitConc,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P04-MAIN-1-2-4-trichlorobenzene-FDTS,Depo,text,papers/4/4.pdf,"PDF p. 2, pdfs_markdown/4/4/4.md line 43"
+P05-MAIN-Fig1-15.4-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-15.4-kD-chloroform-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-15.4-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-15.4-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-15.4-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-15.4-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-20-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-20-kD-chloroform-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-20-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-20-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-20-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-20-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-22-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-22-kD-chloroform-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-22-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-22-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-22-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-22-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-29-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-29-kD-chloroform-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-29-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-29-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-29-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-29-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-42-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-42-kD-chloroform-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-42-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-42-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-42-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-42-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-52-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-52-kD-chloroform-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-52-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-52-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-52-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-52-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-76-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-76-kD-chloroform-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-76-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-76-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-76-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-76-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-270-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-270-kD-chloroform-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-270-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-270-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-270-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-270-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-15.4-kD-chloroform-DROPPED-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-15.4-kD-chloroform-DROPPED-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-15.4-kD-chloroform-DROPPED-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-15.4-kD-chloroform-DROPPED-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-15.4-kD-chloroform-DROPPED-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-15.4-kD-chloroform-DROPPED-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-20-kD-chloroform-DROPPED-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-20-kD-chloroform-DROPPED-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-20-kD-chloroform-DROPPED-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-20-kD-chloroform-DROPPED-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-20-kD-chloroform-DROPPED-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-20-kD-chloroform-DROPPED-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-22-kD-chloroform-DROPPED-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-22-kD-chloroform-DROPPED-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-22-kD-chloroform-DROPPED-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-22-kD-chloroform-DROPPED-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-22-kD-chloroform-DROPPED-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-22-kD-chloroform-DROPPED-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-29-kD-chloroform-DROPPED-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-29-kD-chloroform-DROPPED-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-29-kD-chloroform-DROPPED-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-29-kD-chloroform-DROPPED-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-29-kD-chloroform-DROPPED-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-29-kD-chloroform-DROPPED-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-42-kD-chloroform-DROPPED-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-42-kD-chloroform-DROPPED-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-42-kD-chloroform-DROPPED-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-42-kD-chloroform-DROPPED-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-42-kD-chloroform-DROPPED-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-42-kD-chloroform-DROPPED-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-52-kD-chloroform-DROPPED-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-52-kD-chloroform-DROPPED-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-52-kD-chloroform-DROPPED-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-52-kD-chloroform-DROPPED-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-52-kD-chloroform-DROPPED-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-52-kD-chloroform-DROPPED-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-76-kD-chloroform-DROPPED-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-76-kD-chloroform-DROPPED-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-76-kD-chloroform-DROPPED-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-76-kD-chloroform-DROPPED-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-76-kD-chloroform-DROPPED-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-76-kD-chloroform-DROPPED-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-270-kD-chloroform-DROPPED-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-270-kD-chloroform-DROPPED-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-270-kD-chloroform-DROPPED-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-270-kD-chloroform-DROPPED-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-270-kD-chloroform-DROPPED-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-270-kD-chloroform-DROPPED-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-20-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-20-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-20-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-20-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-20-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-20-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-22-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-22-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-22-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-22-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-22-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-22-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-29-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-29-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-29-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-29-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-29-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-29-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-42-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-42-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-42-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-42-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-42-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-42-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-52-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-52-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-52-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-52-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-52-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-52-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-76-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-76-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-76-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-76-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-76-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-76-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-270-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 3 Fig. 1a
+P05-MAIN-Fig1-270-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 50"
+P05-MAIN-Fig1-270-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-270-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig1-270-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig1-270-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L2,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L2,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L2,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L2,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L2,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L5,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L5,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L5,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L5,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L5,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L10,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L10,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L10,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L10,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L10,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L2,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L2,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L2,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L2,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L2,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L5,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L5,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L5,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L5,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L5,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L10,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L10,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L10,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L10,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L10,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L2,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L2,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L2,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L2,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L2,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L5,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L5,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L5,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L5,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L5,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L10,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L10,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L10,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L10,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L10,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-1-2-4-trichlorobenzene-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L2,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L2,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L2,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L2,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L2,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L5,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L5,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L5,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L5,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L5,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L10,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L10,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L10,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L10,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L10,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-29-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L2,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L2,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L2,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L2,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L2,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L5,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L5,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L5,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L5,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L5,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L10,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L10,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L10,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L10,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L10,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-15.4-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L2,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L2,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L2,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L2,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L2,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L5,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L5,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L5,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L5,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L5,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L10,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L10,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L10,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L10,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L10,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L20,RTMob,scatter plot,papers/5/5.pdf,p. 4 Fig. 2
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L20,RR,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L20,Solv1,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L20,InitConc,text,papers/5/5.pdf,"PDF p. 2, pdfs_markdown/5/5/5.md line 36"
+P05-MAIN-Fig2-76-kD-chloroform-SPUN-L20,Depo,text,papers/5/5.pdf,"PDF p. 3, pdfs_markdown/5/5/5.md line 56"
+P06-MAIN-chloroform-acetone-0-percent,RTMob,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 57"
+P06-MAIN-chloroform-acetone-0-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-acetone-0-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-acetone-0-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-0-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-0-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-acetone-0-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-0-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-0.5-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-acetone-0.5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-acetone-0.5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-0.5-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-0.5-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-acetone-0.5-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-0.5-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-1-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-acetone-1-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-acetone-1-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-1-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-1-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-acetone-1-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-1-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-2-percent,RTMob,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 57"
+P06-MAIN-chloroform-acetone-2-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-acetone-2-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-acetone-2-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-2-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-2-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-acetone-2-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-2-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-3-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-acetone-3-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-acetone-3-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-3-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-3-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-acetone-3-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-3-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-5-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-acetone-5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-acetone-5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-5-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-acetone-5-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-acetone-5-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-acetone-5-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-2-3-dimethylbutane-0.5-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-2-3-dimethylbutane-0.5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-2-3-dimethylbutane-0.5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-2-3-dimethylbutane-0.5-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-2-3-dimethylbutane-0.5-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-2-3-dimethylbutane-0.5-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-2-3-dimethylbutane-0.5-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-2-3-dimethylbutane-1-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-2-3-dimethylbutane-1-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-2-3-dimethylbutane-1-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-2-3-dimethylbutane-1-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-2-3-dimethylbutane-1-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-2-3-dimethylbutane-1-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-2-3-dimethylbutane-1-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-2-3-dimethylbutane-2-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-2-3-dimethylbutane-2-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-2-3-dimethylbutane-2-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-2-3-dimethylbutane-2-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-2-3-dimethylbutane-2-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-2-3-dimethylbutane-2-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-2-3-dimethylbutane-2-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-2-3-dimethylbutane-3-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-2-3-dimethylbutane-3-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-2-3-dimethylbutane-3-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-2-3-dimethylbutane-3-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-2-3-dimethylbutane-3-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-2-3-dimethylbutane-3-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-2-3-dimethylbutane-3-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-2-3-dimethylbutane-5-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chloroform-2-3-dimethylbutane-5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chloroform-2-3-dimethylbutane-5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-2-3-dimethylbutane-5-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chloroform-2-3-dimethylbutane-5-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chloroform-2-3-dimethylbutane-5-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chloroform-2-3-dimethylbutane-5-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-0-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chlorobenzene-acetone-0-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chlorobenzene-acetone-0-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-0-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-0-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chlorobenzene-acetone-0-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-0-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-0.5-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chlorobenzene-acetone-0.5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chlorobenzene-acetone-0.5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-0.5-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-0.5-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chlorobenzene-acetone-0.5-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-0.5-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-1-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chlorobenzene-acetone-1-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chlorobenzene-acetone-1-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-1-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-1-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chlorobenzene-acetone-1-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-1-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-2-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chlorobenzene-acetone-2-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chlorobenzene-acetone-2-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-2-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-2-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chlorobenzene-acetone-2-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-2-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-3-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chlorobenzene-acetone-3-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chlorobenzene-acetone-3-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-3-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-3-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chlorobenzene-acetone-3-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-3-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-5-percent,RTMob,scatter plot,papers/6/6.pdf,p. 3 Fig. 1a
+P06-MAIN-chlorobenzene-acetone-5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-chlorobenzene-acetone-5-percent,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-5-percent,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-chlorobenzene-acetone-5-percent,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-chlorobenzene-acetone-5-percent,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-chlorobenzene-acetone-5-percent,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-Fig1c-2-vol-percent-output,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 194"
+P06-MAIN-Fig1c-2-vol-percent-output,Mn,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-Fig1c-2-vol-percent-output,RR,text,papers/6/6.pdf,"PDF p. 9, pdfs_markdown/6/6/6.md line 196"
+P06-MAIN-Fig1c-2-vol-percent-output,Solv1,text,papers/6/6.pdf,"PDF p. 3, pdfs_markdown/6/6/6.md line 65"
+P06-MAIN-Fig1c-2-vol-percent-output,InitConc,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-MAIN-Fig1c-2-vol-percent-output,Depo,text,papers/6/6.pdf,"PDF p. 10, pdfs_markdown/6/6/6.md line 202"
+P06-SI01-1000-rpm-0-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-1000-rpm-0-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-0-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-0.5-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-1000-rpm-0.5-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-0.5-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-1-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-1000-rpm-1-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-1-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-2-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-1000-rpm-2-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-2-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-3-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-1000-rpm-3-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-3-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-5-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-1000-rpm-5-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-1000-rpm-5-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-0-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-2000-rpm-0-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-0-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-0.5-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-2000-rpm-0.5-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-0.5-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-1-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-2000-rpm-1-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-1-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-2-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-2000-rpm-2-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-2-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-3-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-2000-rpm-3-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-3-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-5-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-2000-rpm-5-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-2000-rpm-5-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-0-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-3000-rpm-0-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-0-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-0.5-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-3000-rpm-0.5-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-0.5-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-1-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-3000-rpm-1-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-1-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-2-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-3000-rpm-2-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-2-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-3-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-3000-rpm-3-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-3-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-5-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-3000-rpm-5-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-3000-rpm-5-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-0-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-4000-rpm-0-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-0-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-0.5-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-4000-rpm-0.5-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-0.5-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-1-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-4000-rpm-1-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-1-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-2-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-4000-rpm-2-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-2-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-3-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-4000-rpm-3-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-3-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-5-percent,RTMob,scatter plot,papers/6/nn401323f_si_001.pdf,p. 8 Fig. S6
+P06-SI01-4000-rpm-5-percent,Solv1,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P06-SI01-4000-rpm-5-percent,Depo,text,papers/6/nn401323f_si_001.pdf,"PDF p. 8, pdfs_markdown/6/nn401323f_si_001/nn401323f_si_001.md line 55"
+P07-MAIN-Fig3a-Pt-x183,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Pt-x183,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x183,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x183,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x183,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x287,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Pt-x287,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x287,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x287,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x287,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x376,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Pt-x376,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x376,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x376,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x376,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x465,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Pt-x465,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x465,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x465,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x465,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x555,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Pt-x555,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x555,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x555,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x555,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x584,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Pt-x584,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x584,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x584,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x584,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x614,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Pt-x614,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Pt-x614,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x614,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Pt-x614,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x183,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Au-x183,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x183,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x183,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x183,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x287,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Au-x287,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x287,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x287,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x287,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x376,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Au-x376,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x376,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x376,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x376,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x465,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Au-x465,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x465,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x465,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x465,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x555,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Au-x555,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x555,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x555,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x555,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x584,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Au-x584,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x584,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x584,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x584,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x614,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3a
+P07-MAIN-Fig3a-Au-x614,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3a-Au-x614,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x614,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3a-Au-x614,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x176,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Pt-x176,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x176,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x176,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x176,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x253,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Pt-x253,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x253,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x253,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x253,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x330,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Pt-x330,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x330,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x330,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x330,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x406,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Pt-x406,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x406,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x406,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x406,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x483,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Pt-x483,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x483,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x483,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x483,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x559,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Pt-x559,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x559,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x559,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x559,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x636,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Pt-x636,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Pt-x636,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x636,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Pt-x636,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x176,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Au-x176,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x176,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x176,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x176,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x253,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Au-x253,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x253,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x253,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x253,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x330,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Au-x330,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x330,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x330,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x330,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x406,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Au-x406,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x406,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x406,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x406,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x483,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Au-x483,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x483,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x483,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x483,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x559,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Au-x559,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x559,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x559,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x559,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x636,RTMob,scatter plot,papers/7/7.pdf,p. 4 Fig. 3b
+P07-MAIN-Fig3b-Au-x636,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Fig3b-Au-x636,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x636,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Fig3b-Au-x636,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-top-contact-as-prepared,RTMob,text,papers/7/7.pdf,"PDF p. 4, pdfs_markdown/7/7/7.md line 104"
+P07-MAIN-top-contact-as-prepared,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-top-contact-as-prepared,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-top-contact-as-prepared,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-top-contact-as-prepared,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-top-contact-annealed,RTMob,text,papers/7/7.pdf,"PDF p. 4, pdfs_markdown/7/7/7.md line 104"
+P07-MAIN-top-contact-annealed,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-top-contact-annealed,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-top-contact-annealed,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-top-contact-annealed,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Pt-optimum-reported,RTMob,text,papers/7/7.pdf,"PDF p. 2, pdfs_markdown/7/7/7.md line 59"
+P07-MAIN-Pt-optimum-reported,RR,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P07-MAIN-Pt-optimum-reported,Solv1,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Pt-optimum-reported,InitConc,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 75"
+P07-MAIN-Pt-optimum-reported,Depo,text,papers/7/7.pdf,"PDF p. 3, pdfs_markdown/7/7/7.md line 73"
+P08-MAIN-2-min-0-vol-percent,RTMob,scatter plot,papers/8/8.pdf,p. 3 Fig. 2b
+P08-MAIN-2-min-0-vol-percent,RR,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 127"
+P08-MAIN-2-min-0-vol-percent,Solv1,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-0-vol-percent,InitConc,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-0-vol-percent,Depo,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 131"
+P08-MAIN-2-min-5-vol-percent,RTMob,scatter plot,papers/8/8.pdf,p. 3 Fig. 2b
+P08-MAIN-2-min-5-vol-percent,RR,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 127"
+P08-MAIN-2-min-5-vol-percent,Solv1,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-5-vol-percent,InitConc,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-5-vol-percent,Depo,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 131"
+P08-MAIN-2-min-10-vol-percent,RTMob,scatter plot,papers/8/8.pdf,p. 3 Fig. 2b
+P08-MAIN-2-min-10-vol-percent,RR,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 127"
+P08-MAIN-2-min-10-vol-percent,Solv1,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-10-vol-percent,InitConc,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-10-vol-percent,Depo,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 131"
+P08-MAIN-2-min-15-vol-percent,RTMob,text,papers/8/8.pdf,"PDF p. 1, pdfs_markdown/8/8/8.md line 27"
+P08-MAIN-2-min-15-vol-percent,RTMob,scatter plot,papers/8/8.pdf,p. 3 Fig. 2b
+P08-MAIN-2-min-15-vol-percent,RR,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 127"
+P08-MAIN-2-min-15-vol-percent,Solv1,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-15-vol-percent,InitConc,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-15-vol-percent,Depo,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 131"
+P08-MAIN-2-min-20-vol-percent,RTMob,scatter plot,papers/8/8.pdf,p. 3 Fig. 2b
+P08-MAIN-2-min-20-vol-percent,RR,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 127"
+P08-MAIN-2-min-20-vol-percent,Solv1,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-20-vol-percent,InitConc,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-20-vol-percent,Depo,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 131"
+P08-MAIN-2-min-30-vol-percent,RTMob,scatter plot,papers/8/8.pdf,p. 3 Fig. 2b
+P08-MAIN-2-min-30-vol-percent,RR,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 127"
+P08-MAIN-2-min-30-vol-percent,Solv1,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-30-vol-percent,InitConc,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-30-vol-percent,Depo,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 131"
+P08-MAIN-2-min-40-vol-percent,RTMob,scatter plot,papers/8/8.pdf,p. 3 Fig. 2b
+P08-MAIN-2-min-40-vol-percent,RR,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 127"
+P08-MAIN-2-min-40-vol-percent,Solv1,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-40-vol-percent,InitConc,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-2-min-40-vol-percent,Depo,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 131"
+P08-MAIN-untreated,RTMob,text,papers/8/8.pdf,"PDF p. 1, pdfs_markdown/8/8/8.md line 27"
+P08-MAIN-untreated,RR,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 127"
+P08-MAIN-untreated,Solv1,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-untreated,InitConc,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-untreated,Depo,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 131"
+P08-MAIN-20-percent-additive-alone,RTMob,text,papers/8/8.pdf,"PDF p. 3, pdfs_markdown/8/8/8.md line 63"
+P08-MAIN-20-percent-additive-alone,RR,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 127"
+P08-MAIN-20-percent-additive-alone,Solv1,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-20-percent-additive-alone,InitConc,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 129"
+P08-MAIN-20-percent-additive-alone,Depo,text,papers/8/8.pdf,"PDF p. 7, pdfs_markdown/8/8/8.md line 131"
+P09-MAIN-0.5-mg-per-mL,RTMob,table,papers/9/9.pdf,"Table 1, concentration 0.5 mg/mL, saturation mobility"
+P09-MAIN-0.5-mg-per-mL,Solv1,text,papers/9/9.pdf,"PDF p. 2, pdfs_markdown/9/9/9.md line 27"
+P09-MAIN-0.5-mg-per-mL,Solv1,text,papers/9/9.pdf,p. 1 abstract
+P09-MAIN-0.5-mg-per-mL,InitConc,table,papers/9/9.pdf,"Table 1, concentration 0.5 mg/mL, saturation mobility"
+P09-MAIN-0.5-mg-per-mL,Depo,text,papers/9/9.pdf,"PDF p. 2, pdfs_markdown/9/9/9.md line 27"
+P09-MAIN-1-mg-per-mL,RTMob,table,papers/9/9.pdf,"Table 1, concentration 1 mg/mL, saturation mobility"
+P09-MAIN-1-mg-per-mL,Solv1,text,papers/9/9.pdf,"PDF p. 2, pdfs_markdown/9/9/9.md line 27"
+P09-MAIN-1-mg-per-mL,Solv1,text,papers/9/9.pdf,p. 1 abstract
+P09-MAIN-1-mg-per-mL,InitConc,table,papers/9/9.pdf,"Table 1, concentration 1 mg/mL, saturation mobility"
+P09-MAIN-1-mg-per-mL,Depo,text,papers/9/9.pdf,"PDF p. 2, pdfs_markdown/9/9/9.md line 27"
+P09-MAIN-2-mg-per-mL,RTMob,table,papers/9/9.pdf,"Table 1, concentration 2 mg/mL, saturation mobility"
+P09-MAIN-2-mg-per-mL,Solv1,text,papers/9/9.pdf,"PDF p. 2, pdfs_markdown/9/9/9.md line 27"
+P09-MAIN-2-mg-per-mL,Solv1,text,papers/9/9.pdf,p. 1 abstract
+P09-MAIN-2-mg-per-mL,InitConc,table,papers/9/9.pdf,"Table 1, concentration 2 mg/mL, saturation mobility"
+P09-MAIN-2-mg-per-mL,Depo,text,papers/9/9.pdf,"PDF p. 2, pdfs_markdown/9/9/9.md line 27"
+P09-MAIN-4-mg-per-mL,RTMob,table,papers/9/9.pdf,"Table 1, concentration 4 mg/mL, saturation mobility"
+P09-MAIN-4-mg-per-mL,Solv1,text,papers/9/9.pdf,"PDF p. 2, pdfs_markdown/9/9/9.md line 27"
+P09-MAIN-4-mg-per-mL,Solv1,text,papers/9/9.pdf,p. 1 abstract
+P09-MAIN-4-mg-per-mL,InitConc,table,papers/9/9.pdf,"Table 1, concentration 4 mg/mL, saturation mobility"
+P09-MAIN-4-mg-per-mL,Depo,text,papers/9/9.pdf,"PDF p. 2, pdfs_markdown/9/9/9.md line 27"
+P09-MAIN-8-mg-per-mL,RTMob,table,papers/9/9.pdf,"Table 1, concentration 8 mg/mL, saturation mobility"
+P09-MAIN-8-mg-per-mL,Solv1,text,papers/9/9.pdf,"PDF p. 2, pdfs_markdown/9/9/9.md line 27"
+P09-MAIN-8-mg-per-mL,Solv1,text,papers/9/9.pdf,p. 1 abstract
+P09-MAIN-8-mg-per-mL,InitConc,table,papers/9/9.pdf,"Table 1, concentration 8 mg/mL, saturation mobility"
+P09-MAIN-8-mg-per-mL,Depo,text,papers/9/9.pdf,"PDF p. 2, pdfs_markdown/9/9/9.md line 27"
+P10-MAIN-A1,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-A1,Mn,table,papers/10/10.pdf,"Table 1 A1, Mn, PDI, RR"
+P10-MAIN-A1,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-A1,RR,table,papers/10/10.pdf,"Table 1 A1, Mn, PDI, RR"
+P10-MAIN-A1,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A1,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A1,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A2,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-A2,Mn,table,papers/10/10.pdf,"Table 1 A2, Mn, PDI, RR"
+P10-MAIN-A2,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-A2,RR,table,papers/10/10.pdf,"Table 1 A2, Mn, PDI, RR"
+P10-MAIN-A2,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A2,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A2,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A3,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-A3,Mn,table,papers/10/10.pdf,"Table 1 A3, Mn, PDI, RR"
+P10-MAIN-A3,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-A3,RR,table,papers/10/10.pdf,"Table 1 A3, Mn, PDI, RR"
+P10-MAIN-A3,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A3,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A3,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A4,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-A4,Mn,table,papers/10/10.pdf,"Table 1 A4, Mn, PDI, RR"
+P10-MAIN-A4,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-A4,RR,table,papers/10/10.pdf,"Table 1 A4, Mn, PDI, RR"
+P10-MAIN-A4,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A4,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A4,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A4-Fig1a-representative,Mn,table,papers/10/10.pdf,"Table 1 A4, Mn, PDI, RR"
+P10-MAIN-A4-Fig1a-representative,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-A4-Fig1a-representative,RR,table,papers/10/10.pdf,"Table 1 A4, Mn, PDI, RR"
+P10-MAIN-A4-Fig1a-representative,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A4-Fig1a-representative,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-A4-Fig1a-representative,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B1,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-B1,Mn,table,papers/10/10.pdf,"Table 1 B1, Mn, PDI, RR"
+P10-MAIN-B1,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-B1,RR,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 58
+P10-MAIN-B1,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B1,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B1,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B2,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-B2,Mn,table,papers/10/10.pdf,"Table 1 B2, Mn, PDI, RR"
+P10-MAIN-B2,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-B2,RR,table,papers/10/10.pdf,"Table 1 B2, Mn, PDI, RR"
+P10-MAIN-B2,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B2,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B2,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B3,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-B3,Mn,table,papers/10/10.pdf,"Table 1 B3, Mn, PDI, RR"
+P10-MAIN-B3,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-B3,RR,table,papers/10/10.pdf,"Table 1 B3, Mn, PDI, RR"
+P10-MAIN-B3,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B3,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B3,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B4,RTMob,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 54
+P10-MAIN-B4,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-B4,Mn,table,papers/10/10.pdf,"Table 1 B4, Mn, PDI, RR"
+P10-MAIN-B4,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-B4,RR,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 58
+P10-MAIN-B4,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B4,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-B4,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-C1,RTMob,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 54
+P10-MAIN-C1,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-C1,Mn,table,papers/10/10.pdf,"Table 1 C1, Mn, PDI, RR"
+P10-MAIN-C1,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-C1,RR,table,papers/10/10.pdf,"Table 1 C1, Mn, PDI, RR"
+P10-MAIN-C1,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-C1,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-C1,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-C2,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-C2,Mn,table,papers/10/10.pdf,"Table 1 C2, Mn, PDI, RR"
+P10-MAIN-C2,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-C2,RR,table,papers/10/10.pdf,"Table 1 C2, Mn, PDI, RR"
+P10-MAIN-C2,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-C2,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-C2,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-C3,RTMob,scatter plot,papers/10/10.pdf,p. 2 Fig. 1b
+P10-MAIN-C3,Mn,table,papers/10/10.pdf,"Table 1 C3, Mn, PDI, RR"
+P10-MAIN-C3,Mn,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 17
+P10-MAIN-C3,RR,table,papers/10/10.pdf,"Table 1 C3, Mn, PDI, RR"
+P10-MAIN-C3,Solv1,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-C3,InitConc,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P10-MAIN-C3,Depo,text,papers/10/10.pdf,pdfs_markdown/10/10/10.md line 46
+P11-MAIN-low-square,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-low-square,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-low-square,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-low-square,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-low-square,InitConc,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 37"
+P11-MAIN-low-square,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-low-circle,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-low-circle,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-low-circle,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-low-circle,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-low-circle,InitConc,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 37"
+P11-MAIN-low-circle,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-low-up-triangle,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-low-up-triangle,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-low-up-triangle,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-low-up-triangle,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-low-up-triangle,InitConc,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 37"
+P11-MAIN-low-up-triangle,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-low-down-triangle,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-low-down-triangle,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-low-down-triangle,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-low-down-triangle,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-low-down-triangle,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-medium-square,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-medium-square,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-medium-square,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-medium-square,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-medium-square,InitConc,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 37"
+P11-MAIN-medium-square,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-medium-circle,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-medium-circle,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-medium-circle,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-medium-circle,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-medium-circle,InitConc,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 37"
+P11-MAIN-medium-circle,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-medium-up-triangle,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-medium-up-triangle,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-medium-up-triangle,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-medium-up-triangle,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-medium-up-triangle,InitConc,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 37"
+P11-MAIN-medium-up-triangle,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-medium-down-triangle,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-medium-down-triangle,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-medium-down-triangle,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-medium-down-triangle,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-medium-down-triangle,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-high-square,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-high-square,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-high-square,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-high-square,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-high-square,InitConc,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 37"
+P11-MAIN-high-square,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-high-circle,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-high-circle,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-high-circle,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-high-circle,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-high-circle,InitConc,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 37"
+P11-MAIN-high-circle,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-high-up-triangle,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-high-up-triangle,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-high-up-triangle,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-high-up-triangle,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-high-up-triangle,InitConc,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 37"
+P11-MAIN-high-up-triangle,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-high-down-triangle,RTMob,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-high-down-triangle,Mn,scatter plot,papers/11/11.pdf,p. 2 Fig. 1
+P11-MAIN-high-down-triangle,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-high-down-triangle,Solv1,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-high-down-triangle,Depo,text,papers/11/11.pdf,"PDF p. 2, pdfs_markdown/11/11/11.md line 35"
+P11-MAIN-THF-low-300K,RTMob,scatter plot,papers/11/11.pdf,"p. 7 Fig. 7, low"
+P11-MAIN-THF-low-300K,Mn,text,papers/11/11.pdf,pp. 1–2 Experimental Section; p. 7 Fig. 7 labels
+P11-MAIN-THF-low-300K,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-THF-low-300K,Solv1,text,papers/11/11.pdf,p. 7 Fig. 7 caption
+P11-MAIN-THF-medium-300K,RTMob,scatter plot,papers/11/11.pdf,"p. 7 Fig. 7, medium"
+P11-MAIN-THF-medium-300K,Mn,text,papers/11/11.pdf,pp. 1–2 Experimental Section; p. 7 Fig. 7 labels
+P11-MAIN-THF-medium-300K,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-THF-medium-300K,Solv1,text,papers/11/11.pdf,p. 7 Fig. 7 caption
+P11-MAIN-THF-high-300K,RTMob,scatter plot,papers/11/11.pdf,"p. 7 Fig. 7, high"
+P11-MAIN-THF-high-300K,Mn,text,papers/11/11.pdf,pp. 1–2 Experimental Section; p. 7 Fig. 7 labels
+P11-MAIN-THF-high-300K,RR,text,papers/11/11.pdf,"PDF p. 1, pdfs_markdown/11/11/11.md line 21"
+P11-MAIN-THF-high-300K,Solv1,text,papers/11/11.pdf,p. 7 Fig. 7 caption
+P12-MAIN-p-xylene,RTMob,table,papers/12/12.pdf,"Table 1, hole mobility, p-xylene"
+P12-MAIN-p-xylene,RTMob,text,papers/12/12.pdf,"PDF p. 5, pdfs_markdown/12/12/12.md line 118"
+P12-MAIN-p-xylene,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-p-xylene,Solv1,table,papers/12/12.pdf,"Table 1, hole mobility, p-xylene"
+P12-MAIN-p-xylene,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-p-xylene,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-toluene,RTMob,table,papers/12/12.pdf,"Table 1, hole mobility, toluene"
+P12-MAIN-toluene,RTMob,text,papers/12/12.pdf,"PDF p. 5, pdfs_markdown/12/12/12.md line 118"
+P12-MAIN-toluene,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-toluene,Solv1,table,papers/12/12.pdf,"Table 1, hole mobility, toluene"
+P12-MAIN-toluene,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-toluene,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-styrene,RTMob,table,papers/12/12.pdf,"Table 1, hole mobility, styrene"
+P12-MAIN-styrene,RTMob,text,papers/12/12.pdf,"PDF p. 5, pdfs_markdown/12/12/12.md line 118"
+P12-MAIN-styrene,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-styrene,Solv1,table,papers/12/12.pdf,"Table 1, hole mobility, styrene"
+P12-MAIN-styrene,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-styrene,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-benzene,RTMob,table,papers/12/12.pdf,"Table 1, hole mobility, benzene"
+P12-MAIN-benzene,RTMob,text,papers/12/12.pdf,"PDF p. 5, pdfs_markdown/12/12/12.md line 118"
+P12-MAIN-benzene,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-benzene,Solv1,table,papers/12/12.pdf,"Table 1, hole mobility, benzene"
+P12-MAIN-benzene,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-benzene,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Amorphous-Control,RTMob,text,papers/12/12.pdf,"Charge Transport discussion, controls, Fig. 8c"
+P12-MAIN-Amorphous-Control,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-Amorphous-Control,Solv1,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Amorphous-Control,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-Amorphous-Control,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Annealed-Control,RTMob,text,papers/12/12.pdf,"Charge Transport discussion, controls, Fig. 8c"
+P12-MAIN-Annealed-Control,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-Annealed-Control,Solv1,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Annealed-Control,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-Annealed-Control,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Fig8c-p-xylene,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-Fig8c-p-xylene,Solv1,table,papers/12/12.pdf,"Table 1, hole mobility, p-xylene"
+P12-MAIN-Fig8c-p-xylene,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-Fig8c-p-xylene,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Fig8c-toluene,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-Fig8c-toluene,Solv1,table,papers/12/12.pdf,"Table 1, hole mobility, toluene"
+P12-MAIN-Fig8c-toluene,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-Fig8c-toluene,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Fig8c-styrene,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-Fig8c-styrene,Solv1,table,papers/12/12.pdf,"Table 1, hole mobility, styrene"
+P12-MAIN-Fig8c-styrene,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-Fig8c-styrene,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Fig8c-benzene,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-Fig8c-benzene,Solv1,table,papers/12/12.pdf,"Table 1, hole mobility, benzene"
+P12-MAIN-Fig8c-benzene,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-Fig8c-benzene,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Fig8c-Amorphous-Control,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-Fig8c-Amorphous-Control,Solv1,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Fig8c-Amorphous-Control,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-Fig8c-Amorphous-Control,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Fig8c-Annealed-Control,RR,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 39"
+P12-MAIN-Fig8c-Annealed-Control,Solv1,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-MAIN-Fig8c-Annealed-Control,InitConc,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 40"
+P12-MAIN-Fig8c-Annealed-Control,Depo,text,papers/12/12.pdf,"PDF p. 2, pdfs_markdown/12/12/12.md line 47"
+P12-SI01-p-xylene,Solv1,line plot,papers/12/ma2000515_si_001.pdf,p. 4 Fig. S3 p-xylene panel; Fig. S4 transfer overlay
+P12-SI01-toluene,Solv1,line plot,papers/12/ma2000515_si_001.pdf,p. 4 Fig. S3 toluene panel; Fig. S4 transfer overlay
+P12-SI01-styrene,Solv1,line plot,papers/12/ma2000515_si_001.pdf,p. 4 Fig. S3 styrene panel; Fig. S4 transfer overlay
+P12-SI01-benzene,Solv1,line plot,papers/12/ma2000515_si_001.pdf,p. 4 Fig. S3 benzene panel; Fig. S4 transfer overlay
+P13-MAIN-annealed-L100,RTMob,scatter plot,papers/13/13.pdf,p. 3 Fig. 4a
+P13-MAIN-annealed-L100,RR,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L100,Solv1,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L100,InitConc,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L100,Depo,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L150,RTMob,scatter plot,papers/13/13.pdf,p. 3 Fig. 4a
+P13-MAIN-annealed-L150,RR,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L150,Solv1,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L150,InitConc,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L150,Depo,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L200,RTMob,scatter plot,papers/13/13.pdf,p. 3 Fig. 4a
+P13-MAIN-annealed-L200,RR,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L200,Solv1,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L200,InitConc,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L200,Depo,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L250,RTMob,scatter plot,papers/13/13.pdf,p. 3 Fig. 4a
+P13-MAIN-annealed-L250,RR,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L250,Solv1,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L250,InitConc,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-L250,Depo,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-average,RTMob,text,papers/13/13.pdf,"PDF p. 3, pdfs_markdown/13/13/13.md line 51"
+P13-MAIN-annealed-average,RTMob,text,papers/13/13.pdf,"PDF p. 3, pdfs_markdown/13/13/13.md line 51"
+P13-MAIN-annealed-average,RR,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-average,Solv1,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-average,InitConc,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-annealed-average,Depo,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L100,RTMob,scatter plot,papers/13/13.pdf,p. 3 Fig. 4a
+P13-MAIN-as-spun-L100,RR,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L100,Solv1,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L100,InitConc,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L100,Depo,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L150,RTMob,scatter plot,papers/13/13.pdf,p. 3 Fig. 4a
+P13-MAIN-as-spun-L150,RR,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L150,Solv1,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L150,InitConc,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L150,Depo,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L200,RTMob,scatter plot,papers/13/13.pdf,p. 3 Fig. 4a
+P13-MAIN-as-spun-L200,RR,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L200,Solv1,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L200,InitConc,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L200,Depo,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L250,RTMob,scatter plot,papers/13/13.pdf,p. 3 Fig. 4a
+P13-MAIN-as-spun-L250,RR,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L250,Solv1,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L250,InitConc,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-L250,Depo,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-average,RTMob,text,papers/13/13.pdf,"PDF p. 3, pdfs_markdown/13/13/13.md line 51"
+P13-MAIN-as-spun-average,RTMob,text,papers/13/13.pdf,"PDF p. 3, pdfs_markdown/13/13/13.md line 51"
+P13-MAIN-as-spun-average,RR,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-average,Solv1,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-average,InitConc,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P13-MAIN-as-spun-average,Depo,text,papers/13/13.pdf,"PDF p. 2, pdfs_markdown/13/13/13.md line 23"
+P14-MAIN-pristine-293-K,RTMob,text,papers/14/14.pdf,"PDF p. 3, pdfs_markdown/14/14/14.md line 61"
+P14-MAIN-pristine-293-K,RTMob,scatter plot,papers/14/14.pdf,"p. 4 Fig. 4; Fig. 2a,b and temperature-dependent measurements"
+P14-MAIN-pristine-293-K,Mn,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-pristine-293-K,RR,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-pristine-293-K,Solv1,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-pristine-293-K,InitConc,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-pristine-293-K,Depo,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-sonicated-293-K,RTMob,text,papers/14/14.pdf,"PDF p. 3, pdfs_markdown/14/14/14.md line 61"
+P14-MAIN-sonicated-293-K,RTMob,scatter plot,papers/14/14.pdf,"p. 4 Fig. 4; Fig. 2a,b and temperature-dependent measurements"
+P14-MAIN-sonicated-293-K,Mn,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-sonicated-293-K,RR,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-sonicated-293-K,Solv1,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-sonicated-293-K,InitConc,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-sonicated-293-K,Depo,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-Fig1-pristine-transfer,RTMob,text,papers/14/14.pdf,"PDF p. 3, pdfs_markdown/14/14/14.md line 57"
+P14-MAIN-Fig1-pristine-transfer,Mn,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-Fig1-pristine-transfer,RR,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-Fig1-pristine-transfer,Solv1,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-Fig1-pristine-transfer,InitConc,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-Fig1-pristine-transfer,Depo,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-Fig1-sonicated-transfer,RTMob,text,papers/14/14.pdf,"PDF p. 3, pdfs_markdown/14/14/14.md line 57"
+P14-MAIN-Fig1-sonicated-transfer,Mn,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-Fig1-sonicated-transfer,RR,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-Fig1-sonicated-transfer,Solv1,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-Fig1-sonicated-transfer,InitConc,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P14-MAIN-Fig1-sonicated-transfer,Depo,text,papers/14/14.pdf,"PDF p. 2, pdfs_markdown/14/14/14.md line 43"
+P15-MAIN-defined-5.1-kDa,RTMob,scatter plot,papers/15/15.pdf,p. 8 Fig. 7
+P15-MAIN-defined-5.1-kDa,Mn,table,papers/15/15.pdf,"Table 1, defined, Mn (Da), GPC"
+P15-MAIN-defined-5.1-kDa,Mn,text,papers/15/15.pdf,"PDF p. 2, pdfs_markdown/15/15/15.md line 44"
+P15-MAIN-defined-5.1-kDa,RR,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 72"
+P15-MAIN-defined-5.1-kDa,Solv1,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-defined-5.1-kDa,InitConc,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 64"
+P15-MAIN-defined-5.1-kDa,Depo,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-defined-11.3-kDa,RTMob,scatter plot,papers/15/15.pdf,p. 8 Fig. 7
+P15-MAIN-defined-11.3-kDa,Mn,table,papers/15/15.pdf,"Table 1, defined, Mn (Da), GPC"
+P15-MAIN-defined-11.3-kDa,Mn,text,papers/15/15.pdf,"PDF p. 2, pdfs_markdown/15/15/15.md line 44"
+P15-MAIN-defined-11.3-kDa,RR,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 72"
+P15-MAIN-defined-11.3-kDa,Solv1,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-defined-11.3-kDa,InitConc,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 64"
+P15-MAIN-defined-11.3-kDa,Depo,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-defined-18.6-kDa,RTMob,scatter plot,papers/15/15.pdf,p. 8 Fig. 7
+P15-MAIN-defined-18.6-kDa,Mn,table,papers/15/15.pdf,"Table 1, defined, Mn (Da), GPC"
+P15-MAIN-defined-18.6-kDa,Mn,text,papers/15/15.pdf,"PDF p. 2, pdfs_markdown/15/15/15.md line 44"
+P15-MAIN-defined-18.6-kDa,RR,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 72"
+P15-MAIN-defined-18.6-kDa,Solv1,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-defined-18.6-kDa,InitConc,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 64"
+P15-MAIN-defined-18.6-kDa,Depo,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-extracted-5.6-kDa,RTMob,scatter plot,papers/15/15.pdf,p. 8 Fig. 7
+P15-MAIN-extracted-5.6-kDa,Mn,table,papers/15/15.pdf,"Table 2, extracted, Mn (Da), GPC"
+P15-MAIN-extracted-5.6-kDa,Mn,text,papers/15/15.pdf,"PDF p. 2, pdfs_markdown/15/15/15.md line 44"
+P15-MAIN-extracted-5.6-kDa,RR,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 72"
+P15-MAIN-extracted-5.6-kDa,Solv1,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-extracted-5.6-kDa,InitConc,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 64"
+P15-MAIN-extracted-5.6-kDa,Depo,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-extracted-13.8-kDa,RTMob,scatter plot,papers/15/15.pdf,p. 8 Fig. 7
+P15-MAIN-extracted-13.8-kDa,Mn,table,papers/15/15.pdf,"Table 2, extracted, Mn (Da), GPC"
+P15-MAIN-extracted-13.8-kDa,Mn,text,papers/15/15.pdf,"PDF p. 2, pdfs_markdown/15/15/15.md line 44"
+P15-MAIN-extracted-13.8-kDa,RR,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 72"
+P15-MAIN-extracted-13.8-kDa,Solv1,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-extracted-13.8-kDa,InitConc,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 64"
+P15-MAIN-extracted-13.8-kDa,Depo,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-extracted-19-kDa,RTMob,scatter plot,papers/15/15.pdf,p. 8 Fig. 7
+P15-MAIN-extracted-19-kDa,Mn,table,papers/15/15.pdf,"Table 2, extracted, Mn (Da), GPC"
+P15-MAIN-extracted-19-kDa,Mn,text,papers/15/15.pdf,"PDF p. 2, pdfs_markdown/15/15/15.md line 44"
+P15-MAIN-extracted-19-kDa,RR,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 72"
+P15-MAIN-extracted-19-kDa,Solv1,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P15-MAIN-extracted-19-kDa,InitConc,text,papers/15/15.pdf,"PDF p. 3, pdfs_markdown/15/15/15.md line 64"
+P15-MAIN-extracted-19-kDa,Depo,text,papers/15/15.pdf,"PDF p. 8, pdfs_markdown/15/15/15.md line 172"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DIPPED,RTMob,table,papers/16/16.pdf,"p. 4 Table I, 1,2,4-trichlorobenzene bare oxide, DIPPED mobility"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DIPPED,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DIPPED,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DIPPED,Solv1,table,papers/16/16.pdf,"p. 4 Table I, 1,2,4-trichlorobenzene bare oxide, DIPPED mobility"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DIPPED,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DIPPED,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DROPPED,RTMob,table,papers/16/16.pdf,"p. 4 Table I, 1,2,4-trichlorobenzene bare oxide, DROPPED mobility"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DROPPED,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DROPPED,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DROPPED,Solv1,table,papers/16/16.pdf,"p. 4 Table I, 1,2,4-trichlorobenzene bare oxide, DROPPED mobility"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DROPPED,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-DROPPED,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-SPUN,RTMob,table,papers/16/16.pdf,"p. 4 Table I, 1,2,4-trichlorobenzene bare oxide, SPUN mobility"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-SPUN,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-SPUN,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-SPUN,Solv1,table,papers/16/16.pdf,"p. 4 Table I, 1,2,4-trichlorobenzene bare oxide, SPUN mobility"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-SPUN,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-1-2-4-trichlorobenzene-bare-oxide-SPUN,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-p-xylene-bare-oxide-DIPPED,RTMob,table,papers/16/16.pdf,"p. 4 Table I, p-xylene bare oxide, DIPPED mobility"
+P16-MAIN-p-xylene-bare-oxide-DIPPED,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-p-xylene-bare-oxide-DIPPED,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-p-xylene-bare-oxide-DIPPED,Solv1,table,papers/16/16.pdf,"p. 4 Table I, p-xylene bare oxide, DIPPED mobility"
+P16-MAIN-p-xylene-bare-oxide-DIPPED,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-p-xylene-bare-oxide-DIPPED,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-p-xylene-bare-oxide-DROPPED,RTMob,table,papers/16/16.pdf,"p. 4 Table I, p-xylene bare oxide, DROPPED mobility"
+P16-MAIN-p-xylene-bare-oxide-DROPPED,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-p-xylene-bare-oxide-DROPPED,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-p-xylene-bare-oxide-DROPPED,Solv1,table,papers/16/16.pdf,"p. 4 Table I, p-xylene bare oxide, DROPPED mobility"
+P16-MAIN-p-xylene-bare-oxide-DROPPED,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-p-xylene-bare-oxide-DROPPED,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-p-xylene-bare-oxide-SPUN,RTMob,table,papers/16/16.pdf,"p. 4 Table I, p-xylene bare oxide, SPUN mobility"
+P16-MAIN-p-xylene-bare-oxide-SPUN,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-p-xylene-bare-oxide-SPUN,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-p-xylene-bare-oxide-SPUN,Solv1,table,papers/16/16.pdf,"p. 4 Table I, p-xylene bare oxide, SPUN mobility"
+P16-MAIN-p-xylene-bare-oxide-SPUN,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-p-xylene-bare-oxide-SPUN,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-bare-oxide-DIPPED,RTMob,table,papers/16/16.pdf,"p. 4 Table I, chloroform bare oxide, DIPPED mobility"
+P16-MAIN-chloroform-bare-oxide-DIPPED,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-chloroform-bare-oxide-DIPPED,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-chloroform-bare-oxide-DIPPED,Solv1,table,papers/16/16.pdf,"p. 4 Table I, chloroform bare oxide, DIPPED mobility"
+P16-MAIN-chloroform-bare-oxide-DIPPED,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-bare-oxide-DIPPED,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-bare-oxide-DROPPED,RTMob,table,papers/16/16.pdf,"p. 4 Table I, chloroform bare oxide, DROPPED mobility"
+P16-MAIN-chloroform-bare-oxide-DROPPED,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-chloroform-bare-oxide-DROPPED,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-chloroform-bare-oxide-DROPPED,Solv1,table,papers/16/16.pdf,"p. 4 Table I, chloroform bare oxide, DROPPED mobility"
+P16-MAIN-chloroform-bare-oxide-DROPPED,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-bare-oxide-DROPPED,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-bare-oxide-SPUN,RTMob,table,papers/16/16.pdf,"p. 4 Table I, chloroform bare oxide, SPUN mobility"
+P16-MAIN-chloroform-bare-oxide-SPUN,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-chloroform-bare-oxide-SPUN,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-chloroform-bare-oxide-SPUN,Solv1,table,papers/16/16.pdf,"p. 4 Table I, chloroform bare oxide, SPUN mobility"
+P16-MAIN-chloroform-bare-oxide-SPUN,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-bare-oxide-SPUN,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-HMDS-DIPPED,RTMob,table,papers/16/16.pdf,"p. 4 Table I, chloroform HMDS, DIPPED mobility"
+P16-MAIN-chloroform-HMDS-DIPPED,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-chloroform-HMDS-DIPPED,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-chloroform-HMDS-DIPPED,Solv1,table,papers/16/16.pdf,"p. 4 Table I, chloroform HMDS, DIPPED mobility"
+P16-MAIN-chloroform-HMDS-DIPPED,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-HMDS-DIPPED,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-annealed-HMDS-dipped-chloroform,RTMob,text,papers/16/16.pdf,pp. 6–7 final Results paragraph
+P16-MAIN-annealed-HMDS-dipped-chloroform,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-annealed-HMDS-dipped-chloroform,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-annealed-HMDS-dipped-chloroform,Solv1,table,papers/16/16.pdf,"p. 4 Table I, chloroform HMDS, DIPPED mobility"
+P16-MAIN-annealed-HMDS-dipped-chloroform,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-annealed-HMDS-dipped-chloroform,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-HMDS-DROPPED,RTMob,table,papers/16/16.pdf,"p. 4 Table I, chloroform HMDS, DROPPED mobility"
+P16-MAIN-chloroform-HMDS-DROPPED,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-chloroform-HMDS-DROPPED,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-chloroform-HMDS-DROPPED,Solv1,table,papers/16/16.pdf,"p. 4 Table I, chloroform HMDS, DROPPED mobility"
+P16-MAIN-chloroform-HMDS-DROPPED,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-HMDS-DROPPED,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-HMDS-SPUN,RTMob,table,papers/16/16.pdf,"p. 4 Table I, chloroform HMDS, SPUN mobility"
+P16-MAIN-chloroform-HMDS-SPUN,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-chloroform-HMDS-SPUN,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-chloroform-HMDS-SPUN,Solv1,table,papers/16/16.pdf,"p. 4 Table I, chloroform HMDS, SPUN mobility"
+P16-MAIN-chloroform-HMDS-SPUN,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-chloroform-HMDS-SPUN,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-Fig1-TCB-spun-representative,Mn,text,papers/16/16.pdf,"p. 7 note 18, polymer from Ref. 3(b), and p. 3 Experimental Approaches"
+P16-MAIN-Fig1-TCB-spun-representative,RR,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 76"
+P16-MAIN-Fig1-TCB-spun-representative,Solv1,table,papers/16/16.pdf,"p. 4 Table I, 1,2,4-trichlorobenzene bare oxide, SPUN mobility"
+P16-MAIN-Fig1-TCB-spun-representative,InitConc,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P16-MAIN-Fig1-TCB-spun-representative,Depo,text,papers/16/16.pdf,"PDF p. 3, pdfs_markdown/16/16/16.md line 78"
+P17-MAIN-hexane-DIPPED,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-hexane-DIPPED,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, hexane DIPPED"
+P17-MAIN-hexane-DIPPED,Mn,table,papers/17/17.pdf,"Table 1, hexane, corrected and uncorrected SEC"
+P17-MAIN-hexane-DIPPED,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-hexane-DIPPED,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-hexane-DIPPED,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-hexane-DIPPED,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-methylene-chloride-DIPPED,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-methylene-chloride-DIPPED,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, methylene chloride DIPPED"
+P17-MAIN-methylene-chloride-DIPPED,Mn,table,papers/17/17.pdf,"Table 1, methylene chloride, corrected and uncorrected SEC"
+P17-MAIN-methylene-chloride-DIPPED,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-methylene-chloride-DIPPED,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-methylene-chloride-DIPPED,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-methylene-chloride-DIPPED,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-THF-DIPPED,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-THF-DIPPED,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, THF DIPPED"
+P17-MAIN-THF-DIPPED,Mn,table,papers/17/17.pdf,"Table 1, THF, corrected and uncorrected SEC"
+P17-MAIN-THF-DIPPED,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-THF-DIPPED,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-THF-DIPPED,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-THF-DIPPED,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-Merck-high-MW-DIPPED,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-Merck-high-MW-DIPPED,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, Merck high MW DIPPED"
+P17-MAIN-Merck-high-MW-DIPPED,Mn,table,papers/17/17.pdf,"Table 1, Merck high MW, corrected and uncorrected SEC"
+P17-MAIN-Merck-high-MW-DIPPED,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-Merck-high-MW-DIPPED,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-Merck-high-MW-DIPPED,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-Merck-high-MW-DIPPED,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-acetone-DROPPED,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-acetone-DROPPED,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, acetone DROPPED"
+P17-MAIN-acetone-DROPPED,Mn,table,papers/17/17.pdf,"Table 1, acetone, corrected and uncorrected SEC"
+P17-MAIN-acetone-DROPPED,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-acetone-DROPPED,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-acetone-DROPPED,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-acetone-DROPPED,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-hexane-DROPPED,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-hexane-DROPPED,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, hexane DROPPED"
+P17-MAIN-hexane-DROPPED,Mn,table,papers/17/17.pdf,"Table 1, hexane, corrected and uncorrected SEC"
+P17-MAIN-hexane-DROPPED,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-hexane-DROPPED,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-hexane-DROPPED,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-hexane-DROPPED,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-methylene-chloride-DROPPED,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-methylene-chloride-DROPPED,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, methylene chloride DROPPED"
+P17-MAIN-methylene-chloride-DROPPED,Mn,table,papers/17/17.pdf,"Table 1, methylene chloride, corrected and uncorrected SEC"
+P17-MAIN-methylene-chloride-DROPPED,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-methylene-chloride-DROPPED,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-methylene-chloride-DROPPED,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-methylene-chloride-DROPPED,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-THF-DROPPED,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-THF-DROPPED,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, THF DROPPED"
+P17-MAIN-THF-DROPPED,Mn,table,papers/17/17.pdf,"Table 1, THF, corrected and uncorrected SEC"
+P17-MAIN-THF-DROPPED,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-THF-DROPPED,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-THF-DROPPED,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-THF-DROPPED,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-Merck-high-MW-DROPPED,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-Merck-high-MW-DROPPED,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, Merck high MW DROPPED"
+P17-MAIN-Merck-high-MW-DROPPED,Mn,table,papers/17/17.pdf,"Table 1, Merck high MW, corrected and uncorrected SEC"
+P17-MAIN-Merck-high-MW-DROPPED,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-Merck-high-MW-DROPPED,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-Merck-high-MW-DROPPED,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-Merck-high-MW-DROPPED,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-hexane-SPUN,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-hexane-SPUN,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, hexane SPUN"
+P17-MAIN-hexane-SPUN,Mn,table,papers/17/17.pdf,"Table 1, hexane, corrected and uncorrected SEC"
+P17-MAIN-hexane-SPUN,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-hexane-SPUN,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-hexane-SPUN,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-hexane-SPUN,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-methylene-chloride-SPUN,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-methylene-chloride-SPUN,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, methylene chloride SPUN"
+P17-MAIN-methylene-chloride-SPUN,Mn,table,papers/17/17.pdf,"Table 1, methylene chloride, corrected and uncorrected SEC"
+P17-MAIN-methylene-chloride-SPUN,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-methylene-chloride-SPUN,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-methylene-chloride-SPUN,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-methylene-chloride-SPUN,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-THF-SPUN,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-THF-SPUN,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, THF SPUN"
+P17-MAIN-THF-SPUN,Mn,table,papers/17/17.pdf,"Table 1, THF, corrected and uncorrected SEC"
+P17-MAIN-THF-SPUN,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-THF-SPUN,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-THF-SPUN,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-THF-SPUN,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-Merck-high-MW-SPUN,RTMob,scatter plot,papers/17/17.pdf,p. 6 Fig. 6
+P17-MAIN-Merck-high-MW-SPUN,RTMob,scatter plot,papers/17/17.pdf,"p. 8 Fig. 9, Authors results, Merck high MW SPUN"
+P17-MAIN-Merck-high-MW-SPUN,Mn,table,papers/17/17.pdf,"Table 1, Merck high MW, corrected and uncorrected SEC"
+P17-MAIN-Merck-high-MW-SPUN,RR,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 37"
+P17-MAIN-Merck-high-MW-SPUN,Solv1,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-Merck-high-MW-SPUN,InitConc,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P17-MAIN-Merck-high-MW-SPUN,Depo,text,papers/17/17.pdf,"PDF p. 2, pdfs_markdown/17/17/17.md line 45"
+P18-MAIN-chloroform-as-prepared,RTMob,table,papers/18/18.pdf,"Table 2 chloroform as prepared, mobility"
+P18-MAIN-chloroform-as-prepared,Mn,table,papers/18/18.pdf,"Table 1 chloroform fraction, Mn"
+P18-MAIN-chloroform-as-prepared,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-chloroform-as-prepared,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-chloroform-as-prepared,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-chloroform-as-prepared,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-chloroform-annealed,RTMob,table,papers/18/18.pdf,"Table 2 chloroform annealed, mobility"
+P18-MAIN-chloroform-annealed,Mn,table,papers/18/18.pdf,"Table 1 chloroform fraction, Mn"
+P18-MAIN-chloroform-annealed,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-chloroform-annealed,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-chloroform-annealed,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-chloroform-annealed,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-dichloromethane-as-prepared,RTMob,table,papers/18/18.pdf,"Table 2 dichloromethane as prepared, mobility"
+P18-MAIN-dichloromethane-as-prepared,Mn,table,papers/18/18.pdf,"Table 1 dichloromethane fraction, Mn"
+P18-MAIN-dichloromethane-as-prepared,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-dichloromethane-as-prepared,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-dichloromethane-as-prepared,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-dichloromethane-as-prepared,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-dichloromethane-annealed,RTMob,table,papers/18/18.pdf,"Table 2 dichloromethane annealed, mobility"
+P18-MAIN-dichloromethane-annealed,Mn,table,papers/18/18.pdf,"Table 1 dichloromethane fraction, Mn"
+P18-MAIN-dichloromethane-annealed,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-dichloromethane-annealed,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-dichloromethane-annealed,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-dichloromethane-annealed,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-hexane-as-prepared,RTMob,table,papers/18/18.pdf,"Table 2 hexane as prepared, mobility"
+P18-MAIN-hexane-as-prepared,Mn,table,papers/18/18.pdf,"Table 1 hexane fraction, Mn"
+P18-MAIN-hexane-as-prepared,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-hexane-as-prepared,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-hexane-as-prepared,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-hexane-as-prepared,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-hexane-annealed,RTMob,table,papers/18/18.pdf,"Table 2 hexane annealed, mobility"
+P18-MAIN-hexane-annealed,Mn,table,papers/18/18.pdf,"Table 1 hexane fraction, Mn"
+P18-MAIN-hexane-annealed,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-hexane-annealed,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-hexane-annealed,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-hexane-annealed,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-ethyl-acetate-as-prepared,RTMob,table,papers/18/18.pdf,"Table 2 ethyl acetate as prepared, mobility"
+P18-MAIN-ethyl-acetate-as-prepared,Mn,table,papers/18/18.pdf,"Table 1 ethyl acetate fraction, Mn"
+P18-MAIN-ethyl-acetate-as-prepared,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-ethyl-acetate-as-prepared,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-ethyl-acetate-as-prepared,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-ethyl-acetate-as-prepared,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-ethyl-acetate-annealed,RTMob,table,papers/18/18.pdf,"Table 2 ethyl acetate annealed, mobility"
+P18-MAIN-ethyl-acetate-annealed,Mn,table,papers/18/18.pdf,"Table 1 ethyl acetate fraction, Mn"
+P18-MAIN-ethyl-acetate-annealed,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-ethyl-acetate-annealed,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-ethyl-acetate-annealed,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-ethyl-acetate-annealed,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-chloroform-alternative-equation-2,RTMob,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 152
+P18-MAIN-chloroform-alternative-equation-2,Mn,table,papers/18/18.pdf,"Table 1 chloroform fraction, Mn"
+P18-MAIN-chloroform-alternative-equation-2,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-chloroform-alternative-equation-2,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-chloroform-alternative-equation-2,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-chloroform-alternative-equation-2,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-chloroform-square-point-1,RTMob,scatter plot,papers/18/18.pdf,p. 7 Fig. 9
+P18-MAIN-Fig9-chloroform-square-point-1,Mn,table,papers/18/18.pdf,"Table 1 chloroform fraction, Mn"
+P18-MAIN-Fig9-chloroform-square-point-1,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-chloroform-square-point-1,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-chloroform-square-point-1,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-chloroform-square-point-1,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-chloroform-square-point-2,RTMob,scatter plot,papers/18/18.pdf,p. 7 Fig. 9
+P18-MAIN-Fig9-chloroform-square-point-2,Mn,table,papers/18/18.pdf,"Table 1 chloroform fraction, Mn"
+P18-MAIN-Fig9-chloroform-square-point-2,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-chloroform-square-point-2,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-chloroform-square-point-2,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-chloroform-square-point-2,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-dichloromethane-circle-point-1,RTMob,scatter plot,papers/18/18.pdf,p. 7 Fig. 9
+P18-MAIN-Fig9-dichloromethane-circle-point-1,Mn,table,papers/18/18.pdf,"Table 1 dichloromethane fraction, Mn"
+P18-MAIN-Fig9-dichloromethane-circle-point-1,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-dichloromethane-circle-point-1,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-dichloromethane-circle-point-1,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-dichloromethane-circle-point-1,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-dichloromethane-circle-point-2,RTMob,scatter plot,papers/18/18.pdf,p. 7 Fig. 9
+P18-MAIN-Fig9-dichloromethane-circle-point-2,Mn,table,papers/18/18.pdf,"Table 1 dichloromethane fraction, Mn"
+P18-MAIN-Fig9-dichloromethane-circle-point-2,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-dichloromethane-circle-point-2,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-dichloromethane-circle-point-2,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-dichloromethane-circle-point-2,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-hexane-filled-triangle-point-1,RTMob,scatter plot,papers/18/18.pdf,p. 7 Fig. 9
+P18-MAIN-Fig9-hexane-filled-triangle-point-1,Mn,table,papers/18/18.pdf,"Table 1 hexane fraction, Mn"
+P18-MAIN-Fig9-hexane-filled-triangle-point-1,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-hexane-filled-triangle-point-1,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-hexane-filled-triangle-point-1,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-hexane-filled-triangle-point-1,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-hexane-open-triangle-point-1,RTMob,scatter plot,papers/18/18.pdf,p. 7 Fig. 9
+P18-MAIN-Fig9-hexane-open-triangle-point-1,Mn,table,papers/18/18.pdf,"Table 1 hexane fraction, Mn"
+P18-MAIN-Fig9-hexane-open-triangle-point-1,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-hexane-open-triangle-point-1,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-hexane-open-triangle-point-1,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-hexane-open-triangle-point-1,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-hexane-open-triangle-point-2,RTMob,scatter plot,papers/18/18.pdf,p. 7 Fig. 9
+P18-MAIN-Fig9-hexane-open-triangle-point-2,Mn,table,papers/18/18.pdf,"Table 1 hexane fraction, Mn"
+P18-MAIN-Fig9-hexane-open-triangle-point-2,Mn,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-hexane-open-triangle-point-2,RR,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 43
+P18-MAIN-Fig9-hexane-open-triangle-point-2,Solv1,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P18-MAIN-Fig9-hexane-open-triangle-point-2,Depo,text,papers/18/18.pdf,pdfs_markdown/18/18/18.md line 204
+P19-MAIN-High-Mw-0-min,RTMob,scatter plot,papers/19/19.pdf,p. 9 Fig. 8a
+P19-MAIN-High-Mw-0-min,RR,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 185"
+P19-MAIN-High-Mw-0-min,Solv1,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-High-Mw-0-min,InitConc,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-High-Mw-0-min,Depo,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 189"
+P19-MAIN-High-Mw-2-min,RTMob,scatter plot,papers/19/19.pdf,p. 9 Fig. 8a
+P19-MAIN-High-Mw-2-min,RR,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 185"
+P19-MAIN-High-Mw-2-min,Solv1,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-High-Mw-2-min,InitConc,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-High-Mw-2-min,Depo,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 189"
+P19-MAIN-High-Mw-4-min,RTMob,scatter plot,papers/19/19.pdf,p. 9 Fig. 8a
+P19-MAIN-High-Mw-4-min,RR,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 185"
+P19-MAIN-High-Mw-4-min,Solv1,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-High-Mw-4-min,InitConc,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-High-Mw-4-min,Depo,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 189"
+P19-MAIN-High-Mw-6-min,RTMob,scatter plot,papers/19/19.pdf,p. 9 Fig. 8a
+P19-MAIN-High-Mw-6-min,RR,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 185"
+P19-MAIN-High-Mw-6-min,Solv1,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-High-Mw-6-min,InitConc,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-High-Mw-6-min,Depo,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 189"
+P19-MAIN-High-Mw-8-min,RTMob,scatter plot,papers/19/19.pdf,p. 9 Fig. 8a
+P19-MAIN-High-Mw-8-min,RR,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 185"
+P19-MAIN-High-Mw-8-min,Solv1,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-High-Mw-8-min,InitConc,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-High-Mw-8-min,Depo,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 189"
+P19-MAIN-Low-Mw-0-min,RTMob,scatter plot,papers/19/19.pdf,p. 9 Fig. 8a
+P19-MAIN-Low-Mw-0-min,RR,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 185"
+P19-MAIN-Low-Mw-0-min,Solv1,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-Low-Mw-0-min,InitConc,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-Low-Mw-0-min,Depo,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 189"
+P19-MAIN-Low-Mw-2-min,RTMob,scatter plot,papers/19/19.pdf,p. 9 Fig. 8a
+P19-MAIN-Low-Mw-2-min,RR,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 185"
+P19-MAIN-Low-Mw-2-min,Solv1,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-Low-Mw-2-min,InitConc,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-Low-Mw-2-min,Depo,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 189"
+P19-MAIN-Low-Mw-4-min,RTMob,scatter plot,papers/19/19.pdf,p. 9 Fig. 8a
+P19-MAIN-Low-Mw-4-min,RR,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 185"
+P19-MAIN-Low-Mw-4-min,Solv1,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-Low-Mw-4-min,InitConc,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-Low-Mw-4-min,Depo,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 189"
+P19-MAIN-Low-Mw-6-min,RTMob,scatter plot,papers/19/19.pdf,p. 9 Fig. 8a
+P19-MAIN-Low-Mw-6-min,RR,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 185"
+P19-MAIN-Low-Mw-6-min,Solv1,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-Low-Mw-6-min,InitConc,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-Low-Mw-6-min,Depo,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 189"
+P19-MAIN-Low-Mw-8-min,RTMob,scatter plot,papers/19/19.pdf,p. 9 Fig. 8a
+P19-MAIN-Low-Mw-8-min,RR,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 185"
+P19-MAIN-Low-Mw-8-min,Solv1,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-Low-Mw-8-min,InitConc,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 187"
+P19-MAIN-Low-Mw-8-min,Depo,text,papers/19/19.pdf,"PDF p. 11, pdfs_markdown/19/19/19.md line 189"
+P19-SI01-S8a-transfer-0-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8a-transfer-0-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8a-transfer-2-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8a-transfer-2-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8a-transfer-4-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8a-transfer-4-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8a-transfer-6-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8a-transfer-6-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8a-transfer-8-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8a-transfer-8-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8b-transfer-0-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8b-transfer-0-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8b-transfer-2-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8b-transfer-2-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8b-transfer-4-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8b-transfer-4-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8b-transfer-6-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8b-transfer-6-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8b-transfer-8-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8b-transfer-8-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8c-output-4-min,InitConc,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"
+P19-SI01-S8c-output-4-min,Depo,text,papers/19/adfm_201301007_sm_suppl.pdf,"PDF p. 9, pdfs_markdown/19/adfm_201301007_sm_suppl/adfm_201301007_sm_suppl.md line 62"

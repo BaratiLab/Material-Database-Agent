@@ -1,0 +1,414 @@
+row_id,paper_id,RTMob,Mn,RR,Solv1,InitConc,Depo
+P01-MAIN-e1-t0,P01,ca. 2 × 10⁻⁴ cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e1-t0p5,P01,≈ 0.0071 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e1-t1p5,P01,ca. 2.9 × 10⁻² cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e1-t2p5,P01,≈ 0.050 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e1-t3p5,P01,≈ 0.030 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e1-t5,P01,≈ 0.035 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e1-t8,P01,≈ 0.015 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e2-t0,P01,ca. 1.6 × 10⁻⁴ cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e2-t0p5,P01,≈ 0.0012 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e2-t1,P01,1.4 × 10⁻² cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e2-t3,P01,≈ 0.0064 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e2-t5,P01,≈ 0.0071 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e2-t10,P01,≈ 0.013 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e1-plateau,P01,ca. 0.03 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-e2-plateau,P01,ca. 0.01 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-abstract-high,P01,0.03 cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P01-MAIN-general-plateau,P01,ca. 10⁻² cm²/(V·s),24 kg/mol,92–94% head-to-tail,chloroform (CHCl₃),ca. 4 mg/mL,SPUN
+P02-MAIN-t2-HT94-pristine-SC,P02,1.16 ± 0.67 × 10⁻³ cm²/(V·s),24 kg/mol,ca. 94% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-t2-HT98-pristine-SC,P02,2.05 ± 0.71 × 10⁻² cm²/(V·s),12.7 kg/mol,>98% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-t2-HT94-pristine-DC,P02,3.45 ± 3.11 × 10⁻³ cm²/(V·s),24 kg/mol,ca. 94% HT,CHCl₃,ca. 3−4 mg/mL,DIPPED
+P02-MAIN-t2-HT98-pristine-DC,P02,1.48 ± 0.95 × 10⁻² cm²/(V·s),12.7 kg/mol,>98% HT,CHCl₃,ca. 3−4 mg/mL,DIPPED
+P02-MAIN-t2-HT94-ultrasonicated-SC,P02,2.73 ± 1.25 × 10⁻² cm²/(V·s),24 kg/mol,ca. 94% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-t2-HT98-ultrasonicated-SC,P02,6.08 ± 1.01 × 10⁻² cm²/(V·s),12.7 kg/mol,>98% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-t2-HT94-ultrasonicated-DC,P02,4.94 ± 1.41 × 10⁻² cm²/(V·s),24 kg/mol,ca. 94% HT,CHCl₃,ca. 3−4 mg/mL,DIPPED
+P02-MAIN-t2-HT98-ultrasonicated-DC,P02,4.36 ± 1.46 × 10⁻² cm²/(V·s),12.7 kg/mol,>98% HT,CHCl₃,ca. 3−4 mg/mL,DIPPED
+P02-MAIN-fig1b-HT94-pristine,P02,,24 kg/mol,ca. 94% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-fig2a-HT94-pristine,P02,,24 kg/mol,ca. 94% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-fig1b-HT94-ultrasonicated,P02,,24 kg/mol,ca. 94% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-fig2b-HT94-ultrasonicated,P02,,24 kg/mol,ca. 94% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-filtration-irradiated-filtered,P02,,12.7 kg/mol,>98% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-filtration-irradiated-unfiltered,P02,,12.7 kg/mol,>98% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-filtration-pristine,P02,,12.7 kg/mol,>98% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-solvent-HT94-toluene,P02,ca. 2 × 10⁻³ cm²/(V·s),24 kg/mol,ca. 94% HT,toluene,ca. 3−4 mg/mL,SPUN
+P02-MAIN-solvent-HT94-chloroform,P02,2 × 10⁻² cm²/(V·s),24 kg/mol,ca. 94% HT,CHCl₃,ca. 3−4 mg/mL,SPUN
+P02-MAIN-meoh-series,P02,,24 kg/mol,ca. 94% HT,CHCl₃,ca. 3−4 mg/mL,
+P02-MAIN-interface-modified,P02,,12.7 kg/mol,>98% HT,chloroform,ca. 3−4 mg/mL,
+P02-SI01-S3-a-i,P02,,24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,SPUN
+P02-SI01-S3-a-ii,P02,,24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,SPUN
+P02-SI01-S3-a-iii,P02,,24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,SPUN
+P02-SI01-S3-b-i,P02,,24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,SPUN
+P02-SI01-S3-b-ii,P02,,24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,SPUN
+P02-SI01-S3-b-iii,P02,,24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,SPUN
+P02-SI01-S6a-FET-00,P02,≈0.0003 cm²/(V·s),24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,
+P02-SI01-S6a-FET-05,P02,≈0.00077 cm²/(V·s),24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,
+P02-SI01-S6a-FET-10,P02,≈0.005 cm²/(V·s),24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,
+P02-SI01-S6a-FET-12,P02,≈0.0021 cm²/(V·s),24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,
+P02-SI01-S6a-FET-15,P02,≈0.00056 cm²/(V·s),24 kg/mol,HT94,chloroform,ca. 3−4 mg/mL,
+P02-SI01-S6b-FET-00,P02,≈0.00015 cm²/(V·s),24 kg/mol,HT94,toluene,ca. 3−4 mg/mL,
+P02-SI01-S6b-FET-01,P02,≈0.00076 cm²/(V·s),24 kg/mol,HT94,toluene,ca. 3−4 mg/mL,
+P02-SI01-S6b-FET-05,P02,≈0.0042 cm²/(V·s),24 kg/mol,HT94,toluene,ca. 3−4 mg/mL,
+P02-SI01-S6b-FET-10,P02,≈0.0013 cm²/(V·s),24 kg/mol,HT94,toluene,ca. 3−4 mg/mL,
+P02-SI01-S6b-FET-15,P02,≈0.00056 cm²/(V·s),24 kg/mol,HT94,toluene,ca. 3−4 mg/mL,
+P02-SI01-S6c-FET-00,P02,≈0.00011 cm²/(V·s),24 kg/mol,HT94,MCB,ca. 3−4 mg/mL,
+P02-SI01-S6c-FET-05,P02,≈0.00032 cm²/(V·s),24 kg/mol,HT94,MCB,ca. 3−4 mg/mL,
+P02-SI01-S6c-FET-10,P02,≈0.0029 cm²/(V·s),24 kg/mol,HT94,MCB,ca. 3−4 mg/mL,
+P02-SI01-S6c-FET-12,P02,≈0.0039 cm²/(V·s),24 kg/mol,HT94,MCB,ca. 3−4 mg/mL,
+P02-SI01-S6c-FET-15,P02,≈0.00027 cm²/(V·s),24 kg/mol,HT94,MCB,ca. 3−4 mg/mL,
+P02-SI01-S7-FET-00,P02,≈0.0072 cm²/(V·s),12.7 kg/mol,HT98,chloroform,ca. 3−4 mg/mL,
+P02-SI01-S7-FET-05,P02,≈0.053 cm²/(V·s),12.7 kg/mol,HT98,chloroform,ca. 3−4 mg/mL,
+P02-SI01-S7-FET-10,P02,≈0.0075 cm²/(V·s),12.7 kg/mol,HT98,chloroform,ca. 3−4 mg/mL,
+P02-SI01-S7-FET-15,P02,≈0.0021 cm²/(V·s),12.7 kg/mol,HT98,chloroform,ca. 3−4 mg/mL,
+P02-SI01-S9-Bare-SiO2,P02,,12.7 kg/mol,HT98,chloroform,ca. 3−4 mg/mL,SPUN
+P02-SI01-S9-OTS,P02,ca. 2×10⁻⁴ cm²V⁻¹s⁻¹,12.7 kg/mol,HT98,chloroform,ca. 3−4 mg/mL,SPUN
+P02-SI01-S9-HMDS,P02,ca. 2.6× 10⁻³ cm²V⁻¹s⁻¹,12.7 kg/mol,HT98,chloroform,ca. 3−4 mg/mL,SPUN
+P03-MAIN-spin-fresh-mean,P03,(0.5 ± 0.1) × 10⁻³ cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spin-fresh-maximum,P03,0.73 × 10⁻³ cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spray-fresh-mean,P03,(0.4 ± 0.2) × 10⁻³ cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,spray coating
+P03-MAIN-spray-fresh-maximum,P03,0.76 × 10⁻³ cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,spray coating
+P03-MAIN-spin-aged-mean,P03,(7 ± 5) × 10⁻³ cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spin-aged-maximum,P03,15.6 × 10⁻³ cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spray-aged-mean,P03,(1.5 ± 0.5) × 10⁻³ cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,spray coating
+P03-MAIN-spray-aged-maximum,P03,1.92 × 10⁻³ cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,spray coating
+P03-MAIN-spin-aged-perpendicular-arrow-1,P03,≈0.004 cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spin-aged-perpendicular-arrow-2,P03,≈0.005 cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spin-aged-parallel-arrow-1,P03,≈0.012 cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spin-aged-parallel-arrow-2,P03,≈0.014 cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spin-fresh-output,P03,,,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spin-fresh-transfer,P03,≈0.00056 cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spray-fresh-output,P03,,,96.6%,CHCl3 (chloroform),10 mg/mL,spray coating
+P03-MAIN-spray-fresh-transfer,P03,≈0.00049 cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,spray coating
+P03-MAIN-spin-aged-output,P03,,,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spin-aged-transfer,P03,≈0.013 cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,SPUN
+P03-MAIN-spray-aged-output,P03,,,96.6%,CHCl3 (chloroform),10 mg/mL,spray coating
+P03-MAIN-spray-aged-transfer,P03,≈0.0013 cm²/(V·s),,96.6%,CHCl3 (chloroform),10 mg/mL,spray coating
+P04-MAIN-HMDS-chloroform,P04,0.012 cm²/(V·s),,≈ 98%,chloroform,10 mg/mL,SPUN
+P04-MAIN-HMDS-xylene,P04,0.042 cm²/(V·s),,≈ 98%,xylene,10 mg/mL,SPUN
+P04-MAIN-HMDS-chb,P04,0.022 cm²/(V·s),,≈ 98%,CHB,10 mg/mL,SPUN
+P04-MAIN-HMDS-tcb,P04,0.12 cm²/(V·s),,≈ 98%,TCB,10 mg/mL,SPUN
+P04-MAIN-FDTS-chloroform,P04,0.0076 cm²/(V·s),,≈ 98%,chloroform,10 mg/mL,SPUN
+P04-MAIN-FDTS-thiophene,P04,0.030 cm²/(V·s),,≈ 98%,thiophene,10 mg/mL,SPUN
+P04-MAIN-FDTS-xylene,P04,0.041 cm²/(V·s),,≈ 98%,xylene,10 mg/mL,SPUN
+P04-MAIN-FDTS-chb,P04,0.049 cm²/(V·s),,≈ 98%,CHB,10 mg/mL,SPUN
+P04-MAIN-FDTS-tcb,P04,0.063 cm²/(V·s),,≈ 98%,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S1-L20,P05,≈ 0.0017 cm²/(V·s),≈ 10. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S2-L20,P05,≈ 0.0015 cm²/(V·s),≈ 11. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S3-L20,P05,≈ 0.03 cm²/(V·s),≈ 14. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S4-L20,P05,≈ 0.063 cm²/(V·s),≈ 19. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S5-L20,P05,≈ 0.078 cm²/(V·s),≈ 23. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S6-L20,P05,≈ 0.096 cm²/(V·s),≈ 23. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S7-L20,P05,≈ 0.12 cm²/(V·s),≈ 45. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S8-L20,P05,≈ 0.14 cm²/(V·s),≈ 1.2e+02 kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-CD-S1-L20,P05,≈ 0.0099 cm²/(V·s),≈ 10. kg/mol,high,chloroform,10 mg/mL,DROPPED
+P05-MAIN-CD-S2-L20,P05,≈ 0.018 cm²/(V·s),≈ 11. kg/mol,high,chloroform,10 mg/mL,DROPPED
+P05-MAIN-CD-S3-L20,P05,≈ 0.027 cm²/(V·s),≈ 14. kg/mol,high,chloroform,10 mg/mL,DROPPED
+P05-MAIN-CD-S4-L20,P05,≈ 0.053 cm²/(V·s),≈ 19. kg/mol,high,chloroform,10 mg/mL,DROPPED
+P05-MAIN-CD-S5-L20,P05,≈ 0.06 cm²/(V·s),≈ 23. kg/mol,high,chloroform,10 mg/mL,DROPPED
+P05-MAIN-CD-S6-L20,P05,≈ 0.066 cm²/(V·s),≈ 23. kg/mol,high,chloroform,10 mg/mL,DROPPED
+P05-MAIN-CD-S7-L20,P05,≈ 0.064 cm²/(V·s),≈ 45. kg/mol,high,chloroform,10 mg/mL,DROPPED
+P05-MAIN-CD-S8-L20,P05,≈ 0.082 cm²/(V·s),≈ 1.2e+02 kg/mol,high,chloroform,10 mg/mL,DROPPED
+P05-MAIN-CS-S1-L20,P05,≈ 0.0076 cm²/(V·s),≈ 10. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S2-L20,P05,≈ 0.0049 cm²/(V·s),≈ 11. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S3-L20,P05,≈ 0.0095 cm²/(V·s),≈ 14. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S4-L20,P05,≈ 0.012 cm²/(V·s),≈ 19. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S5-L20,P05,≈ 0.0052 cm²/(V·s),≈ 23. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S6-L20,P05,≈ 0.0055 cm²/(V·s),≈ 23. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S7-L20,P05,≈ 0.003 cm²/(V·s),≈ 45. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S8-L20,P05,≈ 0.0082 cm²/(V·s),≈ 1.2e+02 kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-TS-S7-L2-fig2,P05,≈ 0.14 cm²/(V·s),≈ 45. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S7-L5-fig2,P05,≈ 0.13 cm²/(V·s),≈ 45. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S7-L10-fig2,P05,≈ 0.13 cm²/(V·s),≈ 45. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S4-L2-fig2,P05,≈ 0.077 cm²/(V·s),≈ 19. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S4-L5-fig2,P05,≈ 0.068 cm²/(V·s),≈ 19. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S4-L10-fig2,P05,≈ 0.065 cm²/(V·s),≈ 19. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-CS-S4-L2-fig2,P05,≈ 0.023 cm²/(V·s),≈ 19. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S4-L5-fig2,P05,≈ 0.018 cm²/(V·s),≈ 19. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S4-L10-fig2,P05,≈ 0.014 cm²/(V·s),≈ 19. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S1-L2-fig2,P05,≈ 0.017 cm²/(V·s),≈ 10. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S1-L5-fig2,P05,≈ 0.012 cm²/(V·s),≈ 10. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S1-L10-fig2,P05,≈ 0.01 cm²/(V·s),≈ 10. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S7-L2-fig2,P05,≈ 0.015 cm²/(V·s),≈ 45. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S7-L5-fig2,P05,≈ 0.0055 cm²/(V·s),≈ 45. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-CS-S7-L10-fig2,P05,≈ 0.0037 cm²/(V·s),≈ 45. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-TS-S1-L2-fig2,P05,≈ 0.0077 cm²/(V·s),≈ 10. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S1-L5-fig2,P05,≈ 0.0038 cm²/(V·s),≈ 10. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-TS-S1-L10-fig2,P05,≈ 0.0026 cm²/(V·s),≈ 10. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-transfer-TS,P05,,≈ 45. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-transfer-CD,P05,,≈ 45. kg/mol,high,chloroform,10 mg/mL,DROPPED
+P05-MAIN-transfer-CS,P05,,≈ 45. kg/mol,high,chloroform,10 mg/mL,SPUN
+P05-MAIN-output-1-L2,P05,,≈ 10. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-output-1-L20,P05,,≈ 10. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-output-7-L2,P05,,≈ 45. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-output-7-L20,P05,,≈ 45. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-CMS-S1,P05,less than 10⁻² cm²/V s,≈ 10. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-CMS-S4,P05,>0.05 cm²/V s,≈ 19. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-CMS-S7,P05,,≈ 45. kg/mol,high,TCB,10 mg/mL,SPUN
+P05-MAIN-CS-series-range,P05,≈ 0.003–0.01 cm²/(V·s),,high,chloroform,10 mg/mL,SPUN
+P06-MAIN-fig1a-cf-ac-0,P06,4.3 × 10⁻³ cm² V⁻¹ s⁻¹,40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cf-ac-0p5,P06,≈ 0.0079 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cf-ac-1,P06,≈ 0.011 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cf-ac-2,P06,1.7 × 10⁻² cm² V⁻¹ s⁻¹,40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cf-ac-3,P06,≈ 0.0099 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cf-ac-5,P06,≈ 0.0088 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cf-dmb-0p5,P06,≈ 0.0047 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cf-dmb-1,P06,≈ 0.004 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cf-dmb-2,P06,≈ 0.0022 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cf-dmb-3,P06,≈ 0.0023 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cf-dmb-5,P06,≈ 0.0027 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1a-cb-ac-0,P06,≈ 0.00055 cm²/(V·s),40.3 kg/mol,approximately 92%,chlorobenzene,5 mg/mL,SPUN
+P06-MAIN-fig1a-cb-ac-0p5,P06,≈ 0.00042 cm²/(V·s),40.3 kg/mol,approximately 92%,chlorobenzene,5 mg/mL,SPUN
+P06-MAIN-fig1a-cb-ac-1,P06,≈ 0.00042 cm²/(V·s),40.3 kg/mol,approximately 92%,chlorobenzene,5 mg/mL,SPUN
+P06-MAIN-fig1a-cb-ac-2,P06,≈ 0.00025 cm²/(V·s),40.3 kg/mol,approximately 92%,chlorobenzene,5 mg/mL,SPUN
+P06-MAIN-fig1a-cb-ac-3,P06,≈ 0.00031 cm²/(V·s),40.3 kg/mol,approximately 92%,chlorobenzene,5 mg/mL,SPUN
+P06-MAIN-fig1a-cb-ac-5,P06,≈ 0.00038 cm²/(V·s),40.3 kg/mol,approximately 92%,chlorobenzene,5 mg/mL,SPUN
+P06-MAIN-fig1b-cf-ac-0,P06,,40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1b-cf-ac-0p5,P06,,40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1b-cf-ac-1,P06,,40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1b-cf-ac-2,P06,,40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1b-cf-ac-3,P06,,40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1b-cf-ac-5,P06,,40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-MAIN-fig1c-cf-ac-2,P06,,40.3 kg/mol,approximately 92%,chloroform,5 mg/mL,SPUN
+P06-SI01-S6-1000-A0,P06,≈ 0.015 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-1000-A0p5,P06,≈ 0.022 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-1000-A1,P06,≈ 0.024 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-1000-A2,P06,≈ 0.019 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-1000-A3,P06,≈ 0.015 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-1000-A5,P06,≈ 0.015 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-2000-A0,P06,≈ 0.0058 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-2000-A0p5,P06,≈ 0.0075 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-2000-A1,P06,≈ 0.02 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-2000-A2,P06,≈ 0.022 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-2000-A3,P06,≈ 0.018 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-2000-A5,P06,≈ 0.016 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-3000-A0,P06,≈ 0.00088 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-3000-A0p5,P06,≈ 0.0035 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-3000-A1,P06,≈ 0.0065 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-3000-A2,P06,≈ 0.0087 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-3000-A3,P06,≈ 0.011 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-3000-A5,P06,≈ 0.0091 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-4000-A0,P06,≈ 0.00053 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-4000-A0p5,P06,≈ 0.0019 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-4000-A1,P06,≈ 0.0076 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-4000-A2,P06,≈ 0.0089 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-4000-A3,P06,≈ 0.0089 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P06-SI01-S6-4000-A5,P06,≈ 0.0098 cm²/(V·s),40.3 kg/mol,approximately 92%,chloroform,,SPUN
+P07-MAIN-f3a-Pt-25,P07,≈0.235 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Pt-60,P07,≈0.241 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Pt-90,P07,≈0.257 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Pt-120,P07,≈0.264 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Pt-150,P07,≈0.281 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Pt-160,P07,≈0.211 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Pt-170,P07,≈0.165 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Au-25,P07,≈0.151 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Au-60,P07,≈0.159 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Au-90,P07,≈0.181 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Au-120,P07,≈0.219 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Au-150,P07,≈0.244 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Au-160,P07,≈0.120 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3a-Au-170,P07,≈0.040 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Pt-0,P07,≈0.235 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Pt-5,P07,≈0.260 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Pt-10,P07,≈0.280 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Pt-15,P07,≈0.273 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Pt-20,P07,≈0.269 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Pt-25,P07,≈0.233 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Pt-30,P07,≈0.170 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Au-0,P07,≈0.150 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Au-5,P07,≈0.177 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Au-10,P07,≈0.244 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Au-15,P07,≈0.240 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Au-20,P07,≈0.204 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Au-25,P07,≈0.175 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f3b-Au-30,P07,≈0.120 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f2-Au-ap,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f2-Au-ann,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f4-Au,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f2-Pt-ap,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f2-Pt-ann,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f4-Pt,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-best-Pt,P07,≈0.3 cm²/(V·s),,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-tc25-ap,P07,≈0.06 cm²/(V·s),,regioregular,,,
+P07-MAIN-tc25-ann,P07,≈0.12 cm²/(V·s),,regioregular,,,
+P07-MAIN-f8a-Au-ap-L2.5,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Au-ap-L5,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Au-ap-L10,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Au-ap-L25,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Au-ap-L50,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8b-Au-ap,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Pt-ap-L2.5,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Pt-ap-L5,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Pt-ap-L10,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Pt-ap-L25,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Pt-ap-L50,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8b-Pt-ap,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Au-ann-L2.5,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Au-ann-L5,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Au-ann-L10,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Au-ann-L25,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Au-ann-L50,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8b-Au-ann,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Pt-ann-L2.5,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Pt-ann-L5,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Pt-ann-L10,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Pt-ann-L25,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8a-Pt-ann-L50,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-f8b-Pt-ann,P07,,,regioregular,chloroform,1.0 mg/mL,DIPPED
+P08-MAIN-OFET-MP00-US02,P08,≈0.0352 cm²/(V·s),,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP05-US02,P08,≈0.0519 cm²/(V·s),,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP10-US02,P08,≈0.0546 cm²/(V·s),,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP15-US02,P08,0.103 ± 0.009 cm²/(V·s),,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP20-US02,P08,≈0.0539 cm²/(V·s),,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP30-US02,P08,≈0.0209 cm²/(V·s),,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP40-US02,P08,≈0.0112 cm²/(V·s),,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP00-US00,P08,0.025 ± 0.007 cm²/(V·s),,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP05-US00,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP10-US00,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP15-US00,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP20-US00,P08,0.042 ± 0.005 cm²/(V·s),,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP30-US00,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP40-US00,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP00-US01,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP00-US03,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP00-US04,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP00-US05,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP15-US01,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P08-MAIN-OFET-MP15-US03,P08,,,96%,Chloroform,5 mg/mL,SPUN
+P09-MAIN-ofet-05,P09,6.3 × 10⁻⁵ cm²/(V·s),,,CF,0.5 mg/mL,SPUN
+P09-MAIN-ofet-1,P09,1.6 × 10⁻⁴ cm²/(V·s),,,CF,1 mg/mL,SPUN
+P09-MAIN-ofet-2,P09,1.4 × 10⁻² cm²/(V·s),,,CF,2 mg/mL,SPUN
+P09-MAIN-ofet-4,P09,5.6 × 10⁻⁴ cm²/(V·s),,,CF,4 mg/mL,SPUN
+P09-MAIN-ofet-8,P09,1.8 × 10⁻⁴ cm²/(V·s),,,CF,8 mg/mL,SPUN
+P10-MAIN-A1-mean,P10,≈5.5e-06 cm²/(V·s),4.0 kg/mol,>99%,chloroform,0.5 wt.-%,SPUN
+P10-MAIN-A2-mean,P10,≈0.00036 cm²/(V·s),9.0 kg/mol,>99%,chloroform,0.5 wt.-%,SPUN
+P10-MAIN-A3-mean,P10,≈0.00073 cm²/(V·s),11.6 kg/mol,>99%,chloroform,0.5 wt.-%,SPUN
+P10-MAIN-A4-mean,P10,≈0.0075 cm²/(V·s),33.8 kg/mol,>98%,chloroform,0.5 wt.-%,SPUN
+P10-MAIN-B1-mean,P10,≈1.6e-05 cm²/(V·s),4.6 kg/mol,very high (qualitative),chloroform,0.5 wt.-%,SPUN
+P10-MAIN-B2-mean,P10,≈0.00056 cm²/(V·s),13.4 kg/mol,>95%,chloroform,0.5 wt.-%,SPUN
+P10-MAIN-B3-mean,P10,≈0.0043 cm²/(V·s),29.8 kg/mol,>98%,chloroform,0.5 wt.-%,SPUN
+P10-MAIN-B4-mean,P10,9.4 × 10⁻³ cm²/(V·s),36.5 kg/mol,very high (qualitative),chloroform,0.5 wt.-%,SPUN
+P10-MAIN-C1-mean,P10,1.7 × 10⁻⁶ cm²/(V·s),3.2 kg/mol,>98%,chloroform,0.5 wt.-%,SPUN
+P10-MAIN-C2-mean,P10,≈0.0078 cm²/(V·s),16.2 kg/mol,>98%,chloroform,0.5 wt.-%,SPUN
+P10-MAIN-C3-mean,P10,≈0.0075 cm²/(V·s),31.1 kg/mol,>98%,chloroform,0.5 wt.-%,SPUN
+P10-MAIN-A4-output,P10,,33.8 kg/mol,>98%,chloroform,0.5 wt.-%,SPUN
+P11-MAIN-F1-low-sc,P11,≈1.7e-06 cm²/(V·s),≈3.2 kg/mol,>98%,CHCl₃,2–5 mg/mL,SPUN
+P11-MAIN-F1-low-an,P11,≈0.00019 cm²/(V·s),≈3.2 kg/mol,>98%,CHCl₃,2–5 mg/mL,SPUN
+P11-MAIN-F1-low-dc,P11,≈5.6e-05 cm²/(V·s),≈3.2 kg/mol,>98%,CHCl₃,0.5 mg/mL,DROPPED
+P11-MAIN-F1-low-xy,P11,≈6.3e-05 cm²/(V·s),≈3.2 kg/mol,>98%,xylene,2–5 mg/mL,SPUN
+P11-MAIN-F1-medium-sc,P11,≈0.00065 cm²/(V·s),≈9 kg/mol,>98%,CHCl₃,2–5 mg/mL,SPUN
+P11-MAIN-F1-medium-an,P11,≈0.00054 cm²/(V·s),≈9 kg/mol,>98%,CHCl₃,2–5 mg/mL,SPUN
+P11-MAIN-F1-medium-dc,P11,≈0.0037 cm²/(V·s),≈9 kg/mol,>98%,CHCl₃,0.5 mg/mL,DROPPED
+P11-MAIN-F1-medium-xy,P11,≈0.00089 cm²/(V·s),≈9 kg/mol,>98%,xylene,2–5 mg/mL,SPUN
+P11-MAIN-F1-high-sc,P11,≈0.0075 cm²/(V·s),≈31 kg/mol,>98%,CHCl₃,2–5 mg/mL,SPUN
+P11-MAIN-F1-high-an,P11,≈0.0065 cm²/(V·s),≈31 kg/mol,>98%,CHCl₃,2–5 mg/mL,SPUN
+P11-MAIN-F1-high-dc,P11,≈0.0072 cm²/(V·s),≈31 kg/mol,>98%,CHCl₃,0.5 mg/mL,DROPPED
+P11-MAIN-F1-high-xy,P11,≈0.026 cm²/(V·s),≈31 kg/mol,>98%,xylene,2–5 mg/mL,SPUN
+P11-MAIN-F7-low-300K,P11,≈4e-06 cm²/(V·s),< 4 kg/mol,>98%,THF,,cast (technique unspecified)
+P11-MAIN-F7-medium-300K,P11,≈0.0002 cm²/(V·s),≈ 10 kg/mol,>98%,THF,,cast (technique unspecified)
+P11-MAIN-F7-high-300K,P11,≈0.006 cm²/(V·s),> 30 kg/mol,>98%,THF,,cast (technique unspecified)
+P12-MAIN-px,P12,0.0239 ± 0.0048 cm²/(V·s),11.8 kg/mol,>98%,p-xylene,0.2 wt % P3HT,DROPPED
+P12-MAIN-tol,P12,0.0305 ± 0.0027 cm²/(V·s),11.8 kg/mol,>98%,toluene,0.2 wt % P3HT,DROPPED
+P12-MAIN-sty,P12,0.0335 ± 0.0049 cm²/(V·s),11.8 kg/mol,>98%,styrene,0.2 wt % P3HT,DROPPED
+P12-MAIN-bz,P12,0.0145 ± 0.0024 cm²/(V·s),11.8 kg/mol,>98%,benzene,0.2 wt % P3HT,DROPPED
+P12-MAIN-control-before,P12,0.0210 ± 0.0049 cm²/(V·s),11.8 kg/mol,>98%,p-xylene,0.2 wt % P3HT,SPUN
+P12-MAIN-control-after,P12,0.0276 ± 0.0057 cm²/(V·s),11.8 kg/mol,>98%,p-xylene,0.2 wt % P3HT,SPUN
+P12-SI01-S3-pxylene,P12,,11.8 kg/mol,>98%,p-xylene,0.2 wt % P3HT,
+P12-SI01-S4-pxylene,P12,,11.8 kg/mol,>98%,p-xylene,0.2 wt % P3HT,
+P12-SI01-S3-styrene,P12,,11.8 kg/mol,>98%,styrene,0.2 wt % P3HT,
+P12-SI01-S4-styrene,P12,,11.8 kg/mol,>98%,styrene,0.2 wt % P3HT,
+P12-SI01-S3-toluene,P12,,11.8 kg/mol,>98%,toluene,0.2 wt % P3HT,
+P12-SI01-S4-toluene,P12,,11.8 kg/mol,>98%,toluene,0.2 wt % P3HT,
+P12-SI01-S3-benzene,P12,,11.8 kg/mol,>98%,benzene,0.2 wt % P3HT,
+P12-SI01-S4-benzene,P12,,11.8 kg/mol,>98%,benzene,0.2 wt % P3HT,
+P13-MAIN-as-spun-average,P13,3.2 × 10⁻⁴ cm² V⁻¹ s⁻¹,,≈90%,CF,0.5 wt % P3HT,SPUN
+P13-MAIN-as-spun-L100,P13,≈0.00032 cm²/(V·s),,≈90%,CF,0.5 wt % P3HT,SPUN
+P13-MAIN-as-spun-L150,P13,≈0.00034 cm²/(V·s),,≈90%,CF,0.5 wt % P3HT,SPUN
+P13-MAIN-as-spun-L200,P13,≈0.00032 cm²/(V·s),,≈90%,CF,0.5 wt % P3HT,SPUN
+P13-MAIN-as-spun-L250,P13,≈0.00033 cm²/(V·s),,≈90%,CF,0.5 wt % P3HT,SPUN
+P13-MAIN-annealed-average,P13,3.5 × 10⁻³ cm² V⁻¹ s⁻¹,,≈90%,CF,0.5 wt % P3HT,SPUN
+P13-MAIN-annealed-L100,P13,≈0.0031 cm²/(V·s),,≈90%,CF,0.5 wt % P3HT,SPUN
+P13-MAIN-annealed-L150,P13,≈0.0029 cm²/(V·s),,≈90%,CF,0.5 wt % P3HT,SPUN
+P13-MAIN-annealed-L200,P13,≈0.0028 cm²/(V·s),,≈90%,CF,0.5 wt % P3HT,SPUN
+P13-MAIN-annealed-L250,P13,≈0.0028 cm²/(V·s),,≈90%,CF,0.5 wt % P3HT,SPUN
+P14-MAIN-pristine-fig1-transfer,P14,0.005 cm²/(V·s),24 kg/mol,92–94%,chloroform,3 mg/mL,SPUN
+P14-MAIN-pristine-fig2-293K,P14,0.005 ± 0.002 cm²/(V·s),24 kg/mol,92–94%,chloroform,3 mg/mL,SPUN
+P14-MAIN-pristine-fig4-293K,P14,≈0.0049 cm²/(V·s),24 kg/mol,92–94%,chloroform,3 mg/mL,SPUN
+P14-MAIN-sonicated-fig1-transfer,P14,0.042 cm²/(V·s),24 kg/mol,92–94%,chloroform,3 mg/mL,SPUN
+P14-MAIN-sonicated-fig2-293K,P14,0.042 ± 0.015 cm²/(V·s),24 kg/mol,92–94%,chloroform,3 mg/mL,SPUN
+P14-MAIN-sonicated-fig4-293K,P14,≈0.042 cm²/(V·s),24 kg/mol,92–94%,chloroform,3 mg/mL,SPUN
+P15-MAIN-FET-D5,P15,≈4.5e-05 cm²/(V·s),5.1 kg/mol,rrP3HT,100% chloroform solutions,10 mg/mL,spin coating
+P15-MAIN-FET-D11,P15,≈1.9e-02 cm²/(V·s),11.3 kg/mol,rrP3HT,100% chloroform solutions,10 mg/mL,spin coating
+P15-MAIN-FET-D19,P15,≈1.6e-02 cm²/(V·s),18.6 kg/mol,rrP3HT,100% chloroform solutions,10 mg/mL,spin coating
+P15-MAIN-FET-E6,P15,≈1.2e-06 cm²/(V·s),5.6 kg/mol,rrP3HT,100% chloroform solutions,10 mg/mL,spin coating
+P15-MAIN-FET-E14,P15,≈6.1e-04 cm²/(V·s),13.8 kg/mol,rrP3HT,100% chloroform solutions,10 mg/mL,spin coating
+P15-MAIN-FET-E19,P15,≈1.1e-02 cm²/(V·s),19 kg/mol,rrP3HT,100% chloroform solutions,10 mg/mL,spin coating
+P16-MAIN-table1-tcb-bare-dip,P16,2.4 × 10⁻³ (±0.7 × 10⁻³) cm²/(V·s),25.5 kg/mol,>98.5%,TCB,1.0 mg/mL,DIPPED
+P16-MAIN-table1-tcb-bare-drop,P16,1.5 × 10⁻⁴ (±1 × 10⁻⁴) cm²/(V·s),25.5 kg/mol,>98.5%,TCB,0.1 mg/mL,DROPPED
+P16-MAIN-table1-tcb-bare-spin,P16,2.3 × 10⁻² (±0.2 × 10⁻²) cm²/(V·s),25.5 kg/mol,>98.5%,TCB,1.0 mg/mL,SPUN
+P16-MAIN-table1-px-bare-dip,P16,1.5 × 10⁻² (±0.4 × 10⁻²) cm²/(V·s),25.5 kg/mol,>98.5%,p-xylene,1.0 mg/mL,DIPPED
+P16-MAIN-table1-px-bare-drop,P16,1.4 × 10⁻³ (±0.5 × 10⁻³) cm²/(V·s),25.5 kg/mol,>98.5%,p-xylene,0.1 mg/mL,DROPPED
+P16-MAIN-table1-px-bare-spin,P16,1.5 × 10⁻² (±0.2 × 10⁻²) cm²/(V·s),25.5 kg/mol,>98.5%,p-xylene,1.0 mg/mL,SPUN
+P16-MAIN-table1-cf-bare-dip,P16,8.5 × 10⁻² (±2 × 10⁻²) cm²/(V·s),25.5 kg/mol,>98.5%,chloroform,1.0 mg/mL,DIPPED
+P16-MAIN-table1-cf-bare-drop,P16,2.1 × 10⁻² (±0.3 × 10⁻²) cm²/(V·s),25.5 kg/mol,>98.5%,chloroform,0.1 mg/mL,DROPPED
+P16-MAIN-table1-cf-bare-spin,P16,1.1 × 10⁻³ (±0.3 × 10⁻³) cm²/(V·s),25.5 kg/mol,>98.5%,chloroform,1.0 mg/mL,SPUN
+P16-MAIN-table1-cf-hmds-dip,P16,1.5 × 10⁻¹ (±0.2 × 10⁻¹) cm²/(V·s),25.5 kg/mol,>98.5%,chloroform,1.0 mg/mL,DIPPED
+P16-MAIN-table1-cf-hmds-drop,P16,2.3 × 10⁻³ (±0.2 × 10⁻³) cm²/(V·s),25.5 kg/mol,>98.5%,chloroform,0.1 mg/mL,DROPPED
+P16-MAIN-table1-cf-hmds-spin,P16,1.6 × 10⁻³ (±0.4 × 10⁻³) cm²/(V·s),25.5 kg/mol,>98.5%,chloroform,1.0 mg/mL,SPUN
+P16-MAIN-fig1-tcb-spin,P16,,25.5 kg/mol,>98.5%,TCB,1.0 mg/mL,SPUN
+P16-MAIN-annealing-nonannealed,P16,0.15 cm²/(V·s),25.5 kg/mol,>98.5%,chloroform,1.0 mg/mL,DIPPED
+P16-MAIN-annealing-150c,P16,almost 0.25 cm²/(V·s),25.5 kg/mol,>98.5%,chloroform,1.0 mg/mL,DIPPED
+P16-MAIN-hmds-wetting-px,P16,,25.5 kg/mol,>98.5%,p-xylene,,
+P16-MAIN-hmds-wetting-tcb,P16,,25.5 kg/mol,>98.5%,TCB,,
+P17-MAIN-f6-ac-drop,P17,≈1.5e-05 cm²/(V·s),1.09 kg/mol,regioregular,chloroform,0.5 mg/mL,DROPPED
+P17-MAIN-f6-hex-drop,P17,≈3.4e-05 cm²/(V·s),1.9 kg/mol,regioregular,chloroform,0.5 mg/mL,DROPPED
+P17-MAIN-f6-hex-spin,P17,≈4.9e-05 cm²/(V·s),1.9 kg/mol,regioregular,chloroform,2 mg/mL,SPUN
+P17-MAIN-f6-hex-dip,P17,≈0.00012 cm²/(V·s),1.9 kg/mol,regioregular,chloroform,1 mg/mL,DIPPED
+P17-MAIN-f6-mc-spin,P17,≈0.00055 cm²/(V·s),5.6 kg/mol,regioregular,chloroform,2 mg/mL,SPUN
+P17-MAIN-f6-mc-drop,P17,≈0.00072 cm²/(V·s),5.6 kg/mol,regioregular,chloroform,0.5 mg/mL,DROPPED
+P17-MAIN-f6-mc-dip,P17,≈0.00091 cm²/(V·s),5.6 kg/mol,regioregular,chloroform,1 mg/mL,DIPPED
+P17-MAIN-f6-thf-spin,P17,≈0.004 cm²/(V·s),10.8 kg/mol,regioregular,chloroform,2 mg/mL,SPUN
+P17-MAIN-f6-thf-drop,P17,≈0.0042 cm²/(V·s),10.8 kg/mol,regioregular,chloroform,0.5 mg/mL,DROPPED
+P17-MAIN-f6-thf-dip,P17,≈0.0069 cm²/(V·s),10.8 kg/mol,regioregular,chloroform,1 mg/mL,DIPPED
+P17-MAIN-f6-merck-dip,P17,≈0.017 cm²/(V·s),27 kg/mol,regioregular,chloroform,1 mg/mL,DIPPED
+P17-MAIN-f6-merck-spin,P17,≈0.023 cm²/(V·s),27 kg/mol,regioregular,chloroform,2 mg/mL,SPUN
+P17-MAIN-f6-merck-drop,P17,≈0.037 cm²/(V·s),27 kg/mol,regioregular,chloroform,0.5 mg/mL,DROPPED
+P17-MAIN-f5-mc-typical,P17,,5.6 kg/mol,regioregular,chloroform,,
+P18-MAIN-t2-cf-ap,P18,2.6 × 10⁻³ cm²/(V·s),19 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-t2-cf-ann,P18,4.2 × 10⁻³ cm²/(V·s),19 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-t2-dcm-ap,P18,1.3 × 10⁻³ cm²/(V·s),13.8 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-t2-dcm-ann,P18,4.7 × 10⁻⁴ cm²/(V·s),13.8 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-t2-hex-ap,P18,1.6 × 10⁻⁵ cm²/(V·s),5.6 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-t2-hex-ann,P18,4.3 × 10⁻⁵ cm²/(V·s),5.6 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-t2-ea-ap,P18,5.5 × 10⁻⁷ cm²/(V·s),2.2 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-t2-ea-ann,P18,2.5 × 10⁻⁶ cm²/(V·s),2.2 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-eq2-cf,P18,in excess of 10⁻² cm² V⁻¹ s⁻¹,19 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-f9-hex-open-p1,P18,≈8.1e-06 cm²/(V·s),5.6 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-f9-hex-open-p4,P18,≈5.4e-06 cm²/(V·s),5.6 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-f9-hex-solid-p1,P18,≈5.2e-05 cm²/(V·s),5.6 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-f9-cf-p1,P18,≈0.0047 cm²/(V·s),19 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-f9-cf-p4,P18,≈0.0032 cm²/(V·s),19 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-f9-dcm-p1,P18,≈0.00053 cm²/(V·s),13.8 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-f9-dcm-p4,P18,≈0.00037 cm²/(V·s),13.8 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-hex-solid-return,P18,,5.6 kg/mol,regioregular,chloroform,,SPUN
+P18-MAIN-f10-a,P18,,13.8 kg/mol,regioregular,chloroform,,SPUN
+P19-MAIN-H-00min,P19,≈0.001 cm²/(V·s),,regioregular,toluene,0.5 wt% P3HT in toluene,SPUN
+P19-MAIN-H-02min,P19,≈0.003 cm²/(V·s),,regioregular,toluene,0.5 wt% P3HT in toluene,SPUN
+P19-MAIN-H-04min,P19,≈0.00796 cm²/(V·s),,regioregular,toluene,0.5 wt% P3HT in toluene,SPUN
+P19-MAIN-H-06min,P19,≈0.00944 cm²/(V·s),,regioregular,toluene,0.5 wt% P3HT in toluene,SPUN
+P19-MAIN-H-08min,P19,≈0.00911 cm²/(V·s),,regioregular,toluene,0.5 wt% P3HT in toluene,SPUN
+P19-MAIN-L-00min,P19,≈0.00363 cm²/(V·s),,regioregular,toluene,0.5 wt% P3HT in toluene,SPUN
+P19-MAIN-L-02min,P19,≈0.00135 cm²/(V·s),,regioregular,toluene,0.5 wt% P3HT in toluene,SPUN
+P19-MAIN-L-04min,P19,≈0.00059 cm²/(V·s),,regioregular,toluene,0.5 wt% P3HT in toluene,SPUN
+P19-MAIN-L-06min,P19,≈0.00085 cm²/(V·s),,regioregular,toluene,0.5 wt% P3HT in toluene,SPUN
+P19-MAIN-L-08min,P19,≈0.00099 cm²/(V·s),,regioregular,toluene,0.5 wt% P3HT in toluene,SPUN
+P19-SI01-S8a-t00,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN
+P19-SI01-S8a-t02,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN
+P19-SI01-S8a-t04,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN
+P19-SI01-S8a-t06,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN
+P19-SI01-S8a-t08,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN
+P19-SI01-S8b-t00,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN
+P19-SI01-S8b-t02,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN
+P19-SI01-S8b-t04,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN
+P19-SI01-S8b-t06,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN
+P19-SI01-S8b-t08,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN
+P19-SI01-S8c-t04,P19,,,regioregular,toluene,0.5 wt.% P3HT,SPUN

@@ -1,0 +1,16 @@
+field,metric,n,mean,sample_sd
+beam D,raw_rows,3,20,0.0
+beam D,matched,3,14,0.0
+beam D,f1,3,100.0,0.0
+Hatch spacing,raw_rows,3,20,0.0
+Hatch spacing,matched,3,14,0.0
+Hatch spacing,f1,0,,
+E (J/mm),raw_rows,3,20,0.0
+E (J/mm),matched,3,14,0.0
+E (J/mm),f1,3,100.0,0.0
+depth of meltpool,raw_rows,3,20,0.0
+depth of meltpool,matched,3,14,0.0
+depth of meltpool,f1,3,31.862745098039216,5.94331159459909
+d/w,raw_rows,3,20,0.0
+d/w,matched,3,14,0.0
+d/w,f1,3,35.294117647058826,0.0

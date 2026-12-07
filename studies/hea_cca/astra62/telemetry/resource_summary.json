@@ -1,0 +1,122 @@
+{
+  "extraction": {
+    "single": {
+      "document_goal": 72,
+      "completed": 72,
+      "completion_rate": 1.0,
+      "failed_after_recovery": 0,
+      "failure_rate": 0.0,
+      "empty_arrays": 1,
+      "start_utc": "2026-12-02T22:51:20.478656+00:00",
+      "end_utc": "2026-12-02T23:17:46.407694+00:00",
+      "wall_seconds": 1585.929038,
+      "unique_threads": 1,
+      "roles": {
+        "single": 1
+      },
+      "nonzero_exits": 0,
+      "launch_attempts": 1,
+      "resumed_attempts": 0,
+      "largest_request_input": 383772,
+      "max_process_rss_kib": 1536,
+      "reported_context_windows": [
+        828400
+      ],
+      "in_process_subagent_tool_calls": 0,
+      "reconciliation_failures": []
+    },
+    "multi": {
+      "document_goal": 72,
+      "completed": 72,
+      "completion_rate": 1.0,
+      "failed_after_recovery": 0,
+      "failure_rate": 0.0,
+      "empty_arrays": 1,
+      "start_utc": "2026-12-02T22:51:37.650938+00:00",
+      "end_utc": "2026-12-02T23:10:38.544473+00:00",
+      "wall_seconds": 1140.893535,
+      "unique_threads": 80,
+      "roles": {
+        "coordinator": 8,
+        "worker": 72
+      },
+      "nonzero_exits": 0,
+      "launch_attempts": 80,
+      "resumed_attempts": 0,
+      "largest_request_input": 93147,
+      "max_process_rss_kib": 1536,
+      "reported_context_windows": [
+        828400
+      ],
+      "in_process_subagent_tool_calls": 0,
+      "reconciliation_failures": []
+    },
+    "sciex": {
+      "document_goal": 72,
+      "completed": 72,
+      "completion_rate": 1.0,
+      "failed_after_recovery": 0,
+      "failure_rate": 0.0,
+      "empty_arrays": 1,
+      "start_utc": "2026-12-02T23:17:52.198019+00:00",
+      "end_utc": "2026-12-02T23:50:46.160266+00:00",
+      "wall_seconds": 1973.962247,
+      "unique_threads": 1,
+      "roles": {
+        "sciex": 1
+      },
+      "nonzero_exits": 0,
+      "launch_attempts": 1,
+      "resumed_attempts": 0,
+      "largest_request_input": 327281,
+      "max_process_rss_kib": 1536,
+      "reported_context_windows": [
+        828400
+      ],
+      "in_process_subagent_tool_calls": 0,
+      "reconciliation_failures": []
+    }
+  },
+  "observed_stage_wall_spans": {
+    "all_observed": {
+      "first_utc": "2026-12-02T22:46:42.130000+00:00",
+      "last_utc": "2026-12-03T00:00:34.770000+00:00",
+      "span_seconds": 4432.64
+    },
+    "audit": {
+      "first_utc": "2026-12-02T23:50:54.806302+00:00",
+      "last_utc": "2026-12-03T00:00:21.802974+00:00",
+      "span_seconds": 566.996672
+    },
+    "coordination": {
+      "first_utc": "2026-12-02T22:46:42.130000+00:00",
+      "last_utc": "2026-12-03T00:00:34.770000+00:00",
+      "span_seconds": 4432.64
+    },
+    "discovery": {
+      "first_utc": "2026-12-02T22:47:30.845000+00:00",
+      "last_utc": "2026-12-02T23:10:52.737000+00:00",
+      "span_seconds": 1401.892
+    },
+    "extraction": {
+      "first_utc": "2026-12-02T22:51:20.478656+00:00",
+      "last_utc": "2026-12-02T23:50:46.160266+00:00",
+      "span_seconds": 3565.68161
+    },
+    "pilot": {
+      "first_utc": "2026-12-02T22:51:37.650178+00:00",
+      "last_utc": "2026-12-02T22:55:01.574240+00:00",
+      "span_seconds": 203.924062
+    }
+  },
+  "cost_usd_by_stage": {
+    "audit": 11.0279264,
+    "coordination": 18.3582816,
+    "discovery": 0.3292256,
+    "extraction": 85.23286080000001,
+    "pilot": 2.8489760000000004
+  },
+  "estimated_total_usd": 117.7972704,
+  "actual_billed": null,
+  "remote_memory": null
+}

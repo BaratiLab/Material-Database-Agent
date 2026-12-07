@@ -1,0 +1,192 @@
+row_id,paper_id,RTMob,Mn,RR,Solv1,InitConc,Depo
+P01-MAIN-1,P01,ca. 2e-4 cm2 V-1 s-1,24 kg/mol,92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P01-MAIN-2,P01,ca. 2.9e-2 cm2 V-1 s-1,24 kg/mol,92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P01-MAIN-3,P01,ca. 0.03 cm2 V-1 s-1,24 kg/mol,92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P01-MAIN-4,P01,ca. 1.6e-4 cm2 V-1 s-1,24 kg/mol,92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P01-MAIN-5,P01,ca. 1.4e-2 cm2 V-1 s-1,24 kg/mol,92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P01-MAIN-6,P01,ca. 0.01 cm2 V-1 s-1,24 kg/mol,92-94%,chloroform (CHCl3),ca. 4 mg/mL,SPUN
+P02-MAIN-D1,P02,1.16 ± 0.67 × 10^-3 cm2 V^-1 s^-1,24 kDa,ca. 94% HT,CHCl3,ca. 3-4 mg/mL,spin-coating (SPUN)
+P02-MAIN-D2,P02,3.45 ± 3.11 × 10^-3 cm2 V^-1 s^-1,24 kDa,ca. 94% HT,CHCl3,ca. 3-4 mg/mL,dip-coating (DIPPED)
+P02-MAIN-D3,P02,2.73 ± 1.25 × 10^-2 cm2 V^-1 s^-1,24 kDa,ca. 94% HT,CHCl3,ca. 3-4 mg/mL,spin-coating (SPUN)
+P02-MAIN-D4,P02,4.94 ± 1.41 × 10^-2 cm2 V^-1 s^-1,24 kDa,ca. 94% HT,CHCl3,ca. 3-4 mg/mL,dip-coating (DIPPED)
+P02-MAIN-D5,P02,2.05 ± 0.71 × 10^-2 cm2 V^-1 s^-1,12.7 kDa,>98% HT,CHCl3,ca. 3-4 mg/mL,spin-coating (SPUN)
+P02-MAIN-D6,P02,1.48 ± 0.95 × 10^-2 cm2 V^-1 s^-1,12.7 kDa,>98% HT,CHCl3,ca. 3-4 mg/mL,dip-coating (DIPPED)
+P02-MAIN-D7,P02,6.08 ± 1.01 × 10^-2 cm2 V^-1 s^-1,12.7 kDa,>98% HT,CHCl3,ca. 3-4 mg/mL,spin-coating (SPUN)
+P02-MAIN-D8,P02,4.36 ± 1.46 × 10^-2 cm2 V^-1 s^-1,12.7 kDa,>98% HT,CHCl3,ca. 3-4 mg/mL,dip-coating (DIPPED)
+P02-MAIN-D9,P02,only lower by a factor of 1.6 vs unfiltered; higher than pristine by a factor of 4 (no absolute value),12.7 kDa,>98% HT,CHCl3,ca. 3-4 mg/mL,spin-coating (SPUN)
+P02-MAIN-D10,P02,ca. 2 × 10^-3 cm2 V^-1 s^-1,24 kDa,ca. 94% HT,toluene,ca. 3-4 mg/mL,spin-coating (SPUN)
+P02-SI01-S3a-i,P02,,,,CHCl3 (chloroform),,SPUN
+P02-SI01-S3a-ii,P02,,,,CHCl3 (chloroform),,SPUN
+P02-SI01-S3a-iii,P02,,,,CHCl3 (chloroform),,SPUN
+P02-SI01-S3b-i,P02,,,,CHCl3 (chloroform),,SPUN
+P02-SI01-S3b-ii,P02,,,,CHCl3 (chloroform),,SPUN
+P02-SI01-S3b-iii,P02,,,,CHCl3 (chloroform),,SPUN
+P02-SI01-S6a,P02,"ca. 5x10-3 cm2 V-1 s-1 (peak of HT94 MeOH-dilution profile, ~10 vol.% MeOH in CHCl3)",,,CHCl3 (chloroform),,
+P02-SI01-S6b,P02,"peak of toluene/MeOH profile, unresolved numerically (log plot, ~4e-3 cm2 V-1 s-1 by eye)",,,toluene,,
+P02-SI01-S6c,P02,"peak of MCB/MeOH profile, unresolved numerically (log plot, ~4e-3 cm2 V-1 s-1 by eye)",,,MCB (source label),,
+P02-SI01-S7,P02,"ca. 0.05 cm2 V-1 s-1 (peak, ~5 vol.% MeOH)",,,CHCl3 (chloroform),,
+P02-SI01-S9-bare,P02,not quantified in SI text (bare-SiO2 transfer curve shown; highest current curve in Fig. S9),,,CHCl3 (chloroform),,SPUN
+P02-SI01-S9-OTS,P02,ca. 2x10-4 cm2 V-1 s-1,,,CHCl3 (chloroform),,SPUN
+P02-SI01-S9-HMDS,P02,ca. 2.6x10-3 cm2 V-1 s-1,,,CHCl3 (chloroform),,SPUN
+P03-MAIN-1,P03,"0.5 ± 0.1 cm2 V-1 s-1 (average of Spin coated, fresh solution; highest 0.73)","not reported as number-average; supplier M_W = 65.5 kDa (weight-average, separate quantity)",96.6%,chloroform,10 mg/mL,SPUN
+P03-MAIN-2,P03,"0.4 ± 0.2 cm2 V-1 s-1 (average of Spray coated, fresh solution; highest 0.76)","not reported as number-average; supplier M_W = 65.5 kDa (weight-average, separate quantity)",96.6%,chloroform,10 mg/mL,SPRAY-COATED
+P03-MAIN-3,P03,"1.5 ± 0.5 cm2 V-1 s-1 (average of Spray coated, aged solution; highest 1.92)","not reported as number-average; supplier M_W = 65.5 kDa (weight-average, separate quantity)",96.6%,chloroform,10 mg/mL,SPRAY-COATED
+P03-MAIN-4,P03,"7 ± 5 cm2 V-1 s-1 (average of Spin coated, aged solution; highest 15.6)","not reported as number-average; supplier M_W = 65.5 kDa (weight-average, separate quantity)",96.6%,chloroform,10 mg/mL,SPUN
+P03-MAIN-5,P03,unresolved (arrow indicator ~1×10-2 to ~1.3×10-2 cm2/V/s),"not reported as number-average; supplier M_W = 65.5 kDa (weight-average, separate quantity)",96.6%,chloroform,10 mg/mL,SPUN
+P03-MAIN-6,P03,unresolved (arrow indicator ~4×10-3 to ~5×10-3 cm2/V/s),"not reported as number-average; supplier M_W = 65.5 kDa (weight-average, separate quantity)",96.6%,chloroform,10 mg/mL,SPUN
+P04-MAIN-1,P04,0.012 cm2/(V s),MW = 37 K (37 kg/mol),RR ≈ 98%,chloroform,10 mg/mL,SPUN
+P04-MAIN-2,P04,0.042 cm2/(V s),MW = 37 K (37 kg/mol),RR ≈ 98%,xylene,10 mg/mL,SPUN
+P04-MAIN-3,P04,0.022 cm2/(V s),MW = 37 K (37 kg/mol),RR ≈ 98%,cyclohexylbenzene (CHB),10 mg/mL,SPUN
+P04-MAIN-4,P04,0.12 cm2/(V s),MW = 37 K (37 kg/mol),RR ≈ 98%,"1,2,4-trichlorobenzene (TCB)",10 mg/mL,SPUN
+P04-MAIN-5,P04,0.0076 cm2/(V s),MW = 37 K (37 kg/mol),RR ≈ 98%,chloroform,10 mg/mL,SPUN
+P04-MAIN-6,P04,0.030 cm2/(V s),MW = 37 K (37 kg/mol),RR ≈ 98%,thiophene,10 mg/mL,SPUN
+P04-MAIN-7,P04,0.041 cm2/(V s),MW = 37 K (37 kg/mol),RR ≈ 98%,xylene,10 mg/mL,SPUN
+P04-MAIN-8,P04,0.049 cm2/(V s),MW = 37 K (37 kg/mol),RR ≈ 98%,cyclohexylbenzene (CHB),10 mg/mL,SPUN
+P04-MAIN-9,P04,0.063 cm2/(V s),MW = 37 K (37 kg/mol),RR ≈ 98%,"1,2,4-trichlorobenzene (TCB)",10 mg/mL,SPUN
+P05-MAIN-F1A-ch_spin-S1,P05,3e-03–1e-02 cm²/(V·s) (series range),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F1A-ch_spin-S2,P05,3e-03–1e-02 cm²/(V·s) (series range),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F1A-ch_spin-S3,P05,3e-03–1e-02 cm²/(V·s) (series range),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F1A-ch_spin-S4,P05,3e-03–1e-02 cm²/(V·s) (series range),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F1A-ch_spin-S5,P05,3e-03–1e-02 cm²/(V·s) (series range),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F1A-ch_spin-S6,P05,3e-03–1e-02 cm²/(V·s) (series range),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F1A-ch_spin-S7,P05,3e-03–1e-02 cm²/(V·s) (series range),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F1A-ch_spin-S8,P05,3e-03–1e-02 cm²/(V·s) (series range),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F1A-ch_drop-S1,P05,(log-axis marker; value unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,DROPPED
+P05-MAIN-F1A-ch_drop-S2,P05,(log-axis marker; value unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,DROPPED
+P05-MAIN-F1A-ch_drop-S3,P05,(log-axis marker; value unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,DROPPED
+P05-MAIN-F1A-ch_drop-S4,P05,(log-axis marker; value unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,DROPPED
+P05-MAIN-F1A-ch_drop-S5,P05,(log-axis marker; value unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,DROPPED
+P05-MAIN-F1A-ch_drop-S6,P05,(log-axis marker; value unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,DROPPED
+P05-MAIN-F1A-ch_drop-S7,P05,(log-axis marker; value unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,DROPPED
+P05-MAIN-F1A-ch_drop-S8,P05,(log-axis marker; value unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,DROPPED
+P05-MAIN-F1A-tcb_spin-S1,P05,(log-axis marker; value unresolved),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F1A-tcb_spin-S2,P05,(log-axis marker; value unresolved),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F1A-tcb_spin-S3,P05,(log-axis marker; value unresolved),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F1A-tcb_spin-S4,P05,(log-axis marker; value unresolved),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F1A-tcb_spin-S5,P05,(log-axis marker; value unresolved),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F1A-tcb_spin-S6,P05,1e-01 cm²/(V·s),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F1A-tcb_spin-S7,P05,(log-axis marker; value unresolved),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F1A-tcb_spin-S8,P05,(log-axis marker; value unresolved),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F1B-tcb_spin-S7,P05,higher mobility for slow film formation (qualitative trace comparison),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F1B-ch_drop-S7,P05,higher mobility for slow film formation (qualitative trace comparison),,"regioregular, consistently high",chloroform,10 mg/ml,DROPPED
+P05-MAIN-F1B-ch_spin-S7,P05,higher mobility for slow film formation (qualitative trace comparison),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F2-tcb_spin-S7,P05,≈0.13 cm²/(V·s) at L=2 µm declining to ≈0.11 cm²/(V·s) at L=20 µm (approximate axis reading),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F2-tcb_spin-S4,P05,≈0.07 cm²/(V·s) at L=2 µm declining to ≈0.06 cm²/(V·s) at L=20 µm (approximate axis reading),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P05-MAIN-F2-ch_spin-S3,P05,(log-axis open square series for 22 kD (label); Table I Sample 3 Mw 22.0 kD; point values left unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F2-ch_spin-S1,P05,(log-axis open circle series for 15.4 kD; point values left unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F2-ch_spin-S7,P05,(log-axis open up-triangle series for 76 kD; point values left unresolved),,"regioregular, consistently high",chloroform,10 mg/ml,SPUN
+P05-MAIN-F2-tcb_spin-S1,P05,(log-axis solid circle series for 15.4 kD; point values left unresolved),,"regioregular, consistently high","1,2,4-trichlorobenzene (TCB)",10 mg/ml,SPUN
+P06-MAIN-1,P06,4.3 × 10⁻³ cm²/(V·s),40.3 kDa (= 40.3 kg/mol),approximately 92%,chloroform,5 mg/mL (15 mg P3HT in 3 mL solvent mixture),"spin coating (SPUN), 1500 rpm for 60 s in air"
+P06-MAIN-2,P06,≈ 7 × 10⁻³ cm²/(V·s) (digitized),40.3 kDa (= 40.3 kg/mol),approximately 92%,chloroform,5 mg/mL (15 mg P3HT in 3 mL solvent mixture),"spin coating (SPUN), 1500 rpm for 60 s in air"
+P06-MAIN-3,P06,≈ 1.1 × 10⁻² cm²/(V·s) (digitized),40.3 kDa (= 40.3 kg/mol),approximately 92%,chloroform,5 mg/mL (15 mg P3HT in 3 mL solvent mixture),"spin coating (SPUN), 1500 rpm for 60 s in air"
+P06-MAIN-4,P06,1.7 × 10⁻² cm²/(V·s),40.3 kDa (= 40.3 kg/mol),approximately 92%,chloroform,5 mg/mL (15 mg P3HT in 3 mL solvent mixture),"spin coating (SPUN), 1500 rpm for 60 s in air"
+P06-MAIN-5,P06,≈ 1.0 × 10⁻² cm²/(V·s) (digitized),40.3 kDa (= 40.3 kg/mol),approximately 92%,chloroform,5 mg/mL (15 mg P3HT in 3 mL solvent mixture),"spin coating (SPUN), 1500 rpm for 60 s in air"
+P06-MAIN-6,P06,≈ 9 × 10⁻³ cm²/(V·s) (digitized),40.3 kDa (= 40.3 kg/mol),approximately 92%,chloroform,5 mg/mL (15 mg P3HT in 3 mL solvent mixture),"spin coating (SPUN), 1500 rpm for 60 s in air"
+P06-MAIN-7,P06,no noticeable impact; digitized series range ≈ 2.4e-03 to 4.7e-03 cm²/(V·s),40.3 kDa (= 40.3 kg/mol),approximately 92%,chloroform,5 mg/mL (15 mg P3HT in 3 mL solvent mixture),"spin coating (SPUN), 1500 rpm for 60 s in air"
+P06-MAIN-8,P06,no noticeable impact; digitized series range ≈ 2.7e-04 to 5.5e-04 cm²/(V·s),40.3 kDa (= 40.3 kg/mol),approximately 92%,chlorobenzene,5 mg/mL (15 mg P3HT in 3 mL solvent mixture),"spin coating (SPUN), 1500 rpm for 60 s in air"
+P06-SI01-S6-1000rpm-0,P06,"≈ 1.5 × 10⁻² cm²/(V·s) [digitized, approx.]",,,chloroform (with 0 vol % acetone),,spin coating (SPUN)
+P06-SI01-S6-1000rpm-max,P06,"≈ 2.3 × 10⁻² cm²/(V·s) [digitized, approx.]",,,chloroform/acetone blend (ca. 1 vol % acetone),,spin coating (SPUN)
+P06-SI01-S6-2000rpm-0,P06,"≈ 6 × 10⁻³ cm²/(V·s) [digitized, approx.]",,,chloroform (with 0 vol % acetone),,spin coating (SPUN)
+P06-SI01-S6-2000rpm-2,P06,"≈ 2.1 × 10⁻² cm²/(V·s) [digitized, approx.]",,,chloroform/acetone blend (2 vol % acetone),,spin coating (SPUN)
+P06-SI01-S6-3000rpm-0,P06,"≈ 9 × 10⁻⁴ cm²/(V·s) [digitized, approx.]",,,chloroform (with 0 vol % acetone),,spin coating (SPUN)
+P06-SI01-S6-3000rpm-3,P06,"≈ 1.1 × 10⁻² cm²/(V·s) [digitized, approx.]",,,chloroform/acetone blend (3 vol % acetone),,spin coating (SPUN)
+P06-SI01-S6-4000rpm-0,P06,"≈ 5 × 10⁻⁴ cm²/(V·s) [digitized, approx.]",,,chloroform (with 0 vol % acetone),,spin coating (SPUN)
+P06-SI01-S6-4000rpm-2,P06,"≈ 9 × 10⁻³ cm²/(V·s) [digitized, approx.]",,,chloroform/acetone blend (2 vol % acetone),,spin coating (SPUN)
+P06-SI01-S6-text-critical-acetone,P06,,,,chloroform/acetone blends (ca. 1 to 5 vol % acetone),,spin coating (SPUN)
+P07-MAIN-1,P07,~0.15 cm2/(V.s) (as-prepared Au),39.5 kD (GPC molecular weight),"regioregular (rr-P3HT), head-to-tail coupling",chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-2,P07,~0.24 cm2/(V.s) (annealed Au),39.5 kD (GPC molecular weight),"regioregular (rr-P3HT), head-to-tail coupling",chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-3,P07,~0.23 cm2/(V.s) (as-prepared Pt),39.5 kD (GPC molecular weight),"regioregular (rr-P3HT), head-to-tail coupling",chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-4,P07,~0.3 cm2/(V.s) (approaching; annealed Pt),39.5 kD (GPC molecular weight),"regioregular (rr-P3HT), head-to-tail coupling",chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-5,P07,~0.06 cm2/(V.s) (top-contact as-prepared),39.5 kD (GPC molecular weight),"regioregular (rr-P3HT), head-to-tail coupling",chloroform,1.0 mg/mL,DIPPED
+P07-MAIN-6,P07,~0.12 cm2/(V.s) (top-contact annealed),39.5 kD (GPC molecular weight),"regioregular (rr-P3HT), head-to-tail coupling",chloroform,1.0 mg/mL,DIPPED
+P08-MAIN-1,P08,0.103 +/- 0.009 cm^2 V^-1 s^-1,,96%,chloroform,5 mg/mL,SPUN
+P08-MAIN-2,P08,0.035 cm^2 V^-1 s^-1,,96%,chloroform,5 mg/mL,SPUN
+P08-MAIN-3,P08,0.053 cm^2 V^-1 s^-1,,96%,chloroform,5 mg/mL,SPUN
+P08-MAIN-4,P08,0.055 cm^2 V^-1 s^-1,,96%,chloroform,5 mg/mL,SPUN
+P08-MAIN-5,P08,0.055 cm^2 V^-1 s^-1,,96%,chloroform,5 mg/mL,SPUN
+P08-MAIN-6,P08,0.021 cm^2 V^-1 s^-1,,96%,chloroform,5 mg/mL,SPUN
+P08-MAIN-7,P08,0.011 cm^2 V^-1 s^-1,,96%,chloroform,5 mg/mL,SPUN
+P08-MAIN-8,P08,0.042 +/- 0.005 cm^2 V^-1 s^-1,,96%,chloroform,5 mg/mL,SPUN
+P09-MAIN-1,P09,6.3 × 10-5 cm2/(V.s),68 kg/mol,,chloroform (CHCl3),0.5 mg/mL,SPUN
+P09-MAIN-2,P09,1.6 × 10-4 cm2/(V.s),68 kg/mol,,chloroform (CHCl3),1 mg/mL,SPUN
+P09-MAIN-3,P09,1.4 × 10-2 cm2/(V.s),68 kg/mol,,chloroform (CHCl3),2 mg/mL,SPUN
+P09-MAIN-4,P09,5.6 × 10-4 cm2/(V.s),68 kg/mol,,chloroform (CHCl3),4 mg/mL,SPUN
+P09-MAIN-5,P09,1.8 × 10-4 cm2/(V.s),68 kg/mol,,chloroform (CHCl3),8 mg/mL,SPUN
+P10-MAIN-1,P10,5.2 × 10⁻⁶ cm² V⁻¹ s⁻1 (digitized),4.0,>99%,chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P10-MAIN-2,P10,3.4e-04,9.0,>99%,chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P10-MAIN-3,P10,6.9e-04,11.6,>99%,chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P10-MAIN-4,P10,7.9e-03,33.8,>98%,chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P10-MAIN-5,P10,not resolvable in Fig. 1b,4.6,not reported (-),chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P10-MAIN-6,P10,5.3e-04,13.4,>95%,chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P10-MAIN-7,P10,4.0e-03,29.8,>98%,chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P10-MAIN-8,P10,not resolvable in Fig. 1b,36.5,not reported (-),chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P10-MAIN-9,P10,1.7e-06,3.2,>98%,chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P10-MAIN-10,P10,7.8e-03,16.2,>98%,chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P10-MAIN-11,P10,7.9e-03,31.1,>98%,chloroform,0.5 wt.-% (polymer in chloroform),SPUN
+P11-MAIN-F1-SC-CHCl3-LMW,P11,approximately 1.5E-6 cm2/(V*s),,regioregularity > 98% (1H NMR),chloroform,2-5 mg/mL,"SPUN (spin-cast, SC)"
+P11-MAIN-F1-SC-CHCl3-AN-LMW,P11,approximately 6E-5 cm2/(V*s),,regioregularity > 98% (1H NMR),chloroform,2-5 mg/mL,"SPUN (spin-cast, SC) then annealed (AN)"
+P11-MAIN-F1-SC-Xylene-LMW,P11,approximately 2E-4 cm2/(V*s),,regioregularity > 98% (1H NMR),xylene,2-5 mg/mL,"SPUN (spin-cast, SC)"
+P11-MAIN-F1-DC-CHCl3-LMW,P11,approximately 3.5E-3 cm2/(V*s),,regioregularity > 98% (1H NMR),chloroform,0.5 mg/mL,"DROPPED (drop-cast, DC)"
+P11-MAIN-F1-SC-CHCl3-HMW,P11,approximately 7E-3 cm2/(V*s),,regioregularity > 98% (1H NMR),chloroform,2-5 mg/mL,"SPUN (spin-cast, SC)"
+P11-MAIN-F1-SC-CHCl3-AN-HMW,P11,approximately 7E-3 cm2/(V*s),,regioregularity > 98% (1H NMR),chloroform,2-5 mg/mL,"SPUN (spin-cast, SC) then annealed (AN)"
+P11-MAIN-F1-SC-Xylene-HMW,P11,approximately 2E-2 cm2/(V*s),,regioregularity > 98% (1H NMR),xylene,2-5 mg/mL,"SPUN (spin-cast, SC)"
+P12-MAIN-1,P12,0.0239 ± 0.0048 cm2/(V·s),11.8 kg/mol (derived from Mw/PDI),>98%,p-xylene,0.2 wt % P3HT,DROPPED
+P12-MAIN-2,P12,0.0305 ± 0.0027 cm2/(V·s),11.8 kg/mol (derived from Mw/PDI),>98%,toluene,0.2 wt % P3HT,DROPPED
+P12-MAIN-3,P12,0.0335 ± 0.0049 cm2/(V·s),11.8 kg/mol (derived from Mw/PDI),>98%,styrene,0.2 wt % P3HT,DROPPED
+P12-MAIN-4,P12,0.0145 ± 0.0024 cm2/(V·s),11.8 kg/mol (derived from Mw/PDI),>98%,benzene,0.2 wt % P3HT,DROPPED
+P13-MAIN-1,P13,3.2 x 10^-4 cm2 V^-1 s^-1 (average),,~90 %,chloroform (CHCl3),0.5 wt % (polymer solution),SPUN
+P13-MAIN-2,P13,"3.5 x 10^-3 cm2 V^-1 s^-1 (average, saturation regime, V_D = -60 V)",,~90 %,chloroform (CHCl3),0.5 wt % (polymer solution),SPUN
+P14-MAIN-1,P14,0.005 cm2/(V s),24 kD (kDa) number-average,92-94% head-to-tail,anhydrous chloroform,3 mg/mL,SPUN
+P14-MAIN-2,P14,0.042 cm2/(V s),24 kD (kDa) number-average,92-94% head-to-tail,anhydrous chloroform,3 mg/mL,SPUN
+P14-MAIN-3,P14,0.005 +/- 0.002 cm2/(V s) at 293 K,24 kD (kDa) number-average,92-94% head-to-tail,anhydrous chloroform,3 mg/mL,SPUN
+P14-MAIN-4,P14,0.042 +/- 0.015 cm2/(V s) at 293 K,24 kD (kDa) number-average,92-94% head-to-tail,anhydrous chloroform,3 mg/mL,SPUN
+P15-MAIN-1,P15,~4.7e-5 cm²/(V·s) (digitized),5.1 kg/mol,regioregular (rrP3HT),chloroform,10 mg/mL,SPUN
+P15-MAIN-2,P15,~2.2e-5 cm²/(V·s) (digitized),5.6 kg/mol,regioregular (rrP3HT); extracted fractions reported to have lower regioregularity,chloroform,10 mg/mL,SPUN
+P15-MAIN-3,P15,~5.5e-4 cm²/(V·s) (digitized),13.8 kg/mol,regioregular (rrP3HT); extracted fractions reported to have lower regioregularity,chloroform,10 mg/mL,SPUN
+P15-MAIN-4,P15,"~1.8e-2 cm²/(V·s) (digitized); abstract reports ""up to 0.01 cm²/Vs""",11.3 kg/mol,regioregular (rrP3HT),chloroform,10 mg/mL,SPUN
+P15-MAIN-5,P15,"~1.6e-2 cm²/(V·s) (digitized); text: ""10-2 cm/Vs""",18.6 kg/mol,regioregular (rrP3HT),chloroform,10 mg/mL,SPUN
+P15-MAIN-6,P15,"~7.4e-2 cm²/(V·s) (digitized); text: ""10-2 cm/Vs""",19 kg/mol,regioregular (rrP3HT),chloroform,10 mg/mL,SPUN
+P16-MAIN-1,P16,2.4 × 10⁻³ cm²/(V·s) ± 0.0007,,>98.5,TCB,1.0 mg/ml,DIPPED
+P16-MAIN-2,P16,1.5 × 10⁻² cm²/(V·s) ± 0.004,,>98.5,p-xylene,1.0 mg/ml,DIPPED
+P16-MAIN-3,P16,8.5 × 10⁻² cm²/(V·s) ± 0.02,,>98.5,chloroform,1.0 mg/ml,DIPPED
+P16-MAIN-4,P16,1.5 × 10⁻¹ cm²/(V·s) ± 0.02,,>98.5,chloroform,1.0 mg/ml,DIPPED
+P16-MAIN-5,P16,1.5 × 10⁻⁴ cm²/(V·s) ± 0.0001,,>98.5,TCB,0.1 mg/ml,DROPPED
+P16-MAIN-6,P16,1.4 × 10⁻³ cm²/(V·s) ± 0.0005,,>98.5,p-xylene,0.1 mg/ml,DROPPED
+P16-MAIN-7,P16,2.1 × 10⁻² cm²/(V·s) ± 0.003,,>98.5,chloroform,0.1 mg/ml,DROPPED
+P16-MAIN-8,P16,2.3 × 10⁻³ cm²/(V·s) ± 0.0002,,>98.5,chloroform,0.1 mg/ml,DROPPED
+P16-MAIN-9,P16,2.3 × 10⁻² cm²/(V·s) ± 0.002,,>98.5,TCB,1.0 mg/ml,SPUN
+P16-MAIN-10,P16,1.5 × 10⁻² cm²/(V·s) ± 0.002,,>98.5,p-xylene,1.0 mg/ml,SPUN
+P16-MAIN-11,P16,1.1 × 10⁻³ cm²/(V·s) ± 0.0003,,>98.5,chloroform,1.0 mg/ml,SPUN
+P16-MAIN-12,P16,1.6 × 10⁻³ cm²/(V·s) ± 0.0004,,>98.5,chloroform,1.0 mg/ml,SPUN
+P16-MAIN-13,P16,almost 0.25 cm²/(V·s) after annealing (from 0.15 cm²/(V·s) nonannealed),,>98.5,chloroform,1.0 mg/mL,DIPPED
+P17-MAIN-1,P17,"~1×10⁻⁴ cm²/(V·s) (digitized, dip-coated acetone fraction)",1.09 kDa,regioregular poly(3-hexylthiophene) (RR-P3HT),chloroform,1 mg/mL,dip coating
+P17-MAIN-2,P17,"~5×10⁻⁴ cm²/(V·s) (digitized, dip-coated hexane fraction)",1.9 kDa,regioregular poly(3-hexylthiophene) (RR-P3HT),chloroform,1 mg/mL,dip coating
+P17-MAIN-3,P17,"~5.5×10⁻⁴ cm²/(V·s) (digitized, spin-coated methylene chloride fraction)",5.6 kDa,regioregular poly(3-hexylthiophene) (RR-P3HT),chloroform,2 mg/mL,spin coating
+P17-MAIN-4,P17,"~2×10⁻² cm²/(V·s) (digitized; text-consistent ≈2.5×10⁻², spin-coated THF fraction)",10.8 kDa,regioregular poly(3-hexylthiophene) (RR-P3HT),chloroform,2 mg/mL,spin coating
+P17-MAIN-5,P17,~1.6×10⁻² cm²/(V·s) (digitized dip-coated Merck high-MW); Abstract quotes 0.04 cm2/(V s) at Mn corrected = 27 kDa,27 kDa,regioregular poly(3-hexylthiophene) (RR-P3HT),chloroform,1 mg/mL,dip coating
+P17-MAIN-6,P17,"~3.5×10⁻² cm²/(V·s) (digitized, drop-cast Merck high-MW fraction)",27 kDa,regioregular poly(3-hexylthiophene) (RR-P3HT),"chloroform:tetrahydrofuran mixed solvent (14:3, v/v)",0.5 mg/mL,drop casting
+P17-MAIN-7,P17,"~1.5×10⁻⁵ cm²/(V·s) (digitized, drop-cast acetone fraction)",1.09 kDa,regioregular poly(3-hexylthiophene) (RR-P3HT),"chloroform:tetrahydrofuran mixed solvent (14:3, v/v)",0.5 mg/mL,drop casting
+P17-MAIN-8,P17,"~2.5×10⁻⁴ cm²/(V·s) (digitized, spin-coated hexane fraction)",1.9 kDa,regioregular poly(3-hexylthiophene) (RR-P3HT),chloroform,2 mg/mL,spin coating
+P18-MAIN-1,P18,2.6 × 10^-3 cm^2 V^-1 s^-1,19 kg/mol,regioregular (text only),chloroform,,SPUN
+P18-MAIN-2,P18,4.2 × 10^-3 cm^2 V^-1 s^-1,19 kg/mol,regioregular (text only),chloroform,,SPUN
+P18-MAIN-3,P18,1.3 × 10^-3 cm^2 V^-1 s^-1,13.8 kg/mol,regioregular (text only),chloroform,,SPUN
+P18-MAIN-4,P18,4.7 × 10^-4 cm^2 V^-1 s^-1,13.8 kg/mol,regioregular (text only),chloroform,,SPUN
+P18-MAIN-5,P18,1.6 × 10^-5 cm^2 V^-1 s^-1,5.6 kg/mol,regioregular (text only),chloroform,,SPUN
+P18-MAIN-6,P18,4.3 × 10^-5 cm^2 V^-1 s^-1,5.6 kg/mol,regioregular (text only),chloroform,,SPUN
+P18-MAIN-7,P18,5.5 × 10^-7 cm^2 V^-1 s^-1,2.2 kg/mol,regioregular (text only),chloroform,,SPUN
+P18-MAIN-8,P18,2.5 × 10^-6 cm^2 V^-1 s^-1,2.2 kg/mol,regioregular (text only),chloroform,,SPUN
+P19-MAIN-01,P19,0.0005,,Regioregular,toluene,0.5 wt%,SPUN
+P19-MAIN-02,P19,≈0.0031,,Regioregular,toluene,0.5 wt%,SPUN
+P19-MAIN-03,P19,0.0105,,Regioregular,toluene,0.5 wt%,SPUN
+P19-MAIN-04,P19,≈0.0093,,Regioregular,toluene,0.5 wt%,SPUN
+P19-MAIN-05,P19,≈0.0091,,Regioregular,toluene,0.5 wt%,SPUN
+P19-MAIN-06,P19,0.005,,Regioregular,toluene,0.5 wt%,SPUN
+P19-MAIN-07,P19,≈0.0013,,Regioregular,toluene,0.5 wt%,SPUN
+P19-MAIN-08,P19,≈0.0006,,Regioregular,toluene,0.5 wt%,SPUN
+P19-MAIN-09,P19,≈0.0009,,Regioregular,toluene,0.5 wt%,SPUN
+P19-MAIN-10,P19,≈0.0010,,Regioregular,toluene,0.5 wt%,SPUN
+P19-SI01-01,P19,,,,,0.5 wt.%,SPUN
+P19-SI01-02,P19,,,,,0.5 wt.%,SPUN
+P19-SI01-03,P19,,,,,0.5 wt.%,SPUN
+P19-SI01-04,P19,,,,,0.5 wt.%,SPUN
+P19-SI01-05,P19,,,,,0.5 wt.%,SPUN

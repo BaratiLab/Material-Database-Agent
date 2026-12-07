@@ -1,0 +1,122 @@
+[
+  {
+    "field": "Depo",
+    "modality": "line plot",
+    "occurrences": 2,
+    "distinct_claims": 1
+  },
+  {
+    "field": "Depo",
+    "modality": "mixed",
+    "occurrences": 14,
+    "distinct_claims": 5
+  },
+  {
+    "field": "Depo",
+    "modality": "text",
+    "occurrences": 116,
+    "distinct_claims": 31
+  },
+  {
+    "field": "InitConc",
+    "modality": "derived",
+    "occurrences": 13,
+    "distinct_claims": 2
+  },
+  {
+    "field": "InitConc",
+    "modality": "text",
+    "occurrences": 62,
+    "distinct_claims": 14
+  },
+  {
+    "field": "Mn",
+    "modality": "derived",
+    "occurrences": 5,
+    "distinct_claims": 4
+  },
+  {
+    "field": "Mn",
+    "modality": "mixed",
+    "occurrences": 11,
+    "distinct_claims": 5
+  },
+  {
+    "field": "Mn",
+    "modality": "table",
+    "occurrences": 31,
+    "distinct_claims": 22
+  },
+  {
+    "field": "Mn",
+    "modality": "text",
+    "occurrences": 50,
+    "distinct_claims": 11
+  },
+  {
+    "field": "RR",
+    "modality": "mixed",
+    "occurrences": 8,
+    "distinct_claims": 2
+  },
+  {
+    "field": "RR",
+    "modality": "table",
+    "occurrences": 9,
+    "distinct_claims": 9
+  },
+  {
+    "field": "RR",
+    "modality": "text",
+    "occurrences": 48,
+    "distinct_claims": 11
+  },
+  {
+    "field": "RTMob",
+    "modality": "line plot",
+    "occurrences": 43,
+    "distinct_claims": 43
+  },
+  {
+    "field": "RTMob",
+    "modality": "mixed",
+    "occurrences": 16,
+    "distinct_claims": 16
+  },
+  {
+    "field": "RTMob",
+    "modality": "scatter plot",
+    "occurrences": 23,
+    "distinct_claims": 23
+  },
+  {
+    "field": "RTMob",
+    "modality": "table",
+    "occurrences": 33,
+    "distinct_claims": 32
+  },
+  {
+    "field": "RTMob",
+    "modality": "text",
+    "occurrences": 19,
+    "distinct_claims": 19
+  },
+  {
+    "field": "Solv1",
+    "modality": "line plot",
+    "occurrences": 2,
+    "distinct_claims": 1
+  },
+  {
+    "field": "Solv1",
+    "modality": "mixed",
+    "occurrences": 19,
+    "distinct_claims": 8
+  },
+  {
+    "field": "Solv1",
+    "modality": "text",
+    "occurrences": 111,
+    "distinct_claims": 41
+  }
+]

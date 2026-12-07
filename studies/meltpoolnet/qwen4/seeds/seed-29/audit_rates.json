@@ -1,0 +1,280 @@
+{
+  "wilson": {
+    "method": "wilson",
+    "frames": {
+      "rows": 5,
+      "cells": 65
+    },
+    "draws": {
+      "rows": 5,
+      "cells": 60
+    },
+    "row_supported": {
+      "k": 5,
+      "n": 5,
+      "proportion": 100.0,
+      "interval_pct": [
+        56.55,
+        100.0
+      ]
+    },
+    "cell_supported": {
+      "k": 60,
+      "n": 60,
+      "proportion": 100.0,
+      "interval_pct": [
+        93.98,
+        100.0
+      ]
+    },
+    "row_contradicted": {
+      "k": 0,
+      "n": 5,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        43.45
+      ]
+    },
+    "cell_contradicted": {
+      "k": 0,
+      "n": 60,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        6.02
+      ]
+    },
+    "row_unsupported": {
+      "k": 0,
+      "n": 5,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        43.45
+      ]
+    },
+    "cell_unsupported": {
+      "k": 0,
+      "n": 60,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        6.02
+      ]
+    },
+    "row_indeterminate": {
+      "k": 0,
+      "n": 5,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        43.45
+      ]
+    },
+    "cell_indeterminate": {
+      "k": 0,
+      "n": 60,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        6.02
+      ]
+    },
+    "citation_supported_yes": {
+      "k": 60,
+      "n": 60,
+      "proportion": 100.0,
+      "interval_pct": [
+        93.98,
+        100.0
+      ]
+    },
+    "fabricated_yes": {
+      "k": 0,
+      "n": 60,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        6.02
+      ]
+    },
+    "fabricated_no": {
+      "k": 60,
+      "n": 60,
+      "proportion": 100.0,
+      "interval_pct": [
+        93.98,
+        100.0
+      ]
+    },
+    "rows_unsupported_only": {
+      "k": 0,
+      "n": 5,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        43.45
+      ]
+    },
+    "rows_unsupported_or_contradicted": {
+      "k": 0,
+      "n": 5,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        43.45
+      ]
+    },
+    "provenance_linked_precision": {
+      "k": 60,
+      "n": 60,
+      "proportion": 100.0,
+      "interval_pct": [
+        93.98,
+        100.0
+      ]
+    }
+  },
+  "finite_population": {
+    "method": "hypergeometric",
+    "frames": {
+      "rows": 5,
+      "cells": 65
+    },
+    "draws": {
+      "rows": 5,
+      "cells": 60
+    },
+    "row_supported": {
+      "k": 5,
+      "n": 5,
+      "proportion": 100.0,
+      "interval_pct": [
+        100.0,
+        100.0
+      ]
+    },
+    "cell_supported": {
+      "k": 60,
+      "n": 60,
+      "proportion": 100.0,
+      "interval_pct": [
+        98.46,
+        100.0
+      ]
+    },
+    "row_contradicted": {
+      "k": 0,
+      "n": 5,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "cell_contradicted": {
+      "k": 0,
+      "n": 60,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        1.54
+      ]
+    },
+    "row_unsupported": {
+      "k": 0,
+      "n": 5,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "cell_unsupported": {
+      "k": 0,
+      "n": 60,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        1.54
+      ]
+    },
+    "row_indeterminate": {
+      "k": 0,
+      "n": 5,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "cell_indeterminate": {
+      "k": 0,
+      "n": 60,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        1.54
+      ]
+    },
+    "citation_supported_yes": {
+      "k": 60,
+      "n": 60,
+      "proportion": 100.0,
+      "interval_pct": [
+        98.46,
+        100.0
+      ]
+    },
+    "fabricated_yes": {
+      "k": 0,
+      "n": 60,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        1.54
+      ]
+    },
+    "fabricated_no": {
+      "k": 60,
+      "n": 60,
+      "proportion": 100.0,
+      "interval_pct": [
+        98.46,
+        100.0
+      ]
+    },
+    "rows_unsupported_only": {
+      "k": 0,
+      "n": 5,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "rows_unsupported_or_contradicted": {
+      "k": 0,
+      "n": 5,
+      "proportion": 0.0,
+      "interval_pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "provenance_linked_precision": {
+      "k": 60,
+      "n": 60,
+      "proportion": 100.0,
+      "interval_pct": [
+        98.46,
+        100.0
+      ]
+    }
+  },
+  "census": {
+    "row_existence": true,
+    "numeric_value_support": false
+  }
+}
