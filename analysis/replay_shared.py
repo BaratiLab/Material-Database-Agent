@@ -1,11 +1,11 @@
-"""Recalculate common-cohort field accuracy and descriptive two-seed results."""
+"""Recalculate common-cohort field accuracy."""
 
 import argparse
 import csv
 import json
 from math import isclose
 from pathlib import Path
-from statistics import mean, stdev
+from statistics import mean
 from study_io import ROOT, read_table, studies, write_table
 
 ARMS = ("single", "multi", "sciex")
@@ -129,7 +129,7 @@ def main():
             )
             for line, r in enumerate(csv.DictReader(f), 2)
         }
-    metrics, variability = [], []
+    metrics = []
     for study_id, domain, directory in studies():
         if domain == "meltpoolnet":
             metric, n, scores = depth(directory, gold)
@@ -138,22 +138,7 @@ def main():
                 directory, "HEA" if domain == "hea_cca" else "OFET"
             )
         metrics.append(dict(study=study_id, metric=metric, n=n, **scores))
-        if (directory / "seeds/seed-11/counts.json").is_file():
-            ns = [
-                len(read_table(directory / f"seeds/seed-{s}/reference_matches.csv"))
-                for s in (11, 29)
-            ]
-            variability.append(
-                dict(
-                    study=study_id,
-                    seed_11=ns[0],
-                    seed_29=ns[1],
-                    mean=mean(ns),
-                    sample_sd=stdev(ns),
-                )
-            )
     write_table(out / "shared_accuracy.csv", metrics)
-    write_table(out / "seed_matches.csv", variability)
 
 
 if __name__ == "__main__":

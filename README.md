@@ -22,7 +22,7 @@ From the repository root, run the following with Python 3.10 or later. The table
 python3 analysis/reproduce.py --output build/
 ```
 
-Add `--figures` to regenerate the [MeltpoolNet paired-property plot](results/figures/historical_meltpool_pairs.pdf), the [HEA/CCA plot](results/figures/historical_hea_pairs.pdf), and their underlying CSVs. That option requires Matplotlib. Compare the output with the published [coverage](results/coverage.csv), [shared-cohort accuracy](results/shared_accuracy.csv), [source audits](results/source_audits.csv) and [seed comparisons](results/seed_matches.csv). [Analysis commands and metric definitions](analysis/)
+Add `--figures` to regenerate the [MeltpoolNet paired-property plot](results/figures/historical_meltpool_pairs.pdf), the [HEA/CCA plot](results/figures/historical_hea_pairs.pdf), and their underlying CSVs. That option requires Matplotlib. Compare the output with the published [coverage](results/coverage.csv), [shared-cohort accuracy](results/shared_accuracy.csv) and [source audits](results/source_audits.csv). [Analysis commands and metric definitions](analysis/)
 
 ## Extract from new papers
 
